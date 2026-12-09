@@ -6,7 +6,7 @@
  "license": "Apache-2.0",
  "author": "emkay-voice",
  "name": "Cooking Teacher",
- "description": "A patient cooking teacher: safe in the kitchen, clean hands and raw meat, the food groups, measuring – and cooking a recipe together, step by step, with the recipe helper's cookbooks.",
+ "description": "A patient cooking teacher: safe in the kitchen, clean hands and raw meat, the food groups, measuring – and cooking a recipe together, step by step, with the recipe helper's cookbooks. The kitchen-safety texts have not been reviewed by professionals yet.",
  "examples": [
   "Teach me cooking.",
   "Can you teach me kitchen safety and hygiene?",
