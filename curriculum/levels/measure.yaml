@@ -1,0 +1,14 @@
+# measure: spoons first, then decilitres and litres, then a recipe for more
+# or fewer people – easy numbers of people, then any.
+- id: spoons
+  grade: g3
+  params: {kind: convert, conversions: [tbsp_tsp, tsp_ml], max: 4}
+- id: litres
+  grade: g4
+  params: {kind: convert, conversions: [dl_ml, l_dl, tbsp_ml], max: 5}
+- id: double_half
+  grade: g5
+  params: {kind: scale, people: [2, 4, 8]}
+- id: any_people
+  grade: g6
+  params: {kind: scale, people: [1, 2, 3, 4, 6, 8]}

@@ -1,0 +1,37 @@
+{
+ "skill_id": "ovos-skill-cooking-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-cooking-teacher",
+ "package_name": "ovos-skill-cooking-teacher",
+ "pip_spec": "ovos-skill-cooking-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Madlavningslærer",
+ "description": "En tålmodig madlavningslærer: sikker i køkkenet, rene hænder og råt kød, madgrupperne, at måle – og at lave en opskrift sammen, trin for trin, med opskriftshjælperens kogebøger.",
+ "examples": [
+  "Lær mig madlavning.",
+  "Lad os lave pandekager sammen.",
+  "Kan du lære mig sikkerhed og hygiejne i køkkenet?",
+  "Skal vi lave nogle opgaver i madgrupperne?",
+  "Forklar mig at måle i køkkenet.",
+  "Lad os repetere sikkerhed og hygiejne i køkkenet.",
+  "Skoletid!",
+  "Hvad skal vi lære i dag?",
+  "Er tomat en frugt?",
+  "Hvor mange teskefulde er der i en spiseskefuld?",
+  "Hvordan hakker man et løg?",
+  "Hvad gør jeg, hvis olien brænder?",
+  "Skal man skylle rå kylling?",
+  "Hvad er madpyramiden?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "cooking",
+  "food",
+  "recipes",
+  "food-safety",
+  "teacher",
+  "kids"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-cooking-teacher/main/icon.png"
+}

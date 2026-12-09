@@ -1,0 +1,33 @@
+# Our own reading of what children can learn about food and cooking, on the
+# shared grade ladder – inspired by the Danish school subject "madkundskab"
+# (food knowledge, grades 4–7), not copied from any curriculum. The kitchen
+# parts are done with a grown-up.
+g1:
+- goal: safe_in_the_kitchen
+  practise: [safe_or_not/first]
+- goal: five_food_groups
+  practise: [food_group/five]
+- {goal: wash_hands_properly, kind: practical, activity: activity_wash_hands}
+g2:
+- {goal: cook_with_a_grown_up, kind: practical, activity: activity_cook_together}
+g3:
+- goal: clean_and_raw
+  practise: [safe_or_not/hygiene]
+- goal: all_food_groups
+  practise: [food_group/all_groups]
+- goal: spoons
+  practise: [measure/spoons]
+g4:
+- goal: litres_and_decilitres
+  practise: [measure/litres]
+- {goal: read_a_recipe, kind: practical, activity: activity_cook_together}
+g5:
+- goal: kitchen_and_dates
+  practise: [safe_or_not/all]
+- goal: tricky_foods
+  practise: [food_group/tricky]
+- goal: double_and_half
+  practise: [measure/double_half]
+g6:
+- goal: recipe_for_more
+  practise: [measure/any_people]

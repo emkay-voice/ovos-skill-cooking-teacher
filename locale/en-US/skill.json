@@ -1,0 +1,37 @@
+{
+ "skill_id": "ovos-skill-cooking-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-cooking-teacher",
+ "package_name": "ovos-skill-cooking-teacher",
+ "pip_spec": "ovos-skill-cooking-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Cooking Teacher",
+ "description": "A patient cooking teacher: safe in the kitchen, clean hands and raw meat, the food groups, measuring – and cooking a recipe together, step by step, with the recipe helper's cookbooks.",
+ "examples": [
+  "Teach me cooking.",
+  "Can you teach me kitchen safety and hygiene?",
+  "Shall we do some the food groups exercises?",
+  "Explain measuring in the kitchen to me.",
+  "Let's revise kitchen safety and hygiene.",
+  "School time!",
+  "What shall we learn today?",
+  "Let's make pancakes together.",
+  "Is a tomato a fruit?",
+  "How many teaspoons are in a tablespoon?",
+  "How do you chop an onion?",
+  "What do I do if the oil catches fire?",
+  "Should you rinse raw chicken?",
+  "What is the food pyramid?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "cooking",
+  "food",
+  "recipes",
+  "food-safety",
+  "teacher",
+  "kids"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-cooking-teacher/main/icon.png"
+}

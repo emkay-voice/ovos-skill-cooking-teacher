@@ -1,0 +1,11 @@
+# safe_or_not: the first things in the kitchen (with a grown-up), then raw
+# meat, hot fat and the fridge, then the dates on the packet.
+- id: first
+  grade: g1
+  params: {scenes: [before_cooking, hot_dish, knife_fingers, pan_handle, raw_chicken_hands]}
+- id: hygiene
+  grade: g3
+  params: {scenes: [raw_chicken_hands, fat_fire, raw_chicken_board, leftovers, thaw]}
+- id: all
+  grade: g5
+  params: {scenes: [before_cooking, hot_dish, knife_fingers, pan_handle, raw_chicken_hands, fat_fire, raw_chicken_board, leftovers, thaw, rinse_chicken, best_before, use_by]}

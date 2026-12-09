@@ -1,0 +1,808 @@
+{
+ "subject": [
+  "madlavning og mad"
+ ],
+ "topic_safe_or_not": [
+  "sikkerhed og hygiejne i køkkenet"
+ ],
+ "topic_food_group": [
+  "madgrupperne"
+ ],
+ "topic_measure": [
+  "at måle i køkkenet"
+ ],
+ "intro_safe_or_not": [
+  "I køkkenet er der nogle ting, man skal vide, så ingen kommer til skade eller bliver syg. Jeg fortæller en lille situation, og du siger, hvad du ville gøre."
+ ],
+ "intro_food_group": [
+  "Maden deles i grupper efter, hvad den giver kroppen: grøntsager, frugt, brød og kartofler, kød og fisk, mælk og ost, fedt – og slik og kage. Det meste af tallerkenen skal være de første."
+ ],
+ "intro_measure": [
+  "Opskrifter måler med skeer, deciliter og gram. En spiseskefuld er 15 milliliter, en teskefuld 5, og en deciliter 100."
+ ],
+ "q_food_group": [
+  "Hvilken madgruppe hører {food} til: {choices}?",
+  "Og {food} – hvilken gruppe hører det til: {choices}?"
+ ],
+ "step_food_is_in": [
+  "På tallerkenen hører {food} til {group}."
+ ],
+ "step_about_group_vegetables": [
+  "Grøntsager giver vitaminer og kostfibre – fyld halvdelen af tallerkenen med grøntsager og frugt."
+ ],
+ "step_about_group_fruit": [
+  "Frugt giver også vitaminer og kostfibre, og det er godt, når man er lidt sulten."
+ ],
+ "step_about_group_starch": [
+  "Brød og kartofler – og ris, pasta og havregryn – giver kroppen energi. Fuldkorn mætter længere."
+ ],
+ "step_about_group_protein": [
+  "Kød og fisk – og æg, bønner og linser – giver protein, som bygger kroppen."
+ ],
+ "step_about_group_dairy": [
+  "Mælk og ost – og yoghurt – giver kalk til stærke knogler, og protein."
+ ],
+ "step_about_group_fat": [
+  "Lidt fedt skal vi have, helst olie. Smør og olie kommer i maden i små mængder."
+ ],
+ "step_about_group_treats": [
+  "Slik og kage er til en gang imellem – det giver meget sukker eller fedt og ikke meget andet."
+ ],
+ "step_why_tomato": [
+  "En botaniker kalder tomaten en frugt, fordi den har kernerne – men i køkkenet og på tallerkenen tæller den som en grøntsag."
+ ],
+ "step_why_potato": [
+  "Kartofler gror i jorden som grøntsager, men de er mest stivelse, så de tæller med brød, ris og pasta."
+ ],
+ "step_why_beans": [
+  "Bønner er planter, men de er fulde af protein, så de tæller med kød og fisk – et godt bytte for kød."
+ ],
+ "step_why_lentils": [
+  "Linser er fulde af protein ligesom bønner, så de tæller med kød og fisk."
+ ],
+ "step_why_cheese": [
+  "Ost har meget protein, men den er lavet af mælk, så den hører til mælk og ost."
+ ],
+ "hint_group_vegetables": [
+  "Det gror i haven eller på marken, og det er ikke sødt som frugt."
+ ],
+ "hint_group_fruit": [
+  "Det er sødt og gror på et træ eller en busk."
+ ],
+ "hint_group_starch": [
+  "Det giver energi – ligesom brød."
+ ],
+ "hint_group_protein": [
+  "Det er fyldt med protein, som bygger musklerne."
+ ],
+ "hint_group_dairy": [
+  "Det kommer fra mælk."
+ ],
+ "hint_group_fat": [
+  "Man bruger kun lidt af det, på panden eller på brødet."
+ ],
+ "hint_group_treats": [
+  "Det er til en gang imellem."
+ ],
+ "mistake_tricky_tomato": [
+  "Det tror mange! Botanikere kalder den en frugt – men på tallerkenen er den en grøntsag."
+ ],
+ "mistake_tricky_potato": [
+  "Det tror næsten alle – men kartofler tæller med brød, fordi de mest er stivelse."
+ ],
+ "mistake_tricky_beans": [
+  "De er planter, ja – men de er fulde af protein, så de tæller med kød og fisk."
+ ],
+ "mistake_tricky_lentils": [
+  "De er planter – men fulde af protein, så de tæller med kød og fisk."
+ ],
+ "mistake_tricky_cheese": [
+  "Ost har godt nok meget protein – men den er lavet af mælk."
+ ],
+ "q_convert": [
+  "Hvor mange {unit} er {amount}?",
+  "{amount} – hvor mange {unit} er det?"
+ ],
+ "step_one_is": [
+  "{one} er {one_is}."
+ ],
+ "step_times": [
+  "{n} gange {factor} er {answer}. Så {amount} er {result}."
+ ],
+ "ask_times": [
+  "Hvad er {n} gange {factor}?"
+ ],
+ "hint_times": [
+  "Gang {n} med {factor}."
+ ],
+ "mistake_same_number": [
+  "Husk: {amount} er flere {unit} end {n} – du skal gange."
+ ],
+ "mistake_only_one": [
+  "Det er kun én af dem. Du har {n}."
+ ],
+ "q_scale": [
+  "En opskrift til {base} skal bruge {have} {ingredient}. Hvor meget skal I bruge til {people}?"
+ ],
+ "step_per_person": [
+  "Først én person: del med {n_base}, det giver {per}."
+ ],
+ "step_for_people": [
+  "Til {people}: {per} gange {n_people} er {total}."
+ ],
+ "ask_for_people": [
+  "Hvad er {per} gange {n_people}?"
+ ],
+ "hint_per_person": [
+  "Find først ud af, hvad én person skal have."
+ ],
+ "mistake_forgot_divide": [
+  "Det er {n_people} gange hele opskriften. Del først med {n_base} for at finde én person."
+ ],
+ "mistake_added_people": [
+  "Det er ikke nok at lægge til – find først, hvad én person skal have, og gang så."
+ ],
+ "people_one": [
+  "én person"
+ ],
+ "people_many": [
+  "{n} personer"
+ ],
+ "q_scene": [
+  "{scene} {choices}?"
+ ],
+ "scene_before_cooking": [
+  "Du skal til at lave mad. Hvad gør du først:"
+ ],
+ "scene_hot_dish": [
+  "Et fad skal ud af den varme ovn. Hvordan tager du det:"
+ ],
+ "scene_knife_fingers": [
+  "Du skærer en gulerod. Hvordan holder du fingrene på den hånd, der holder guleroden:"
+ ],
+ "scene_pan_handle": [
+  "En gryde står på komfuret. Hvilken vej skal håndtaget pege:"
+ ],
+ "scene_raw_chicken_hands": [
+  "Du har rørt ved rå kylling. Hvad nu:"
+ ],
+ "scene_fat_fire": [
+  "Olien i panden bryder i brand! Hvad gør du:"
+ ],
+ "scene_raw_chicken_board": [
+  "Du har skåret rå kylling på et bræt. Nu skal salaten skæres:"
+ ],
+ "scene_leftovers": [
+  "Der er mad tilbage fra aftensmaden. Hvad gør du med den:"
+ ],
+ "scene_thaw": [
+  "En frossen kylling skal tø op til i morgen. Hvor:"
+ ],
+ "scene_rinse_chicken": [
+  "Skal man skylle rå kylling under vandhanen, før den skal steges:"
+ ],
+ "scene_best_before": [
+  "Yoghurten er over 'bedst før'-datoen. Hvad gør du:"
+ ],
+ "scene_use_by": [
+  "Hakkekødet er over 'sidste anvendelsesdato'. Hvad gør du:"
+ ],
+ "step_why_before_cooking": [
+  "Rene hænder holder bakterier væk fra maden: sæbe og vand i cirka 20 sekunder."
+ ],
+ "step_why_hot_dish": [
+  "Grydelapper holder varmen ude. En våd klud bliver til varm damp og brænder."
+ ],
+ "step_why_knife_fingers": [
+  "Bøj fingerspidserne ind som en klo: kniven glider langs knoerne og rammer aldrig fingerspidserne."
+ ],
+ "step_why_pan_handle": [
+  "Et håndtag, der stikker ud, bliver stødt eller grebet, og den varme mad vælter. Drejet ind er det af vejen."
+ ],
+ "step_why_raw_chicken_hands": [
+  "Rå kylling kan have bakterier, der gør en syg. Vask hænder med sæbe, før du rører ved noget andet."
+ ],
+ "step_why_fat_fire": [
+  "Sluk for varmen og læg et låg på – uden luft går ilden ud. Aldrig vand: det får brændende olie til at eksplodere. Breder det sig, så kom ud og ring 1-1-2."
+ ],
+ "step_why_raw_chicken_board": [
+  "Bakterierne fra den rå kylling ville komme over i salaten, som ikke skal koges. Vask brættet godt, eller tag et rent."
+ ],
+ "step_why_leftovers": [
+  "Bakterier vokser hurtigt ved stuetemperatur. Rester skal hurtigt i køleskabet."
+ ],
+ "step_why_thaw": [
+  "I køleskabet er den kold, mens den tør op, så bakterierne ikke vokser. Tænk i god tid – det tager et døgn."
+ ],
+ "step_why_rinse_chicken": [
+  "Nej: når man skyller, sprøjter bakterierne ud over vasken. Når kyllingen steges igennem, dør de."
+ ],
+ "step_why_best_before": [
+  "'Bedst før' handler om kvalitet. Ofte er det fint bagefter – se, lugt og smag lidt først."
+ ],
+ "step_why_use_by": [
+  "'Sidste anvendelsesdato' handler om sikkerhed. Efter den dato kan det gøre dig syg, selvom det ser fint ud – smid det ud."
+ ],
+ "hint_before_cooking": [
+  "Tænk på bakterierne på dine hænder."
+ ],
+ "hint_hot_dish": [
+  "Hvad holder varmen væk fra dine hænder?"
+ ],
+ "hint_knife_fingers": [
+  "Hvor ville kniven ramme, hvis den smuttede?"
+ ],
+ "hint_pan_handle": [
+  "Tænk på en, der går forbi."
+ ],
+ "hint_raw_chicken_hands": [
+  "Rå kylling kan have bakterier."
+ ],
+ "hint_fat_fire": [
+  "Ild skal bruge luft."
+ ],
+ "hint_raw_chicken_board": [
+  "Salaten skal ikke koges."
+ ],
+ "hint_leftovers": [
+  "Bakterier kan lide varme."
+ ],
+ "hint_thaw": [
+  "Hvor er der koldt?"
+ ],
+ "hint_rinse_chicken": [
+  "Tænk på sprøjtene."
+ ],
+ "hint_best_before": [
+  "'Bedst før' handler om, hvor god den er."
+ ],
+ "hint_use_by": [
+  "'Sidste anvendelsesdato' handler om sikkerhed."
+ ],
+ "choice_wash_hands": [
+  "vasker hænder"
+ ],
+ "choice_just_start": [
+  "går bare i gang"
+ ],
+ "choice_oven_mitts": [
+  "med grydelapper"
+ ],
+ "choice_bare_hands": [
+  "med hænderne"
+ ],
+ "choice_wet_cloth": [
+  "med en våd klud"
+ ],
+ "choice_claw": [
+  "bøjet ind som en klo"
+ ],
+ "choice_flat": [
+  "fladt på guleroden"
+ ],
+ "choice_handle_in": [
+  "drejet ind over komfuret"
+ ],
+ "choice_handle_out": [
+  "så det stikker ud"
+ ],
+ "choice_wipe_apron": [
+  "tørrer dem i forklædet"
+ ],
+ "choice_go_on": [
+  "fortsætter bare"
+ ],
+ "choice_lid_on": [
+  "slukker for varmen og lægger et låg på"
+ ],
+ "choice_water": [
+  "hælder vand på"
+ ],
+ "choice_carry": [
+  "bærer panden udenfor"
+ ],
+ "choice_clean_board": [
+  "vasker brættet eller tager et rent"
+ ],
+ "choice_same_board": [
+  "bruger det samme bræt"
+ ],
+ "choice_fridge_soon": [
+  "sætter den i køleskabet snart"
+ ],
+ "choice_counter_night": [
+  "lader den stå natten over"
+ ],
+ "choice_in_fridge": [
+  "i køleskabet"
+ ],
+ "choice_on_counter": [
+  "på køkkenbordet"
+ ],
+ "choice_yes": [
+  "ja"
+ ],
+ "choice_no": [
+  "nej"
+ ],
+ "choice_look_smell": [
+  "ser, lugter og smager først"
+ ],
+ "choice_throw_out": [
+  "smider det ud"
+ ],
+ "group_vegetables": [
+  "grøntsager"
+ ],
+ "group_fruit": [
+  "frugt"
+ ],
+ "group_starch": [
+  "brød og kartofler"
+ ],
+ "group_protein": [
+  "kød og fisk"
+ ],
+ "group_dairy": [
+  "mælk og ost"
+ ],
+ "group_fat": [
+  "fedt"
+ ],
+ "group_treats": [
+  "slik og kage"
+ ],
+ "food_carrot": [
+  "en gulerod"
+ ],
+ "food_broccoli": [
+  "broccoli"
+ ],
+ "food_cucumber": [
+  "en agurk"
+ ],
+ "food_lettuce": [
+  "salat"
+ ],
+ "food_onion": [
+  "et løg"
+ ],
+ "food_tomato": [
+  "en tomat"
+ ],
+ "food_pepper": [
+  "en peberfrugt"
+ ],
+ "food_apple": [
+  "et æble"
+ ],
+ "food_banana": [
+  "en banan"
+ ],
+ "food_orange": [
+  "en appelsin"
+ ],
+ "food_strawberry": [
+  "et jordbær"
+ ],
+ "food_pear": [
+  "en pære"
+ ],
+ "food_bread": [
+  "brød"
+ ],
+ "food_rye_bread": [
+  "rugbrød"
+ ],
+ "food_rice": [
+  "ris"
+ ],
+ "food_pasta": [
+  "pasta"
+ ],
+ "food_oats": [
+  "havregryn"
+ ],
+ "food_potato": [
+  "en kartoffel"
+ ],
+ "food_chicken": [
+  "kylling"
+ ],
+ "food_fish": [
+  "fisk"
+ ],
+ "food_egg": [
+  "et æg"
+ ],
+ "food_beans": [
+  "bønner"
+ ],
+ "food_lentils": [
+  "linser"
+ ],
+ "food_milk": [
+  "mælk"
+ ],
+ "food_cheese": [
+  "ost"
+ ],
+ "food_yoghurt": [
+  "yoghurt"
+ ],
+ "food_butter": [
+  "smør"
+ ],
+ "food_oil": [
+  "olie"
+ ],
+ "food_sweets": [
+  "slik"
+ ],
+ "food_cake": [
+  "kage"
+ ],
+ "food_fizzy_drink": [
+  "sodavand"
+ ],
+ "ing_flour": [
+  "mel"
+ ],
+ "ing_sugar": [
+  "sukker"
+ ],
+ "ing_butter": [
+  "smør"
+ ],
+ "ing_milk": [
+  "mælk"
+ ],
+ "ing_oats": [
+  "havregryn"
+ ],
+ "ing_egg": [
+  "æg"
+ ],
+ "unit_one_tbsp": [
+  "spiseskefuld"
+ ],
+ "unit_many_tbsp": [
+  "spiseskefulde"
+ ],
+ "unit_one_tsp": [
+  "teskefuld"
+ ],
+ "unit_many_tsp": [
+  "teskefulde"
+ ],
+ "unit_one_ml": [
+  "milliliter"
+ ],
+ "unit_many_ml": [
+  "milliliter"
+ ],
+ "unit_one_dl": [
+  "deciliter"
+ ],
+ "unit_many_dl": [
+  "deciliter"
+ ],
+ "unit_one_l": [
+  "liter"
+ ],
+ "unit_many_l": [
+  "liter"
+ ],
+ "unit_one_g": [
+  "gram"
+ ],
+ "unit_many_g": [
+  "gram"
+ ],
+ "unit_food_one_g": [
+  "gram"
+ ],
+ "unit_food_many_g": [
+  "gram"
+ ],
+ "unit_food_one_dl": [
+  "deciliter"
+ ],
+ "unit_food_many_dl": [
+  "deciliter"
+ ],
+ "tech_name_chop": [
+  "at hakke"
+ ],
+ "tech_name_dice": [
+  "at skære i tern"
+ ],
+ "tech_name_slice": [
+  "at skære i skiver"
+ ],
+ "tech_name_peel": [
+  "at skrælle"
+ ],
+ "tech_name_grate": [
+  "at rive"
+ ],
+ "tech_name_whisk": [
+  "at piske"
+ ],
+ "tech_name_knead": [
+  "at ælte"
+ ],
+ "tech_name_simmer": [
+  "at småkoge"
+ ],
+ "tech_name_fry": [
+  "at stege"
+ ],
+ "tech_name_thicken": [
+  "at jævne en sauce"
+ ],
+ "tech_name_boil": [
+  "at koge"
+ ],
+ "tech_chop_1": [
+  "At hakke: skær maden i tynde strimler, så på tværs, og vip kniven frem og tilbage hen over de små stykker."
+ ],
+ "tech_chop_2": [
+  "Et løg: halvér det gennem roden, pil det, læg det fladt og skær ned mod roden, så på tværs. Roden holder det sammen."
+ ],
+ "tech_chop_3": [
+  "Hold fingrene på den anden hånd bøjet ind som en klo."
+ ],
+ "tech_dice_1": [
+  "At skære i tern: skær skiver, læg dem fladt og skær strimler, og skær så strimlerne over i små terninger."
+ ],
+ "tech_dice_2": [
+  "Prøv at gøre dem lige store, så de bliver færdige samtidig. Fingrene bøjet ind som en klo."
+ ],
+ "tech_slice_1": [
+  "At skære i skiver: skær lige ned på tværs af maden, lige tykt hver gang."
+ ],
+ "tech_slice_2": [
+  "Skær først en flad side, så den ligger stille på brættet. Fingrene bøjet ind som en klo."
+ ],
+ "tech_peel_1": [
+  "At skrælle: hold grøntsagen godt fast og træk skrælleren væk fra dig, langs med den."
+ ],
+ "tech_peel_2": [
+  "Drej den lidt hver gang, til al skrællen er af."
+ ],
+ "tech_grate_1": [
+  "At rive: hold rivejernet stille på et bræt og gnid maden ned over hullerne."
+ ],
+ "tech_grate_2": [
+  "Stop, før fingrene kommer tæt på hullerne – det sidste lille stykke må gerne blive."
+ ],
+ "tech_whisk_1": [
+  "At piske: vip skålen lidt og før piskeriset hurtigt rundt, og løft det, så der kommer luft i."
+ ],
+ "tech_whisk_2": [
+  "Flødeskum er færdigt, når det står i bløde toppe – stop, før det bliver til smør."
+ ],
+ "tech_knead_1": [
+  "At ælte: skub dejen væk med håndroden, fold den tilbage, drej den en kvart omgang, og igen."
+ ],
+ "tech_knead_2": [
+  "Bliv ved i cirka ti minutter, til den er glat og fjedrer tilbage, når du trykker på den."
+ ],
+ "tech_simmer_1": [
+  "At småkoge: bring det i kog, og skru så ned, til der kun kommer små bobler op en gang imellem."
+ ],
+ "tech_fry_1": [
+  "At stege: varm først panden med lidt olie eller smør, og læg så maden på – det skal syde."
+ ],
+ "tech_fry_2": [
+  "Kom ikke for meget på ad gangen, og hold håndtaget drejet ind."
+ ],
+ "tech_thicken_1": [
+  "At jævne en sauce: rør lidt mel eller majsstivelse ud i koldt vand, og pisk det så i den varme sauce."
+ ],
+ "tech_thicken_2": [
+  "Lad den koge et øjeblik, mens du rører – så bliver den tyk."
+ ],
+ "tech_boil_1": [
+  "At koge: store bobler hele tiden. Læg låg på, så koger det hurtigere og bruger mindre strøm."
+ ],
+ "tech_boil_2": [
+  "Damp brænder – løft låget væk fra dig."
+ ],
+ "cook_intro": [
+  "Lad os lave {title} sammen!",
+  "{title} – den laver vi sammen."
+ ],
+ "cook_hands": [
+  "Først vasker vi hænder med sæbe – i cirka 20 sekunder. Langt hår sættes op."
+ ],
+ "cook_grown_up": [
+  "Og spørg en voksen om at være med – især til knive, komfuret og ovnen."
+ ],
+ "cook_find": [
+  "Så finder vi det hele frem:"
+ ],
+ "cook_ready": [
+  "Sig til, når du har det hele.",
+  "Sig 'klar', når alt er fundet frem."
+ ],
+ "cook_how": [
+  "Jeg tager et trin ad gangen. Sig 'næste', når du er klar, og 'igen', hvis jeg skal sige det en gang til."
+ ],
+ "cook_back": [
+  "Velkommen tilbage til {title}! Vi var ved trin {n}."
+ ],
+ "cook_knife_grown_up": [
+  "Her skal der bruges en skarp kniv – sørg for, at en voksen er med."
+ ],
+ "cook_offer_show": [
+  "Her skal vi bruge {technique}. Skal jeg vise dig hvordan?"
+ ],
+ "cook_raw_meat": [
+  "Her er der kød eller fisk. Er det råt, så vask hænder, når du har rørt ved det, og hold det på sit eget bræt."
+ ],
+ "cook_raw_egg": [
+  "Her er der æg – vask hænder, når du har slået rå æg ud."
+ ],
+ "cook_step": [
+  "Trin {n}: {text}"
+ ],
+ "cook_step_last": [
+  "Sidste trin, {n}: {text}"
+ ],
+ "cook_done": [
+  "Godt gået – {title} er lavet!",
+  "Så er den der: {title}. Godt gået!"
+ ],
+ "cook_learned": [
+  "I dag brugte du {techniques}."
+ ],
+ "cook_clean": [
+  "Nu rydder vi op og vasker op – det hører også med til at lave mad."
+ ],
+ "need_recipe_helper": [
+  "Jeg skal bruge opskriftshjælperen til opskrifterne – den kan installeres fra butikken."
+ ],
+ "cook_no_recipe": [
+  "Jeg kunne ikke finde en opskrift på {dish}."
+ ],
+ "cook_which": [
+  "Hvilken opskrift skal vi lave? Sig for eksempel 'lad os lave pandekager sammen'."
+ ],
+ "qa_fat_fire": [
+  "Sluk for varmen og læg et låg på panden – uden luft går ilden ud. Aldrig vand: det får brændende olie til at eksplodere. Bær ikke panden. Breder ilden sig, så få alle ud og ring 1-1-2."
+ ],
+ "qa_rinse_chicken": [
+  "Nej – når man skyller rå kylling, sprøjter bakterierne ud over vasken. Når den steges igennem, dør de. Det er Fødevarestyrelsens råd."
+ ],
+ "qa_chicken_temp": [
+  "Kylling skal være gennemstegt: 75 grader inderst inde, uden noget rødt, og kødsaften skal være klar. Det er Fødevarestyrelsens råd."
+ ],
+ "qa_fridge_temp": [
+  "Køleskabet skal højst være 5 grader. Det er Fødevarestyrelsens råd."
+ ],
+ "qa_thaw": [
+  "Lad det tø op i køleskabet – så er det koldt hele tiden, og bakterierne vokser ikke. Det tager et døgn, så tænk i god tid. Det er Fødevarestyrelsens råd."
+ ],
+ "qa_leftovers": [
+  "Rester skal hurtigt køles ned og i køleskabet. Det er Fødevarestyrelsens råd."
+ ],
+ "qa_diet": [
+  "Det hjælper jeg ikke med – hvor meget man skal spise, kommer an på den enkelte. Snak med en voksen, du er tryg ved, eller med sundhedsplejersken eller lægen."
+ ],
+ "qa_food_groups": [
+  "Maden deles i grupper efter, hvad den giver kroppen: grøntsager, frugt, brød og kartofler, kød og fisk, mælk og ost, fedt – og slik og kage til en gang imellem. Halvdelen af tallerkenen skal være grøntsager og frugt."
+ ],
+ "qa_food_pyramid": [
+  "Madpyramiden er en tegning af, hvad man skal spise: mest af det i bunden – grøntsager, frugt, brød – og mindst af det i toppen. Mange lande tegner i dag en tallerken i stedet."
+ ],
+ "qa_dietary_advice": [
+  "De officielle kostråd siger blandt andet: spis mere grønt og frugt, spis mindre kød – vælg bælgfrugter og fisk – vælg fuldkorn, spis mindre af det søde, salte og fede, og drik vand. De kommer fra Fødevarestyrelsen."
+ ],
+ "qa_protein": [
+  "Protein bygger og reparerer kroppen – muskler, hud og hår. Det er i kød, fisk, æg, bønner, linser, mælk og ost."
+ ],
+ "qa_carbohydrate": [
+  "Kulhydrater er kroppens vigtigste brændstof. De er i brød, ris, pasta, kartofler og frugt. Fuldkorn giver energi, der holder længere."
+ ],
+ "qa_fat": [
+  "Fedt giver energi og hjælper kroppen med at optage nogle vitaminer. Lidt skal vi have – helst fra olie, nødder og fisk."
+ ],
+ "qa_fibre": [
+  "Kostfibre er i grøntsager, frugt, fuldkorn og bønner. De får maven til at arbejde og mætter længere."
+ ],
+ "qa_vitamins": [
+  "Vitaminer er små stoffer, kroppen skal bruge for at virke – mange slags, i små mængder. Farverige grøntsager og frugt giver mange af dem."
+ ],
+ "qa_energy": [
+  "Maden giver kroppen energi til at vokse, lege og tænke. Den måles i kilojoule eller kilokalorier – det, man kalder kalorier. Hvor meget man skal have, kommer an på den enkelte."
+ ],
+ "qa_wash_hands": [
+  "Vask hænder med sæbe og vand i cirka 20 sekunder – før du laver mad, når du har rørt ved råt kød eller æg, og efter toilettet."
+ ],
+ "qa_best_before_use_by": [
+  "'Bedst før' handler om kvalitet: ofte er det fint bagefter – se, lugt og smag først. 'Sidste anvendelsesdato' handler om sikkerhed: efter den dato skal det smides ud."
+ ],
+ "qa_group_yes": [
+  "Ja – {food} hører til {group}."
+ ],
+ "qa_group_no": [
+  "På tallerkenen tæller {food} som {group}, ikke {asked}."
+ ],
+ "qa_group_is": [
+  "På tallerkenen hører {food} til {group}."
+ ],
+ "qa_unit_tbsp": [
+  "En spiseskefuld er 15 milliliter – det samme som 3 teskefulde."
+ ],
+ "qa_unit_tsp": [
+  "En teskefuld er 5 milliliter."
+ ],
+ "qa_unit_dl": [
+  "En deciliter er 100 milliliter – en tiendedel af en liter."
+ ],
+ "qa_unit_l": [
+  "En liter er 10 deciliter, eller 1000 milliliter."
+ ],
+ "qa_unit_ml": [
+  "En milliliter er en tusindedel af en liter – en teskefuld rummer 5."
+ ],
+ "qa_measure": [
+  "{amount} er {result}."
+ ],
+ "goal_safe_in_the_kitchen": [
+  "sikker i køkkenet"
+ ],
+ "goal_five_food_groups": [
+  "de fem madgrupper"
+ ],
+ "goal_wash_hands_properly": [
+  "at vaske hænder ordentligt"
+ ],
+ "goal_cook_with_a_grown_up": [
+  "at lave mad med en voksen"
+ ],
+ "goal_clean_and_raw": [
+  "rene hænder og råt kød"
+ ],
+ "goal_all_food_groups": [
+  "alle madgrupperne"
+ ],
+ "goal_spoons": [
+  "spiseskefulde og teskefulde"
+ ],
+ "goal_litres_and_decilitres": [
+  "liter og deciliter"
+ ],
+ "goal_read_a_recipe": [
+  "at læse en opskrift"
+ ],
+ "goal_kitchen_and_dates": [
+  "køkkenet og datoerne på pakken"
+ ],
+ "goal_tricky_foods": [
+  "mad, der snyder"
+ ],
+ "goal_double_and_half": [
+  "en opskrift fordoblet eller halveret"
+ ],
+ "goal_recipe_for_more": [
+  "en opskrift til flere eller færre"
+ ],
+ "activity_wash_hands": [
+  "Vask hænder sammen med en voksen: sæbe, gnid håndryggene, mellem fingrene og tommelfingrene, i cirka 20 sekunder – syng en lille sang imens."
+ ],
+ "activity_cook_together": [
+  "Lav noget enkelt sammen med en voksen – sig 'lad os lave pandekager sammen', så tager jeg dig igennem det."
+ ],
+ "answer_convert": [
+  "Så {amount} er {result}."
+ ],
+ "answer_scale": [
+  "Så til {people} skal I bruge {total}."
+ ],
+ "answer_scene": [
+  "Det sikre er: {answer}."
+ ]
+}

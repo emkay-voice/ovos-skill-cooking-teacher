@@ -1,0 +1,527 @@
+{
+ "foods": {
+  "carrot": [
+   "gulerod",
+   "gulerødder"
+  ],
+  "broccoli": [
+   "broccoli"
+  ],
+  "cucumber": [
+   "agurk",
+   "agurker"
+  ],
+  "lettuce": [
+   "salat",
+   "salathoved"
+  ],
+  "onion": [
+   "løg"
+  ],
+  "tomato": [
+   "tomat",
+   "tomater",
+   "tomaten"
+  ],
+  "pepper": [
+   "peberfrugt",
+   "peberfrugter"
+  ],
+  "apple": [
+   "æble",
+   "æbler"
+  ],
+  "banana": [
+   "banan",
+   "bananer"
+  ],
+  "orange": [
+   "appelsin",
+   "appelsiner"
+  ],
+  "strawberry": [
+   "jordbær"
+  ],
+  "pear": [
+   "pære",
+   "pærer"
+  ],
+  "bread": [
+   "brød"
+  ],
+  "rye_bread": [
+   "rugbrød"
+  ],
+  "rice": [
+   "ris"
+  ],
+  "pasta": [
+   "pasta",
+   "spaghetti"
+  ],
+  "oats": [
+   "havregryn",
+   "havregrød",
+   "grød"
+  ],
+  "potato": [
+   "kartoffel",
+   "kartofler",
+   "kartoflen"
+  ],
+  "chicken": [
+   "kylling"
+  ],
+  "fish": [
+   "fisk"
+  ],
+  "egg": [
+   "æg"
+  ],
+  "beans": [
+   "bønner"
+  ],
+  "lentils": [
+   "linser"
+  ],
+  "milk": [
+   "mælk"
+  ],
+  "cheese": [
+   "ost"
+  ],
+  "yoghurt": [
+   "yoghurt"
+  ],
+  "butter": [
+   "smør"
+  ],
+  "oil": [
+   "olie",
+   "olivenolie"
+  ],
+  "sweets": [
+   "slik",
+   "bolsjer"
+  ],
+  "cake": [
+   "kage",
+   "kager"
+  ],
+  "fizzy_drink": [
+   "sodavand",
+   "cola"
+  ]
+ },
+ "groups": {
+  "vegetables": [
+   "grøntsag",
+   "grøntsager",
+   "grønt"
+  ],
+  "fruit": [
+   "frugt",
+   "frugter"
+  ],
+  "starch": [
+   "brød og kartofler",
+   "brød",
+   "kartofler",
+   "korn",
+   "stivelse",
+   "kulhydrat",
+   "kulhydrater"
+  ],
+  "protein": [
+   "kød og fisk",
+   "kød",
+   "fisk",
+   "protein"
+  ],
+  "dairy": [
+   "mælk og ost",
+   "mælk",
+   "ost",
+   "mejeri",
+   "mejeriprodukter",
+   "mælkeprodukter"
+  ],
+  "fat": [
+   "fedt",
+   "olie",
+   "smør"
+  ],
+  "treats": [
+   "slik og kage",
+   "slik",
+   "kage",
+   "søde sager",
+   "sukker"
+  ]
+ },
+ "group_question_start": [
+  "er",
+  "hører",
+  "tæller",
+  "hvilken",
+  "hvilke",
+  "hvad for en"
+ ],
+ "group_question": [
+  "madgruppe",
+  "hvilken gruppe",
+  "hvad for en gruppe"
+ ],
+ "choices": {
+  "wash_hands": [
+   "vasker",
+   "vask",
+   "vasker hænder",
+   "vaske hænder",
+   "vasker mine hænder"
+  ],
+  "just_start": [
+   "går i gang",
+   "går bare i gang",
+   "starter",
+   "begynder"
+  ],
+  "oven_mitts": [
+   "grydelapper",
+   "grydelap",
+   "grydehandsker",
+   "ovnhandsker",
+   "handsker"
+  ],
+  "bare_hands": [
+   "hænderne",
+   "med hænderne",
+   "mine hænder",
+   "bare hænder"
+  ],
+  "wet_cloth": [
+   "våd klud",
+   "klud",
+   "viskestykke"
+  ],
+  "claw": [
+   "klo",
+   "bøjet",
+   "bøjet ind",
+   "kloen",
+   "ind som en klo"
+  ],
+  "flat": [
+   "fladt",
+   "flade",
+   "lige"
+  ],
+  "handle_in": [
+   "ind",
+   "indad",
+   "drejet ind",
+   "ind over komfuret"
+  ],
+  "handle_out": [
+   "ud",
+   "udad",
+   "stikker ud",
+   "så det stikker ud"
+  ],
+  "wipe_apron": [
+   "forklæde",
+   "forklædet",
+   "tørrer"
+  ],
+  "go_on": [
+   "fortsætter",
+   "bare videre",
+   "går videre"
+  ],
+  "lid_on": [
+   "låg",
+   "et låg",
+   "låg på",
+   "slukker",
+   "brandtæppe"
+  ],
+  "water": [
+   "vand"
+  ],
+  "carry": [
+   "bærer",
+   "udenfor",
+   "bær den ud"
+  ],
+  "clean_board": [
+   "rent",
+   "et rent",
+   "rent bræt",
+   "vasker brættet",
+   "nyt bræt",
+   "et andet bræt"
+  ],
+  "same_board": [
+   "samme",
+   "samme bræt",
+   "det samme"
+  ],
+  "fridge_soon": [
+   "køleskab",
+   "køleskabet",
+   "i køleskabet"
+  ],
+  "counter_night": [
+   "lader den stå",
+   "natten over",
+   "står fremme",
+   "køkkenbordet"
+  ],
+  "in_fridge": [
+   "køleskab",
+   "køleskabet",
+   "i køleskabet"
+  ],
+  "on_counter": [
+   "køkkenbordet",
+   "bordet",
+   "stuetemperatur",
+   "fremme"
+  ],
+  "look_smell": [
+   "ser",
+   "lugter",
+   "smager",
+   "kigger",
+   "tjekker"
+  ],
+  "throw_out": [
+   "smider",
+   "smider det ud",
+   "skraldespanden",
+   "ud"
+  ]
+ },
+ "units": {
+  "tbsp": [
+   "spiseskefuld",
+   "spiseskefulde",
+   "spiseske",
+   "spsk"
+  ],
+  "tsp": [
+   "teskefuld",
+   "teskefulde",
+   "teske",
+   "tsk"
+  ],
+  "ml": [
+   "milliliter",
+   "ml"
+  ],
+  "dl": [
+   "deciliter",
+   "dl"
+  ],
+  "l": [
+   "liter"
+  ]
+ },
+ "how_much": [
+  "hvor mange",
+  "hvor meget"
+ ],
+ "what_is": [
+  "hvad er",
+  "hvad betyder",
+  "hvad gør",
+  "hvorfor skal man have",
+  "hvorfor skal vi have",
+  "hvorfor har vi brug for",
+  "forklar",
+  "fortæl om",
+  "fortæl mig om",
+  "hvad er forskellen"
+ ],
+ "how": [
+  "hvordan",
+  "hvordan gør man",
+  "hvordan skal man"
+ ],
+ "about": {
+  "food_groups": [
+   "madgrupper",
+   "madgrupperne",
+   "tallerkenmodellen",
+   "tallerkenen"
+  ],
+  "food_pyramid": [
+   "madpyramiden",
+   "madpyramide"
+  ],
+  "dietary_advice": [
+   "kostråd",
+   "kostrådene",
+   "de officielle kostråd"
+  ],
+  "protein": [
+   "protein",
+   "proteiner"
+  ],
+  "carbohydrate": [
+   "kulhydrat",
+   "kulhydrater"
+  ],
+  "fat": [
+   "fedt"
+  ],
+  "fibre": [
+   "kostfibre",
+   "fibre",
+   "fibrer"
+  ],
+  "vitamins": [
+   "vitamin",
+   "vitaminer"
+  ],
+  "energy": [
+   "kalorier",
+   "kalorie",
+   "kilojoule",
+   "energi i maden"
+  ],
+  "wash_hands": [
+   "vaske hænder",
+   "vasker hænder",
+   "håndvask"
+  ],
+  "best_before_use_by": [
+   "bedst før",
+   "sidste anvendelsesdato",
+   "holdbarhedsdato"
+  ]
+ },
+ "safety": {
+  "fat_fire": [
+   "brand i fedt",
+   "brand i olie",
+   "fedtet brænder",
+   "olien brænder",
+   "brand i panden",
+   "panden brænder",
+   "brand i gryden",
+   "olien bryder i brand",
+   "panden bryder i brand",
+   "ild i panden"
+  ],
+  "rinse_chicken": [
+   "skylle kylling",
+   "skylle kyllingen",
+   "skylle rå kylling",
+   "vaske kylling",
+   "vaske kyllingen",
+   "skyller kylling"
+  ],
+  "chicken_temp": [
+   "varm skal kylling",
+   "varm skal kyllingen",
+   "kernetemperatur",
+   "temperatur skal kylling",
+   "hvornår er kyllingen færdig",
+   "er kyllingen færdig"
+  ],
+  "fridge_temp": [
+   "koldt skal køleskabet",
+   "kold skal køleskabet",
+   "temperatur i køleskabet",
+   "køleskabets temperatur",
+   "grader i køleskabet"
+  ],
+  "thaw": [
+   "tø op",
+   "optø",
+   "optøning",
+   "tøer op"
+  ],
+  "leftovers": [
+   "rester",
+   "madrester"
+  ]
+ },
+ "diet": [
+  "tabe mig",
+  "tabe sig",
+  "tabe mig i vægt",
+  "slanke mig",
+  "slankekur",
+  "gå på kur",
+  "for tyk",
+  "for tynd",
+  "tage på",
+  "gå ned i vægt",
+  "blive tyndere"
+ ],
+ "techniques": {
+  "chop": [
+   "hakket",
+   "hakkede",
+   "hakker",
+   "hak ",
+   "hakke "
+  ],
+  "dice": [
+   "tern"
+  ],
+  "slice": [
+   "skive",
+   "skiver"
+  ],
+  "peel": [
+   "skræl",
+   "pil"
+  ],
+  "grate": [
+   "riv",
+   "reven",
+   "revet"
+  ],
+  "whisk": [
+   "pisk"
+  ],
+  "knead": [
+   "ælt"
+  ],
+  "simmer": [
+   "småkog",
+   "simr"
+  ],
+  "fry": [
+   "steg"
+  ],
+  "thicken": [
+   "jævn",
+   "opbagning"
+  ],
+  "boil": [
+   "kog"
+  ]
+ },
+ "raw": {
+  "meat": [
+   "kylling",
+   "kød",
+   "hakkekød",
+   "oksekød",
+   "svinekød",
+   "kalkun",
+   "bacon",
+   "fisk",
+   "laks",
+   "rejer",
+   "flæsk"
+  ],
+  "egg": [
+   "æg"
+  ]
+ }
+}

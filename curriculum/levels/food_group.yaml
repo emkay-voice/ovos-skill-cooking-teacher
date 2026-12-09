@@ -1,0 +1,17 @@
+# food_group: five groups and plain foods; then fats and treats; then the
+# foods worth talking about (tomato, potato, beans, lentils, cheese).
+- id: five
+  grade: g1
+  params:
+    foods: [carrot, broccoli, cucumber, apple, banana, orange, strawberry, bread, rice, pasta, chicken, fish, egg, milk, yoghurt]
+    groups: [vegetables, fruit, starch, protein, dairy]
+- id: all_groups
+  grade: g3
+  params:
+    foods: [carrot, broccoli, lettuce, onion, pepper, apple, pear, orange, bread, rye_bread, oats, rice, chicken, fish, egg, milk, yoghurt, butter, oil, sweets, cake, fizzy_drink]
+    groups: [vegetables, fruit, starch, protein, dairy, fat, treats]
+- id: tricky
+  grade: g5
+  params:
+    foods: [tomato, potato, beans, lentils, cheese, oats, rye_bread, pepper, egg, butter]
+    groups: [vegetables, fruit, starch, protein, dairy, fat, treats]

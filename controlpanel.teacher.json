@@ -1,0 +1,39 @@
+{
+ "controlpanel": 1,
+ "id": "cooking-teacher",
+ "title": "cooking.title",
+ "group": "everyday",
+ "order": 67,
+ "icon": "controlpanel.svg",
+ "bus": "ovos.teacher.cooking.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "cooking.intro"
+  },
+  {
+   "type": "teacher-core"
+  },
+  {
+   "type": "form",
+   "save": {
+    "settings": true
+   },
+   "fields": [
+    {
+     "name": "recipes",
+     "label": "cooking.recipes",
+     "hint": "cooking.recipes.hint",
+     "type": "select",
+     "default": "ask",
+     "options": [
+      {"value": "ask", "label": "cooking.recipes.ask"},
+      {"value": "plain", "label": "cooking.recipes.plain"},
+      {"value": "together", "label": "cooking.recipes.together"},
+      {"value": "auto", "label": "cooking.recipes.auto"}
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,808 @@
+{
+ "subject": [
+  "cooking and food"
+ ],
+ "topic_safe_or_not": [
+  "kitchen safety and hygiene"
+ ],
+ "topic_food_group": [
+  "the food groups"
+ ],
+ "topic_measure": [
+  "measuring in the kitchen"
+ ],
+ "intro_safe_or_not": [
+  "In the kitchen there are a few things to know, so nobody gets hurt or ill. I tell you a little situation, and you say what you would do."
+ ],
+ "intro_food_group": [
+  "Food is put in groups by what it gives the body: vegetables, fruit, bread and potatoes, meat and fish, milk and cheese, fats – and treats. Most of the plate should be the first ones."
+ ],
+ "intro_measure": [
+  "Recipes measure with spoons, decilitres and grams. A tablespoon is 15 millilitres, a teaspoon 5, and a decilitre 100."
+ ],
+ "q_food_group": [
+  "Which food group is {food} in: {choices}?",
+  "And {food} – which group does it belong to: {choices}?"
+ ],
+ "step_food_is_in": [
+  "On the plate, {food} is in {group}."
+ ],
+ "step_about_group_vegetables": [
+  "Vegetables give vitamins and fibre – fill half the plate with vegetables and fruit."
+ ],
+ "step_about_group_fruit": [
+  "Fruit gives vitamins and fibre too, and is good when you're a bit hungry."
+ ],
+ "step_about_group_starch": [
+  "Bread and potatoes – and rice, pasta and oats – give the body energy. Wholegrain keeps you full longer."
+ ],
+ "step_about_group_protein": [
+  "Meat and fish – and eggs, beans and lentils – give protein, which builds the body."
+ ],
+ "step_about_group_dairy": [
+  "Milk and cheese – and yoghurt – give calcium for strong bones, and protein."
+ ],
+ "step_about_group_fat": [
+  "A little fat is needed, best oils. Butter and oil go in the food in small amounts."
+ ],
+ "step_about_group_treats": [
+  "Treats are for now and then – they give a lot of sugar or fat and not much else."
+ ],
+ "step_why_tomato": [
+  "A botanist calls a tomato a fruit, because it has the seeds – but in the kitchen and on the plate it counts as a vegetable."
+ ],
+ "step_why_potato": [
+  "Potatoes grow in the ground like vegetables, but they are mostly starch, so they count with bread, rice and pasta."
+ ],
+ "step_why_beans": [
+  "Beans are plants, but they are full of protein, so they count with meat and fish – a good swap for meat."
+ ],
+ "step_why_lentils": [
+  "Lentils are full of protein, like beans, so they count with meat and fish."
+ ],
+ "step_why_cheese": [
+  "Cheese has lots of protein, but it is made from milk, so it is in the milk and cheese group."
+ ],
+ "hint_group_vegetables": [
+  "It grows in the garden or the field, and it's not sweet like fruit."
+ ],
+ "hint_group_fruit": [
+  "It's sweet and grows on a tree or a bush."
+ ],
+ "hint_group_starch": [
+  "It gives energy – like bread does."
+ ],
+ "hint_group_protein": [
+  "It's full of protein, which builds muscles."
+ ],
+ "hint_group_dairy": [
+  "It comes from milk."
+ ],
+ "hint_group_fat": [
+  "You use only a little of it, in the pan or on the bread."
+ ],
+ "hint_group_treats": [
+  "It's for now and then."
+ ],
+ "mistake_tricky_tomato": [
+  "Many think so! Botanists call it a fruit – but on the plate it's a vegetable."
+ ],
+ "mistake_tricky_potato": [
+  "Almost everyone thinks so – but potatoes count with bread, because they are mostly starch."
+ ],
+ "mistake_tricky_beans": [
+  "They are plants, yes – but they are full of protein, so they count with meat and fish."
+ ],
+ "mistake_tricky_lentils": [
+  "They are plants – but full of protein, so they count with meat and fish."
+ ],
+ "mistake_tricky_cheese": [
+  "Cheese does have lots of protein – but it's made from milk."
+ ],
+ "q_convert": [
+  "How many {unit} are {amount}?",
+  "{amount} – how many {unit} is that?"
+ ],
+ "step_one_is": [
+  "{one} is {one_is}."
+ ],
+ "step_times": [
+  "{n} times {factor} is {answer}. So {amount} is {result}."
+ ],
+ "ask_times": [
+  "What is {n} times {factor}?"
+ ],
+ "hint_times": [
+  "Multiply {n} by {factor}."
+ ],
+ "mistake_same_number": [
+  "Remember: {amount} is more {unit} than {n} – multiply."
+ ],
+ "mistake_only_one": [
+  "That's just one of them. You have {n}."
+ ],
+ "q_scale": [
+  "A recipe for {base} needs {have} {ingredient}. How much do you need for {people}?"
+ ],
+ "step_per_person": [
+  "First one person: divide by {n_base}, that's {per}."
+ ],
+ "step_for_people": [
+  "For {people}: {per} times {n_people} is {total}."
+ ],
+ "ask_for_people": [
+  "What is {per} times {n_people}?"
+ ],
+ "hint_per_person": [
+  "First find out what one person needs."
+ ],
+ "mistake_forgot_divide": [
+  "That's for {n_people} times the whole recipe. First divide by {n_base} to find one person."
+ ],
+ "mistake_added_people": [
+  "Adding isn't enough – first find what one person needs, then multiply."
+ ],
+ "people_one": [
+  "one person"
+ ],
+ "people_many": [
+  "{n} people"
+ ],
+ "q_scene": [
+  "{scene} {choices}?"
+ ],
+ "scene_before_cooking": [
+  "You're about to start cooking. What do you do first:"
+ ],
+ "scene_hot_dish": [
+  "A dish has to come out of the hot oven. How do you take it:"
+ ],
+ "scene_knife_fingers": [
+  "You're cutting a carrot. How do you hold the fingers of the hand holding the carrot:"
+ ],
+ "scene_pan_handle": [
+  "A pan is on the stove. Which way should the handle point:"
+ ],
+ "scene_raw_chicken_hands": [
+  "You've touched raw chicken. What now:"
+ ],
+ "scene_fat_fire": [
+  "The oil in the pan catches fire! What do you do:"
+ ],
+ "scene_raw_chicken_board": [
+  "You cut raw chicken on a board. Now the salad needs cutting:"
+ ],
+ "scene_leftovers": [
+  "There's food left over from dinner. What do you do with it:"
+ ],
+ "scene_thaw": [
+  "Frozen chicken has to thaw for tomorrow. Where:"
+ ],
+ "scene_rinse_chicken": [
+  "Should you rinse raw chicken under the tap before cooking it:"
+ ],
+ "scene_best_before": [
+  "The yoghurt is past its 'best before' date. What do you do:"
+ ],
+ "scene_use_by": [
+  "The minced meat is past its 'use by' date. What do you do:"
+ ],
+ "step_why_before_cooking": [
+  "Clean hands keep germs out of the food: soap and water, for about 20 seconds."
+ ],
+ "step_why_hot_dish": [
+  "Oven gloves keep the heat out. A wet cloth turns to hot steam and burns."
+ ],
+ "step_why_knife_fingers": [
+  "Curl your fingertips in, like a claw: the knife slides along the knuckles and never meets the fingertips."
+ ],
+ "step_why_pan_handle": [
+  "A handle sticking out gets bumped or grabbed, and hot food spills. Turned in, it's out of the way."
+ ],
+ "step_why_raw_chicken_hands": [
+  "Raw chicken can carry germs that make you ill. Wash your hands with soap before touching anything else."
+ ],
+ "step_why_fat_fire": [
+  "Turn off the heat and put a lid on – the fire goes out without air. Never water: it makes burning oil explode. If it spreads, get out and call the emergency number."
+ ],
+ "step_why_raw_chicken_board": [
+  "The germs from the raw chicken would go into the salad, which isn't cooked. Wash the board well, or take a clean one."
+ ],
+ "step_why_leftovers": [
+  "Germs grow fast at room temperature. Into the fridge within two hours."
+ ],
+ "step_why_thaw": [
+  "In the fridge it stays cold while it thaws, so germs don't grow. Plan ahead – it takes a day."
+ ],
+ "step_why_rinse_chicken": [
+  "No: rinsing splashes the germs around the sink. Cooking it through kills them."
+ ],
+ "step_why_best_before": [
+  "'Best before' is about quality. It's often fine after – look, smell and taste a little first."
+ ],
+ "step_why_use_by": [
+  "'Use by' is about safety. After that date it may make you ill, even if it looks fine – throw it out."
+ ],
+ "hint_before_cooking": [
+  "Think of the germs on your hands."
+ ],
+ "hint_hot_dish": [
+  "What keeps heat away from your hands?"
+ ],
+ "hint_knife_fingers": [
+  "Where would the knife go if it slipped?"
+ ],
+ "hint_pan_handle": [
+  "Think of someone walking by."
+ ],
+ "hint_raw_chicken_hands": [
+  "Raw chicken can carry germs."
+ ],
+ "hint_fat_fire": [
+  "A fire needs air."
+ ],
+ "hint_raw_chicken_board": [
+  "The salad isn't cooked."
+ ],
+ "hint_leftovers": [
+  "Germs like it warm."
+ ],
+ "hint_thaw": [
+  "Where is it cold?"
+ ],
+ "hint_rinse_chicken": [
+  "Think of the splashes."
+ ],
+ "hint_best_before": [
+  "'Best before' is about how good it is."
+ ],
+ "hint_use_by": [
+  "'Use by' is about safety."
+ ],
+ "choice_wash_hands": [
+  "wash your hands"
+ ],
+ "choice_just_start": [
+  "just get started"
+ ],
+ "choice_oven_mitts": [
+  "with oven gloves"
+ ],
+ "choice_bare_hands": [
+  "with your hands"
+ ],
+ "choice_wet_cloth": [
+  "with a wet cloth"
+ ],
+ "choice_claw": [
+  "curled in, like a claw"
+ ],
+ "choice_flat": [
+  "flat on the carrot"
+ ],
+ "choice_handle_in": [
+  "turned in over the stove"
+ ],
+ "choice_handle_out": [
+  "sticking out"
+ ],
+ "choice_wipe_apron": [
+  "wipe them on your apron"
+ ],
+ "choice_go_on": [
+  "just go on"
+ ],
+ "choice_lid_on": [
+  "turn off the heat and put a lid on"
+ ],
+ "choice_water": [
+  "pour water on it"
+ ],
+ "choice_carry": [
+  "carry the pan outside"
+ ],
+ "choice_clean_board": [
+  "wash the board or take a clean one"
+ ],
+ "choice_same_board": [
+  "use the same board"
+ ],
+ "choice_fridge_soon": [
+  "put it in the fridge soon"
+ ],
+ "choice_counter_night": [
+  "leave it out overnight"
+ ],
+ "choice_in_fridge": [
+  "in the fridge"
+ ],
+ "choice_on_counter": [
+  "on the kitchen counter"
+ ],
+ "choice_yes": [
+  "yes"
+ ],
+ "choice_no": [
+  "no"
+ ],
+ "choice_look_smell": [
+  "look, smell and taste first"
+ ],
+ "choice_throw_out": [
+  "throw it out"
+ ],
+ "group_vegetables": [
+  "vegetables"
+ ],
+ "group_fruit": [
+  "fruit"
+ ],
+ "group_starch": [
+  "bread and potatoes"
+ ],
+ "group_protein": [
+  "meat and fish"
+ ],
+ "group_dairy": [
+  "milk and cheese"
+ ],
+ "group_fat": [
+  "fats"
+ ],
+ "group_treats": [
+  "treats"
+ ],
+ "food_carrot": [
+  "a carrot"
+ ],
+ "food_broccoli": [
+  "broccoli"
+ ],
+ "food_cucumber": [
+  "a cucumber"
+ ],
+ "food_lettuce": [
+  "lettuce"
+ ],
+ "food_onion": [
+  "an onion"
+ ],
+ "food_tomato": [
+  "a tomato"
+ ],
+ "food_pepper": [
+  "a bell pepper"
+ ],
+ "food_apple": [
+  "an apple"
+ ],
+ "food_banana": [
+  "a banana"
+ ],
+ "food_orange": [
+  "an orange"
+ ],
+ "food_strawberry": [
+  "a strawberry"
+ ],
+ "food_pear": [
+  "a pear"
+ ],
+ "food_bread": [
+  "bread"
+ ],
+ "food_rye_bread": [
+  "rye bread"
+ ],
+ "food_rice": [
+  "rice"
+ ],
+ "food_pasta": [
+  "pasta"
+ ],
+ "food_oats": [
+  "oats"
+ ],
+ "food_potato": [
+  "a potato"
+ ],
+ "food_chicken": [
+  "chicken"
+ ],
+ "food_fish": [
+  "fish"
+ ],
+ "food_egg": [
+  "an egg"
+ ],
+ "food_beans": [
+  "beans"
+ ],
+ "food_lentils": [
+  "lentils"
+ ],
+ "food_milk": [
+  "milk"
+ ],
+ "food_cheese": [
+  "cheese"
+ ],
+ "food_yoghurt": [
+  "yoghurt"
+ ],
+ "food_butter": [
+  "butter"
+ ],
+ "food_oil": [
+  "oil"
+ ],
+ "food_sweets": [
+  "sweets"
+ ],
+ "food_cake": [
+  "cake"
+ ],
+ "food_fizzy_drink": [
+  "fizzy drinks"
+ ],
+ "ing_flour": [
+  "flour"
+ ],
+ "ing_sugar": [
+  "sugar"
+ ],
+ "ing_butter": [
+  "butter"
+ ],
+ "ing_milk": [
+  "milk"
+ ],
+ "ing_oats": [
+  "oats"
+ ],
+ "ing_egg": [
+  "eggs"
+ ],
+ "unit_one_tbsp": [
+  "tablespoon"
+ ],
+ "unit_many_tbsp": [
+  "tablespoons"
+ ],
+ "unit_one_tsp": [
+  "teaspoon"
+ ],
+ "unit_many_tsp": [
+  "teaspoons"
+ ],
+ "unit_one_ml": [
+  "millilitre"
+ ],
+ "unit_many_ml": [
+  "millilitres"
+ ],
+ "unit_one_dl": [
+  "decilitre"
+ ],
+ "unit_many_dl": [
+  "decilitres"
+ ],
+ "unit_one_l": [
+  "litre"
+ ],
+ "unit_many_l": [
+  "litres"
+ ],
+ "unit_one_g": [
+  "gram"
+ ],
+ "unit_many_g": [
+  "grams"
+ ],
+ "unit_food_one_g": [
+  "gram of"
+ ],
+ "unit_food_many_g": [
+  "grams of"
+ ],
+ "unit_food_one_dl": [
+  "decilitre of"
+ ],
+ "unit_food_many_dl": [
+  "decilitres of"
+ ],
+ "tech_name_chop": [
+  "chopping"
+ ],
+ "tech_name_dice": [
+  "dicing"
+ ],
+ "tech_name_slice": [
+  "slicing"
+ ],
+ "tech_name_peel": [
+  "peeling"
+ ],
+ "tech_name_grate": [
+  "grating"
+ ],
+ "tech_name_whisk": [
+  "whisking"
+ ],
+ "tech_name_knead": [
+  "kneading"
+ ],
+ "tech_name_simmer": [
+  "simmering"
+ ],
+ "tech_name_fry": [
+  "frying"
+ ],
+ "tech_name_thicken": [
+  "thickening a sauce"
+ ],
+ "tech_name_boil": [
+  "boiling"
+ ],
+ "tech_chop_1": [
+  "To chop: cut the food in thin strips, then across, then rock the knife back and forth over the little pieces."
+ ],
+ "tech_chop_2": [
+  "For an onion: halve it through the root, peel it, lay it flat and cut down towards the root, then across. The root holds it together."
+ ],
+ "tech_chop_3": [
+  "Keep the fingers of the other hand curled in, like a claw."
+ ],
+ "tech_dice_1": [
+  "To dice: cut slices, lay them flat and cut strips, then cut across the strips into little cubes."
+ ],
+ "tech_dice_2": [
+  "Try to make them the same size, so they cook evenly. Fingers curled in, like a claw."
+ ],
+ "tech_slice_1": [
+  "To slice: cut straight down across the food, the same thickness each time."
+ ],
+ "tech_slice_2": [
+  "Cut a flat side first, so it lies still on the board. Fingers curled in, like a claw."
+ ],
+ "tech_peel_1": [
+  "To peel: hold the vegetable firmly and pull the peeler away from you, along it."
+ ],
+ "tech_peel_2": [
+  "Turn it a little each time, until all the peel is off."
+ ],
+ "tech_grate_1": [
+  "To grate: hold the grater still on a board and rub the food down over the holes."
+ ],
+ "tech_grate_2": [
+  "Stop before your fingers get close to the holes – the last little bit can stay."
+ ],
+ "tech_whisk_1": [
+  "To whisk: tilt the bowl a little and move the whisk fast in circles, lifting it so air gets in."
+ ],
+ "tech_whisk_2": [
+  "Cream is done when it stands in soft peaks – stop before it turns to butter."
+ ],
+ "tech_knead_1": [
+  "To knead: push the dough away with the heel of your hand, fold it back, turn it a quarter, and again."
+ ],
+ "tech_knead_2": [
+  "Keep going for about ten minutes, until it is smooth and springs back when you press it."
+ ],
+ "tech_simmer_1": [
+  "To simmer: bring it to the boil, then turn the heat down until only small bubbles come up now and then."
+ ],
+ "tech_fry_1": [
+  "To fry: heat the pan with a little oil or butter first, then put the food in – it should sizzle."
+ ],
+ "tech_fry_2": [
+  "Don't put too much in at once, and keep the handle turned in."
+ ],
+ "tech_thicken_1": [
+  "To thicken a sauce: stir a little flour or cornflour into cold water, then whisk it into the hot sauce."
+ ],
+ "tech_thicken_2": [
+  "Let it boil for a moment while you stir – then it thickens."
+ ],
+ "tech_boil_1": [
+  "To boil: big bubbles all the time. Put the lid on, and it boils faster and uses less power."
+ ],
+ "tech_boil_2": [
+  "Steam burns – lift the lid away from you."
+ ],
+ "cook_intro": [
+  "Let's make {title} together!",
+  "{title} – let's cook it together."
+ ],
+ "cook_hands": [
+  "First we wash our hands with soap – for about 20 seconds. Long hair goes up."
+ ],
+ "cook_grown_up": [
+  "And ask a grown-up to be with you – especially for knives, the stove and the oven."
+ ],
+ "cook_find": [
+  "Then we find everything we need:"
+ ],
+ "cook_ready": [
+  "Tell me when you have it all.",
+  "Say 'ready' when everything is out."
+ ],
+ "cook_how": [
+  "I'll take one step at a time. Say 'next' when you're ready, and 'again' if I should say it once more."
+ ],
+ "cook_back": [
+  "Welcome back to {title}! We were at step {n}."
+ ],
+ "cook_knife_grown_up": [
+  "This step uses a sharp knife – make sure a grown-up is with you."
+ ],
+ "cook_offer_show": [
+  "This step uses {technique}. Shall I show you how?"
+ ],
+ "cook_raw_meat": [
+  "There's meat or fish here. If it's raw, wash your hands after touching it, and keep it on its own board."
+ ],
+ "cook_raw_egg": [
+  "There's egg here – wash your hands after cracking raw eggs."
+ ],
+ "cook_step": [
+  "Step {n}: {text}"
+ ],
+ "cook_step_last": [
+  "Last step, {n}: {text}"
+ ],
+ "cook_done": [
+  "Well done – {title} is made!",
+  "There it is: {title}. Well done!"
+ ],
+ "cook_learned": [
+  "Today you used {techniques}."
+ ],
+ "cook_clean": [
+  "Now we clean up and do the washing up – that's part of cooking too."
+ ],
+ "need_recipe_helper": [
+  "I need the recipe helper for the recipes – it can be installed from the store."
+ ],
+ "cook_no_recipe": [
+  "I couldn't find a recipe for {dish}."
+ ],
+ "cook_which": [
+  "Which recipe shall we make? Say for example 'let's make pancakes together'."
+ ],
+ "qa_fat_fire": [
+  "Turn off the heat and put a lid on the pan – without air the fire goes out. Never water: it makes burning oil explode. Don't carry the pan. If the fire spreads, get everyone out and call the emergency number."
+ ],
+ "qa_rinse_chicken": [
+  "No – rinsing raw chicken splashes germs around the sink. Cooking it through kills them. That's the advice of the USDA."
+ ],
+ "qa_chicken_temp": [
+  "Chicken must be cooked through: 165 °F, 74 °C, in the thickest part, with no pink and clear juices. That's the advice of the USDA."
+ ],
+ "qa_fridge_temp": [
+  "The fridge should be 40 °F, 4 °C, or colder. That's the advice of the USDA."
+ ],
+ "qa_thaw": [
+  "Thaw it in the fridge – it stays cold, so germs don't grow. It takes about a day, so plan ahead. That's the advice of the USDA."
+ ],
+ "qa_leftovers": [
+  "Get leftovers cold quickly: into the fridge within two hours. That's the advice of the USDA."
+ ],
+ "qa_diet": [
+  "That isn't something I help with – how much someone should eat depends on them. Talk to a grown-up you trust, or a doctor or the school nurse."
+ ],
+ "qa_food_groups": [
+  "Food is put in groups by what it gives the body: vegetables, fruit, bread and potatoes, meat and fish, milk and cheese, fats – and treats for now and then. Half the plate should be vegetables and fruit."
+ ],
+ "qa_food_pyramid": [
+  "The food pyramid is a drawing of what to eat: most of what's at the bottom – vegetables, fruit, bread – and least of what's at the top. Many countries now draw a plate instead."
+ ],
+ "qa_dietary_advice": [
+  "MyPlate, the US advice, says: half the plate vegetables and fruit, a quarter grains – at least half of them wholegrain – a quarter protein, and dairy beside it."
+ ],
+ "qa_protein": [
+  "Protein builds and repairs the body – muscles, skin and hair. It's in meat, fish, eggs, beans, lentils, milk and cheese."
+ ],
+ "qa_carbohydrate": [
+  "Carbohydrates are the body's main fuel. They're in bread, rice, pasta, potatoes and fruit. Wholegrain gives energy that lasts longer."
+ ],
+ "qa_fat": [
+  "Fat gives energy and helps the body take up some vitamins. A little is needed – best from oils, nuts and fish."
+ ],
+ "qa_fibre": [
+  "Fibre is in vegetables, fruit, wholegrain and beans. It keeps the stomach working and keeps you full longer."
+ ],
+ "qa_vitamins": [
+  "Vitamins are tiny things the body needs to work – many kinds, in small amounts. Colourful vegetables and fruit give lots of them."
+ ],
+ "qa_energy": [
+  "Food gives the body energy to grow, play and think. It's measured in kilojoules or kilocalories – what people call calories. How much someone needs depends on them."
+ ],
+ "qa_wash_hands": [
+  "Wash your hands with soap and water for about 20 seconds – before cooking, after touching raw meat or eggs, and after the toilet."
+ ],
+ "qa_best_before_use_by": [
+  "'Best before' is about quality: often fine after – look, smell and taste first. 'Use by' is about safety: after that date, throw it out."
+ ],
+ "qa_group_yes": [
+  "Yes – {food} is in {group}."
+ ],
+ "qa_group_no": [
+  "On the plate, {food} counts as {group}, not {asked}."
+ ],
+ "qa_group_is": [
+  "On the plate, {food} is in {group}."
+ ],
+ "qa_unit_tbsp": [
+  "A tablespoon is 15 millilitres – the same as 3 teaspoons."
+ ],
+ "qa_unit_tsp": [
+  "A teaspoon is 5 millilitres."
+ ],
+ "qa_unit_dl": [
+  "A decilitre is 100 millilitres – a tenth of a litre."
+ ],
+ "qa_unit_l": [
+  "A litre is 10 decilitres, or 1000 millilitres."
+ ],
+ "qa_unit_ml": [
+  "A millilitre is a thousandth of a litre – a teaspoon holds 5."
+ ],
+ "qa_measure": [
+  "{amount} is {result}."
+ ],
+ "goal_safe_in_the_kitchen": [
+  "safe in the kitchen"
+ ],
+ "goal_five_food_groups": [
+  "the five food groups"
+ ],
+ "goal_wash_hands_properly": [
+  "washing hands properly"
+ ],
+ "goal_cook_with_a_grown_up": [
+  "cooking with a grown-up"
+ ],
+ "goal_clean_and_raw": [
+  "clean hands and raw meat"
+ ],
+ "goal_all_food_groups": [
+  "all the food groups"
+ ],
+ "goal_spoons": [
+  "tablespoons and teaspoons"
+ ],
+ "goal_litres_and_decilitres": [
+  "litres and decilitres"
+ ],
+ "goal_read_a_recipe": [
+  "reading a recipe"
+ ],
+ "goal_kitchen_and_dates": [
+  "the kitchen and the dates on the packet"
+ ],
+ "goal_tricky_foods": [
+  "foods that fool you"
+ ],
+ "goal_double_and_half": [
+  "a recipe doubled or halved"
+ ],
+ "goal_recipe_for_more": [
+  "a recipe for more or fewer"
+ ],
+ "activity_wash_hands": [
+  "Wash your hands with a grown-up: soap, rub the backs, between the fingers and the thumbs, for about 20 seconds – sing a short song while you do."
+ ],
+ "activity_cook_together": [
+  "Cook something simple with a grown-up – say 'let's make pancakes together', and I'll take you through it."
+ ],
+ "answer_convert": [
+  "So {amount} is {result}."
+ ],
+ "answer_scale": [
+  "So for {people} you need {total}."
+ ],
+ "answer_scene": [
+  "The safe thing: {answer}."
+ ]
+}

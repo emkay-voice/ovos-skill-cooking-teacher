@@ -1,0 +1,555 @@
+{
+ "foods": {
+  "carrot": [
+   "carrot",
+   "carrots"
+  ],
+  "broccoli": [
+   "broccoli"
+  ],
+  "cucumber": [
+   "cucumber",
+   "cucumbers"
+  ],
+  "lettuce": [
+   "lettuce"
+  ],
+  "onion": [
+   "onion",
+   "onions"
+  ],
+  "tomato": [
+   "tomato",
+   "tomatoes"
+  ],
+  "pepper": [
+   "bell pepper",
+   "bell peppers",
+   "pepper",
+   "peppers"
+  ],
+  "apple": [
+   "apple",
+   "apples"
+  ],
+  "banana": [
+   "banana",
+   "bananas"
+  ],
+  "orange": [
+   "orange",
+   "oranges"
+  ],
+  "strawberry": [
+   "strawberry",
+   "strawberries"
+  ],
+  "pear": [
+   "pear",
+   "pears"
+  ],
+  "bread": [
+   "bread"
+  ],
+  "rye_bread": [
+   "rye bread"
+  ],
+  "rice": [
+   "rice"
+  ],
+  "pasta": [
+   "pasta",
+   "spaghetti"
+  ],
+  "oats": [
+   "oats",
+   "oatmeal",
+   "porridge"
+  ],
+  "potato": [
+   "potato",
+   "potatoes"
+  ],
+  "chicken": [
+   "chicken"
+  ],
+  "fish": [
+   "fish"
+  ],
+  "egg": [
+   "egg",
+   "eggs"
+  ],
+  "beans": [
+   "beans"
+  ],
+  "lentils": [
+   "lentils"
+  ],
+  "milk": [
+   "milk"
+  ],
+  "cheese": [
+   "cheese"
+  ],
+  "yoghurt": [
+   "yoghurt",
+   "yogurt"
+  ],
+  "butter": [
+   "butter"
+  ],
+  "oil": [
+   "oil",
+   "olive oil"
+  ],
+  "sweets": [
+   "sweets",
+   "candy"
+  ],
+  "cake": [
+   "cake",
+   "cakes"
+  ],
+  "fizzy_drink": [
+   "soda",
+   "fizzy drink",
+   "fizzy drinks",
+   "soft drink",
+   "pop"
+  ]
+ },
+ "groups": {
+  "vegetables": [
+   "vegetable",
+   "vegetables",
+   "veg",
+   "veggies",
+   "greens"
+  ],
+  "fruit": [
+   "fruit",
+   "fruits"
+  ],
+  "starch": [
+   "bread and potatoes",
+   "bread",
+   "potatoes",
+   "grains",
+   "starch",
+   "starchy",
+   "carbs",
+   "cereals"
+  ],
+  "protein": [
+   "meat and fish",
+   "meat",
+   "fish",
+   "protein",
+   "proteins"
+  ],
+  "dairy": [
+   "milk and cheese",
+   "milk",
+   "cheese",
+   "dairy"
+  ],
+  "fat": [
+   "fat",
+   "fats",
+   "oil",
+   "butter"
+  ],
+  "treats": [
+   "treats",
+   "treat",
+   "sweets",
+   "candy",
+   "cake"
+  ]
+ },
+ "group_question_start": [
+  "is",
+  "are",
+  "isn't",
+  "does",
+  "do",
+  "which",
+  "what group",
+  "what food group"
+ ],
+ "group_question": [
+  "food group",
+  "which group",
+  "what group"
+ ],
+ "choices": {
+  "wash_hands": [
+   "wash",
+   "wash my hands",
+   "wash hands",
+   "wash your hands"
+  ],
+  "just_start": [
+   "start",
+   "just start",
+   "get started",
+   "begin"
+  ],
+  "oven_mitts": [
+   "oven gloves",
+   "oven glove",
+   "oven mitts",
+   "gloves",
+   "mitts"
+  ],
+  "bare_hands": [
+   "hands",
+   "my hands",
+   "with my hands",
+   "bare hands"
+  ],
+  "wet_cloth": [
+   "wet cloth",
+   "cloth",
+   "towel"
+  ],
+  "claw": [
+   "claw",
+   "curl",
+   "curled",
+   "curled in",
+   "fingertips in"
+  ],
+  "flat": [
+   "flat",
+   "flat on"
+  ],
+  "handle_in": [
+   "in",
+   "inwards",
+   "turned in",
+   "turn it in",
+   "over the stove"
+  ],
+  "handle_out": [
+   "out",
+   "outwards",
+   "sticking out",
+   "stick out"
+  ],
+  "wipe_apron": [
+   "apron",
+   "wipe"
+  ],
+  "go_on": [
+   "go on",
+   "carry on",
+   "keep going",
+   "continue"
+  ],
+  "lid_on": [
+   "lid",
+   "a lid",
+   "lid on",
+   "turn off",
+   "fire blanket"
+  ],
+  "water": [
+   "water"
+  ],
+  "carry": [
+   "carry",
+   "outside",
+   "carry it out"
+  ],
+  "clean_board": [
+   "clean",
+   "clean one",
+   "clean board",
+   "wash the board",
+   "another board",
+   "new board"
+  ],
+  "same_board": [
+   "same",
+   "same board",
+   "same one"
+  ],
+  "fridge_soon": [
+   "fridge",
+   "in the fridge",
+   "refrigerator"
+  ],
+  "counter_night": [
+   "leave it",
+   "leave it out",
+   "overnight",
+   "counter"
+  ],
+  "in_fridge": [
+   "fridge",
+   "in the fridge",
+   "refrigerator"
+  ],
+  "on_counter": [
+   "counter",
+   "kitchen counter",
+   "table",
+   "room temperature"
+  ],
+  "look_smell": [
+   "look",
+   "smell",
+   "taste",
+   "check",
+   "look smell and taste"
+  ],
+  "throw_out": [
+   "throw",
+   "throw it out",
+   "throw it away",
+   "bin",
+   "out"
+  ]
+ },
+ "units": {
+  "tbsp": [
+   "tablespoon",
+   "tablespoons",
+   "tablespoonful",
+   "tbsp"
+  ],
+  "tsp": [
+   "teaspoon",
+   "teaspoons",
+   "teaspoonful",
+   "tsp"
+  ],
+  "ml": [
+   "millilitre",
+   "millilitres",
+   "milliliter",
+   "milliliters",
+   "ml"
+  ],
+  "dl": [
+   "decilitre",
+   "decilitres",
+   "deciliter",
+   "deciliters",
+   "dl"
+  ],
+  "l": [
+   "litre",
+   "litres",
+   "liter",
+   "liters"
+  ]
+ },
+ "how_much": [
+  "how many",
+  "how much"
+ ],
+ "what_is": [
+  "what is",
+  "what are",
+  "what's",
+  "what does",
+  "what do",
+  "why do we need",
+  "why do i need",
+  "why should",
+  "explain",
+  "tell me about",
+  "what's the difference"
+ ],
+ "how": [
+  "how do",
+  "how to",
+  "how should",
+  "how can",
+  "how does one",
+  "how do you",
+  "how do i"
+ ],
+ "about": {
+  "food_groups": [
+   "food groups",
+   "the food groups",
+   "the plate",
+   "myplate",
+   "my plate"
+  ],
+  "food_pyramid": [
+   "food pyramid",
+   "the food pyramid"
+  ],
+  "dietary_advice": [
+   "dietary guidelines",
+   "dietary advice",
+   "healthy eating guidelines"
+  ],
+  "protein": [
+   "protein",
+   "proteins"
+  ],
+  "carbohydrate": [
+   "carbohydrate",
+   "carbohydrates",
+   "carbs"
+  ],
+  "fat": [
+   "fat",
+   "fats"
+  ],
+  "fibre": [
+   "fibre",
+   "fiber",
+   "dietary fibre",
+   "dietary fiber"
+  ],
+  "vitamins": [
+   "vitamin",
+   "vitamins"
+  ],
+  "energy": [
+   "calories",
+   "calorie",
+   "kilojoules",
+   "energy in food"
+  ],
+  "wash_hands": [
+   "wash my hands",
+   "wash your hands",
+   "wash hands",
+   "washing hands",
+   "hand washing"
+  ],
+  "best_before_use_by": [
+   "best before",
+   "use by",
+   "sell by"
+  ]
+ },
+ "safety": {
+  "fat_fire": [
+   "grease fire",
+   "oil fire",
+   "fat fire",
+   "pan is on fire",
+   "pan on fire",
+   "oil is on fire",
+   "oil catches fire",
+   "pan catches fire",
+   "oil caught fire",
+   "pan caught fire"
+  ],
+  "rinse_chicken": [
+   "wash chicken",
+   "wash raw chicken",
+   "rinse chicken",
+   "rinse raw chicken",
+   "wash the chicken",
+   "rinse the chicken"
+  ],
+  "chicken_temp": [
+   "temperature should chicken",
+   "how hot should chicken",
+   "chicken be cooked to",
+   "internal temperature of chicken",
+   "is the chicken done",
+   "is chicken done"
+  ],
+  "fridge_temp": [
+   "how cold should the fridge",
+   "how cold should my fridge",
+   "fridge temperature",
+   "temperature of the fridge",
+   "refrigerator temperature"
+  ],
+  "thaw": [
+   "thaw",
+   "defrost",
+   "thawing",
+   "defrosting"
+  ],
+  "leftovers": [
+   "leftovers",
+   "left overs"
+  ]
+ },
+ "diet": [
+  "lose weight",
+  "losing weight",
+  "weight loss",
+  "go on a diet",
+  "too fat",
+  "too thin",
+  "gain weight",
+  "slim down",
+  "get thinner"
+ ],
+ "techniques": {
+  "chop": [
+   "chop"
+  ],
+  "dice": [
+   "dice",
+   "cubes"
+  ],
+  "slice": [
+   "slice"
+  ],
+  "peel": [
+   "peel"
+  ],
+  "grate": [
+   "grate"
+  ],
+  "whisk": [
+   "whisk",
+   "beat",
+   "whip"
+  ],
+  "knead": [
+   "knead"
+  ],
+  "simmer": [
+   "simmer"
+  ],
+  "fry": [
+   "fry",
+   "fried",
+   "frying",
+   "saute",
+   "sauté"
+  ],
+  "thicken": [
+   "thicken",
+   "roux"
+  ],
+  "boil": [
+   "boil"
+  ]
+ },
+ "raw": {
+  "meat": [
+   "chicken",
+   "beef",
+   "pork",
+   "meat",
+   "mince",
+   "minced",
+   "turkey",
+   "bacon",
+   "fish",
+   "salmon",
+   "prawn",
+   "shrimp"
+  ],
+  "egg": [
+   "egg"
+  ]
+ }
+}
