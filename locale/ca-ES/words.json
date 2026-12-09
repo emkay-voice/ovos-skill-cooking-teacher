@@ -691,5 +691,9 @@
   "quins aliments tenen",
   "quin menjar té",
   "on es troba"
+ ],
+ "group_question_copula": [
+  "és",
+  "són"
  ]
 }

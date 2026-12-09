@@ -251,3 +251,16 @@ def test_the_board_draws(skill, monkeypatch):
     assert pictures and all(p.startswith("<svg") for p in pictures)
     assert any("kartofler" in p for p in pictures)       # the plate's parts in Danish
     assert any("100 g" in p for p in pictures)                   # the bars
+
+
+def test_languages_that_bend_their_words(skill, monkeypatch):
+    """Basque bends its nouns ("brokolian" – in the broccoli) and puts the verb
+    last; Brazilians leave out the article. Both are understood."""
+    speaking(monkeypatch, "eu-ES")
+    assert ask(skill, "zer dago brokolian").startswith("100 gramotan – brokolia:")
+    assert "barazkiak" in ask(skill, "tomatea fruta da")
+    assert ask(skill, "zenbat proteina dago arrautzan").startswith("Arrautza bat (50 gramo)")
+    speaking(monkeypatch, "pt-BR")
+    assert ask(skill, "tomate é uma fruta").startswith("No prato, um tomate conta como legumes")
+    speaking(monkeypatch, "fr-FR")
+    assert ask(skill, "est-ce que les fraises sont un fruit").startswith("Oui – on range une fraise avec les fruits")

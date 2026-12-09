@@ -697,5 +697,9 @@
   "que alimentos têm",
   "que comida tem",
   "onde se encontra"
+ ],
+ "group_question_copula": [
+  "é",
+  "são"
  ]
 }

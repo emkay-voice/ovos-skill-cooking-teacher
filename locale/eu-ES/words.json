@@ -3,175 +3,459 @@
   "carrot": [
    "azenario",
    "azenarioa",
-   "azenarioak"
+   "azenarioak",
+   "azenarioan",
+   "azenariotan",
+   "azenarioaren",
+   "azenarioarekin",
+   "azenariorik",
+   "azenarioari"
   ],
   "broccoli": [
    "brokoli",
-   "brokolia"
+   "brokolia",
+   "brokoliak",
+   "brokolian",
+   "brokolitan",
+   "brokoliaren",
+   "brokoliarekin",
+   "brokolirik",
+   "brokoliari"
   ],
   "cucumber": [
    "pepino",
-   "pepinoa"
+   "pepinoa",
+   "pepinoak",
+   "pepinoan",
+   "pepinotan",
+   "pepinoaren",
+   "pepinoarekin",
+   "pepinorik",
+   "pepinoari"
   ],
   "lettuce": [
-   "letxuga"
+   "letxuga",
+   "letxugak",
+   "letxugan",
+   "letxugetan",
+   "letxugaren",
+   "letxugarekin",
+   "letxugarik",
+   "letxugari"
   ],
   "onion": [
    "tipula",
-   "tipulak"
+   "tipulak",
+   "tipulan",
+   "tipuletan",
+   "tipularen",
+   "tipularekin",
+   "tipularik",
+   "tipulari"
   ],
   "tomato": [
    "tomate",
    "tomatea",
-   "tomateak"
+   "tomateak",
+   "tomatean",
+   "tomatetan",
+   "tomatearen",
+   "tomatearekin",
+   "tomaterik",
+   "tomateari"
   ],
   "pepper": [
    "piper",
    "piperra",
-   "piperrak"
+   "piperrak",
+   "piperrean",
+   "piperretan",
+   "piperraren",
+   "piperrarekin",
+   "piperrik",
+   "piperrari"
   ],
   "apple": [
    "sagar",
    "sagarra",
-   "sagarrak"
+   "sagarrak",
+   "sagarrean",
+   "sagarretan",
+   "sagarraren",
+   "sagarrarekin",
+   "sagarrik",
+   "sagarrari"
   ],
   "banana": [
    "platano",
    "platanoa",
-   "banana"
+   "banana",
+   "platanoak",
+   "platanoan",
+   "platanotan",
+   "platanoaren",
+   "platanoarekin",
+   "platanorik",
+   "platanoari"
   ],
   "orange": [
    "laranja",
-   "laranjak"
+   "laranjak",
+   "laranjan",
+   "laranjetan",
+   "laranjaren",
+   "laranjarekin",
+   "laranjarik",
+   "laranjari"
   ],
   "strawberry": [
    "marrubi",
    "marrubia",
-   "marrubiak"
+   "marrubiak",
+   "marrubian",
+   "marrubitan",
+   "marrubiaren",
+   "marrubiarekin",
+   "marrubirik",
+   "marrubiari"
   ],
   "pear": [
    "udare",
-   "udarea"
+   "udarea",
+   "udareak",
+   "udarean",
+   "udaretan",
+   "udarearen",
+   "udarearekin",
+   "udarerik",
+   "udareari"
   ],
   "bread": [
    "ogi",
-   "ogia"
+   "ogia",
+   "ogiak",
+   "ogian",
+   "ogitan",
+   "ogiaren",
+   "ogiarekin",
+   "ogirik",
+   "ogiari"
   ],
   "rye_bread": [
    "zekale-ogi",
-   "ogi integral"
+   "ogi integral",
+   "zekale-ogia",
+   "zekale-ogiak",
+   "zekale-ogian",
+   "zekale-ogitan",
+   "zekale-ogiaren",
+   "zekale-ogiarekin",
+   "zekale-ogirik",
+   "zekale-ogiari",
+   "ogi integrala",
+   "ogi integralak",
+   "ogi integralean",
+   "ogi integraletan",
+   "ogi integralaren",
+   "ogi integralarekin",
+   "ogi integralik",
+   "ogi integralari"
   ],
   "rice": [
    "arroz",
-   "arroza"
+   "arroza",
+   "arrozak",
+   "arrozean",
+   "arrozetan",
+   "arrozaren",
+   "arrozarekin",
+   "arrozik",
+   "arrozari"
   ],
   "pasta": [
    "pasta",
    "espagetiak",
-   "makarroiak"
+   "makarroiak",
+   "pastak",
+   "pastan",
+   "pastetan",
+   "pastaren",
+   "pastarekin",
+   "pastarik",
+   "pastari"
   ],
   "oats": [
    "olo",
    "oloa",
-   "olo-malutak"
+   "olo-malutak",
+   "oloak",
+   "oloan",
+   "olotan",
+   "oloaren",
+   "oloarekin",
+   "olorik",
+   "oloari"
   ],
   "potato": [
    "patata",
-   "patatak"
+   "patatak",
+   "patatan",
+   "patatetan",
+   "patataren",
+   "patatarekin",
+   "patatarik",
+   "patatari"
   ],
   "chicken": [
    "oilasko",
-   "oilaskoa"
+   "oilaskoa",
+   "oilaskoak",
+   "oilaskoan",
+   "oilaskotan",
+   "oilaskoaren",
+   "oilaskoarekin",
+   "oilaskorik",
+   "oilaskoari"
   ],
   "fish": [
    "arrain",
-   "arraina"
+   "arraina",
+   "arrainak",
+   "arrainean",
+   "arrainetan",
+   "arrainaren",
+   "arrainarekin",
+   "arrainik",
+   "arrainari"
   ],
   "egg": [
    "arrautza",
-   "arrautzak"
+   "arrautzak",
+   "arrautzan",
+   "arrautzetan",
+   "arrautzaren",
+   "arrautzarekin",
+   "arrautzarik",
+   "arrautzari"
   ],
   "beans": [
    "babarrun",
-   "babarrunak"
+   "babarrunak",
+   "babarruna",
+   "babarrunean",
+   "babarrunetan",
+   "babarrunaren",
+   "babarrunarekin",
+   "babarrunik",
+   "babarrunari"
   ],
   "lentils": [
    "dilista",
-   "dilistak"
+   "dilistak",
+   "dilistan",
+   "dilistetan",
+   "dilistaren",
+   "dilistarekin",
+   "dilistarik",
+   "dilistari"
   ],
   "milk": [
    "esne",
-   "esnea"
+   "esnea",
+   "esneak",
+   "esnean",
+   "esnetan",
+   "esnearen",
+   "esnearekin",
+   "esnerik",
+   "esneari"
   ],
   "cheese": [
-   "gazta"
+   "gazta",
+   "gaztak",
+   "gaztan",
+   "gaztetan",
+   "gaztaren",
+   "gaztarekin",
+   "gaztarik",
+   "gaztari"
   ],
   "yoghurt": [
    "jogurt",
-   "jogurta"
+   "jogurta",
+   "jogurtak",
+   "jogurtean",
+   "jogurtetan",
+   "jogurtaren",
+   "jogurtarekin",
+   "jogurtik",
+   "jogurtari"
   ],
   "butter": [
    "gurin",
-   "gurina"
+   "gurina",
+   "gurinak",
+   "gurinean",
+   "gurinetan",
+   "gurinaren",
+   "gurinarekin",
+   "gurinik",
+   "gurinari"
   ],
   "oil": [
    "olio",
    "olioa",
-   "oliba-olioa"
+   "oliba-olioa",
+   "olioak",
+   "olioan",
+   "oliotan",
+   "olioaren",
+   "olioarekin",
+   "oliorik",
+   "olioari"
   ],
   "sweets": [
    "gozoki",
    "gozokiak",
-   "litxarreriak"
+   "litxarreriak",
+   "gozokia",
+   "gozokian",
+   "gozokitan",
+   "gozokiaren",
+   "gozokiarekin",
+   "gozokirik",
+   "gozokiari"
   ],
   "cake": [
    "tarta",
    "pastela",
-   "bizkotxoa"
+   "bizkotxoa",
+   "tartak",
+   "tartan",
+   "tartetan",
+   "tartaren",
+   "tartarekin",
+   "tartarik",
+   "tartari"
   ],
   "fizzy_drink": [
    "freskagarri",
    "freskagarriak",
-   "kola"
+   "kola",
+   "freskagarria",
+   "freskagarrian",
+   "freskagarritan",
+   "freskagarriaren",
+   "freskagarriarekin",
+   "freskagarririk",
+   "freskagarriari",
+   "kolak",
+   "kolan",
+   "koletan",
+   "kolaren",
+   "kolarekin",
+   "kolarik",
+   "kolari"
   ],
   "salmon": [
    "izokin",
-   "izokina"
+   "izokina",
+   "izokinak",
+   "izokinean",
+   "izokinetan",
+   "izokinaren",
+   "izokinarekin",
+   "izokinik",
+   "izokinari"
   ],
   "beef": [
    "behi-haragi",
    "behi-haragia",
    "txuleta",
-   "haragi xehatua"
+   "haragi xehatua",
+   "behi-haragiak",
+   "behi-haragian",
+   "behi-haragitan",
+   "behi-haragiaren",
+   "behi-haragiarekin",
+   "behi-haragirik",
+   "behi-haragiari"
   ],
   "nuts": [
    "almendra",
    "almendrak",
-   "fruitu lehorrak"
+   "fruitu lehorrak",
+   "almendran",
+   "almendretan",
+   "almendraren",
+   "almendrarekin",
+   "almendrarik",
+   "almendrari"
   ],
   "peas": [
    "ilar",
-   "ilarrak"
+   "ilarrak",
+   "ilarra",
+   "ilarrean",
+   "ilarretan",
+   "ilarraren",
+   "ilarrarekin",
+   "ilarrik",
+   "ilarrari"
   ],
   "spinach": [
    "espinaka",
-   "espinakak"
+   "espinakak",
+   "espinakan",
+   "espinaketan",
+   "espinakaren",
+   "espinakarekin",
+   "espinakarik",
+   "espinakari"
   ],
   "kiwi": [
    "kiwi",
-   "kiwia"
+   "kiwia",
+   "kiwiak",
+   "kiwian",
+   "kiwitan",
+   "kiwiaren",
+   "kiwiarekin",
+   "kiwirik",
+   "kiwiari"
   ],
   "blueberries": [
    "ahabi",
-   "ahabiak"
+   "ahabiak",
+   "ahabia",
+   "ahabian",
+   "ahabitan",
+   "ahabiaren",
+   "ahabiarekin",
+   "ahabirik",
+   "ahabiari"
   ],
   "avocado": [
    "ahuakate",
-   "ahuakatea"
+   "ahuakatea",
+   "ahuakateak",
+   "ahuakatean",
+   "ahuakatetan",
+   "ahuakatearen",
+   "ahuakatearekin",
+   "ahuakaterik",
+   "ahuakateari"
   ],
   "chocolate": [
    "txokolate",
-   "txokolatea"
+   "txokolatea",
+   "txokolateak",
+   "txokolatean",
+   "txokolatetan",
+   "txokolatearen",
+   "txokolatearekin",
+   "txokolaterik",
+   "txokolateari"
   ],
   "crisps": [
    "patata frijituak",
@@ -180,16 +464,37 @@
   "orange_juice": [
    "laranja-zuku",
    "laranja-zukua",
-   "zukua"
+   "zukua",
+   "laranja-zukuak",
+   "laranja-zukuan",
+   "laranja-zukutan",
+   "laranja-zukuaren",
+   "laranja-zukuarekin",
+   "laranja-zukurik",
+   "laranja-zukuari"
   ],
   "honey": [
    "ezti",
-   "eztia"
+   "eztia",
+   "eztiak",
+   "eztian",
+   "eztitan",
+   "eztiaren",
+   "eztiarekin",
+   "eztirik",
+   "eztiari"
   ],
   "liver_paste": [
    "pate",
    "patea",
-   "gibel-patea"
+   "gibel-patea",
+   "pateak",
+   "patean",
+   "patetan",
+   "patearen",
+   "patearekin",
+   "paterik",
+   "pateari"
   ],
   "peanut_butter": [
    "kakahuete-krema",
@@ -199,12 +504,26 @@
  "groups": {
   "vegetables": [
    "barazki",
-   "barazkiak"
+   "barazkiak",
+   "barazkia",
+   "barazkian",
+   "barazkitan",
+   "barazkiaren",
+   "barazkiarekin",
+   "barazkirik",
+   "barazkiari"
   ],
   "fruit": [
    "fruta",
    "fruitua",
-   "fruituak"
+   "fruituak",
+   "frutak",
+   "frutan",
+   "frutetan",
+   "frutaren",
+   "frutarekin",
+   "frutarik",
+   "frutari"
   ],
   "starch": [
    "ogia eta patatak",
@@ -225,13 +544,27 @@
    "esnea eta gazta",
    "esnea",
    "gazta",
-   "esnekiak"
+   "esnekiak",
+   "gaztak",
+   "gaztan",
+   "gaztetan",
+   "gaztaren",
+   "gaztarekin",
+   "gaztarik",
+   "gaztari"
   ],
   "fat": [
    "gantz",
    "gantzak",
    "olioa",
-   "gurina"
+   "gurina",
+   "gantza",
+   "gantzean",
+   "gantzetan",
+   "gantzaren",
+   "gantzarekin",
+   "gantzik",
+   "gantzari"
   ],
   "treats": [
    "gozokiak",
@@ -693,5 +1026,9 @@
   "non aurkitu",
   "zein elikagaik dute",
   "zein janarik du"
+ ],
+ "group_question_copula": [
+  "da",
+  "dira"
  ]
 }

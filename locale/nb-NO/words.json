@@ -699,5 +699,8 @@
   "hvilken mat har",
   "hvilke matvarer har",
   "hvor finnes"
+ ],
+ "group_question_copula": [
+  "er"
  ]
 }

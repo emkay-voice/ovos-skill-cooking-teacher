@@ -689,5 +689,9 @@
   "quali cibi hanno",
   "che cibo ha",
   "in cosa c'è"
+ ],
+ "group_question_copula": [
+  "è",
+  "sono"
  ]
 }

@@ -1335,7 +1335,7 @@
   "Elikagai askok dute, batez ere hauek: {foods}."
  ],
  "qa_compare": [
-  "{nutrient} gehiago du: {more}."
+  "Erantzuna: {more}, {nutrient} gehiago duelako."
  ],
  "qa_in_piece": [
   "{piece} ({grams} gramo): {in_piece} {nutrient} – hau da, {in_100} 100 gramotan."
@@ -1344,16 +1344,16 @@
   "{piece} ({grams} gramo): {in_piece} – hau da, {in_100} 100 gramotan."
  ],
  "qa_in_100": [
-  "{plain}, 100 gramotan: {in_100} {nutrient}."
+  "100 gramotan – {plain}: {in_100} {nutrient}."
  ],
  "qa_in_100_energy": [
-  "{plain}, 100 gramotan: {in_100}."
+  "100 gramotan – {plain}: {in_100}."
  ],
  "qa_almost_none": [
-  "Ia ezer ez: {plain} – {nutrient} oso gutxi."
+  "Ia ezer ez – {plain}: {nutrient} oso gutxi."
  ],
  "qa_what_in": [
-  "{plain}, 100 gramotan: {kcal}, {protein} proteina, {carbohydrate} karbohidrato, {fat} gantz eta {fibre} zuntz."
+  "100 gramotan – {plain}: {kcal}, {protein} proteina, {carbohydrate} karbohidrato, {fat} gantz eta {fibre} zuntz."
  ],
  "qa_vitamin_c": [
   "C bitaminak gorputza osasuntsu egoten, zauriak sendatzen eta burdina xurgatzen laguntzen du."

@@ -313,8 +313,12 @@ class CookingTeacherSkill(TeacherSkill):
         return r.line("qa_source", {"source": r.join(names)})
 
     def food_group_in(self, utterance, lang):
-        """"Er tomat en frugt?", "which food group is rice in?"."""
-        if not words.starts(utterance, lang, "group_question_start"):
+        """"Er tomat en frugt?", "which food group is rice in?" – and, in
+        languages that put the verb later, "tomate é uma fruta?", "tomatea
+        fruta da?" (a copula from ``group_question_copula`` after the food)."""
+        copula = words.said(utterance, lang, "group_question_copula") if \
+            words.words(lang).get("group_question_copula") else []
+        if not words.starts(utterance, lang, "group_question_start") and not copula:
             return None
         hits = [(name, at, phrase) for name, at, phrase in found(utterance, words.phrases(lang, "foods"))
                 if name in FOODS]

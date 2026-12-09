@@ -713,5 +713,9 @@
   "quels aliments ont",
   "quel aliment a",
   "dans quoi y a-t-il"
+ ],
+ "group_question_copula": [
+  "est",
+  "sont"
  ]
 }

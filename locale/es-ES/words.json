@@ -712,5 +712,9 @@
   "qué alimentos tienen",
   "qué comida tiene",
   "dónde se encuentra"
+ ],
+ "group_question_copula": [
+  "es",
+  "son"
  ]
 }

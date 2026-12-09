@@ -703,5 +703,9 @@
   "waar zit",
   "welk eten heeft",
   "welke voeding heeft"
+ ],
+ "group_question_copula": [
+  "is",
+  "zijn"
  ]
 }
