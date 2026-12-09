@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-skill-cooking-teacher"
-version = "0.1.0a6"
+version = "0.1.0a7"
 description = "A patient cooking teacher: safe in the kitchen, clean hands and raw meat, the food groups, measuring – and cooking a recipe together, step by step, with the recipe helper's cookbooks. Made for Emkay, works on any OpenVoiceOS."
 readme = "README.md"
 license = {text = "Apache-2.0"}
