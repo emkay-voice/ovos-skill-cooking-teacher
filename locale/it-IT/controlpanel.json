@@ -25,6 +25,7 @@
  "teacher.calm.hint": "Modalità calma sì o no per questo alunno",
  "cooking.title": "Insegnante di cucina",
  "cooking.intro": "Un insegnante di cucina paziente: sicurezza in cucina, mani pulite e carne cruda, i gruppi alimentari e le misure. Di' \"insegnami a cucinare\" o \"alleniamoci sui gruppi alimentari\" – o \"facciamo i pancake insieme\", e la ricetta si cucina insieme, passo per passo. Le ricette vengono dall'assistente ricette. Il cibo si insegna come conoscenza, mai come dieta, e non si conserva niente di quello che qualcuno mangia.",
+ "cooking.not_reviewed": "Una versione alfa. I testi su sicurezza in cucina, igiene e nutrizione non sono ancora stati riletti da esperti di sicurezza alimentare e di bambini, e 12 delle 14 lingue sono state tradotte senza un madrelingua. Cucinate insieme al bambino, e fidatevi del vostro giudizio più che di quello dell'insegnante.",
  "cooking.recipes": "Ricette",
  "cooking.recipes.hint": "Quando l'assistente ricette avvia una ricetta: solo leggerla, finire con \"…o di' 'cuciniamola insieme'\", cucinarla sempre con l'insegnante, o insieme quando chi impara è un bambino.",
  "cooking.recipes.ask": "Proporre di cucinare insieme",

@@ -25,6 +25,7 @@
  "teacher.calm.hint": "Mode calme activé ou désactivé pour cet élève",
  "cooking.title": "Professeur de cuisine",
  "cooking.intro": "Un professeur de cuisine patient : la sécurité en cuisine, les mains propres et la viande crue, les groupes d'aliments et les mesures. Dis « apprends-moi la cuisine » ou « entraînons-nous sur les groupes d'aliments » – ou « faisons des crêpes ensemble », et la recette est cuisinée ensemble, étape par étape. Les recettes viennent de l'assistant de recettes. La nourriture est enseignée comme un savoir, jamais comme un régime, et rien de ce que quelqu'un mange n'est gardé.",
+ "cooking.not_reviewed": "Une version alpha. Les textes sur la sécurité en cuisine, l'hygiène et la nutrition n'ont pas encore été relus par des spécialistes de la sécurité des aliments et des enfants, et 12 des 14 langues ont été traduites sans locuteur natif. Cuisinez avec l'enfant, et fiez-vous à votre propre jugement plutôt qu'à celui du professeur.",
  "cooking.recipes": "Recettes",
  "cooking.recipes.hint": "Quand l'assistant de recettes lance une recette : la lire seulement, finir par « …ou dis 'cuisinons-la ensemble' », toujours la cuisiner avec le professeur, ou ensemble quand l'élève est un enfant.",
  "cooking.recipes.ask": "Proposer de cuisiner ensemble",

@@ -25,6 +25,7 @@
  "teacher.calm.hint": "Mode tranquil sí o no per a aquest alumne",
  "cooking.title": "Professor de cuina",
  "cooking.intro": "Un professor de cuina pacient: seguretat a la cuina, mans netes i carn crua, els grups d'aliments i les mesures. Digues \"ensenya'm a cuinar\" o \"practiquem els grups d'aliments\" – o \"fem creps junts\", i la recepta es cuina junts, pas a pas. Les receptes vénen de l'assistent de receptes. El menjar s'ensenya com a coneixement, mai com a dieta, i no es guarda res del que menja ningú.",
+ "cooking.not_reviewed": "Una versió alfa. Els textos sobre seguretat a la cuina, higiene i nutrició encara no els han revisat persones que saben de seguretat alimentària i d'infants, i 12 dels 14 idiomes s'han traduït sense un parlant natiu. Cuina amb l'infant, i fia't del teu propi criteri abans que del professor.",
  "cooking.recipes": "Receptes",
  "cooking.recipes.hint": "Quan l'assistent de receptes comença una recepta: només llegir-la, acabar amb \"…o digues 'cuinem-la junts'\", cuinar-la sempre amb el professor, o junts quan l'alumne és un infant.",
  "cooking.recipes.ask": "Oferir cuinar junts",

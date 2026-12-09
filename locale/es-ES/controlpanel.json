@@ -25,6 +25,7 @@
  "teacher.calm.hint": "Modo tranquilo sí o no para este alumno",
  "cooking.title": "Profesor de cocina",
  "cooking.intro": "Un profesor de cocina paciente: seguridad en la cocina, manos limpias y carne cruda, los grupos de alimentos y las medidas. Di \"enséñame a cocinar\" o \"vamos a practicar los grupos de alimentos\" – o \"vamos a hacer tortitas juntos\", y la receta se cocina juntos, paso a paso. Las recetas vienen del asistente de recetas. La comida se enseña como conocimiento, nunca como dieta, y no se guarda nada de lo que come nadie.",
+ "cooking.not_reviewed": "Una versión alfa. Los textos sobre seguridad en la cocina, higiene y nutrición aún no los han revisado personas que saben de seguridad alimentaria y de niños, y 12 de los 14 idiomas se tradujeron sin un hablante nativo. Cocina junto al niño, y fíate de tu propio criterio antes que del profesor.",
  "cooking.recipes": "Recetas",
  "cooking.recipes.hint": "Cuando el asistente de recetas empieza una receta: solo leerla, terminar con \"…o di 'vamos a cocinarla juntos'\", cocinarla siempre con el profesor, o juntos cuando el alumno es un niño.",
  "cooking.recipes.ask": "Ofrecer cocinar juntos",

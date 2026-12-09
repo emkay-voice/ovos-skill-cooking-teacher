@@ -25,6 +25,7 @@
  "teacher.calm.hint": "Modo tranquilo si ou non para este alumno",
  "cooking.title": "Profesor de cociña",
  "cooking.intro": "Un profesor de cociña paciente: seguridade na cociña, mans limpas e carne crúa, os grupos de alimentos e as medidas. Di \"ensíname a cociñar\" ou \"imos practicar os grupos de alimentos\" – ou \"imos facer filloas xuntos\", e a receita cocíñase xuntos, paso a paso. As receitas veñen do asistente de receitas. A comida apréndese como coñecemento, nunca como dieta, e non se garda nada do que come ninguén.",
+ "cooking.not_reviewed": "Unha versión alfa. Os textos sobre seguridade na cociña, hixiene e nutrición aínda non os revisaron persoas que saben de seguridade alimentaria e de nenos, e 12 dos 14 idiomas traducíronse sen un falante nativo. Cociña xunto co neno, e fíate do teu propio criterio antes ca do profesor.",
  "cooking.recipes": "Receitas",
  "cooking.recipes.hint": "Cando o asistente de receitas comeza unha receita: só lela, rematar con \"…ou di 'imos cociñala xuntos'\", cociñala sempre co profesor, ou xuntos cando o alumno é un neno.",
  "cooking.recipes.ask": "Ofrecer cociñar xuntos",

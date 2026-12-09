@@ -25,6 +25,7 @@
  "teacher.calm.hint": "Modu lasaia piztu edo itzali ikasle honentzat",
  "cooking.title": "Sukaldaritza-irakaslea",
  "cooking.intro": "Sukaldaritza-irakasle pazientzia handikoa: segurtasuna sukaldean, esku garbiak eta haragi gordina, elikagai-taldeak eta neurriak. Esan \"irakatsi sukaldatzen\" edo \"praktikatu ditzagun elikagai-taldeak\" – edo \"egin ditzagun krepeak elkarrekin\", eta errezeta elkarrekin prestatzen da, urratsez urrats. Errezetak errezeta-laguntzailetik datoz. Janaria ezagutza gisa irakasten da, inoiz ez dieta gisa, eta ez da gordetzen inork zer jaten duen.",
+ "cooking.not_reviewed": "Alfa bertsio bat. Sukaldeko segurtasunari, higieneari eta elikadurari buruzko testuak ez dituzte oraindik elikagaien segurtasuna eta haurrak ezagutzen dituzten adituek berrikusi, eta 14 hizkuntzetatik 12 jatorrizko hiztunik gabe itzuli dira. Sukaldatu haurrarekin batera, eta fidatu zure iritziaz irakaslearenaz baino gehiago.",
  "cooking.recipes": "Errezetak",
  "cooking.recipes.hint": "Errezeta-laguntzaileak errezeta bat hasten duenean: irakurri bakarrik, amaitu \"…edo esan 'egin dezagun elkarrekin'\" esanez, beti irakaslearekin prestatu, edo elkarrekin ikaslea haurra denean.",
  "cooking.recipes.ask": "Elkarrekin prestatzea eskaini",

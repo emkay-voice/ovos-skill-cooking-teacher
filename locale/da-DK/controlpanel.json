@@ -25,6 +25,7 @@
  "teacher.calm.hint": "Rolig tilstand til eller fra for denne elev",
  "cooking.title": "Madlavningslærer",
  "cooking.intro": "En tålmodig madlavningslærer: sikker i køkkenet, rene hænder og råt kød, madgrupperne og at måle. Sig \"lær mig madlavning\" eller \"lad os øve madgrupperne\" – eller \"lad os lave pandekager sammen\", så laver I opskriften sammen, trin for trin. Opskrifterne kommer fra opskriftshjælperen. Mad læres som viden, aldrig som kure, og intet om, hvad nogen spiser, gemmes.",
+ "cooking.not_reviewed": "En alpha. Teksterne om køkkensikkerhed, hygiejne og ernæring er ikke gennemset af fagfolk, der kender til fødevaresikkerhed og børn, endnu, og 12 af de 14 sprog er oversat uden en, der har sproget som modersmål. Lav mad sammen med barnet, og stol på din egen dømmekraft frem for lærerens.",
  "cooking.recipes": "Opskrifter",
  "cooking.recipes.hint": "Når opskriftshjælperen starter en opskrift: læs den bare, slut med \"…eller sig 'lad os lave den sammen'\", lav den altid sammen med læreren, eller sammen, når eleven er et barn.",
  "cooking.recipes.ask": "Tilbyd at lave den sammen",

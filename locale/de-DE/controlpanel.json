@@ -25,6 +25,7 @@
  "teacher.calm.hint": "Ruhigen Modus für dieses Kind ein- oder ausschalten",
  "cooking.title": "Kochlehrer",
  "cooking.intro": "Ein geduldiger Kochlehrer: sicher in der Küche, saubere Hände und rohes Fleisch, die Lebensmittelgruppen und Messen. Sag \"bring mir Kochen bei\" oder \"lass uns die Lebensmittelgruppen üben\" – oder \"lass uns zusammen Pfannkuchen machen\", dann wird das Rezept gemeinsam gekocht, Schritt für Schritt. Die Rezepte kommen vom Rezepthelfer. Essen wird als Wissen gelehrt, nie als Diät, und nichts darüber, was jemand isst, wird gespeichert.",
+ "cooking.not_reviewed": "Eine Alpha-Version. Die Texte zu Küchensicherheit, Hygiene und Ernährung wurden noch nicht von Fachleuten für Lebensmittelsicherheit und Kinder gelesen, und 12 der 14 Sprachen wurden ohne Muttersprachler übersetzt. Kocht gemeinsam mit dem Kind, und verlasst euch auf euer eigenes Urteil statt auf das des Lehrers.",
  "cooking.recipes": "Rezepte",
  "cooking.recipes.hint": "Wenn der Rezepthelfer ein Rezept startet: nur vorlesen, mit \"…oder sag 'lass es uns zusammen kochen'\" enden, immer mit dem Lehrer zusammen kochen, oder zusammen, wenn ein Kind lernt.",
  "cooking.recipes.ask": "Gemeinsames Kochen anbieten",

@@ -25,6 +25,7 @@
  "teacher.calm.hint": "Lugnt läge på eller av för den här eleven",
  "cooking.title": "Matlagningsläraren",
  "cooking.intro": "En tålmodig matlagningslärare: säker i köket, rena händer och rått kött, livsmedelsgrupperna och mått. Säg \"lär mig matlagning\" eller \"vi övar på livsmedelsgrupperna\" – eller \"vi lagar pannkakor tillsammans\", så lagas receptet tillsammans, steg för steg. Recepten kommer från receptassistenten. Mat lärs ut som kunskap, aldrig som dieter, och inget om vad någon äter sparas.",
+ "cooking.not_reviewed": "En alfaversion. Texterna om säkerhet i köket, hygien och näring är ännu inte granskade av fackfolk som kan livsmedelssäkerhet och barn, och 12 av de 14 språken är översatta utan en modersmålstalare. Laga mat tillsammans med barnet, och lita på ditt eget omdöme före lärarens.",
  "cooking.recipes": "Recept",
  "cooking.recipes.hint": "När receptassistenten startar ett recept: bara läsa det, avsluta med \"…eller säg 'vi lagar det tillsammans'\", alltid laga det tillsammans med läraren, eller tillsammans när eleven är ett barn.",
  "cooking.recipes.ask": "Erbjud att laga det tillsammans",

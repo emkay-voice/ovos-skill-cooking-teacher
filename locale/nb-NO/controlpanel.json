@@ -25,6 +25,7 @@
  "teacher.calm.hint": "Rolig modus av eller på for denne eleven",
  "cooking.title": "Matlagingslæreren",
  "cooking.intro": "En tålmodig matlagingslærer: trygg på kjøkkenet, rene hender og rått kjøtt, matvaregruppene og mål. Si \"lær meg matlaging\" eller \"vi øver på matvaregruppene\" – eller \"vi lager pannekaker sammen\", så lages oppskriften sammen, trinn for trinn. Oppskriftene kommer fra oppskriftshjelperen. Mat læres som kunnskap, aldri som dietter, og ingenting om hva noen spiser lagres.",
+ "cooking.not_reviewed": "En alfaversjon. Tekstene om kjøkkensikkerhet, hygiene og ernæring er ennå ikke gjennomgått av fagfolk som kan mattrygghet og barn, og 12 av de 14 språkene er oversatt uten en som har språket som morsmål. Lag mat sammen med barnet, og stol på din egen vurdering framfor lærerens.",
  "cooking.recipes": "Oppskrifter",
  "cooking.recipes.hint": "Når oppskriftshjelperen starter en oppskrift: bare lese den, avslutte med \"…eller si 'vi lager det sammen'\", alltid lage den sammen med læreren, eller sammen når eleven er et barn.",
  "cooking.recipes.ask": "Tilby å lage det sammen",
