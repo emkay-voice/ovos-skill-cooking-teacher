@@ -1,0 +1,707 @@
+{
+ "foods": {
+  "carrot": [
+   "wortel",
+   "wortels",
+   "wortelen",
+   "peen"
+  ],
+  "broccoli": [
+   "broccoli"
+  ],
+  "cucumber": [
+   "komkommer",
+   "komkommers"
+  ],
+  "lettuce": [
+   "sla",
+   "kropsla",
+   "ijsbergsla"
+  ],
+  "onion": [
+   "ui",
+   "uien"
+  ],
+  "tomato": [
+   "tomaat",
+   "tomaten"
+  ],
+  "pepper": [
+   "paprika",
+   "paprika's"
+  ],
+  "apple": [
+   "appel",
+   "appels"
+  ],
+  "banana": [
+   "banaan",
+   "bananen"
+  ],
+  "orange": [
+   "sinaasappel",
+   "sinaasappels"
+  ],
+  "strawberry": [
+   "aardbei",
+   "aardbeien"
+  ],
+  "pear": [
+   "peer",
+   "peren"
+  ],
+  "bread": [
+   "brood",
+   "witbrood"
+  ],
+  "rye_bread": [
+   "roggebrood",
+   "volkorenbrood"
+  ],
+  "rice": [
+   "rijst"
+  ],
+  "pasta": [
+   "pasta",
+   "spaghetti",
+   "macaroni"
+  ],
+  "oats": [
+   "havermout",
+   "haver",
+   "pap"
+  ],
+  "potato": [
+   "aardappel",
+   "aardappelen",
+   "aardappels"
+  ],
+  "chicken": [
+   "kip"
+  ],
+  "fish": [
+   "vis"
+  ],
+  "egg": [
+   "ei",
+   "eieren",
+   "eitje"
+  ],
+  "beans": [
+   "bonen"
+  ],
+  "lentils": [
+   "linzen"
+  ],
+  "milk": [
+   "melk"
+  ],
+  "cheese": [
+   "kaas"
+  ],
+  "yoghurt": [
+   "yoghurt"
+  ],
+  "butter": [
+   "boter"
+  ],
+  "oil": [
+   "olie",
+   "olijfolie",
+   "zonnebloemolie"
+  ],
+  "sweets": [
+   "snoep",
+   "snoepjes"
+  ],
+  "cake": [
+   "taart",
+   "cake",
+   "koek"
+  ],
+  "fizzy_drink": [
+   "frisdrank",
+   "cola",
+   "prik",
+   "limonade"
+  ],
+  "salmon": [
+   "zalm"
+  ],
+  "beef": [
+   "rundvlees",
+   "biefstuk",
+   "gehakt"
+  ],
+  "nuts": [
+   "amandelen",
+   "amandel",
+   "noten"
+  ],
+  "peas": [
+   "doperwten",
+   "erwten",
+   "erwtjes"
+  ],
+  "spinach": [
+   "spinazie"
+  ],
+  "kiwi": [
+   "kiwi",
+   "kiwi's"
+  ],
+  "blueberries": [
+   "blauwe bessen",
+   "bosbessen"
+  ],
+  "avocado": [
+   "avocado",
+   "avocado's"
+  ],
+  "chocolate": [
+   "chocola",
+   "chocolade",
+   "pure chocolade"
+  ],
+  "crisps": [
+   "chips"
+  ],
+  "orange_juice": [
+   "sinaasappelsap",
+   "jus d'orange",
+   "sap"
+  ],
+  "honey": [
+   "honing"
+  ],
+  "liver_paste": [
+   "leverpastei",
+   "leverworst"
+  ],
+  "peanut_butter": [
+   "pindakaas"
+  ]
+ },
+ "groups": {
+  "vegetables": [
+   "groente",
+   "groenten"
+  ],
+  "fruit": [
+   "fruit",
+   "vrucht",
+   "vruchten"
+  ],
+  "starch": [
+   "brood en aardappelen",
+   "brood",
+   "aardappelen",
+   "granen",
+   "zetmeel",
+   "koolhydraten"
+  ],
+  "protein": [
+   "vlees en vis",
+   "vlees",
+   "vis",
+   "eiwit",
+   "eiwitten"
+  ],
+  "dairy": [
+   "melk en kaas",
+   "melk",
+   "kaas",
+   "zuivel"
+  ],
+  "fat": [
+   "vet",
+   "vetten",
+   "olie",
+   "boter"
+  ],
+  "treats": [
+   "snoep",
+   "snacks",
+   "lekkers",
+   "taart"
+  ]
+ },
+ "group_question_start": [
+  "is",
+  "zijn",
+  "hoort",
+  "horen",
+  "welke",
+  "bij welke",
+  "in welke"
+ ],
+ "group_question": [
+  "voedselgroep",
+  "welke groep",
+  "schijf van vijf"
+ ],
+ "choices": {
+  "wash_hands": [
+   "wassen",
+   "handen wassen",
+   "mijn handen wassen"
+  ],
+  "just_start": [
+   "beginnen",
+   "gewoon beginnen",
+   "starten"
+  ],
+  "oven_mitts": [
+   "ovenwanten",
+   "ovenwant",
+   "pannenlappen",
+   "handschoenen"
+  ],
+  "bare_hands": [
+   "handen",
+   "met mijn handen",
+   "met de hand"
+  ],
+  "wet_cloth": [
+   "natte doek",
+   "doek",
+   "theedoek",
+   "handdoek"
+  ],
+  "claw": [
+   "klauw",
+   "gebogen",
+   "naar binnen gebogen",
+   "vingertoppen naar binnen"
+  ],
+  "flat": [
+   "plat",
+   "plat erop"
+  ],
+  "handle_in": [
+   "binnen",
+   "naar binnen",
+   "boven het fornuis"
+  ],
+  "handle_out": [
+   "buiten",
+   "naar buiten",
+   "uitsteken"
+  ],
+  "wipe_apron": [
+   "schort",
+   "afvegen"
+  ],
+  "go_on": [
+   "doorgaan",
+   "gewoon doorgaan",
+   "verder"
+  ],
+  "lid_on": [
+   "deksel",
+   "een deksel",
+   "deksel erop",
+   "vuur uit",
+   "blusdeken"
+  ],
+  "water": [
+   "water"
+  ],
+  "carry": [
+   "dragen",
+   "naar buiten dragen"
+  ],
+  "clean_board": [
+   "schoon",
+   "een schone",
+   "afwassen",
+   "plank afwassen",
+   "andere plank",
+   "nieuwe plank"
+  ],
+  "same_board": [
+   "dezelfde",
+   "dezelfde plank"
+  ],
+  "fridge_soon": [
+   "koelkast",
+   "in de koelkast"
+  ],
+  "counter_night": [
+   "laten staan",
+   "'s nachts",
+   "de hele nacht",
+   "aanrecht"
+  ],
+  "in_fridge": [
+   "koelkast",
+   "in de koelkast"
+  ],
+  "on_counter": [
+   "aanrecht",
+   "op tafel",
+   "tafel",
+   "kamertemperatuur"
+  ],
+  "look_smell": [
+   "kijken",
+   "ruiken",
+   "proeven",
+   "controleren"
+  ],
+  "throw_out": [
+   "weggooien",
+   "weg",
+   "prullenbak",
+   "afval"
+  ]
+ },
+ "units": {
+  "tbsp": [
+   "eetlepel",
+   "eetlepels",
+   "el"
+  ],
+  "tsp": [
+   "theelepel",
+   "theelepels",
+   "tl"
+  ],
+  "ml": [
+   "milliliter",
+   "ml"
+  ],
+  "dl": [
+   "deciliter",
+   "dl"
+  ],
+  "l": [
+   "liter",
+   "liters"
+  ]
+ },
+ "how_much": [
+  "hoeveel"
+ ],
+ "what_is": [
+  "wat is",
+  "wat zijn",
+  "wat doet",
+  "wat doen",
+  "waarom hebben we",
+  "waarom heb ik",
+  "leg uit",
+  "vertel over",
+  "wat is het verschil"
+ ],
+ "how": [
+  "hoe doe je",
+  "hoe moet je",
+  "hoe kun je",
+  "hoe doe ik",
+  "hoe"
+ ],
+ "about": {
+  "food_groups": [
+   "voedselgroepen",
+   "de voedselgroepen",
+   "het bord",
+   "schijf van vijf"
+  ],
+  "food_pyramid": [
+   "voedselpiramide",
+   "de voedselpiramide"
+  ],
+  "dietary_advice": [
+   "voedingsadvies",
+   "voedingsrichtlijnen",
+   "richtlijnen goede voeding"
+  ],
+  "protein": [
+   "eiwit",
+   "eiwitten",
+   "proteïne"
+  ],
+  "carbohydrate": [
+   "koolhydraten",
+   "koolhydraat"
+  ],
+  "fat": [
+   "vet",
+   "vetten"
+  ],
+  "fibre": [
+   "vezels",
+   "voedingsvezels"
+  ],
+  "vitamins": [
+   "vitamine",
+   "vitamines",
+   "vitaminen"
+  ],
+  "energy": [
+   "calorieën",
+   "calorie",
+   "kilojoule",
+   "energie in eten"
+  ],
+  "wash_hands": [
+   "handen wassen",
+   "handenwassen"
+  ],
+  "best_before_use_by": [
+   "ten minste houdbaar",
+   "te gebruiken tot",
+   "houdbaarheidsdatum"
+  ],
+  "varied_meal": [
+   "gevarieerde maaltijd",
+   "gezonde maaltijd",
+   "gebalanceerde maaltijd",
+   "gevarieerd eten"
+  ],
+  "e_numbers": [
+   "e-nummers",
+   "e nummers",
+   "e-nummer"
+  ],
+  "sweeteners": [
+   "zoetstof",
+   "zoetstoffen"
+  ],
+  "additives": [
+   "hulpstoffen",
+   "toevoegingen",
+   "chemicaliën in eten"
+  ],
+  "salt": [
+   "zout"
+  ],
+  "sugar": [
+   "suiker"
+  ],
+  "vitamin_c": [
+   "vitamine c"
+  ],
+  "vitamin_d": [
+   "vitamine d"
+  ],
+  "vitamin_a": [
+   "vitamine a"
+  ],
+  "vitamin_b12": [
+   "vitamine b12",
+   "b12"
+  ],
+  "folate": [
+   "foliumzuur",
+   "folaat"
+  ],
+  "calcium": [
+   "calcium",
+   "kalk"
+  ],
+  "iron": [
+   "ijzer"
+  ]
+ },
+ "safety": {
+  "fat_fire": [
+   "in brand vliegt",
+   "in brand staat",
+   "vliegt in brand",
+   "olie brandt",
+   "pan brandt",
+   "pan staat in brand",
+   "olie staat in brand",
+   "vlam in de pan"
+  ],
+  "rinse_chicken": [
+   "kip wassen",
+   "kip afspoelen",
+   "rauwe kip wassen",
+   "rauwe kip afspoelen"
+  ],
+  "chicken_temp": [
+   "temperatuur kip",
+   "hoe heet moet kip",
+   "is de kip gaar",
+   "kerntemperatuur kip"
+  ],
+  "fridge_temp": [
+   "hoe koud moet de koelkast",
+   "temperatuur van de koelkast",
+   "koelkasttemperatuur"
+  ],
+  "thaw": [
+   "ontdooien",
+   "ontdooi",
+   "ontdooit"
+  ],
+  "leftovers": [
+   "restjes",
+   "kliekjes",
+   "restanten"
+  ]
+ },
+ "diet": [
+  "afvallen",
+  "aankomen",
+  "lijnen",
+  "dieet",
+  "te dik",
+  "te dun",
+  "dunner worden",
+  "hoeveel calorieën moet ik",
+  "hoeveel calorieën heb ik nodig"
+ ],
+ "techniques": {
+  "chop": [
+   "hak",
+   "fijnsnij",
+   "snipper"
+  ],
+  "dice": [
+   "blokje"
+  ],
+  "slice": [
+   "plakje",
+   "plakken"
+  ],
+  "peel": [
+   "schil",
+   "pel"
+  ],
+  "grate": [
+   "rasp"
+  ],
+  "whisk": [
+   "klop",
+   "opklop"
+  ],
+  "knead": [
+   "kneed",
+   "kned"
+  ],
+  "simmer": [
+   "sudder",
+   "zacht koken"
+  ],
+  "fry": [
+   "bak",
+   "aanbak"
+  ],
+  "thicken": [
+   "bind",
+   "dik maken"
+  ],
+  "boil": [
+   "kook",
+   "aan de kook"
+  ]
+ },
+ "raw": {
+  "meat": [
+   "kip",
+   "rundvlees",
+   "varkensvlees",
+   "vlees",
+   "gehakt",
+   "kalkoen",
+   "spek",
+   "vis",
+   "zalm",
+   "garnalen"
+  ],
+  "egg": [
+   "ei"
+  ]
+ },
+ "nutrients": {
+  "energy_kcal": [
+   "calorieën",
+   "calorie",
+   "kilocalorieën",
+   "energie",
+   "kcal",
+   "kilojoule"
+  ],
+  "protein": [
+   "eiwit",
+   "eiwitten",
+   "proteïne"
+  ],
+  "carbohydrate": [
+   "koolhydraten",
+   "koolhydraat"
+  ],
+  "fat": [
+   "vet"
+  ],
+  "fibre": [
+   "vezels",
+   "voedingsvezels"
+  ],
+  "sugar": [
+   "suiker"
+  ],
+  "vitamin_c": [
+   "vitamine c"
+  ],
+  "vitamin_d": [
+   "vitamine d"
+  ],
+  "vitamin_a": [
+   "vitamine a"
+  ],
+  "vitamin_b12": [
+   "vitamine b12",
+   "b12"
+  ],
+  "folate": [
+   "foliumzuur",
+   "folaat"
+  ],
+  "calcium": [
+   "calcium",
+   "kalk"
+  ],
+  "iron": [
+   "ijzer"
+  ],
+  "potassium": [
+   "kalium"
+  ],
+  "magnesium": [
+   "magnesium"
+  ],
+  "zinc": [
+   "zink"
+  ],
+  "sodium": [
+   "natrium"
+  ]
+ },
+ "most": [
+  "meer",
+  "meest",
+  "het meest"
+ ],
+ "is_there": [
+  "zit er",
+  "is er",
+  "heeft",
+  "hebben"
+ ],
+ "what_in": [
+  "wat zit er in",
+  "wat zit in"
+ ],
+ "where_from": [
+  "waar krijg je",
+  "waar krijg ik",
+  "waar zit",
+  "welk eten heeft",
+  "welke voeding heeft"
+ ]
+}

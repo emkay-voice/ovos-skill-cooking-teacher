@@ -1,0 +1,38 @@
+{
+ "skill_id": "ovos-skill-cooking-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-cooking-teacher",
+ "package_name": "ovos-skill-cooking-teacher",
+ "pip_spec": "ovos-skill-cooking-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Profesor de cociña",
+ "description": "Un profesor de cociña paciente: seguridade na cociña, mans limpas e carne crúa, os grupos de alimentos, as medidas – e cociñar unha receita xuntos, paso a paso, cos receitarios do asistente de receitas.",
+ "examples": [
+  "Ensíname a cociñar.",
+  "Ensíname seguridade na cociña.",
+  "Imos practicar os grupos de alimentos.",
+  "Imos facer filloas xuntos.",
+  "O tomate é unha froita?",
+  "Cantas culleres de café son unha culler de sopa?",
+  "Como se pica unha cebola?",
+  "Que fago se o aceite prende lume?",
+  "Hai que lavar o polo cru?",
+  "Que é a pirámide dos alimentos?",
+  "Canta proteína ten un ovo?",
+  "Que é o E330?",
+  "Explícame a pirámide dos alimentos.",
+  "Que é unha comida variada?",
+  "Para que serve a vitamina C?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "cooking",
+  "food",
+  "recipes",
+  "food-safety",
+  "teacher",
+  "kids"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-cooking-teacher/main/icon.png"
+}

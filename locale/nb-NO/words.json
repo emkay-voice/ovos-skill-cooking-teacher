@@ -1,0 +1,703 @@
+{
+ "foods": {
+  "carrot": [
+   "gulrot",
+   "gulrøtter",
+   "gulroten"
+  ],
+  "broccoli": [
+   "brokkoli"
+  ],
+  "cucumber": [
+   "agurk",
+   "agurker",
+   "agurken"
+  ],
+  "lettuce": [
+   "salat",
+   "salaten",
+   "isbergsalat"
+  ],
+  "onion": [
+   "løk",
+   "løken"
+  ],
+  "tomato": [
+   "tomat",
+   "tomater",
+   "tomaten"
+  ],
+  "pepper": [
+   "paprika",
+   "paprikaen"
+  ],
+  "apple": [
+   "eple",
+   "epler",
+   "eplet"
+  ],
+  "banana": [
+   "banan",
+   "bananer",
+   "bananen"
+  ],
+  "orange": [
+   "appelsin",
+   "appelsiner",
+   "appelsinen"
+  ],
+  "strawberry": [
+   "jordbær"
+  ],
+  "pear": [
+   "pære",
+   "pærer",
+   "pæren"
+  ],
+  "bread": [
+   "brød",
+   "brødet",
+   "loff"
+  ],
+  "rye_bread": [
+   "rugbrød",
+   "grovbrød"
+  ],
+  "rice": [
+   "ris"
+  ],
+  "pasta": [
+   "pasta",
+   "spagetti",
+   "makaroni"
+  ],
+  "oats": [
+   "havregryn",
+   "havre",
+   "grøt",
+   "havregrøt"
+  ],
+  "potato": [
+   "potet",
+   "poteter",
+   "poteten"
+  ],
+  "chicken": [
+   "kylling",
+   "kyllingen"
+  ],
+  "fish": [
+   "fisk",
+   "fisken"
+  ],
+  "egg": [
+   "egg",
+   "egget"
+  ],
+  "beans": [
+   "bønner"
+  ],
+  "lentils": [
+   "linser"
+  ],
+  "milk": [
+   "melk",
+   "melken"
+  ],
+  "cheese": [
+   "ost",
+   "osten"
+  ],
+  "yoghurt": [
+   "yoghurt"
+  ],
+  "butter": [
+   "smør"
+  ],
+  "oil": [
+   "olje",
+   "olivenolje",
+   "rapsolje"
+  ],
+  "sweets": [
+   "godteri",
+   "smågodt",
+   "snop"
+  ],
+  "cake": [
+   "kake",
+   "kaker",
+   "bolle"
+  ],
+  "fizzy_drink": [
+   "brus",
+   "cola",
+   "leskedrikk"
+  ],
+  "salmon": [
+   "laks",
+   "laksen"
+  ],
+  "beef": [
+   "storfekjøtt",
+   "biff",
+   "kjøttdeig",
+   "oksekjøtt"
+  ],
+  "nuts": [
+   "mandler",
+   "mandel",
+   "nøtter"
+  ],
+  "peas": [
+   "erter",
+   "grønne erter"
+  ],
+  "spinach": [
+   "spinat"
+  ],
+  "kiwi": [
+   "kiwi"
+  ],
+  "blueberries": [
+   "blåbær"
+  ],
+  "avocado": [
+   "avokado"
+  ],
+  "chocolate": [
+   "sjokolade",
+   "mørk sjokolade"
+  ],
+  "crisps": [
+   "potetgull",
+   "chips"
+  ],
+  "orange_juice": [
+   "appelsinjuice",
+   "juice"
+  ],
+  "honey": [
+   "honning"
+  ],
+  "liver_paste": [
+   "leverpostei"
+  ],
+  "peanut_butter": [
+   "peanøttsmør"
+  ]
+ },
+ "groups": {
+  "vegetables": [
+   "grønnsak",
+   "grønnsaker",
+   "grønt"
+  ],
+  "fruit": [
+   "frukt"
+  ],
+  "starch": [
+   "brød og poteter",
+   "brød",
+   "poteter",
+   "korn",
+   "stivelse",
+   "karbohydrater"
+  ],
+  "protein": [
+   "kjøtt og fisk",
+   "kjøtt",
+   "fisk",
+   "protein"
+  ],
+  "dairy": [
+   "melk og ost",
+   "melk",
+   "ost",
+   "meieri",
+   "meieriprodukter"
+  ],
+  "fat": [
+   "fett",
+   "olje",
+   "smør"
+  ],
+  "treats": [
+   "godteri",
+   "snacks",
+   "søtsaker",
+   "kaker",
+   "kake"
+  ]
+ },
+ "group_question_start": [
+  "er",
+  "hører",
+  "hvilken",
+  "hvilken gruppe",
+  "hvilken matvaregruppe"
+ ],
+ "group_question": [
+  "matvaregruppe",
+  "hvilken gruppe",
+  "matgruppe"
+ ],
+ "choices": {
+  "wash_hands": [
+   "vaske",
+   "vaske hendene",
+   "vaske meg på hendene"
+  ],
+  "just_start": [
+   "begynne",
+   "bare begynne",
+   "sette i gang"
+  ],
+  "oven_mitts": [
+   "grillvotter",
+   "grillvott",
+   "gryteklut",
+   "votter"
+  ],
+  "bare_hands": [
+   "hendene",
+   "med hendene"
+  ],
+  "wet_cloth": [
+   "våt klut",
+   "klut",
+   "håndkle"
+  ],
+  "claw": [
+   "klo",
+   "bøyd inn",
+   "bøyd",
+   "fingrene inn"
+  ],
+  "flat": [
+   "flatt",
+   "flat"
+  ],
+  "handle_in": [
+   "inn",
+   "innover",
+   "over komfyren"
+  ],
+  "handle_out": [
+   "ut",
+   "utover",
+   "stikker ut"
+  ],
+  "wipe_apron": [
+   "forkle",
+   "forkleet",
+   "tørke"
+  ],
+  "go_on": [
+   "fortsette",
+   "bare fortsette",
+   "fortsett"
+  ],
+  "lid_on": [
+   "lokk",
+   "et lokk",
+   "lokket",
+   "skru av",
+   "brannteppe"
+  ],
+  "water": [
+   "vann"
+  ],
+  "carry": [
+   "bære",
+   "bære ut",
+   "ut med den"
+  ],
+  "clean_board": [
+   "rent",
+   "et rent",
+   "vaske",
+   "vaske brettet",
+   "et annet brett",
+   "nytt brett"
+  ],
+  "same_board": [
+   "samme",
+   "det samme brettet",
+   "samme brett"
+  ],
+  "fridge_soon": [
+   "kjøleskapet",
+   "i kjøleskapet",
+   "kjøleskap"
+  ],
+  "counter_night": [
+   "la den stå",
+   "stå fremme",
+   "over natten",
+   "kjøkkenbenken"
+  ],
+  "in_fridge": [
+   "kjøleskapet",
+   "i kjøleskapet",
+   "kjøleskap"
+  ],
+  "on_counter": [
+   "kjøkkenbenken",
+   "benken",
+   "bordet",
+   "romtemperatur"
+  ],
+  "look_smell": [
+   "se",
+   "lukte",
+   "smake",
+   "sjekke"
+  ],
+  "throw_out": [
+   "kaste",
+   "kast",
+   "kaste den",
+   "søpla"
+  ]
+ },
+ "units": {
+  "tbsp": [
+   "spiseskje",
+   "spiseskjeer",
+   "ss"
+  ],
+  "tsp": [
+   "teskje",
+   "teskjeer",
+   "ts"
+  ],
+  "ml": [
+   "milliliter",
+   "ml"
+  ],
+  "dl": [
+   "desiliter",
+   "dl"
+  ],
+  "l": [
+   "liter"
+  ]
+ },
+ "how_much": [
+  "hvor mange",
+  "hvor mye"
+ ],
+ "what_is": [
+  "hva er",
+  "hva gjør",
+  "hvorfor trenger vi",
+  "hvorfor trenger jeg",
+  "forklar",
+  "fortell om",
+  "hva er forskjellen"
+ ],
+ "how": [
+  "hvordan gjør man",
+  "hvordan skal man",
+  "hvordan kan man",
+  "hvordan gjør jeg",
+  "hvordan"
+ ],
+ "about": {
+  "food_groups": [
+   "matvaregruppene",
+   "matvaregrupper",
+   "tallerkenmodellen",
+   "tallerkenen"
+  ],
+  "food_pyramid": [
+   "matpyramiden",
+   "matpyramide",
+   "kostpyramiden"
+  ],
+  "dietary_advice": [
+   "kostrådene",
+   "kostråd",
+   "råd om mat"
+  ],
+  "protein": [
+   "protein",
+   "proteiner"
+  ],
+  "carbohydrate": [
+   "karbohydrater",
+   "karbohydrat"
+  ],
+  "fat": [
+   "fett"
+  ],
+  "fibre": [
+   "fiber",
+   "kostfiber"
+  ],
+  "vitamins": [
+   "vitamin",
+   "vitaminer"
+  ],
+  "energy": [
+   "kalorier",
+   "kalori",
+   "kilojoule",
+   "energi i maten"
+  ],
+  "wash_hands": [
+   "vaske hendene",
+   "håndvask",
+   "vasker hendene"
+  ],
+  "best_before_use_by": [
+   "best før",
+   "siste forbruksdag"
+  ],
+  "varied_meal": [
+   "variert måltid",
+   "balansert måltid",
+   "sunt måltid",
+   "variert kosthold"
+  ],
+  "e_numbers": [
+   "e-nummer",
+   "e nummer"
+  ],
+  "sweeteners": [
+   "søtstoff",
+   "søtstoffer"
+  ],
+  "additives": [
+   "tilsetningsstoffer",
+   "tilsetningsstoff",
+   "kjemikalier i maten"
+  ],
+  "salt": [
+   "salt"
+  ],
+  "sugar": [
+   "sukker"
+  ],
+  "vitamin_c": [
+   "c-vitamin",
+   "vitamin c"
+  ],
+  "vitamin_d": [
+   "d-vitamin",
+   "vitamin d"
+  ],
+  "vitamin_a": [
+   "a-vitamin",
+   "vitamin a"
+  ],
+  "vitamin_b12": [
+   "b12-vitamin",
+   "vitamin b12",
+   "b12"
+  ],
+  "folate": [
+   "folat",
+   "folsyre"
+  ],
+  "calcium": [
+   "kalsium"
+  ],
+  "iron": [
+   "jern"
+  ]
+ },
+ "safety": {
+  "fat_fire": [
+   "oljen brenner",
+   "stekepannen brenner",
+   "oljen har tatt fyr",
+   "pannen brenner",
+   "brann i stekepannen",
+   "oljen tar fyr"
+  ],
+  "rinse_chicken": [
+   "skylle kylling",
+   "skylle rå kylling",
+   "vaske kylling",
+   "skylle kyllingen"
+  ],
+  "chicken_temp": [
+   "temperatur skal kylling",
+   "hvor varm skal kyllingen",
+   "er kyllingen ferdig",
+   "kjernetemperatur kylling"
+  ],
+  "fridge_temp": [
+   "hvor kaldt skal kjøleskapet",
+   "temperatur i kjøleskapet",
+   "kjøleskapets temperatur"
+  ],
+  "thaw": [
+   "tine",
+   "tiner",
+   "tining"
+  ],
+  "leftovers": [
+   "rester",
+   "matrester"
+  ]
+ },
+ "diet": [
+  "ned i vekt",
+  "opp i vekt",
+  "slanke meg",
+  "slanking",
+  "for tykk",
+  "for tynn",
+  "tynnere",
+  "hvor mange kalorier skal jeg",
+  "hvor mange kalorier trenger jeg"
+ ],
+ "techniques": {
+  "chop": [
+   "hakke"
+  ],
+  "dice": [
+   "terninger"
+  ],
+  "slice": [
+   "skiver"
+  ],
+  "peel": [
+   "skrelle"
+  ],
+  "grate": [
+   "rive"
+  ],
+  "whisk": [
+   "piske",
+   "vispe"
+  ],
+  "knead": [
+   "elte"
+  ],
+  "simmer": [
+   "småkoke",
+   "trekke"
+  ],
+  "fry": [
+   "steke",
+   "stek",
+   "frese"
+  ],
+  "thicken": [
+   "jevne",
+   "jevn"
+  ],
+  "boil": [
+   "koke"
+  ]
+ },
+ "raw": {
+  "meat": [
+   "kylling",
+   "storfekjøtt",
+   "svinekjøtt",
+   "kjøtt",
+   "deig",
+   "kjøttdeig",
+   "kalkun",
+   "bacon",
+   "fisk",
+   "laks",
+   "reker"
+  ],
+  "egg": [
+   "egg"
+  ]
+ },
+ "nutrients": {
+  "energy_kcal": [
+   "kalorier",
+   "kalori",
+   "kilokalorier",
+   "energi",
+   "kcal",
+   "kilojoule"
+  ],
+  "protein": [
+   "protein",
+   "proteiner"
+  ],
+  "carbohydrate": [
+   "karbohydrater",
+   "karbohydrat"
+  ],
+  "fat": [
+   "fett"
+  ],
+  "fibre": [
+   "fiber",
+   "kostfiber"
+  ],
+  "sugar": [
+   "sukker"
+  ],
+  "vitamin_c": [
+   "c-vitamin",
+   "vitamin c"
+  ],
+  "vitamin_d": [
+   "d-vitamin",
+   "vitamin d"
+  ],
+  "vitamin_a": [
+   "a-vitamin",
+   "vitamin a"
+  ],
+  "vitamin_b12": [
+   "b12-vitamin",
+   "vitamin b12",
+   "b12"
+  ],
+  "folate": [
+   "folat",
+   "folsyre"
+  ],
+  "calcium": [
+   "kalsium"
+  ],
+  "iron": [
+   "jern"
+  ],
+  "potassium": [
+   "kalium"
+  ],
+  "magnesium": [
+   "magnesium"
+  ],
+  "zinc": [
+   "sink"
+  ],
+  "sodium": [
+   "natrium"
+  ]
+ },
+ "most": [
+  "mest",
+  "mer"
+ ],
+ "is_there": [
+  "er det",
+  "har"
+ ],
+ "what_in": [
+  "hva er i",
+  "hva er det i",
+  "hva inneholder"
+ ],
+ "where_from": [
+  "hvor får man",
+  "hvor får jeg",
+  "hvilken mat har",
+  "hvilke matvarer har",
+  "hvor finnes"
+ ]
+}

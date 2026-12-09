@@ -1,0 +1,1583 @@
+{
+ "subject": [
+  "koken en eten"
+ ],
+ "topic_safe_or_not": [
+  "veiligheid en hygiëne in de keuken"
+ ],
+ "topic_food_group": [
+  "de voedselgroepen"
+ ],
+ "topic_measure": [
+  "afmeten in de keuken"
+ ],
+ "intro_safe_or_not": [
+  "In de keuken zijn er een paar dingen die je moet weten, zodat niemand zich bezeert of ziek wordt. Ik vertel een klein verhaaltje, en jij zegt wat je zou doen."
+ ],
+ "intro_food_group": [
+  "Eten wordt in groepen verdeeld naar wat het het lichaam geeft: groente, fruit, brood en aardappelen, vlees en vis, melk en kaas, vetten – en snoep. Het meeste op je bord moeten de eerste zijn."
+ ],
+ "intro_measure": [
+  "Recepten meten met lepels, deciliters en grammen. Een eetlepel is 15 milliliter, een theelepel 5 en een deciliter 100."
+ ],
+ "q_food_group": [
+  "In welke voedselgroep hoort {food}: {choices}?",
+  "En {food} – bij welke groep hoort dat: {choices}?"
+ ],
+ "step_food_is_in": [
+  "Op het bord hoort {food} bij {group}."
+ ],
+ "step_about_group_vegetables": [
+  "Groente geeft vitamines en vezels – vul de helft van je bord met groente en fruit."
+ ],
+ "step_about_group_fruit": [
+  "Fruit geeft ook vitamines en vezels, en is lekker als je een beetje honger hebt."
+ ],
+ "step_about_group_starch": [
+  "Brood en aardappelen – en rijst, pasta en havermout – geven het lichaam energie. Volkoren houdt je langer vol."
+ ],
+ "step_about_group_protein": [
+  "Vlees en vis – en eieren, bonen en linzen – geven eiwit, dat het lichaam opbouwt."
+ ],
+ "step_about_group_dairy": [
+  "Melk en kaas – en yoghurt – geven calcium voor sterke botten, en eiwit."
+ ],
+ "step_about_group_fat": [
+  "Een beetje vet is nodig, het liefst olie. Boter en olie gaan in kleine beetjes in het eten."
+ ],
+ "step_about_group_treats": [
+  "Snoep is voor af en toe – het geeft veel suiker of vet en verder weinig."
+ ],
+ "step_why_tomato": [
+  "Een plantkundige noemt een tomaat een vrucht, omdat hij de zaadjes heeft – maar in de keuken en op het bord telt hij als groente."
+ ],
+ "step_why_potato": [
+  "Aardappelen groeien in de grond zoals groente, maar ze zijn vooral zetmeel, dus ze tellen bij brood, rijst en pasta."
+ ],
+ "step_why_beans": [
+  "Bonen zijn planten, maar ze zitten vol eiwit, dus ze tellen bij vlees en vis – een goede vervanger voor vlees."
+ ],
+ "step_why_lentils": [
+  "Linzen zitten vol eiwit, net als bonen, dus ze tellen bij vlees en vis."
+ ],
+ "step_why_cheese": [
+  "Kaas heeft veel eiwit, maar het wordt van melk gemaakt, dus het hoort bij de groep melk en kaas."
+ ],
+ "hint_group_vegetables": [
+  "Het groeit in de tuin of op het veld, en het is niet zoet zoals fruit."
+ ],
+ "hint_group_fruit": [
+  "Het is zoet en groeit aan een boom of een struik."
+ ],
+ "hint_group_starch": [
+  "Het geeft energie – zoals brood."
+ ],
+ "hint_group_protein": [
+  "Het zit vol eiwit, dat spieren opbouwt."
+ ],
+ "hint_group_dairy": [
+  "Het komt van melk."
+ ],
+ "hint_group_fat": [
+  "Je gebruikt er maar een beetje van, in de pan of op je brood."
+ ],
+ "hint_group_treats": [
+  "Het is voor af en toe."
+ ],
+ "mistake_tricky_tomato": [
+  "Dat denken veel mensen! Plantkundigen noemen het een vrucht – maar op het bord is het groente."
+ ],
+ "mistake_tricky_potato": [
+  "Dat denkt bijna iedereen – maar aardappelen tellen bij brood, omdat ze vooral zetmeel zijn."
+ ],
+ "mistake_tricky_beans": [
+  "Het zijn planten, ja – maar ze zitten vol eiwit, dus ze tellen bij vlees en vis."
+ ],
+ "mistake_tricky_lentils": [
+  "Het zijn planten – maar vol eiwit, dus ze tellen bij vlees en vis."
+ ],
+ "mistake_tricky_cheese": [
+  "Kaas heeft echt veel eiwit – maar het wordt van melk gemaakt."
+ ],
+ "q_convert": [
+  "Hoeveel {unit} is {amount}?",
+  "{amount} – hoeveel {unit} is dat?"
+ ],
+ "step_one_is": [
+  "{one} is {one_is}."
+ ],
+ "step_times": [
+  "{n} keer {factor} is {answer}. Dus {amount} is {result}."
+ ],
+ "ask_times": [
+  "Wat is {n} keer {factor}?"
+ ],
+ "hint_times": [
+  "Doe {n} keer {factor}."
+ ],
+ "mistake_same_number": [
+  "Denk eraan: {amount} is meer {unit} dan {n} – keer doen."
+ ],
+ "mistake_only_one": [
+  "Dat is er maar één. Je hebt er {n}."
+ ],
+ "q_scale": [
+  "Een recept voor {base} heeft {have} {ingredient} nodig. Hoeveel heb je nodig voor {people}?"
+ ],
+ "step_per_person": [
+  "Eerst één persoon: deel door {n_base}, dat is {per}."
+ ],
+ "step_for_people": [
+  "Voor {people}: {per} keer {n_people} is {total}."
+ ],
+ "ask_for_people": [
+  "Wat is {per} keer {n_people}?"
+ ],
+ "hint_per_person": [
+  "Zoek eerst uit wat één persoon nodig heeft."
+ ],
+ "mistake_forgot_divide": [
+  "Dat is {n_people} keer het hele recept. Deel eerst door {n_base} om één persoon te vinden."
+ ],
+ "mistake_added_people": [
+  "Optellen is niet genoeg – zoek eerst uit wat één persoon nodig heeft, en doe het dan keer."
+ ],
+ "people_one": [
+  "één persoon"
+ ],
+ "people_many": [
+  "{n} personen"
+ ],
+ "q_scene": [
+  "{scene} {choices}?"
+ ],
+ "scene_before_cooking": [
+  "Je gaat beginnen met koken. Wat doe je eerst:"
+ ],
+ "scene_hot_dish": [
+  "Een schaal moet uit de hete oven. Hoe pak je hem:"
+ ],
+ "scene_knife_fingers": [
+  "Je snijdt een wortel. Hoe houd je de vingers van de hand die de wortel vasthoudt:"
+ ],
+ "scene_pan_handle": [
+  "Er staat een pan op het fornuis. Welke kant moet het handvat op wijzen:"
+ ],
+ "scene_raw_chicken_hands": [
+  "Je hebt rauwe kip aangeraakt. Wat nu:"
+ ],
+ "scene_fat_fire": [
+  "De olie in de pan vliegt in brand! Wat doe je:"
+ ],
+ "scene_raw_chicken_board": [
+  "Je hebt rauwe kip op een snijplank gesneden. Nu moet de sla gesneden worden:"
+ ],
+ "scene_leftovers": [
+  "Er is eten over van het avondeten. Wat doe je ermee:"
+ ],
+ "scene_thaw": [
+  "Bevroren kip moet ontdooien voor morgen. Waar:"
+ ],
+ "scene_rinse_chicken": [
+  "Moet je rauwe kip onder de kraan afspoelen voordat je hem klaarmaakt:"
+ ],
+ "scene_best_before": [
+  "De yoghurt is over de 'ten minste houdbaar tot'-datum. Wat doe je:"
+ ],
+ "scene_use_by": [
+  "Het gehakt is over de 'te gebruiken tot'-datum. Wat doe je:"
+ ],
+ "step_why_before_cooking": [
+  "Schone handen houden bacteriën uit het eten: zeep en water, ongeveer 20 seconden."
+ ],
+ "step_why_hot_dish": [
+  "Ovenwanten houden de hitte tegen. Een natte doek wordt hete stoom en brandt."
+ ],
+ "step_why_knife_fingers": [
+  "Buig je vingertoppen naar binnen, als een klauw: het mes glijdt langs je knokkels en komt nooit bij je vingertoppen."
+ ],
+ "step_why_pan_handle": [
+  "Een handvat dat uitsteekt wordt aangestoten of vastgepakt, en heet eten valt eruit. Naar binnen gedraaid zit het niet in de weg."
+ ],
+ "step_why_raw_chicken_hands": [
+  "Rauwe kip kan bacteriën hebben die je ziek maken. Was je handen met zeep voordat je iets anders aanraakt."
+ ],
+ "step_why_fat_fire": [
+  "Zet het vuur uit en doe er een deksel op – zonder lucht gaat het vuur uit. Nooit water: dan ontploft brandende olie. Als het zich verspreidt, ga naar buiten en bel 112."
+ ],
+ "step_why_raw_chicken_board": [
+  "De bacteriën van de rauwe kip zouden in de sla komen, en die wordt niet gekookt. Was de plank goed af, of pak een schone."
+ ],
+ "step_why_leftovers": [
+  "Bacteriën groeien snel bij kamertemperatuur. Binnen twee uur in de koelkast."
+ ],
+ "step_why_thaw": [
+  "In de koelkast blijft het koud terwijl het ontdooit, zodat bacteriën niet groeien. Plan vooruit – het duurt een dag."
+ ],
+ "step_why_rinse_chicken": [
+  "Nee: bij het afspoelen spatten de bacteriën rond de gootsteen. Goed doorbakken doodt ze."
+ ],
+ "step_why_best_before": [
+  "'Ten minste houdbaar tot' gaat over kwaliteit. Vaak is het daarna nog goed – eerst kijken, ruiken en een beetje proeven."
+ ],
+ "step_why_use_by": [
+  "'Te gebruiken tot' gaat over veiligheid. Na die datum kun je er ziek van worden, ook als het er goed uitziet – gooi het weg."
+ ],
+ "hint_before_cooking": [
+  "Denk aan de bacteriën op je handen."
+ ],
+ "hint_hot_dish": [
+  "Wat houdt de hitte weg van je handen?"
+ ],
+ "hint_knife_fingers": [
+  "Waar zou het mes heen gaan als het uitschoot?"
+ ],
+ "hint_pan_handle": [
+  "Denk aan iemand die langsloopt."
+ ],
+ "hint_raw_chicken_hands": [
+  "Rauwe kip kan bacteriën hebben."
+ ],
+ "hint_fat_fire": [
+  "Vuur heeft lucht nodig."
+ ],
+ "hint_raw_chicken_board": [
+  "De sla wordt niet gekookt."
+ ],
+ "hint_leftovers": [
+  "Bacteriën houden van warmte."
+ ],
+ "hint_thaw": [
+  "Waar is het koud?"
+ ],
+ "hint_rinse_chicken": [
+  "Denk aan de spetters."
+ ],
+ "hint_best_before": [
+  "'Ten minste houdbaar tot' gaat over hoe lekker het is."
+ ],
+ "hint_use_by": [
+  "'Te gebruiken tot' gaat over veiligheid."
+ ],
+ "choice_wash_hands": [
+  "je handen wassen"
+ ],
+ "choice_just_start": [
+  "gewoon beginnen"
+ ],
+ "choice_oven_mitts": [
+  "met ovenwanten"
+ ],
+ "choice_bare_hands": [
+  "met je handen"
+ ],
+ "choice_wet_cloth": [
+  "met een natte doek"
+ ],
+ "choice_claw": [
+  "naar binnen gebogen, als een klauw"
+ ],
+ "choice_flat": [
+  "plat op de wortel"
+ ],
+ "choice_handle_in": [
+  "naar binnen, boven het fornuis"
+ ],
+ "choice_handle_out": [
+  "naar buiten"
+ ],
+ "choice_wipe_apron": [
+  "ze afvegen aan je schort"
+ ],
+ "choice_go_on": [
+  "gewoon doorgaan"
+ ],
+ "choice_lid_on": [
+  "het vuur uit en een deksel erop"
+ ],
+ "choice_water": [
+  "er water op gooien"
+ ],
+ "choice_carry": [
+  "de pan naar buiten dragen"
+ ],
+ "choice_clean_board": [
+  "de plank afwassen of een schone pakken"
+ ],
+ "choice_same_board": [
+  "dezelfde plank gebruiken"
+ ],
+ "choice_fridge_soon": [
+  "het snel in de koelkast zetten"
+ ],
+ "choice_counter_night": [
+  "het 's nachts laten staan"
+ ],
+ "choice_in_fridge": [
+  "in de koelkast"
+ ],
+ "choice_on_counter": [
+  "op het aanrecht"
+ ],
+ "choice_yes": [
+  "ja"
+ ],
+ "choice_no": [
+  "nee"
+ ],
+ "choice_look_smell": [
+  "eerst kijken, ruiken en proeven"
+ ],
+ "choice_throw_out": [
+  "weggooien"
+ ],
+ "group_vegetables": [
+  "groente"
+ ],
+ "group_fruit": [
+  "fruit"
+ ],
+ "group_starch": [
+  "brood en aardappelen"
+ ],
+ "group_protein": [
+  "vlees en vis"
+ ],
+ "group_dairy": [
+  "melk en kaas"
+ ],
+ "group_fat": [
+  "vetten"
+ ],
+ "group_treats": [
+  "snoep"
+ ],
+ "food_carrot": [
+  "een wortel"
+ ],
+ "food_broccoli": [
+  "broccoli"
+ ],
+ "food_cucumber": [
+  "een komkommer"
+ ],
+ "food_lettuce": [
+  "sla"
+ ],
+ "food_onion": [
+  "een ui"
+ ],
+ "food_tomato": [
+  "een tomaat"
+ ],
+ "food_pepper": [
+  "een paprika"
+ ],
+ "food_apple": [
+  "een appel"
+ ],
+ "food_banana": [
+  "een banaan"
+ ],
+ "food_orange": [
+  "een sinaasappel"
+ ],
+ "food_strawberry": [
+  "een aardbei"
+ ],
+ "food_pear": [
+  "een peer"
+ ],
+ "food_bread": [
+  "brood"
+ ],
+ "food_rye_bread": [
+  "roggebrood"
+ ],
+ "food_rice": [
+  "rijst"
+ ],
+ "food_pasta": [
+  "pasta"
+ ],
+ "food_oats": [
+  "havermout"
+ ],
+ "food_potato": [
+  "een aardappel"
+ ],
+ "food_chicken": [
+  "kip"
+ ],
+ "food_fish": [
+  "vis"
+ ],
+ "food_egg": [
+  "een ei"
+ ],
+ "food_beans": [
+  "bonen"
+ ],
+ "food_lentils": [
+  "linzen"
+ ],
+ "food_milk": [
+  "melk"
+ ],
+ "food_cheese": [
+  "kaas"
+ ],
+ "food_yoghurt": [
+  "yoghurt"
+ ],
+ "food_butter": [
+  "boter"
+ ],
+ "food_oil": [
+  "olie"
+ ],
+ "food_sweets": [
+  "snoep"
+ ],
+ "food_cake": [
+  "taart"
+ ],
+ "food_fizzy_drink": [
+  "frisdrank"
+ ],
+ "ing_flour": [
+  "bloem"
+ ],
+ "ing_sugar": [
+  "suiker"
+ ],
+ "ing_butter": [
+  "boter"
+ ],
+ "ing_milk": [
+  "melk"
+ ],
+ "ing_oats": [
+  "havermout"
+ ],
+ "ing_egg": [
+  "eieren"
+ ],
+ "unit_one_tbsp": [
+  "eetlepel"
+ ],
+ "unit_many_tbsp": [
+  "eetlepels"
+ ],
+ "unit_one_tsp": [
+  "theelepel"
+ ],
+ "unit_many_tsp": [
+  "theelepels"
+ ],
+ "unit_one_ml": [
+  "milliliter"
+ ],
+ "unit_many_ml": [
+  "milliliter"
+ ],
+ "unit_one_dl": [
+  "deciliter"
+ ],
+ "unit_many_dl": [
+  "deciliter"
+ ],
+ "unit_one_l": [
+  "liter"
+ ],
+ "unit_many_l": [
+  "liter"
+ ],
+ "unit_one_g": [
+  "gram"
+ ],
+ "unit_many_g": [
+  "gram"
+ ],
+ "unit_food_one_g": [
+  "gram"
+ ],
+ "unit_food_many_g": [
+  "gram"
+ ],
+ "unit_food_one_dl": [
+  "deciliter"
+ ],
+ "unit_food_many_dl": [
+  "deciliter"
+ ],
+ "tech_name_chop": [
+  "hakken"
+ ],
+ "tech_name_dice": [
+  "in blokjes snijden"
+ ],
+ "tech_name_slice": [
+  "in plakjes snijden"
+ ],
+ "tech_name_peel": [
+  "schillen"
+ ],
+ "tech_name_grate": [
+  "raspen"
+ ],
+ "tech_name_whisk": [
+  "kloppen"
+ ],
+ "tech_name_knead": [
+  "kneden"
+ ],
+ "tech_name_simmer": [
+  "laten sudderen"
+ ],
+ "tech_name_fry": [
+  "bakken"
+ ],
+ "tech_name_thicken": [
+  "een saus binden"
+ ],
+ "tech_name_boil": [
+  "koken"
+ ],
+ "tech_chop_1": [
+  "Hakken: snijd het eten in dunne reepjes, dan dwars, en wieg het mes dan heen en weer over de kleine stukjes."
+ ],
+ "tech_chop_2": [
+  "Voor een ui: halveer hem door de wortel, pel hem, leg hem plat en snijd naar de wortel toe, dan dwars. De wortel houdt hem bij elkaar."
+ ],
+ "tech_chop_3": [
+  "Houd de vingers van je andere hand naar binnen gebogen, als een klauw."
+ ],
+ "tech_dice_1": [
+  "In blokjes snijden: snijd plakken, leg ze plat en snijd reepjes, en snijd de reepjes dan dwars in kleine blokjes."
+ ],
+ "tech_dice_2": [
+  "Probeer ze even groot te maken, dan zijn ze tegelijk gaar. Vingers naar binnen, als een klauw."
+ ],
+ "tech_slice_1": [
+  "In plakjes snijden: snijd recht naar beneden dwars door het eten, elke keer even dik."
+ ],
+ "tech_slice_2": [
+  "Snijd eerst een platte kant, dan ligt het stil op de plank. Vingers naar binnen, als een klauw."
+ ],
+ "tech_peel_1": [
+  "Schillen: houd de groente goed vast en trek de dunschiller van je af, langs de groente."
+ ],
+ "tech_peel_2": [
+  "Draai hem elke keer een stukje, tot alle schil eraf is."
+ ],
+ "tech_grate_1": [
+  "Raspen: houd de rasp stil op een plank en wrijf het eten naar beneden over de gaatjes."
+ ],
+ "tech_grate_2": [
+  "Stop voordat je vingers dicht bij de gaatjes komen – het laatste stukje mag blijven."
+ ],
+ "tech_whisk_1": [
+  "Kloppen: houd de kom een beetje schuin en beweeg de garde snel in rondjes, en til hem op zodat er lucht in komt."
+ ],
+ "tech_whisk_2": [
+  "Slagroom is klaar als hij zachte pieken vormt – stop voordat het boter wordt."
+ ],
+ "tech_knead_1": [
+  "Kneden: duw het deeg weg met de muis van je hand, vouw het terug, draai het een kwartslag, en nog eens."
+ ],
+ "tech_knead_2": [
+  "Ga ongeveer tien minuten door, tot het glad is en terugveert als je erop drukt."
+ ],
+ "tech_simmer_1": [
+  "Laten sudderen: breng het aan de kook en zet het vuur dan lager tot er alleen af en toe kleine belletjes opkomen."
+ ],
+ "tech_fry_1": [
+  "Bakken: verhit de pan eerst met een beetje olie of boter, en doe dan het eten erin – het moet sissen."
+ ],
+ "tech_fry_2": [
+  "Doe er niet te veel tegelijk in, en draai het handvat naar binnen."
+ ],
+ "tech_thicken_1": [
+  "Een saus binden: roer een beetje bloem of maïzena door koud water, en klop dat dan door de hete saus."
+ ],
+ "tech_thicken_2": [
+  "Laat het even koken terwijl je roert – dan wordt hij dik."
+ ],
+ "tech_boil_1": [
+  "Koken: de hele tijd grote bellen. Doe het deksel erop, dan kookt het sneller en gebruikt het minder stroom."
+ ],
+ "tech_boil_2": [
+  "Stoom brandt – til het deksel van je af."
+ ],
+ "cook_intro": [
+  "Laten we samen {title} maken!",
+  "{title} – laten we het samen koken."
+ ],
+ "cook_hands": [
+  "Eerst wassen we onze handen met zeep – ongeveer 20 seconden. Lang haar gaat in een staart."
+ ],
+ "cook_grown_up": [
+  "En vraag een volwassene om erbij te zijn – vooral bij messen, het fornuis en de oven."
+ ],
+ "cook_find": [
+  "Dan pakken we alles wat we nodig hebben:"
+ ],
+ "cook_ready": [
+  "Zeg het als je alles hebt.",
+  "Zeg 'klaar' als alles klaarstaat."
+ ],
+ "cook_how": [
+  "Ik zeg steeds één stap. Zeg 'volgende' als je klaar bent, en 'nog een keer' als ik het nog eens moet zeggen."
+ ],
+ "cook_back": [
+  "Welkom terug bij {title}! We waren bij stap {n}."
+ ],
+ "cook_knife_grown_up": [
+  "Bij deze stap gebruik je een scherp mes – zorg dat er een volwassene bij is."
+ ],
+ "cook_offer_show": [
+  "Bij deze stap moet je {technique}. Zal ik laten zien hoe dat gaat?"
+ ],
+ "cook_raw_meat": [
+  "Hier zit vlees of vis in. Als het rauw is, was dan je handen nadat je het hebt aangeraakt, en gebruik er een eigen plank voor."
+ ],
+ "cook_raw_egg": [
+  "Hier zit ei in – was je handen nadat je rauwe eieren hebt gebroken."
+ ],
+ "cook_step": [
+  "Stap {n}: {text}"
+ ],
+ "cook_step_last": [
+  "Laatste stap, {n}: {text}"
+ ],
+ "cook_done": [
+  "Goed gedaan – {title} is klaar!",
+  "Daar is het: {title}. Goed gedaan!"
+ ],
+ "cook_learned": [
+  "Vandaag heb je geoefend met {techniques}."
+ ],
+ "cook_clean": [
+  "Nu ruimen we op en doen we de afwas – dat hoort ook bij koken."
+ ],
+ "need_recipe_helper": [
+  "Voor de recepten heb ik de receptenhulp nodig – die kun je installeren uit de winkel."
+ ],
+ "cook_no_recipe": [
+  "Ik kon geen recept vinden voor {dish}."
+ ],
+ "cook_which": [
+  "Welk recept gaan we maken? Zeg bijvoorbeeld 'laten we samen pannenkoeken maken'."
+ ],
+ "qa_fat_fire": [
+  "Zet het vuur uit en doe een deksel op de pan – zonder lucht gaat het vuur uit. Nooit water: dan ontploft brandende olie. Draag de pan niet weg. Als het vuur zich verspreidt, ga met iedereen naar buiten en bel 112."
+ ],
+ "qa_rinse_chicken": [
+  "Nee – bij het afspoelen van rauwe kip spatten de bacteriën rond de gootsteen. Goed doorbakken doodt ze. Dat is het advies van de Amerikaanse voedselautoriteit USDA."
+ ],
+ "qa_chicken_temp": [
+  "Kip moet helemaal gaar zijn: 74 °C in het dikste deel, niets roze meer en helder vocht. Dat is het advies van de Amerikaanse voedselautoriteit USDA."
+ ],
+ "qa_fridge_temp": [
+  "De koelkast moet 4 °C of kouder zijn. Dat is het advies van de Amerikaanse voedselautoriteit USDA."
+ ],
+ "qa_thaw": [
+  "Laat het ontdooien in de koelkast – daar blijft het koud, zodat bacteriën niet groeien. Het duurt ongeveer een dag, dus plan vooruit. Dat is het advies van de Amerikaanse voedselautoriteit USDA."
+ ],
+ "qa_leftovers": [
+  "Koel restjes snel af: binnen twee uur in de koelkast. Dat is het advies van de Amerikaanse voedselautoriteit USDA."
+ ],
+ "qa_diet": [
+  "Daar help ik niet mee – hoeveel iemand moet eten hangt van die persoon af. Praat met een volwassene die je vertrouwt, of met een dokter of de schoolarts."
+ ],
+ "qa_food_groups": [
+  "Eten wordt in groepen verdeeld naar wat het het lichaam geeft: groente, fruit, brood en aardappelen, vlees en vis, melk en kaas, vetten – en snoep voor af en toe. De helft van je bord moet groente en fruit zijn."
+ ],
+ "qa_food_pyramid": [
+  "De voedselpiramide is een tekening van wat je moet eten: het meest van wat onderaan staat – groente, fruit, brood – en het minst van wat bovenaan staat. Veel landen tekenen nu een bord in plaats daarvan."
+ ],
+ "qa_dietary_advice": [
+  "MyPlate, het Amerikaanse advies, zegt: de helft van het bord groente en fruit, een kwart granen – minstens de helft volkoren – een kwart eiwit, en zuivel ernaast."
+ ],
+ "qa_protein": [
+  "Eiwit bouwt en herstelt het lichaam – spieren, huid en haar. Het zit in vlees, vis, eieren, bonen, linzen, melk en kaas."
+ ],
+ "qa_carbohydrate": [
+  "Koolhydraten zijn de belangrijkste brandstof van het lichaam. Ze zitten in brood, rijst, pasta, aardappelen en fruit. Volkoren geeft energie die langer duurt."
+ ],
+ "qa_fat": [
+  "Vet geeft energie en helpt het lichaam sommige vitamines op te nemen. Een beetje is nodig – het liefst uit olie, noten en vis."
+ ],
+ "qa_fibre": [
+  "Vezels zitten in groente, fruit, volkoren en bonen. Ze houden je darmen aan het werk en houden je langer vol."
+ ],
+ "qa_vitamins": [
+  "Vitamines zijn piepkleine stofjes die het lichaam nodig heeft om te werken – veel soorten, in kleine hoeveelheden. Kleurige groente en fruit geven er veel van."
+ ],
+ "qa_energy": [
+  "Eten geeft het lichaam energie om te groeien, te spelen en te denken. Het wordt gemeten in kilojoules of kilocalorieën – wat mensen calorieën noemen. Hoeveel iemand nodig heeft hangt van die persoon af."
+ ],
+ "qa_wash_hands": [
+  "Was je handen met zeep en water, ongeveer 20 seconden – voor het koken, nadat je rauw vlees of eieren hebt aangeraakt, en na de wc."
+ ],
+ "qa_best_before_use_by": [
+  "'Ten minste houdbaar tot' gaat over kwaliteit: vaak daarna nog goed – eerst kijken, ruiken en proeven. 'Te gebruiken tot' gaat over veiligheid: na die datum weggooien."
+ ],
+ "qa_group_yes": [
+  "Ja – {food} hoort bij {group}."
+ ],
+ "qa_group_no": [
+  "Op het bord telt {food} als {group}, niet als {asked}."
+ ],
+ "qa_group_is": [
+  "Op het bord hoort {food} bij {group}."
+ ],
+ "qa_unit_tbsp": [
+  "Een eetlepel is 15 milliliter – evenveel als 3 theelepels."
+ ],
+ "qa_unit_tsp": [
+  "Een theelepel is 5 milliliter."
+ ],
+ "qa_unit_dl": [
+  "Een deciliter is 100 milliliter – een tiende liter."
+ ],
+ "qa_unit_l": [
+  "Een liter is 10 deciliter, of 1000 milliliter."
+ ],
+ "qa_unit_ml": [
+  "Een milliliter is een duizendste liter – er gaan er 5 in een theelepel."
+ ],
+ "qa_measure": [
+  "{amount} is {result}."
+ ],
+ "goal_safe_in_the_kitchen": [
+  "veilig in de keuken"
+ ],
+ "goal_five_food_groups": [
+  "de vijf voedselgroepen"
+ ],
+ "goal_wash_hands_properly": [
+  "goed je handen wassen"
+ ],
+ "goal_cook_with_a_grown_up": [
+  "koken met een volwassene"
+ ],
+ "goal_clean_and_raw": [
+  "schone handen en rauw vlees"
+ ],
+ "goal_all_food_groups": [
+  "alle voedselgroepen"
+ ],
+ "goal_spoons": [
+  "eetlepels en theelepels"
+ ],
+ "goal_litres_and_decilitres": [
+  "liters en deciliters"
+ ],
+ "goal_read_a_recipe": [
+  "een recept lezen"
+ ],
+ "goal_kitchen_and_dates": [
+  "de keuken en de data op de verpakking"
+ ],
+ "goal_tricky_foods": [
+  "eten dat je voor de gek houdt"
+ ],
+ "goal_double_and_half": [
+  "een recept dubbel of half"
+ ],
+ "goal_recipe_for_more": [
+  "een recept voor meer of minder mensen"
+ ],
+ "activity_wash_hands": [
+  "Was je handen samen met een volwassene: zeep, wrijf over de bovenkant, tussen je vingers en je duimen, ongeveer 20 seconden – zing er een kort liedje bij."
+ ],
+ "activity_cook_together": [
+  "Kook iets makkelijks met een volwassene – zeg 'laten we samen pannenkoeken maken', dan help ik je erdoorheen."
+ ],
+ "answer_convert": [
+  "Dus {amount} is {result}."
+ ],
+ "answer_scale": [
+  "Dus voor {people} heb je {total} nodig."
+ ],
+ "answer_scene": [
+  "Het veilige: {answer}."
+ ],
+ "plain_carrot": [
+  "wortel"
+ ],
+ "plain_broccoli": [
+  "broccoli"
+ ],
+ "plain_cucumber": [
+  "komkommer"
+ ],
+ "plain_lettuce": [
+  "sla"
+ ],
+ "plain_onion": [
+  "ui"
+ ],
+ "plain_tomato": [
+  "tomaat"
+ ],
+ "plain_pepper": [
+  "paprika"
+ ],
+ "plain_apple": [
+  "appel"
+ ],
+ "plain_banana": [
+  "banaan"
+ ],
+ "plain_orange": [
+  "sinaasappel"
+ ],
+ "plain_strawberry": [
+  "aardbeien"
+ ],
+ "plain_pear": [
+  "peer"
+ ],
+ "plain_bread": [
+  "brood"
+ ],
+ "plain_rye_bread": [
+  "roggebrood"
+ ],
+ "plain_rice": [
+  "rijst"
+ ],
+ "plain_pasta": [
+  "pasta"
+ ],
+ "plain_oats": [
+  "havermout"
+ ],
+ "plain_potato": [
+  "aardappelen"
+ ],
+ "plain_chicken": [
+  "kip"
+ ],
+ "plain_fish": [
+  "vis"
+ ],
+ "plain_egg": [
+  "ei"
+ ],
+ "plain_beans": [
+  "bonen"
+ ],
+ "plain_lentils": [
+  "linzen"
+ ],
+ "plain_milk": [
+  "melk"
+ ],
+ "plain_cheese": [
+  "kaas"
+ ],
+ "plain_yoghurt": [
+  "yoghurt"
+ ],
+ "plain_butter": [
+  "boter"
+ ],
+ "plain_oil": [
+  "olie"
+ ],
+ "plain_sweets": [
+  "snoep"
+ ],
+ "plain_cake": [
+  "taart"
+ ],
+ "plain_fizzy_drink": [
+  "cola"
+ ],
+ "plain_salmon": [
+  "zalm"
+ ],
+ "plain_beef": [
+  "rundvlees"
+ ],
+ "plain_nuts": [
+  "amandelen"
+ ],
+ "plain_peas": [
+  "doperwten"
+ ],
+ "plain_spinach": [
+  "spinazie"
+ ],
+ "plain_kiwi": [
+  "kiwi"
+ ],
+ "plain_blueberries": [
+  "blauwe bessen"
+ ],
+ "plain_avocado": [
+  "avocado"
+ ],
+ "plain_chocolate": [
+  "pure chocolade"
+ ],
+ "plain_crisps": [
+  "chips"
+ ],
+ "plain_orange_juice": [
+  "sinaasappelsap"
+ ],
+ "plain_honey": [
+  "honing"
+ ],
+ "plain_liver_paste": [
+  "leverpastei"
+ ],
+ "plain_peanut_butter": [
+  "pindakaas"
+ ],
+ "food_salmon": [
+  "zalm"
+ ],
+ "food_beef": [
+  "rundvlees"
+ ],
+ "food_nuts": [
+  "amandelen"
+ ],
+ "food_peas": [
+  "doperwten"
+ ],
+ "food_spinach": [
+  "spinazie"
+ ],
+ "food_kiwi": [
+  "een kiwi"
+ ],
+ "food_blueberries": [
+  "blauwe bessen"
+ ],
+ "food_avocado": [
+  "een avocado"
+ ],
+ "food_chocolate": [
+  "chocolade"
+ ],
+ "food_crisps": [
+  "chips"
+ ],
+ "food_orange_juice": [
+  "sinaasappelsap"
+ ],
+ "food_honey": [
+  "honing"
+ ],
+ "food_liver_paste": [
+  "leverpastei"
+ ],
+ "food_peanut_butter": [
+  "pindakaas"
+ ],
+ "piece_carrot": [
+  "Een wortel"
+ ],
+ "piece_cucumber": [
+  "Een komkommer"
+ ],
+ "piece_onion": [
+  "Een ui"
+ ],
+ "piece_tomato": [
+  "Een tomaat"
+ ],
+ "piece_pepper": [
+  "Een paprika"
+ ],
+ "piece_apple": [
+  "Een appel"
+ ],
+ "piece_banana": [
+  "Een banaan"
+ ],
+ "piece_orange": [
+  "Een sinaasappel"
+ ],
+ "piece_strawberry": [
+  "Een aardbei"
+ ],
+ "piece_pear": [
+  "Een peer"
+ ],
+ "piece_bread": [
+  "Een snee brood"
+ ],
+ "piece_rye_bread": [
+  "Een snee roggebrood"
+ ],
+ "piece_potato": [
+  "Een aardappel"
+ ],
+ "piece_egg": [
+  "Een ei"
+ ],
+ "piece_milk": [
+  "Een glas melk"
+ ],
+ "piece_cheese": [
+  "Een plak kaas"
+ ],
+ "piece_sweets": [
+  "Een snoepje"
+ ],
+ "piece_cake": [
+  "Een stuk taart"
+ ],
+ "piece_fizzy_drink": [
+  "Een blikje cola"
+ ],
+ "piece_kiwi": [
+  "Een kiwi"
+ ],
+ "piece_avocado": [
+  "Een avocado"
+ ],
+ "piece_orange_juice": [
+  "Een glas sinaasappelsap"
+ ],
+ "nutrient_energy_kcal": [
+  "energie"
+ ],
+ "nutrient_energy_kj": [
+  "energie"
+ ],
+ "nutrient_protein": [
+  "eiwit"
+ ],
+ "nutrient_carbohydrate": [
+  "koolhydraten"
+ ],
+ "nutrient_fat": [
+  "vet"
+ ],
+ "nutrient_fibre": [
+  "vezels"
+ ],
+ "nutrient_sugar": [
+  "suiker"
+ ],
+ "nutrient_vitamin_c": [
+  "vitamine C"
+ ],
+ "nutrient_vitamin_a": [
+  "vitamine A"
+ ],
+ "nutrient_vitamin_d": [
+  "vitamine D"
+ ],
+ "nutrient_vitamin_b12": [
+  "vitamine B12"
+ ],
+ "nutrient_folate": [
+  "foliumzuur"
+ ],
+ "nutrient_calcium": [
+  "calcium"
+ ],
+ "nutrient_iron": [
+  "ijzer"
+ ],
+ "nutrient_potassium": [
+  "kalium"
+ ],
+ "nutrient_sodium": [
+  "natrium"
+ ],
+ "nutrient_magnesium": [
+  "magnesium"
+ ],
+ "nutrient_zinc": [
+  "zink"
+ ],
+ "unit_one_mg": [
+  "milligram"
+ ],
+ "unit_many_mg": [
+  "milligram"
+ ],
+ "unit_one_µg": [
+  "microgram"
+ ],
+ "unit_many_µg": [
+  "microgram"
+ ],
+ "unit_one_kcal": [
+  "kilocalorie"
+ ],
+ "unit_many_kcal": [
+  "kilocalorieën"
+ ],
+ "unit_one_kJ": [
+  "kilojoule"
+ ],
+ "unit_many_kJ": [
+  "kilojoule"
+ ],
+ "unit_short_tbsp": [
+  "el"
+ ],
+ "unit_short_tsp": [
+  "tl"
+ ],
+ "unit_short_ml": [
+  "ml"
+ ],
+ "unit_short_dl": [
+  "dl"
+ ],
+ "unit_short_l": [
+  "l"
+ ],
+ "topic_compare": [
+  "wat er in het eten zit"
+ ],
+ "intro_compare": [
+  "Nu kijken we wat er in het eten zit. De getallen gaan over 100 gram."
+ ],
+ "q_compare": [
+  "Wat heeft meer {nutrient}: {choices}?",
+  "Waar zit meer {nutrient} in: {choices}?"
+ ],
+ "step_per_100g": [
+  "100 gram {a} heeft {amount_a} {nutrient}, en 100 gram {b} heeft {amount_b}."
+ ],
+ "step_what_protein": [
+  "Eiwit bouwt het lichaam op – spieren, huid en haar."
+ ],
+ "step_what_sugar": [
+  "Suiker geeft snelle energie maar verder niets – en de bacteriën in je mond zijn er dol op."
+ ],
+ "step_what_fibre": [
+  "Vezels houden je darmen aan het werk en houden je lang vol."
+ ],
+ "step_what_fat": [
+  "Vet geeft veel energie – een beetje is nodig, het liefst uit olie, noten en vis."
+ ],
+ "step_what_vitamin_c": [
+  "Vitamine C helpt het lichaam gezond te blijven en wondjes te genezen."
+ ],
+ "step_what_calcium": [
+  "Calcium bouwt sterke botten en tanden."
+ ],
+ "step_what_iron": [
+  "IJzer helpt het bloed zuurstof door het lichaam te dragen."
+ ],
+ "step_what_vitamin_d": [
+  "Vitamine D helpt het lichaam calcium te gebruiken voor de botten."
+ ],
+ "hint_protein": [
+  "Er zit veel eiwit in eten van dieren – en in bonen en linzen."
+ ],
+ "hint_sugar": [
+  "Wat smaakt zoeter?"
+ ],
+ "hint_fibre": [
+  "Vezels zitten in planten – het meest in volkoren, bonen en groente."
+ ],
+ "hint_fat": [
+  "Wat voelt vettig aan?"
+ ],
+ "hint_vitamin_c": [
+  "Er zit veel vitamine C in fruit en rauwe groente."
+ ],
+ "hint_calcium": [
+  "Er zit veel calcium in melk en kaas."
+ ],
+ "hint_iron": [
+  "IJzer zit in vlees, bonen en groene bladeren."
+ ],
+ "hint_vitamin_d": [
+  "Vitamine D zit in vette vis – en de zon maakt het in je huid."
+ ],
+ "topic_plate": [
+  "een gevarieerde maaltijd"
+ ],
+ "intro_plate": [
+  "Een gevarieerde maaltijd heeft van alles wat. Ik zeg wat er op het bord ligt, en jij zegt wat er mist."
+ ],
+ "q_plate": [
+  "Op het bord ligt {on_plate}. Wat mist er voor een gevarieerde maaltijd: {choices}?"
+ ],
+ "step_plate_rule": [
+  "Een gevarieerd bord is voor de helft groente, voor een kwart brood, aardappelen, rijst of pasta, en voor een kwart vlees, vis, eieren of bonen."
+ ],
+ "step_plate_add": [
+  "Er mist {missing} – bijvoorbeeld {idea}."
+ ],
+ "hint_plate_vegetables": [
+  "Waar is het groen?"
+ ],
+ "hint_plate_starch": [
+  "Wat maakt je vol – brood, rijst of aardappelen?"
+ ],
+ "hint_plate_protein": [
+  "Waar is het eiwit?"
+ ],
+ "plate_vegetables": [
+  "Groente"
+ ],
+ "plate_starch": [
+  "Brood & aardappelen"
+ ],
+ "plate_protein": [
+  "Vlees & vis"
+ ],
+ "plate_drink": [
+  "Water & melk"
+ ],
+ "plate_little": [
+  "Een beetje"
+ ],
+ "pyramid_bottom": [
+  "Het meest"
+ ],
+ "pyramid_middle": [
+  "Wat"
+ ],
+ "pyramid_top": [
+  "Een beetje"
+ ],
+ "tour_title_pyramid": [
+  "De voedselpiramide"
+ ],
+ "tour_title_plate": [
+  "Het bord"
+ ],
+ "tour_pyramid_intro": [
+  "Een voedselpiramide laat zien waar je veel van moet eten, en waar weinig van. Het meest onderaan, het minst bovenaan."
+ ],
+ "tour_pyramid_bottom": [
+  "Onderaan: groente, fruit, volkoren zoals volkorenbrood en havermout, aardappelen, bonen en linzen. Daar eten we het meest van."
+ ],
+ "tour_pyramid_middle": [
+  "In het midden: vis, vlees, eieren, melk, yoghurt en kaas. Daar eten we wat van."
+ ],
+ "tour_pyramid_top": [
+  "Bovenaan: boter en olie – en snoep, taart, chips en frisdrank. Daar eten we maar een beetje van. Olie is beter dan boter, en snoep is voor af en toe."
+ ],
+ "tour_pyramid_water": [
+  "En water om te drinken als je dorst hebt."
+ ],
+ "tour_pyramid_plate": [
+  "Veel landen tekenen nu een bord in plaats van een piramide – hetzelfde advies, anders getekend."
+ ],
+ "tour_plate_intro": [
+  "Een goed bord heeft drie delen."
+ ],
+ "tour_plate_vegetables": [
+  "De helft is groente – en fruit ook."
+ ],
+ "tour_plate_starch": [
+  "Een kwart is brood, aardappelen, rijst of pasta – volkoren als het kan."
+ ],
+ "tour_plate_protein": [
+  "Een kwart is vlees, vis, eieren, bonen of linzen."
+ ],
+ "tour_plate_drink": [
+  "Om te drinken: water – of een glas melk."
+ ],
+ "tour_plate_examples": [
+  "Hier zijn een paar voorbeelden van een gevarieerde maaltijd:"
+ ],
+ "meal_1": [
+  "Viskoekjes met aardappelen en wortelsalade."
+ ],
+ "meal_2": [
+  "Pasta met gehaktsaus en een grote salade."
+ ],
+ "meal_3": [
+  "Kip-curry met rijst en broccoli."
+ ],
+ "meal_4": [
+  "Volkorenbrood met ei, komkommer en paprika."
+ ],
+ "meal_5": [
+  "Linzensoep met brood."
+ ],
+ "meal_6": [
+  "Zalm met aardappelen en doperwten."
+ ],
+ "meal_7": [
+  "Een roerbakgerecht met groente, noedels en tofu."
+ ],
+ "meal_8": [
+  "Havermoutpap met appel en een glas melk."
+ ],
+ "tour_offer": [
+  "Zullen we {topic} oefenen?"
+ ],
+ "tour_bye": [
+  "Mooi – nu weet je het!"
+ ],
+ "qa_offer_tour": [
+  "Zal ik het met een tekening doorlopen?"
+ ],
+ "qa_varied_meal": [
+  "Een gevarieerde maaltijd heeft van alles wat: de helft groente, een kwart brood, aardappelen, rijst of pasta, en een kwart vlees, vis, eieren of bonen. En water om te drinken."
+ ],
+ "qa_meal_example": [
+  "Bijvoorbeeld: {meal}"
+ ],
+ "qa_rich_in": [
+  "Er zit veel van in {foods}."
+ ],
+ "qa_compare": [
+  "Er zit meer {nutrient} in {more}."
+ ],
+ "qa_in_piece": [
+  "{piece} van {grams} gram heeft {in_piece} {nutrient} – dat is {in_100} in 100 gram."
+ ],
+ "qa_in_piece_energy": [
+  "{piece} van {grams} gram geeft {in_piece} – dat is {in_100} in 100 gram."
+ ],
+ "qa_in_100": [
+  "100 gram {plain} heeft {in_100} {nutrient}."
+ ],
+ "qa_in_100_energy": [
+  "100 gram {plain} geeft {in_100}."
+ ],
+ "qa_almost_none": [
+  "Er zit bijna geen {nutrient} in {plain}."
+ ],
+ "qa_what_in": [
+  "100 gram {plain} heeft {kcal}, {protein} eiwit, {carbohydrate} koolhydraten, {fat} vet en {fibre} vezels."
+ ],
+ "qa_vitamin_c": [
+  "Vitamine C helpt het lichaam gezond te blijven, wondjes te genezen en ijzer op te nemen."
+ ],
+ "qa_vitamin_d": [
+  "Vitamine D helpt het lichaam calcium te gebruiken, zodat botten en tanden sterk worden. In de zomer maakt de zon vitamine D in je huid."
+ ],
+ "qa_vitamin_a": [
+  "Vitamine A is goed voor je ogen – vooral om in het donker te zien – en voor je huid."
+ ],
+ "qa_vitamin_b12": [
+  "Het lichaam heeft vitamine B12 nodig voor het bloed en de zenuwen. Het zit bijna alleen in eten van dieren: vlees, vis, eieren en melk."
+ ],
+ "qa_folate": [
+  "Het lichaam heeft foliumzuur nodig om nieuwe cellen en bloed te maken."
+ ],
+ "qa_calcium": [
+  "Calcium bouwt sterke botten en tanden."
+ ],
+ "qa_iron": [
+  "IJzer helpt het bloed zuurstof door het lichaam te dragen."
+ ],
+ "qa_salt": [
+  "Zout geeft smaak, en het lichaam heeft er een beetje van nodig. Veel zout is niet goed voor de bloeddruk."
+ ],
+ "qa_sugar": [
+  "Suiker geeft snelle energie maar geen vitamines. Fruit heeft ook suiker, maar met vezels en vitamines. En de bacteriën in je mond zijn dol op suiker, dus je tanden kunnen gaatjes krijgen."
+ ],
+ "qa_e_numbers": [
+  "E-nummers zijn hulpstoffen die in de EU zijn toegestaan – de E staat voor Europa. Sommige worden in een fabriek gemaakt, andere komen in de natuur voor: E300 is vitamine C, en E330 is het zuur uit citroenen. Er zijn regels voor hoeveel er gebruikt mag worden. Noem een E-nummer, dan vertel ik wat het is."
+ ],
+ "qa_additives": [
+  "Hulpstoffen gaan in eten om het kleur te geven, vers te houden, dik te maken of smaak te geven. Op de verpakking staan ze als naam of als E-nummer – en veel komen ook in de natuur voor."
+ ],
+ "qa_sweeteners": [
+  "Zoetstoffen smaken zoet zonder suiker te zijn. Sommige worden in een fabriek gemaakt, zoals aspartaam en sucralose, andere komen uit planten, zoals stevia. Ze geven bijna geen energie."
+ ],
+ "qa_e_known": [
+  "{code} is {name}: {what}"
+ ],
+ "qa_e_kind": [
+  "{code} is {name} – {kind}."
+ ],
+ "qa_e_more": [
+  "En nog {n}."
+ ],
+ "e_kind_colour": [
+  "meestal een kleurstof die eten kleur geeft"
+ ],
+ "e_kind_preservative": [
+  "meestal een conserveermiddel dat eten langer vers houdt"
+ ],
+ "e_kind_antioxidant": [
+  "meestal een antioxidant of een zuur dat eten vers houdt en een zure smaak geeft"
+ ],
+ "e_kind_thickener": [
+  "meestal een verdikkingsmiddel, stabilisator of emulgator die eten de juiste structuur geeft"
+ ],
+ "e_kind_acidity": [
+  "meestal een zuur, een base of iets tegen klontjes"
+ ],
+ "e_kind_flavour": [
+  "meestal een smaakversterker"
+ ],
+ "e_kind_sweetener_glaze": [
+  "meestal een zoetstof, een glansmiddel of een gas in de verpakking"
+ ],
+ "e_kind_other": [
+  "meestal een veranderd zetmeel of een andere hulpstof"
+ ],
+ "e_e100": [
+  "een gele kleurstof uit de specerij kurkuma."
+ ],
+ "e_e120": [
+  "een rode kleurstof gemaakt van kleine insecten, cochenille."
+ ],
+ "e_e150a": [
+  "karamel – bruine kleur van verhitte suiker."
+ ],
+ "e_e160a": [
+  "een oranje kleurstof – dezelfde stof die wortels oranje maakt."
+ ],
+ "e_e162": [
+  "een rode kleurstof uit rode bieten."
+ ],
+ "e_e170": [
+  "krijt – een witte kleurstof die ook calcium geeft."
+ ],
+ "e_e200": [
+  "een conserveermiddel dat schimmel weghoudt."
+ ],
+ "e_e202": [
+  "een conserveermiddel dat schimmel weghoudt."
+ ],
+ "e_e211": [
+  "een conserveermiddel dat vooral in zure dranken en sauzen wordt gebruikt."
+ ],
+ "e_e220": [
+  "een conserveermiddel dat in wijn en gedroogd fruit wordt gebruikt."
+ ],
+ "e_e250": [
+  "wordt gebruikt in vleeswaren en worst – het houdt gevaarlijke bacteriën weg en houdt het vlees rood."
+ ],
+ "e_e260": [
+  "het zuur in azijn."
+ ],
+ "e_e270": [
+  "een zuur dat ook ontstaat als melk yoghurt wordt."
+ ],
+ "e_e290": [
+  "koolzuur – de bubbels in frisdrank."
+ ],
+ "e_e300": [
+  "dat is vitamine C. Het houdt eten vers."
+ ],
+ "e_e306": [
+  "dat is vitamine E. Het houdt vetten vers."
+ ],
+ "e_e322": [
+  "iets dat vet en water laat mengen – het zit in eidooiers en soja."
+ ],
+ "e_e330": [
+  "het zuur uit citroenen. Het geeft een zure smaak en houdt eten vers."
+ ],
+ "e_e334": [
+  "een zuur uit druiven."
+ ],
+ "e_e401": [
+  "een verdikkingsmiddel uit bruinwier."
+ ],
+ "e_e406": [
+  "een geleermiddel uit roodwier."
+ ],
+ "e_e407": [
+  "een verdikkingsmiddel uit roodwier."
+ ],
+ "e_e410": [
+  "een verdikkingsmiddel uit de zaden van de johannesbroodboom."
+ ],
+ "e_e412": [
+  "een verdikkingsmiddel uit guarbonen."
+ ],
+ "e_e415": [
+  "een verdikkingsmiddel dat bacteriën van suiker maken."
+ ],
+ "e_e422": [
+  "iets dat eten zacht en vochtig houdt."
+ ],
+ "e_e440": [
+  "een geleermiddel uit appels en citrusvruchten – het laat jam opstijven."
+ ],
+ "e_e471": [
+  "een emulgator gemaakt van vet – het laat vet en water mengen."
+ ],
+ "e_e500": [
+  "onder andere zuiveringszout, dat cake laat rijzen."
+ ],
+ "e_e503": [
+  "hertshoornzout, dat koekjes laat rijzen."
+ ],
+ "e_e621": [
+  "een smaakversterker die umami geeft – glutamaat zit ook in tomaten en kaas."
+ ],
+ "e_e901": [
+  "bijenwas, dat snoep laat glanzen."
+ ],
+ "e_e903": [
+  "was van palmbladeren, dat snoep laat glanzen."
+ ],
+ "e_e920": [
+  "iets dat deeg makkelijker maakt om mee te werken."
+ ],
+ "e_e950": [
+  "een kunstmatige zoetstof – veel zoeter dan suiker, met bijna geen energie."
+ ],
+ "e_e951": [
+  "een kunstmatige zoetstof – veel zoeter dan suiker, met bijna geen energie. Er zit fenylalanine in, en dat moet op de verpakking staan."
+ ],
+ "e_e954": [
+  "een kunstmatige zoetstof – veel zoeter dan suiker, met bijna geen energie."
+ ],
+ "e_e955": [
+  "een kunstmatige zoetstof – veel zoeter dan suiker, met bijna geen energie."
+ ],
+ "e_e960": [
+  "een zoetstof uit de steviaplant."
+ ],
+ "e_e965": [
+  "een zoetstof, een soort suikeralcohol. Als je er veel van eet, kan je buik van slag raken."
+ ],
+ "e_e967": [
+  "een zoetstof, een soort suikeralcohol die goed is voor je tanden. Als je er veel van eet, kan je buik van slag raken."
+ ],
+ "goal_a_varied_meal": [
+  "een gevarieerde maaltijd"
+ ],
+ "goal_what_is_in_the_food": [
+  "wat er in het eten zit"
+ ],
+ "goal_vitamins_and_fibre": [
+  "vitamines en vezels"
+ ],
+ "goal_all_that_is_in_the_food": [
+  "alles wat er in het eten zit"
+ ],
+ "write_q_food_group": [
+  "{food} → ?"
+ ],
+ "write_q_compare": [
+  "{nutrient}: {a} / {b}"
+ ],
+ "write_q_plate": [
+  "{on_plate} + ?"
+ ],
+ "write_q_convert": [
+  "{amount} = ? {unit}"
+ ],
+ "write_q_scale": [
+  "{have} {ingredient}: {base} → {people}"
+ ],
+ "write_q_scene": [
+  "Wat doe je?"
+ ],
+ "qa_source": [
+  "De getallen komen van {source}."
+ ]
+}

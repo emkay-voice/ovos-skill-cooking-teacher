@@ -1,0 +1,38 @@
+{
+ "skill_id": "ovos-skill-cooking-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-cooking-teacher",
+ "package_name": "ovos-skill-cooking-teacher",
+ "pip_spec": "ovos-skill-cooking-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Kookleraar",
+ "description": "Een geduldige kookleraar: veilig in de keuken, schone handen en rauw vlees, de voedselgroepen, afmeten – en samen een recept koken, stap voor stap, met de kookboeken van de receptenhulp.",
+ "examples": [
+  "Leer me koken.",
+  "Leer me over veiligheid in de keuken.",
+  "Laten we de voedselgroepen oefenen.",
+  "Laten we samen pannenkoeken maken.",
+  "Is een tomaat fruit?",
+  "Hoeveel theelepels zijn een eetlepel?",
+  "Hoe hak je een ui?",
+  "Wat doe ik als de olie in brand vliegt?",
+  "Moet je rauwe kip afspoelen?",
+  "Wat is de voedselpiramide?",
+  "Hoeveel eiwit zit er in een ei?",
+  "Wat is E330?",
+  "Loop de voedselpiramide door.",
+  "Wat is een gevarieerde maaltijd?",
+  "Wat doet vitamine C?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "cooking",
+  "food",
+  "recipes",
+  "food-safety",
+  "teacher",
+  "kids"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-cooking-teacher/main/icon.png"
+}

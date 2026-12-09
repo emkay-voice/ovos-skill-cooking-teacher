@@ -1,0 +1,716 @@
+{
+ "foods": {
+  "carrot": [
+   "morot",
+   "morötter",
+   "moroten"
+  ],
+  "broccoli": [
+   "broccoli"
+  ],
+  "cucumber": [
+   "gurka",
+   "gurkor",
+   "gurkan"
+  ],
+  "lettuce": [
+   "sallad",
+   "salladen",
+   "isbergssallad"
+  ],
+  "onion": [
+   "lök",
+   "löken",
+   "lökar"
+  ],
+  "tomato": [
+   "tomat",
+   "tomater",
+   "tomaten"
+  ],
+  "pepper": [
+   "paprika",
+   "paprikor",
+   "paprikan"
+  ],
+  "apple": [
+   "äpple",
+   "äpplen",
+   "äpplet"
+  ],
+  "banana": [
+   "banan",
+   "bananer",
+   "bananen"
+  ],
+  "orange": [
+   "apelsin",
+   "apelsiner",
+   "apelsinen"
+  ],
+  "strawberry": [
+   "jordgubbe",
+   "jordgubbar"
+  ],
+  "pear": [
+   "päron",
+   "päronet"
+  ],
+  "bread": [
+   "bröd",
+   "brödet",
+   "franskbröd"
+  ],
+  "rye_bread": [
+   "rågbröd"
+  ],
+  "rice": [
+   "ris",
+   "riset"
+  ],
+  "pasta": [
+   "pasta",
+   "spagetti",
+   "makaroner"
+  ],
+  "oats": [
+   "havregryn",
+   "havre",
+   "gröt",
+   "havregrynsgröt"
+  ],
+  "potato": [
+   "potatis",
+   "potatisen"
+  ],
+  "chicken": [
+   "kyckling",
+   "kycklingen"
+  ],
+  "fish": [
+   "fisk",
+   "fisken"
+  ],
+  "egg": [
+   "ägg",
+   "ägget"
+  ],
+  "beans": [
+   "bönor",
+   "bönorna"
+  ],
+  "lentils": [
+   "linser",
+   "linserna"
+  ],
+  "milk": [
+   "mjölk",
+   "mjölken"
+  ],
+  "cheese": [
+   "ost",
+   "osten"
+  ],
+  "yoghurt": [
+   "yoghurt",
+   "fil"
+  ],
+  "butter": [
+   "smör",
+   "smöret"
+  ],
+  "oil": [
+   "olja",
+   "olivolja",
+   "rapsolja"
+  ],
+  "sweets": [
+   "godis",
+   "karameller"
+  ],
+  "cake": [
+   "tårta",
+   "kaka",
+   "kakor",
+   "bulle"
+  ],
+  "fizzy_drink": [
+   "läsk",
+   "läskedryck",
+   "cola"
+  ],
+  "salmon": [
+   "lax",
+   "laxen"
+  ],
+  "beef": [
+   "nötkött",
+   "biff",
+   "köttfärs"
+  ],
+  "nuts": [
+   "mandlar",
+   "mandel",
+   "nötter"
+  ],
+  "peas": [
+   "ärtor",
+   "gröna ärtor",
+   "ärter"
+  ],
+  "spinach": [
+   "spenat"
+  ],
+  "kiwi": [
+   "kiwi",
+   "kiwin"
+  ],
+  "blueberries": [
+   "blåbär"
+  ],
+  "avocado": [
+   "avokado",
+   "avokador"
+  ],
+  "chocolate": [
+   "choklad",
+   "mörk choklad"
+  ],
+  "crisps": [
+   "chips",
+   "potatischips"
+  ],
+  "orange_juice": [
+   "apelsinjuice",
+   "juice"
+  ],
+  "honey": [
+   "honung"
+  ],
+  "liver_paste": [
+   "leverpastej"
+  ],
+  "peanut_butter": [
+   "jordnötssmör"
+  ]
+ },
+ "groups": {
+  "vegetables": [
+   "grönsak",
+   "grönsaker",
+   "grönt"
+  ],
+  "fruit": [
+   "frukt",
+   "frukter"
+  ],
+  "starch": [
+   "bröd och potatis",
+   "bröd",
+   "potatis",
+   "spannmål",
+   "stärkelse",
+   "kolhydrater"
+  ],
+  "protein": [
+   "kött och fisk",
+   "kött",
+   "fisk",
+   "protein"
+  ],
+  "dairy": [
+   "mjölk och ost",
+   "mjölk",
+   "ost",
+   "mejeri",
+   "mejeriprodukter"
+  ],
+  "fat": [
+   "fett",
+   "olja",
+   "smör"
+  ],
+  "treats": [
+   "godis",
+   "snacks",
+   "sötsaker",
+   "kakor",
+   "tårta"
+  ]
+ },
+ "group_question_start": [
+  "är",
+  "hör",
+  "vilken",
+  "vilken grupp",
+  "vilken livsmedelsgrupp"
+ ],
+ "group_question": [
+  "livsmedelsgrupp",
+  "vilken grupp",
+  "matgrupp"
+ ],
+ "choices": {
+  "wash_hands": [
+   "tvätta",
+   "tvätta händerna",
+   "tvätta mina händer"
+  ],
+  "just_start": [
+   "börja",
+   "bara börja",
+   "sätta igång"
+  ],
+  "oven_mitts": [
+   "grytlappar",
+   "grytlapp",
+   "grytvantar",
+   "handskar"
+  ],
+  "bare_hands": [
+   "händerna",
+   "med händerna",
+   "mina händer"
+  ],
+  "wet_cloth": [
+   "våt trasa",
+   "trasa",
+   "handduk"
+  ],
+  "claw": [
+   "klo",
+   "inböjda",
+   "böjda",
+   "fingrarna in"
+  ],
+  "flat": [
+   "platt",
+   "platt på"
+  ],
+  "handle_in": [
+   "in",
+   "inåt",
+   "över spisen"
+  ],
+  "handle_out": [
+   "ut",
+   "utåt",
+   "sticker ut"
+  ],
+  "wipe_apron": [
+   "förkläde",
+   "förklädet",
+   "torka"
+  ],
+  "go_on": [
+   "fortsätta",
+   "bara fortsätta",
+   "fortsätt"
+  ],
+  "lid_on": [
+   "lock",
+   "ett lock",
+   "locket",
+   "stänga av",
+   "brandfilt"
+  ],
+  "water": [
+   "vatten"
+  ],
+  "carry": [
+   "bära",
+   "bära ut",
+   "ut med den"
+  ],
+  "clean_board": [
+   "ren",
+   "en ren",
+   "diska",
+   "diska skärbrädan",
+   "en annan skärbräda",
+   "ny skärbräda"
+  ],
+  "same_board": [
+   "samma",
+   "samma skärbräda"
+  ],
+  "fridge_soon": [
+   "kylen",
+   "kylskåpet",
+   "i kylen",
+   "i kylskåpet"
+  ],
+  "counter_night": [
+   "låta den stå",
+   "stå framme",
+   "över natten",
+   "köksbänken"
+  ],
+  "in_fridge": [
+   "kylen",
+   "kylskåpet",
+   "i kylen",
+   "i kylskåpet"
+  ],
+  "on_counter": [
+   "köksbänken",
+   "bänken",
+   "bordet",
+   "rumstemperatur"
+  ],
+  "look_smell": [
+   "titta",
+   "lukta",
+   "smaka",
+   "kolla"
+  ],
+  "throw_out": [
+   "slänga",
+   "släng",
+   "slänga den",
+   "kasta",
+   "soporna"
+  ]
+ },
+ "units": {
+  "tbsp": [
+   "matsked",
+   "matskedar",
+   "msk"
+  ],
+  "tsp": [
+   "tesked",
+   "teskedar",
+   "tsk"
+  ],
+  "ml": [
+   "milliliter",
+   "ml"
+  ],
+  "dl": [
+   "deciliter",
+   "dl"
+  ],
+  "l": [
+   "liter"
+  ]
+ },
+ "how_much": [
+  "hur många",
+  "hur mycket"
+ ],
+ "what_is": [
+  "vad är",
+  "vad gör",
+  "varför behöver vi",
+  "varför behöver jag",
+  "förklara",
+  "berätta om",
+  "vad är skillnaden"
+ ],
+ "how": [
+  "hur gör man",
+  "hur ska man",
+  "hur kan man",
+  "hur gör jag",
+  "hur"
+ ],
+ "about": {
+  "food_groups": [
+   "livsmedelsgrupperna",
+   "livsmedelsgrupper",
+   "tallriksmodellen",
+   "tallriken"
+  ],
+  "food_pyramid": [
+   "matpyramiden",
+   "matpyramid",
+   "kostpyramiden"
+  ],
+  "dietary_advice": [
+   "kostråden",
+   "kostråd",
+   "råd om mat"
+  ],
+  "protein": [
+   "protein",
+   "proteiner"
+  ],
+  "carbohydrate": [
+   "kolhydrater",
+   "kolhydrat"
+  ],
+  "fat": [
+   "fett"
+  ],
+  "fibre": [
+   "fibrer",
+   "kostfiber"
+  ],
+  "vitamins": [
+   "vitamin",
+   "vitaminer"
+  ],
+  "energy": [
+   "kalorier",
+   "kalori",
+   "kilojoule",
+   "energi i maten"
+  ],
+  "wash_hands": [
+   "tvätta händerna",
+   "handtvätt",
+   "tvättar händerna"
+  ],
+  "best_before_use_by": [
+   "bäst före",
+   "sista förbrukningsdag"
+  ],
+  "varied_meal": [
+   "allsidig måltid",
+   "balanserad måltid",
+   "nyttig måltid",
+   "allsidig kost"
+  ],
+  "e_numbers": [
+   "e-nummer",
+   "e nummer"
+  ],
+  "sweeteners": [
+   "sötningsmedel"
+  ],
+  "additives": [
+   "tillsatser",
+   "tillsatsämnen",
+   "kemikalier i maten"
+  ],
+  "salt": [
+   "salt"
+  ],
+  "sugar": [
+   "socker"
+  ],
+  "vitamin_c": [
+   "c-vitamin",
+   "vitamin c"
+  ],
+  "vitamin_d": [
+   "d-vitamin",
+   "vitamin d"
+  ],
+  "vitamin_a": [
+   "a-vitamin",
+   "vitamin a"
+  ],
+  "vitamin_b12": [
+   "b12-vitamin",
+   "vitamin b12",
+   "b12"
+  ],
+  "folate": [
+   "folat",
+   "folsyra"
+  ],
+  "calcium": [
+   "kalcium"
+  ],
+  "iron": [
+   "järn"
+  ]
+ },
+ "safety": {
+  "fat_fire": [
+   "oljan brinner",
+   "stekpannan brinner",
+   "oljan har tagit eld",
+   "pannan brinner",
+   "brand i stekpannan",
+   "oljan tar eld"
+  ],
+  "rinse_chicken": [
+   "skölja kyckling",
+   "skölja rå kyckling",
+   "tvätta kyckling",
+   "skölja kycklingen"
+  ],
+  "chicken_temp": [
+   "temperatur ska kyckling",
+   "hur varm ska kycklingen",
+   "är kycklingen klar",
+   "innertemperatur kyckling"
+  ],
+  "fridge_temp": [
+   "hur kallt ska kylskåpet",
+   "temperatur i kylskåpet",
+   "kylskåpets temperatur",
+   "hur kall ska kylen"
+  ],
+  "thaw": [
+   "tina",
+   "tinar",
+   "tining"
+  ],
+  "leftovers": [
+   "rester",
+   "matrester"
+  ]
+ },
+ "diet": [
+  "ner i vikt",
+  "upp i vikt",
+  "gå ner i vikt",
+  "banta",
+  "bantning",
+  "för tjock",
+  "för smal",
+  "gå upp i vikt",
+  "smalare",
+  "hur många kalorier ska jag",
+  "hur många kalorier behöver jag"
+ ],
+ "techniques": {
+  "chop": [
+   "hacka"
+  ],
+  "dice": [
+   "tärna",
+   "tärningar"
+  ],
+  "slice": [
+   "skiva"
+  ],
+  "peel": [
+   "skala"
+  ],
+  "grate": [
+   "riva"
+  ],
+  "whisk": [
+   "vispa"
+  ],
+  "knead": [
+   "knåda"
+  ],
+  "simmer": [
+   "sjuda",
+   "småkoka"
+  ],
+  "fry": [
+   "steka",
+   "stek",
+   "fräsa"
+  ],
+  "thicken": [
+   "reda",
+   "red av"
+  ],
+  "boil": [
+   "koka"
+  ]
+ },
+ "raw": {
+  "meat": [
+   "kyckling",
+   "nötkött",
+   "fläsk",
+   "kött",
+   "färs",
+   "köttfärs",
+   "kalkon",
+   "bacon",
+   "fisk",
+   "lax",
+   "räkor"
+  ],
+  "egg": [
+   "ägg"
+  ]
+ },
+ "nutrients": {
+  "energy_kcal": [
+   "kalorier",
+   "kalori",
+   "kilokalorier",
+   "energi",
+   "kcal",
+   "kilojoule"
+  ],
+  "protein": [
+   "protein",
+   "proteiner"
+  ],
+  "carbohydrate": [
+   "kolhydrater",
+   "kolhydrat"
+  ],
+  "fat": [
+   "fett"
+  ],
+  "fibre": [
+   "fibrer",
+   "kostfiber"
+  ],
+  "sugar": [
+   "socker"
+  ],
+  "vitamin_c": [
+   "c-vitamin",
+   "vitamin c"
+  ],
+  "vitamin_d": [
+   "d-vitamin",
+   "vitamin d"
+  ],
+  "vitamin_a": [
+   "a-vitamin",
+   "vitamin a"
+  ],
+  "vitamin_b12": [
+   "b12-vitamin",
+   "vitamin b12",
+   "b12"
+  ],
+  "folate": [
+   "folat",
+   "folsyra"
+  ],
+  "calcium": [
+   "kalcium"
+  ],
+  "iron": [
+   "järn"
+  ],
+  "potassium": [
+   "kalium"
+  ],
+  "magnesium": [
+   "magnesium"
+  ],
+  "zinc": [
+   "zink"
+  ],
+  "sodium": [
+   "natrium"
+  ]
+ },
+ "most": [
+  "mest",
+  "mer"
+ ],
+ "is_there": [
+  "finns det",
+  "har"
+ ],
+ "what_in": [
+  "vad finns i",
+  "vad är det i",
+  "vad innehåller"
+ ],
+ "where_from": [
+  "var får man",
+  "var får jag",
+  "vilken mat har",
+  "vilka livsmedel har",
+  "var finns"
+ ]
+}

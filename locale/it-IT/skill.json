@@ -1,0 +1,38 @@
+{
+ "skill_id": "ovos-skill-cooking-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-cooking-teacher",
+ "package_name": "ovos-skill-cooking-teacher",
+ "pip_spec": "ovos-skill-cooking-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Insegnante di cucina",
+ "description": "Un insegnante di cucina paziente: sicurezza in cucina, mani pulite e carne cruda, i gruppi alimentari, le misure – e una ricetta cucinata insieme, passo per passo, con i ricettari dell'assistente ricette.",
+ "examples": [
+  "Insegnami a cucinare.",
+  "Insegnami la sicurezza in cucina.",
+  "Alleniamoci sui gruppi alimentari.",
+  "Facciamo i pancake insieme.",
+  "Il pomodoro è un frutto?",
+  "Quanti cucchiaini sono un cucchiaio?",
+  "Come si trita una cipolla?",
+  "Cosa faccio se l'olio prende fuoco?",
+  "Bisogna lavare il pollo crudo?",
+  "Cos'è la piramide alimentare?",
+  "Quante proteine ha un uovo?",
+  "Cos'è E330?",
+  "Spiegami la piramide alimentare.",
+  "Cos'è un pasto vario?",
+  "A cosa serve la vitamina C?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "cooking",
+  "food",
+  "recipes",
+  "food-safety",
+  "teacher",
+  "kids"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-cooking-teacher/main/icon.png"
+}

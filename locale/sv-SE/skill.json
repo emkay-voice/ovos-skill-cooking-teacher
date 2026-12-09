@@ -1,0 +1,38 @@
+{
+ "skill_id": "ovos-skill-cooking-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-cooking-teacher",
+ "package_name": "ovos-skill-cooking-teacher",
+ "pip_spec": "ovos-skill-cooking-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Matlagningsläraren",
+ "description": "En tålmodig matlagningslärare: säker i köket, rena händer och rått kött, livsmedelsgrupperna, mått – och att laga ett recept tillsammans, steg för steg, med receptassistentens kokböcker.",
+ "examples": [
+  "Lär mig matlagning.",
+  "Lär mig om säkerhet i köket.",
+  "Vi övar på livsmedelsgrupperna.",
+  "Vi lagar pannkakor tillsammans.",
+  "Är tomat en frukt?",
+  "Hur många teskedar är en matsked?",
+  "Hur gör man för att hacka en lök?",
+  "Vad gör jag om oljan tar eld?",
+  "Ska man skölja rå kyckling?",
+  "Vad är matpyramiden?",
+  "Hur mycket protein finns det i ett ägg?",
+  "Vad är E330?",
+  "Gå igenom matpyramiden.",
+  "Vad är en allsidig måltid?",
+  "Vad gör C-vitamin?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "cooking",
+  "food",
+  "recipes",
+  "food-safety",
+  "teacher",
+  "kids"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-cooking-teacher/main/icon.png"
+}

@@ -1,0 +1,695 @@
+{
+ "foods": {
+  "carrot": [
+   "cenoria",
+   "cenorias"
+  ],
+  "broccoli": [
+   "brócoli",
+   "brocoli"
+  ],
+  "cucumber": [
+   "pepino",
+   "pepinos"
+  ],
+  "lettuce": [
+   "leituga"
+  ],
+  "onion": [
+   "cebola",
+   "cebolas"
+  ],
+  "tomato": [
+   "tomate",
+   "tomates"
+  ],
+  "pepper": [
+   "pemento",
+   "pementos"
+  ],
+  "apple": [
+   "mazá",
+   "mazás"
+  ],
+  "banana": [
+   "plátano",
+   "plátanos",
+   "banana"
+  ],
+  "orange": [
+   "laranxa",
+   "laranxas"
+  ],
+  "strawberry": [
+   "amorodo",
+   "amorodos",
+   "morango"
+  ],
+  "pear": [
+   "pera",
+   "peras"
+  ],
+  "bread": [
+   "pan"
+  ],
+  "rye_bread": [
+   "pan de centeo",
+   "pan integral"
+  ],
+  "rice": [
+   "arroz"
+  ],
+  "pasta": [
+   "pasta",
+   "espaguetes",
+   "macarróns"
+  ],
+  "oats": [
+   "avea",
+   "copos de avea",
+   "papas de avea"
+  ],
+  "potato": [
+   "pataca",
+   "patacas"
+  ],
+  "chicken": [
+   "polo"
+  ],
+  "fish": [
+   "peixe"
+  ],
+  "egg": [
+   "ovo",
+   "ovos"
+  ],
+  "beans": [
+   "fabas",
+   "feixóns"
+  ],
+  "lentils": [
+   "lentellas"
+  ],
+  "milk": [
+   "leite"
+  ],
+  "cheese": [
+   "queixo"
+  ],
+  "yoghurt": [
+   "iogur",
+   "iogures"
+  ],
+  "butter": [
+   "manteiga"
+  ],
+  "oil": [
+   "aceite",
+   "aceite de oliva"
+  ],
+  "sweets": [
+   "lambetadas",
+   "caramelos",
+   "larpeiradas"
+  ],
+  "cake": [
+   "torta",
+   "bica",
+   "biscoito"
+  ],
+  "fizzy_drink": [
+   "refresco",
+   "refrescos",
+   "cola"
+  ],
+  "salmon": [
+   "salmón"
+  ],
+  "beef": [
+   "tenreira",
+   "carne de vaca",
+   "filete",
+   "carne picada"
+  ],
+  "nuts": [
+   "améndoas",
+   "améndoa",
+   "froitos secos"
+  ],
+  "peas": [
+   "chícharos",
+   "ervellas"
+  ],
+  "spinach": [
+   "espinacas"
+  ],
+  "kiwi": [
+   "kiwi",
+   "kiwis"
+  ],
+  "blueberries": [
+   "arandos"
+  ],
+  "avocado": [
+   "aguacate",
+   "aguacates"
+  ],
+  "chocolate": [
+   "chocolate",
+   "chocolate negro"
+  ],
+  "crisps": [
+   "patacas fritidas",
+   "patacas de bolsa",
+   "chips"
+  ],
+  "orange_juice": [
+   "zume de laranxa",
+   "zume"
+  ],
+  "honey": [
+   "mel"
+  ],
+  "liver_paste": [
+   "paté",
+   "paté de fígado"
+  ],
+  "peanut_butter": [
+   "crema de cacahuete",
+   "manteiga de cacahuete"
+  ]
+ },
+ "groups": {
+  "vegetables": [
+   "verdura",
+   "verduras",
+   "hortalizas"
+  ],
+  "fruit": [
+   "froita",
+   "froitas"
+  ],
+  "starch": [
+   "pan e patacas",
+   "pan",
+   "patacas",
+   "cereais",
+   "amidón",
+   "hidratos"
+  ],
+  "protein": [
+   "carne e peixe",
+   "carne",
+   "peixe",
+   "proteína",
+   "proteínas"
+  ],
+  "dairy": [
+   "leite e queixo",
+   "leite",
+   "queixo",
+   "lácteos"
+  ],
+  "fat": [
+   "graxa",
+   "graxas",
+   "aceite",
+   "manteiga"
+  ],
+  "treats": [
+   "lambetadas",
+   "larpeiradas",
+   "doces",
+   "caprichos"
+  ]
+ },
+ "group_question_start": [
+  "é",
+  "son",
+  "o",
+  "a",
+  "en que",
+  "que grupo",
+  "a que grupo"
+ ],
+ "group_question": [
+  "grupo de alimentos",
+  "que grupo",
+  "grupo"
+ ],
+ "choices": {
+  "wash_hands": [
+   "lavar",
+   "lavar as mans",
+   "lavarme as mans"
+  ],
+  "just_start": [
+   "comezar",
+   "comezar sen máis",
+   "empezar"
+  ],
+  "oven_mitts": [
+   "manoplas",
+   "manopla",
+   "luvas",
+   "agarradores"
+  ],
+  "bare_hands": [
+   "mans",
+   "coas mans"
+  ],
+  "wet_cloth": [
+   "pano mollado",
+   "pano",
+   "trapo"
+  ],
+  "claw": [
+   "gadoupa",
+   "dobrados",
+   "dedos dobrados"
+  ],
+  "flat": [
+   "planos",
+   "plano"
+  ],
+  "handle_in": [
+   "dentro",
+   "cara a dentro"
+  ],
+  "handle_out": [
+   "fóra",
+   "cara a fóra"
+  ],
+  "wipe_apron": [
+   "mandil",
+   "limpar"
+  ],
+  "go_on": [
+   "seguir",
+   "continuar"
+  ],
+  "lid_on": [
+   "tapa",
+   "unha tapa",
+   "apagar o lume",
+   "manta ignífuga"
+  ],
+  "water": [
+   "auga"
+  ],
+  "carry": [
+   "sacar",
+   "fóra"
+  ],
+  "clean_board": [
+   "limpa",
+   "unha limpa",
+   "lavar a táboa",
+   "outra táboa",
+   "táboa nova"
+  ],
+  "same_board": [
+   "a mesma",
+   "mesma táboa"
+  ],
+  "fridge_soon": [
+   "neveira",
+   "na neveira",
+   "frigorífico"
+  ],
+  "counter_night": [
+   "deixala",
+   "toda a noite",
+   "mesado"
+  ],
+  "in_fridge": [
+   "neveira",
+   "na neveira",
+   "frigorífico"
+  ],
+  "on_counter": [
+   "mesado",
+   "mesa",
+   "temperatura ambiente"
+  ],
+  "look_smell": [
+   "mirar",
+   "cheirar",
+   "probar",
+   "comprobar"
+  ],
+  "throw_out": [
+   "tirar",
+   "tiralo",
+   "lixo"
+  ]
+ },
+ "units": {
+  "tbsp": [
+   "culler de sopa",
+   "culleres de sopa"
+  ],
+  "tsp": [
+   "culler de café",
+   "culleres de café"
+  ],
+  "ml": [
+   "mililitro",
+   "mililitros",
+   "ml"
+  ],
+  "dl": [
+   "decilitro",
+   "decilitros",
+   "dl"
+  ],
+  "l": [
+   "litro",
+   "litros"
+  ]
+ },
+ "how_much": [
+  "cantos",
+  "cantas",
+  "canto",
+  "canta"
+ ],
+ "what_is": [
+  "que é",
+  "que son",
+  "para que serve",
+  "para que serven",
+  "por que necesitamos",
+  "por que necesito",
+  "explícame",
+  "falame de",
+  "que diferenza hai"
+ ],
+ "how": [
+  "como se",
+  "como hai que",
+  "como podo",
+  "como fago",
+  "como"
+ ],
+ "about": {
+  "food_groups": [
+   "grupos de alimentos",
+   "os grupos de alimentos",
+   "o prato"
+  ],
+  "food_pyramid": [
+   "pirámide dos alimentos",
+   "pirámide alimentaria"
+  ],
+  "dietary_advice": [
+   "recomendacións alimentarias",
+   "consellos de alimentación"
+  ],
+  "protein": [
+   "proteína",
+   "proteínas"
+  ],
+  "carbohydrate": [
+   "hidratos de carbono",
+   "carbohidratos",
+   "hidratos"
+  ],
+  "fat": [
+   "graxa",
+   "graxas"
+  ],
+  "fibre": [
+   "fibra"
+  ],
+  "vitamins": [
+   "vitamina",
+   "vitaminas"
+  ],
+  "energy": [
+   "calorías",
+   "caloría",
+   "quilojoules",
+   "enerxía da comida"
+  ],
+  "wash_hands": [
+   "lavar as mans",
+   "lavado de mans"
+  ],
+  "best_before_use_by": [
+   "consumo preferente",
+   "data de caducidade",
+   "caducidade"
+  ],
+  "varied_meal": [
+   "comida variada",
+   "comida equilibrada",
+   "comida san",
+   "dieta equilibrada"
+  ],
+  "e_numbers": [
+   "números e",
+   "os e",
+   "código e"
+  ],
+  "sweeteners": [
+   "edulcorante",
+   "edulcorantes"
+  ],
+  "additives": [
+   "aditivos",
+   "aditivo",
+   "químicos na comida"
+  ],
+  "salt": [
+   "sal"
+  ],
+  "sugar": [
+   "azucre"
+  ],
+  "vitamin_c": [
+   "vitamina c"
+  ],
+  "vitamin_d": [
+   "vitamina d"
+  ],
+  "vitamin_a": [
+   "vitamina a"
+  ],
+  "vitamin_b12": [
+   "vitamina b12",
+   "b12"
+  ],
+  "folate": [
+   "folato",
+   "ácido fólico"
+  ],
+  "calcium": [
+   "calcio"
+  ],
+  "iron": [
+   "ferro"
+  ]
+ },
+ "safety": {
+  "fat_fire": [
+   "prende lume",
+   "o aceite arde",
+   "a tixola arde",
+   "lume na tixola",
+   "aceite ardendo",
+   "colle lume"
+  ],
+  "rinse_chicken": [
+   "lavar o polo",
+   "lavar polo",
+   "enxaugar o polo"
+  ],
+  "chicken_temp": [
+   "temperatura do polo",
+   "a que temperatura o polo",
+   "está feito o polo"
+  ],
+  "fridge_temp": [
+   "temperatura da neveira",
+   "que temperatura a neveira"
+  ],
+  "thaw": [
+   "desconxelar",
+   "desconxelo",
+   "desconxelación"
+  ],
+  "leftovers": [
+   "sobras",
+   "restos de comida"
+  ]
+ },
+ "diet": [
+  "adelgazar",
+  "perder peso",
+  "engordar",
+  "gañar peso",
+  "dieta",
+  "moi gordo",
+  "moi gorda",
+  "moi delgado",
+  "moi delgada",
+  "cantas calorías debo",
+  "cantas calorías necesito"
+ ],
+ "techniques": {
+  "chop": [
+   "picar",
+   "picade",
+   "pica ",
+   "se pica"
+  ],
+  "dice": [
+   "en dados",
+   "dados"
+  ],
+  "slice": [
+   "rodas",
+   "en rodas"
+  ],
+  "peel": [
+   "pela",
+   "pelar"
+  ],
+  "grate": [
+   "rela",
+   "relar"
+  ],
+  "whisk": [
+   "bater",
+   "bate ",
+   "batido",
+   "montar"
+  ],
+  "knead": [
+   "amas"
+  ],
+  "simmer": [
+   "lume lento",
+   "lume suave"
+  ],
+  "fry": [
+   "frit",
+   "fríe",
+   "sofrit",
+   "dourar"
+  ],
+  "thicken": [
+   "espesa",
+   "espesar"
+  ],
+  "boil": [
+   "ferve",
+   "ferver",
+   "fervura"
+  ]
+ },
+ "raw": {
+  "meat": [
+   "polo",
+   "tenreira",
+   "porco",
+   "carne",
+   "picada",
+   "pavo",
+   "touciño",
+   "peixe",
+   "salmón",
+   "gambas"
+  ],
+  "egg": [
+   "ovo"
+  ]
+ },
+ "nutrients": {
+  "energy_kcal": [
+   "calorías",
+   "caloría",
+   "quilocalorías",
+   "enerxía",
+   "kcal",
+   "quilojoules"
+  ],
+  "protein": [
+   "proteína",
+   "proteínas"
+  ],
+  "carbohydrate": [
+   "hidratos de carbono",
+   "carbohidratos",
+   "hidratos"
+  ],
+  "fat": [
+   "graxa",
+   "graxas"
+  ],
+  "fibre": [
+   "fibra"
+  ],
+  "sugar": [
+   "azucre"
+  ],
+  "vitamin_c": [
+   "vitamina c"
+  ],
+  "vitamin_d": [
+   "vitamina d"
+  ],
+  "vitamin_a": [
+   "vitamina a"
+  ],
+  "vitamin_b12": [
+   "vitamina b12",
+   "b12"
+  ],
+  "folate": [
+   "folato",
+   "ácido fólico"
+  ],
+  "calcium": [
+   "calcio"
+  ],
+  "iron": [
+   "ferro"
+  ],
+  "potassium": [
+   "potasio"
+  ],
+  "magnesium": [
+   "magnesio"
+  ],
+  "zinc": [
+   "cinc",
+   "zinc"
+  ],
+  "sodium": [
+   "sodio"
+  ]
+ },
+ "most": [
+  "máis"
+ ],
+ "is_there": [
+  "hai",
+  "ten",
+  "teñen"
+ ],
+ "what_in": [
+  "que hai en",
+  "que hai no",
+  "que hai na",
+  "que leva"
+ ],
+ "where_from": [
+  "onde hai",
+  "de onde saco",
+  "que alimentos teñen",
+  "que comida ten",
+  "onde se atopa"
+ ]
+}

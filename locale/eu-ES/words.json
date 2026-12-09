@@ -1,0 +1,697 @@
+{
+ "foods": {
+  "carrot": [
+   "azenario",
+   "azenarioa",
+   "azenarioak"
+  ],
+  "broccoli": [
+   "brokoli",
+   "brokolia"
+  ],
+  "cucumber": [
+   "pepino",
+   "pepinoa"
+  ],
+  "lettuce": [
+   "letxuga"
+  ],
+  "onion": [
+   "tipula",
+   "tipulak"
+  ],
+  "tomato": [
+   "tomate",
+   "tomatea",
+   "tomateak"
+  ],
+  "pepper": [
+   "piper",
+   "piperra",
+   "piperrak"
+  ],
+  "apple": [
+   "sagar",
+   "sagarra",
+   "sagarrak"
+  ],
+  "banana": [
+   "platano",
+   "platanoa",
+   "banana"
+  ],
+  "orange": [
+   "laranja",
+   "laranjak"
+  ],
+  "strawberry": [
+   "marrubi",
+   "marrubia",
+   "marrubiak"
+  ],
+  "pear": [
+   "udare",
+   "udarea"
+  ],
+  "bread": [
+   "ogi",
+   "ogia"
+  ],
+  "rye_bread": [
+   "zekale-ogi",
+   "ogi integral"
+  ],
+  "rice": [
+   "arroz",
+   "arroza"
+  ],
+  "pasta": [
+   "pasta",
+   "espagetiak",
+   "makarroiak"
+  ],
+  "oats": [
+   "olo",
+   "oloa",
+   "olo-malutak"
+  ],
+  "potato": [
+   "patata",
+   "patatak"
+  ],
+  "chicken": [
+   "oilasko",
+   "oilaskoa"
+  ],
+  "fish": [
+   "arrain",
+   "arraina"
+  ],
+  "egg": [
+   "arrautza",
+   "arrautzak"
+  ],
+  "beans": [
+   "babarrun",
+   "babarrunak"
+  ],
+  "lentils": [
+   "dilista",
+   "dilistak"
+  ],
+  "milk": [
+   "esne",
+   "esnea"
+  ],
+  "cheese": [
+   "gazta"
+  ],
+  "yoghurt": [
+   "jogurt",
+   "jogurta"
+  ],
+  "butter": [
+   "gurin",
+   "gurina"
+  ],
+  "oil": [
+   "olio",
+   "olioa",
+   "oliba-olioa"
+  ],
+  "sweets": [
+   "gozoki",
+   "gozokiak",
+   "litxarreriak"
+  ],
+  "cake": [
+   "tarta",
+   "pastela",
+   "bizkotxoa"
+  ],
+  "fizzy_drink": [
+   "freskagarri",
+   "freskagarriak",
+   "kola"
+  ],
+  "salmon": [
+   "izokin",
+   "izokina"
+  ],
+  "beef": [
+   "behi-haragi",
+   "behi-haragia",
+   "txuleta",
+   "haragi xehatua"
+  ],
+  "nuts": [
+   "almendra",
+   "almendrak",
+   "fruitu lehorrak"
+  ],
+  "peas": [
+   "ilar",
+   "ilarrak"
+  ],
+  "spinach": [
+   "espinaka",
+   "espinakak"
+  ],
+  "kiwi": [
+   "kiwi",
+   "kiwia"
+  ],
+  "blueberries": [
+   "ahabi",
+   "ahabiak"
+  ],
+  "avocado": [
+   "ahuakate",
+   "ahuakatea"
+  ],
+  "chocolate": [
+   "txokolate",
+   "txokolatea"
+  ],
+  "crisps": [
+   "patata frijituak",
+   "txipsak"
+  ],
+  "orange_juice": [
+   "laranja-zuku",
+   "laranja-zukua",
+   "zukua"
+  ],
+  "honey": [
+   "ezti",
+   "eztia"
+  ],
+  "liver_paste": [
+   "pate",
+   "patea",
+   "gibel-patea"
+  ],
+  "peanut_butter": [
+   "kakahuete-krema",
+   "kakahuete-gurina"
+  ]
+ },
+ "groups": {
+  "vegetables": [
+   "barazki",
+   "barazkiak"
+  ],
+  "fruit": [
+   "fruta",
+   "fruitua",
+   "fruituak"
+  ],
+  "starch": [
+   "ogia eta patatak",
+   "ogia",
+   "patatak",
+   "zerealak",
+   "almidoia",
+   "karbohidratoak"
+  ],
+  "protein": [
+   "haragia eta arraina",
+   "haragia",
+   "arraina",
+   "proteina",
+   "proteinak"
+  ],
+  "dairy": [
+   "esnea eta gazta",
+   "esnea",
+   "gazta",
+   "esnekiak"
+  ],
+  "fat": [
+   "gantz",
+   "gantzak",
+   "olioa",
+   "gurina"
+  ],
+  "treats": [
+   "gozokiak",
+   "litxarreriak",
+   "gozoak"
+  ]
+ },
+ "group_question_start": [
+  "da",
+  "dira",
+  "zein",
+  "zein taldetan",
+  "zein taldetakoa"
+ ],
+ "group_question": [
+  "elikagai-talde",
+  "zein talde",
+  "talde"
+ ],
+ "choices": {
+  "wash_hands": [
+   "garbitu",
+   "eskuak garbitu",
+   "eskuak garbitzea"
+  ],
+  "just_start": [
+   "hasi",
+   "zuzenean hasi"
+  ],
+  "oven_mitts": [
+   "eskularruak",
+   "labeko eskularruak",
+   "eltzekoak"
+  ],
+  "bare_hands": [
+   "eskuak",
+   "eskuekin"
+  ],
+  "wet_cloth": [
+   "zapi heze",
+   "zapia",
+   "trapua"
+  ],
+  "claw": [
+   "atzapar",
+   "tolestuta",
+   "hatzak tolestuta"
+  ],
+  "flat": [
+   "zabalik",
+   "lau"
+  ],
+  "handle_in": [
+   "barrurantz",
+   "barrura"
+  ],
+  "handle_out": [
+   "kanporantz",
+   "kanpora"
+  ],
+  "wipe_apron": [
+   "amantal",
+   "amantalean"
+  ],
+  "go_on": [
+   "jarraitu",
+   "aurrera"
+  ],
+  "lid_on": [
+   "tapa",
+   "tapa bat",
+   "sua itzali",
+   "su-manta"
+  ],
+  "water": [
+   "ura",
+   "ur"
+  ],
+  "carry": [
+   "eraman",
+   "kanpora eraman"
+  ],
+  "clean_board": [
+   "garbi",
+   "garbi bat",
+   "ohola garbitu",
+   "beste ohol bat",
+   "ohol berri"
+  ],
+  "same_board": [
+   "bera",
+   "ohol bera"
+  ],
+  "fridge_soon": [
+   "hozkailu",
+   "hozkailuan"
+  ],
+  "counter_night": [
+   "utzi",
+   "gau osoan",
+   "kanpoan utzi"
+  ],
+  "in_fridge": [
+   "hozkailu",
+   "hozkailuan"
+  ],
+  "on_counter": [
+   "mahaian",
+   "sukaldeko mahaian",
+   "giro-tenperaturan"
+  ],
+  "look_smell": [
+   "begiratu",
+   "usaindu",
+   "dastatu",
+   "egiaztatu"
+  ],
+  "throw_out": [
+   "bota",
+   "zakarrontzira"
+  ]
+ },
+ "units": {
+  "tbsp": [
+   "koilarakada",
+   "koilarakadak"
+  ],
+  "tsp": [
+   "koilaratxo",
+   "koilaratxoak"
+  ],
+  "ml": [
+   "mililitro",
+   "ml"
+  ],
+  "dl": [
+   "dezilitro",
+   "dl"
+  ],
+  "l": [
+   "litro",
+   "litroak"
+  ]
+ },
+ "how_much": [
+  "zenbat"
+ ],
+ "what_is": [
+  "zer da",
+  "zer dira",
+  "zertarako da",
+  "zertarako balio du",
+  "zergatik behar dugu",
+  "zergatik behar dut",
+  "azaldu",
+  "hitz egin",
+  "zer desberdintasun"
+ ],
+ "how": [
+  "nola",
+  "nola egiten da",
+  "nola egin"
+ ],
+ "about": {
+  "food_groups": [
+   "elikagai-taldeak",
+   "elikagai taldeak",
+   "platera"
+  ],
+  "food_pyramid": [
+   "elikadura-piramidea",
+   "elikadura piramidea",
+   "elikagaien piramidea"
+  ],
+  "dietary_advice": [
+   "elikadura-gomendioak",
+   "elikadura aholkuak"
+  ],
+  "protein": [
+   "proteina",
+   "proteinak"
+  ],
+  "carbohydrate": [
+   "karbohidrato",
+   "karbohidratoak"
+  ],
+  "fat": [
+   "gantz",
+   "gantzak"
+  ],
+  "fibre": [
+   "zuntz",
+   "zuntza"
+  ],
+  "vitamins": [
+   "bitamina",
+   "bitaminak"
+  ],
+  "energy": [
+   "kaloria",
+   "kaloriak",
+   "kilojoule",
+   "janariaren energia"
+  ],
+  "wash_hands": [
+   "eskuak garbitu",
+   "eskuak garbitzea",
+   "esku-garbiketa"
+  ],
+  "best_before_use_by": [
+   "lehentasunez",
+   "iraungitze-data",
+   "iraungitze data"
+  ],
+  "varied_meal": [
+   "otordu askotarikoa",
+   "otordu orekatua",
+   "otordu osasungarria",
+   "dieta orekatua"
+  ],
+  "e_numbers": [
+   "e zenbakiak",
+   "e-zenbakiak",
+   "e kodeak"
+  ],
+  "sweeteners": [
+   "edulkoratzaile",
+   "edulkoratzaileak"
+  ],
+  "additives": [
+   "gehigarriak",
+   "gehigarri",
+   "kimikoak janarian"
+  ],
+  "salt": [
+   "gatz",
+   "gatza"
+  ],
+  "sugar": [
+   "azukre",
+   "azukrea"
+  ],
+  "vitamin_c": [
+   "c bitamina",
+   "bitamina c"
+  ],
+  "vitamin_d": [
+   "d bitamina",
+   "bitamina d"
+  ],
+  "vitamin_a": [
+   "a bitamina",
+   "bitamina a"
+  ],
+  "vitamin_b12": [
+   "b12 bitamina",
+   "bitamina b12",
+   "b12"
+  ],
+  "folate": [
+   "folato",
+   "azido foliko"
+  ],
+  "calcium": [
+   "kaltzio",
+   "kaltzioa"
+  ],
+  "iron": [
+   "burdina"
+  ]
+ },
+ "safety": {
+  "fat_fire": [
+   "su hartu",
+   "olioa erretzen",
+   "zartagina erretzen",
+   "sua zartaginean",
+   "olioak su"
+  ],
+  "rinse_chicken": [
+   "oilaskoa garbitu",
+   "oilasko gordina garbitu",
+   "oilaskoa garbitzea"
+  ],
+  "chicken_temp": [
+   "oilaskoaren tenperatura",
+   "zein tenperaturatan oilaskoa",
+   "oilaskoa egina dago"
+  ],
+  "fridge_temp": [
+   "hozkailuaren tenperatura",
+   "zein tenperaturatan hozkailua"
+  ],
+  "thaw": [
+   "desizoztu",
+   "desizozte"
+  ],
+  "leftovers": [
+   "soberakinak",
+   "hondarrak"
+  ]
+ },
+ "diet": [
+  "argaldu",
+  "pisua galdu",
+  "gizendu",
+  "pisua irabazi",
+  "dieta",
+  "lodiegi",
+  "meheegi",
+  "zenbat kaloria jan behar",
+  "zenbat kaloria behar"
+ ],
+ "techniques": {
+  "chop": [
+   "txikitu",
+   "txikitze"
+  ],
+  "dice": [
+   "dado"
+  ],
+  "slice": [
+   "xerra"
+  ],
+  "peel": [
+   "zuritu",
+   "zuritze"
+  ],
+  "grate": [
+   "birrin"
+  ],
+  "whisk": [
+   "irabia"
+  ],
+  "knead": [
+   "oratu",
+   "oratze"
+  ],
+  "simmer": [
+   "su motel",
+   "su baxu"
+  ],
+  "fry": [
+   "frijit"
+  ],
+  "thicken": [
+   "loditu",
+   "loditze"
+  ],
+  "boil": [
+   "irakin",
+   "irakit"
+  ]
+ },
+ "raw": {
+  "meat": [
+   "oilasko",
+   "behi",
+   "txerri",
+   "haragi",
+   "xehatu",
+   "indioilar",
+   "hirugihar",
+   "arrain",
+   "izokin",
+   "ganba"
+  ],
+  "egg": [
+   "arrautza"
+  ]
+ },
+ "nutrients": {
+  "energy_kcal": [
+   "kaloria",
+   "kaloriak",
+   "kilokaloria",
+   "energia",
+   "kcal",
+   "kilojoule"
+  ],
+  "protein": [
+   "proteina",
+   "proteinak"
+  ],
+  "carbohydrate": [
+   "karbohidrato",
+   "karbohidratoak"
+  ],
+  "fat": [
+   "gantz",
+   "gantza"
+  ],
+  "fibre": [
+   "zuntz",
+   "zuntza"
+  ],
+  "sugar": [
+   "azukre",
+   "azukrea"
+  ],
+  "vitamin_c": [
+   "c bitamina",
+   "bitamina c"
+  ],
+  "vitamin_d": [
+   "d bitamina",
+   "bitamina d"
+  ],
+  "vitamin_a": [
+   "a bitamina",
+   "bitamina a"
+  ],
+  "vitamin_b12": [
+   "b12 bitamina",
+   "bitamina b12",
+   "b12"
+  ],
+  "folate": [
+   "folato",
+   "azido foliko"
+  ],
+  "calcium": [
+   "kaltzio",
+   "kaltzioa"
+  ],
+  "iron": [
+   "burdina"
+  ],
+  "potassium": [
+   "potasio"
+  ],
+  "magnesium": [
+   "magnesio"
+  ],
+  "zinc": [
+   "zink"
+  ],
+  "sodium": [
+   "sodio"
+  ]
+ },
+ "most": [
+  "gehiago",
+  "gehien"
+ ],
+ "is_there": [
+  "ba al dago",
+  "ba al du",
+  "dago",
+  "du"
+ ],
+ "what_in": [
+  "zer dago",
+  "zer du",
+  "zer dauka"
+ ],
+ "where_from": [
+  "non dago",
+  "non aurkitu",
+  "zein elikagaik dute",
+  "zein janarik du"
+ ]
+}

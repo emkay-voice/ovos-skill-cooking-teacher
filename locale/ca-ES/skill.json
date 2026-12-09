@@ -1,0 +1,38 @@
+{
+ "skill_id": "ovos-skill-cooking-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-cooking-teacher",
+ "package_name": "ovos-skill-cooking-teacher",
+ "pip_spec": "ovos-skill-cooking-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Professor de cuina",
+ "description": "Un professor de cuina pacient: seguretat a la cuina, mans netes i carn crua, els grups d'aliments, les mesures – i cuinar una recepta junts, pas a pas, amb els receptaris de l'assistent de receptes.",
+ "examples": [
+  "Ensenya'm a cuinar.",
+  "Ensenya'm seguretat a la cuina.",
+  "Practiquem els grups d'aliments.",
+  "Fem creps junts.",
+  "El tomàquet és una fruita?",
+  "Quantes culleradetes són una cullerada?",
+  "Com es pica una ceba?",
+  "Què faig si l'oli s'encén?",
+  "Cal rentar el pollastre cru?",
+  "Què és la piràmide dels aliments?",
+  "Quanta proteïna té un ou?",
+  "Què és l'E330?",
+  "Explica'm la piràmide dels aliments.",
+  "Què és un àpat variat?",
+  "Per a què serveix la vitamina C?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "cooking",
+  "food",
+  "recipes",
+  "food-safety",
+  "teacher",
+  "kids"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-cooking-teacher/main/icon.png"
+}

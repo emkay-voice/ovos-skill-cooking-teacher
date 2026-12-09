@@ -1,0 +1,1583 @@
+{
+ "subject": [
+  "la cuina i el menjar"
+ ],
+ "topic_safe_or_not": [
+  "la seguretat i la higiene a la cuina"
+ ],
+ "topic_food_group": [
+  "els grups d'aliments"
+ ],
+ "topic_measure": [
+  "les mesures a la cuina"
+ ],
+ "intro_safe_or_not": [
+  "A la cuina hi ha algunes coses que cal saber perquè ningú no es faci mal ni es posi malalt. T'explico una petita situació i tu em dius què faries."
+ ],
+ "intro_food_group": [
+  "Els aliments s'ordenen en grups segons el que donen al cos: verdures, fruita, pa i patates, carn i peix, llet i formatge, greixos – i llaminadures. La major part del plat haurien de ser els primers."
+ ],
+ "intro_measure": [
+  "Les receptes mesuren amb culleres, decilitres i grams. Una cullerada són 15 mil·lilitres, una culleradeta 5 i un decilitre 100."
+ ],
+ "q_food_group": [
+  "En quin grup d'aliments va {food}: {choices}?",
+  "I {food}? A quin grup pertany: {choices}?"
+ ],
+ "step_food_is_in": [
+  "Al plat, {food} va amb {group}."
+ ],
+ "step_about_group_vegetables": [
+  "Les verdures donen vitamines i fibra – omple la meitat del plat de verdures i fruita."
+ ],
+ "step_about_group_fruit": [
+  "La fruita també dona vitamines i fibra, i va bé quan tens una mica de gana."
+ ],
+ "step_about_group_starch": [
+  "El pa i les patates – i l'arròs, la pasta i la civada – donen energia al cos. L'integral t'omple més estona."
+ ],
+ "step_about_group_protein": [
+  "La carn i el peix – i els ous, les mongetes i les llenties – donen proteïna, que construeix el cos."
+ ],
+ "step_about_group_dairy": [
+  "La llet i el formatge – i el iogurt – donen calci per tenir els ossos forts, i proteïna."
+ ],
+ "step_about_group_fat": [
+  "Cal una mica de greix, millor olis. La mantega i l'oli van al menjar en poca quantitat."
+ ],
+ "step_about_group_treats": [
+  "Les llaminadures són per de tant en tant – donen molt sucre o greix i poca cosa més."
+ ],
+ "step_why_tomato": [
+  "Una botànica diu que el tomàquet és una fruita, perquè té les llavors – però a la cuina i al plat compta com a verdura."
+ ],
+ "step_why_potato": [
+  "Les patates creixen sota terra com les verdures, però són sobretot midó, així que compten amb el pa, l'arròs i la pasta."
+ ],
+ "step_why_beans": [
+  "Les mongetes són plantes, però estan plenes de proteïna, així que compten amb la carn i el peix – un bon canvi per la carn."
+ ],
+ "step_why_lentils": [
+  "Les llenties estan plenes de proteïna, com les mongetes, així que compten amb la carn i el peix."
+ ],
+ "step_why_cheese": [
+  "El formatge té molta proteïna, però es fa amb llet, així que va al grup de la llet i el formatge."
+ ],
+ "hint_group_vegetables": [
+  "Creix a l'hort o al camp, i no és dolç com la fruita."
+ ],
+ "hint_group_fruit": [
+  "És dolç i creix en un arbre o en un arbust."
+ ],
+ "hint_group_starch": [
+  "Dona energia – com el pa."
+ ],
+ "hint_group_protein": [
+  "Està ple de proteïna, que construeix els músculs."
+ ],
+ "hint_group_dairy": [
+  "Ve de la llet."
+ ],
+ "hint_group_fat": [
+  "Només se'n fa servir una mica, a la paella o al pa."
+ ],
+ "hint_group_treats": [
+  "És per de tant en tant."
+ ],
+ "mistake_tricky_tomato": [
+  "Això ho pensa molta gent! Els botànics diuen que és una fruita – però al plat és una verdura."
+ ],
+ "mistake_tricky_potato": [
+  "Això ho pensa gairebé tothom – però les patates compten amb el pa, perquè són sobretot midó."
+ ],
+ "mistake_tricky_beans": [
+  "Són plantes, sí – però estan plenes de proteïna, així que compten amb la carn i el peix."
+ ],
+ "mistake_tricky_lentils": [
+  "Són plantes – però plenes de proteïna, així que compten amb la carn i el peix."
+ ],
+ "mistake_tricky_cheese": [
+  "El formatge sí que té molta proteïna – però es fa amb llet."
+ ],
+ "q_convert": [
+  "Quantes {unit} són {amount}?",
+  "{amount} – quantes {unit} són?"
+ ],
+ "step_one_is": [
+  "{one} són {one_is}."
+ ],
+ "step_times": [
+  "{n} per {factor} són {answer}. Per tant, {amount} són {result}."
+ ],
+ "ask_times": [
+  "Quant fan {n} per {factor}?"
+ ],
+ "hint_times": [
+  "Multiplica {n} per {factor}."
+ ],
+ "mistake_same_number": [
+  "Recorda: {amount} són més {unit} que {n} – cal multiplicar."
+ ],
+ "mistake_only_one": [
+  "Això només és una. En tens {n}."
+ ],
+ "q_scale": [
+  "Una recepta per a {base} porta {have} {ingredient}. Quant en necessites per a {people}?"
+ ],
+ "step_per_person": [
+  "Primer una persona: divideix entre {n_base}, això és {per}."
+ ],
+ "step_for_people": [
+  "Per a {people}: {per} per {n_people} són {total}."
+ ],
+ "ask_for_people": [
+  "Quant fan {per} per {n_people}?"
+ ],
+ "hint_per_person": [
+  "Primer esbrina què necessita una persona."
+ ],
+ "mistake_forgot_divide": [
+  "Això és {n_people} vegades la recepta sencera. Divideix primer entre {n_base} per trobar una persona."
+ ],
+ "mistake_added_people": [
+  "Sumar no n'hi ha prou – primer esbrina què necessita una persona i després multiplica."
+ ],
+ "people_one": [
+  "una persona"
+ ],
+ "people_many": [
+  "{n} persones"
+ ],
+ "q_scene": [
+  "{scene} {choices}?"
+ ],
+ "scene_before_cooking": [
+  "Vas a començar a cuinar. Què fas primer:"
+ ],
+ "scene_hot_dish": [
+  "S'ha de treure una safata del forn calent. Com l'agafes:"
+ ],
+ "scene_knife_fingers": [
+  "Estàs tallant una pastanaga. Com poses els dits de la mà que aguanta la pastanaga:"
+ ],
+ "scene_pan_handle": [
+  "Hi ha una cassola al foc. Cap on ha de mirar el mànec:"
+ ],
+ "scene_raw_chicken_hands": [
+  "Has tocat pollastre cru. I ara què:"
+ ],
+ "scene_fat_fire": [
+  "L'oli de la paella s'encén! Què fas:"
+ ],
+ "scene_raw_chicken_board": [
+  "Has tallat pollastre cru en una post. Ara cal tallar l'enciam:"
+ ],
+ "scene_leftovers": [
+  "Ha sobrat menjar del sopar. Què en fas:"
+ ],
+ "scene_thaw": [
+  "Cal descongelar pollastre congelat per a demà. On:"
+ ],
+ "scene_rinse_chicken": [
+  "Cal rentar el pollastre cru sota l'aixeta abans de cuinar-lo:"
+ ],
+ "scene_best_before": [
+  "El iogurt ha passat la data de consum preferent. Què fas:"
+ ],
+ "scene_use_by": [
+  "La carn picada ha passat la data de caducitat. Què fas:"
+ ],
+ "step_why_before_cooking": [
+  "Les mans netes mantenen els microbis lluny del menjar: aigua i sabó, uns 20 segons."
+ ],
+ "step_why_hot_dish": [
+  "Les manyoples aïllen de la calor. Un drap mullat es converteix en vapor calent i crema."
+ ],
+ "step_why_knife_fingers": [
+  "Doblega les puntes dels dits cap endins, com una urpa: el ganivet llisca pels artells i mai no arriba a les puntes dels dits."
+ ],
+ "step_why_pan_handle": [
+  "Un mànec que sobresurt es colpeja o algú l'agafa, i el menjar calent cau. Cap endins no molesta."
+ ],
+ "step_why_raw_chicken_hands": [
+  "El pollastre cru pot portar microbis que et posen malalt. Renta't les mans amb sabó abans de tocar res més."
+ ],
+ "step_why_fat_fire": [
+  "Apaga el foc i posa-hi una tapa – sense aire, el foc s'apaga. Mai aigua: fa que l'oli encès exploti. Si s'escampa, surt i truca al 112."
+ ],
+ "step_why_raw_chicken_board": [
+  "Els microbis del pollastre cru passarien a l'enciam, que no es cuina. Renta bé la post o fes-ne servir una de neta."
+ ],
+ "step_why_leftovers": [
+  "Els microbis creixen de pressa a temperatura ambient. A la nevera abans de dues hores."
+ ],
+ "step_why_thaw": [
+  "A la nevera es manté fred mentre es descongela, així no creixen microbis. Planifica-ho abans – triga un dia."
+ ],
+ "step_why_rinse_chicken": [
+  "No: en rentar-lo, els microbis esquitxen per tota la pica. Cuinar-lo bé els mata."
+ ],
+ "step_why_best_before": [
+  "El consum preferent parla de la qualitat. Sovint encara està bé després – mira, olora i tasta una mica primer."
+ ],
+ "step_why_use_by": [
+  "La data de caducitat parla de la seguretat. Després d'aquesta data et pot posar malalt, encara que sembli bo – llença-ho."
+ ],
+ "hint_before_cooking": [
+  "Pensa en els microbis de les teves mans."
+ ],
+ "hint_hot_dish": [
+  "Què allunya la calor de les mans?"
+ ],
+ "hint_knife_fingers": [
+  "On aniria el ganivet si rellisqués?"
+ ],
+ "hint_pan_handle": [
+  "Pensa en algú que passa."
+ ],
+ "hint_raw_chicken_hands": [
+  "El pollastre cru pot portar microbis."
+ ],
+ "hint_fat_fire": [
+  "El foc necessita aire."
+ ],
+ "hint_raw_chicken_board": [
+  "L'enciam no es cuina."
+ ],
+ "hint_leftovers": [
+  "Als microbis els agrada la calor."
+ ],
+ "hint_thaw": [
+  "On fa fred?"
+ ],
+ "hint_rinse_chicken": [
+  "Pensa en els esquitxos."
+ ],
+ "hint_best_before": [
+  "El consum preferent parla de com n'és de bo."
+ ],
+ "hint_use_by": [
+  "La caducitat parla de la seguretat."
+ ],
+ "choice_wash_hands": [
+  "rentar-te les mans"
+ ],
+ "choice_just_start": [
+  "començar sense més"
+ ],
+ "choice_oven_mitts": [
+  "amb manyoples"
+ ],
+ "choice_bare_hands": [
+  "amb les mans"
+ ],
+ "choice_wet_cloth": [
+  "amb un drap mullat"
+ ],
+ "choice_claw": [
+  "doblegats, com una urpa"
+ ],
+ "choice_flat": [
+  "plans damunt la pastanaga"
+ ],
+ "choice_handle_in": [
+  "cap endins, sobre els fogons"
+ ],
+ "choice_handle_out": [
+  "cap enfora"
+ ],
+ "choice_wipe_apron": [
+  "eixugar-les al davantal"
+ ],
+ "choice_go_on": [
+  "continuar sense més"
+ ],
+ "choice_lid_on": [
+  "apagar el foc i posar-hi una tapa"
+ ],
+ "choice_water": [
+  "tirar-hi aigua"
+ ],
+ "choice_carry": [
+  "treure la paella a fora"
+ ],
+ "choice_clean_board": [
+  "rentar la post o fer-ne servir una de neta"
+ ],
+ "choice_same_board": [
+  "fer servir la mateixa post"
+ ],
+ "choice_fridge_soon": [
+  "posar-lo aviat a la nevera"
+ ],
+ "choice_counter_night": [
+  "deixar-lo fora tota la nit"
+ ],
+ "choice_in_fridge": [
+  "a la nevera"
+ ],
+ "choice_on_counter": [
+  "al marbre de la cuina"
+ ],
+ "choice_yes": [
+  "sí"
+ ],
+ "choice_no": [
+  "no"
+ ],
+ "choice_look_smell": [
+  "mirar, olorar i tastar primer"
+ ],
+ "choice_throw_out": [
+  "llençar-lo"
+ ],
+ "group_vegetables": [
+  "les verdures"
+ ],
+ "group_fruit": [
+  "la fruita"
+ ],
+ "group_starch": [
+  "el pa i les patates"
+ ],
+ "group_protein": [
+  "la carn i el peix"
+ ],
+ "group_dairy": [
+  "la llet i el formatge"
+ ],
+ "group_fat": [
+  "els greixos"
+ ],
+ "group_treats": [
+  "les llaminadures"
+ ],
+ "food_carrot": [
+  "una pastanaga"
+ ],
+ "food_broccoli": [
+  "el bròquil"
+ ],
+ "food_cucumber": [
+  "un cogombre"
+ ],
+ "food_lettuce": [
+  "l'enciam"
+ ],
+ "food_onion": [
+  "una ceba"
+ ],
+ "food_tomato": [
+  "un tomàquet"
+ ],
+ "food_pepper": [
+  "un pebrot"
+ ],
+ "food_apple": [
+  "una poma"
+ ],
+ "food_banana": [
+  "un plàtan"
+ ],
+ "food_orange": [
+  "una taronja"
+ ],
+ "food_strawberry": [
+  "una maduixa"
+ ],
+ "food_pear": [
+  "una pera"
+ ],
+ "food_bread": [
+  "el pa"
+ ],
+ "food_rye_bread": [
+  "el pa de sègol"
+ ],
+ "food_rice": [
+  "l'arròs"
+ ],
+ "food_pasta": [
+  "la pasta"
+ ],
+ "food_oats": [
+  "els flocs de civada"
+ ],
+ "food_potato": [
+  "una patata"
+ ],
+ "food_chicken": [
+  "el pollastre"
+ ],
+ "food_fish": [
+  "el peix"
+ ],
+ "food_egg": [
+  "un ou"
+ ],
+ "food_beans": [
+  "les mongetes"
+ ],
+ "food_lentils": [
+  "les llenties"
+ ],
+ "food_milk": [
+  "la llet"
+ ],
+ "food_cheese": [
+  "el formatge"
+ ],
+ "food_yoghurt": [
+  "el iogurt"
+ ],
+ "food_butter": [
+  "la mantega"
+ ],
+ "food_oil": [
+  "l'oli"
+ ],
+ "food_sweets": [
+  "les llaminadures"
+ ],
+ "food_cake": [
+  "el pastís"
+ ],
+ "food_fizzy_drink": [
+  "els refrescos"
+ ],
+ "ing_flour": [
+  "farina"
+ ],
+ "ing_sugar": [
+  "sucre"
+ ],
+ "ing_butter": [
+  "mantega"
+ ],
+ "ing_milk": [
+  "llet"
+ ],
+ "ing_oats": [
+  "flocs de civada"
+ ],
+ "ing_egg": [
+  "ous"
+ ],
+ "unit_one_tbsp": [
+  "cullerada"
+ ],
+ "unit_many_tbsp": [
+  "cullerades"
+ ],
+ "unit_one_tsp": [
+  "culleradeta"
+ ],
+ "unit_many_tsp": [
+  "culleradetes"
+ ],
+ "unit_one_ml": [
+  "mil·lilitre"
+ ],
+ "unit_many_ml": [
+  "mil·lilitres"
+ ],
+ "unit_one_dl": [
+  "decilitre"
+ ],
+ "unit_many_dl": [
+  "decilitres"
+ ],
+ "unit_one_l": [
+  "litre"
+ ],
+ "unit_many_l": [
+  "litres"
+ ],
+ "unit_one_g": [
+  "gram"
+ ],
+ "unit_many_g": [
+  "grams"
+ ],
+ "unit_food_one_g": [
+  "gram de"
+ ],
+ "unit_food_many_g": [
+  "grams de"
+ ],
+ "unit_food_one_dl": [
+  "decilitre de"
+ ],
+ "unit_food_many_dl": [
+  "decilitres de"
+ ],
+ "tech_name_chop": [
+  "picar"
+ ],
+ "tech_name_dice": [
+  "tallar a daus"
+ ],
+ "tech_name_slice": [
+  "tallar a rodanxes"
+ ],
+ "tech_name_peel": [
+  "pelar"
+ ],
+ "tech_name_grate": [
+  "ratllar"
+ ],
+ "tech_name_whisk": [
+  "batre"
+ ],
+ "tech_name_knead": [
+  "pastar"
+ ],
+ "tech_name_simmer": [
+  "coure a foc lent"
+ ],
+ "tech_name_fry": [
+  "fregir"
+ ],
+ "tech_name_thicken": [
+  "espessir una salsa"
+ ],
+ "tech_name_boil": [
+  "bullir"
+ ],
+ "tech_chop_1": [
+  "Per picar: talla l'aliment a tires fines, després de través, i després balanceja el ganivet endavant i endarrere damunt els trossets."
+ ],
+ "tech_chop_2": [
+  "Per a una ceba: talla-la per la meitat passant per l'arrel, pela-la, posa-la plana i talla cap a l'arrel, després de través. L'arrel la manté unida."
+ ],
+ "tech_chop_3": [
+  "Mantén els dits de l'altra mà doblegats, com una urpa."
+ ],
+ "tech_dice_1": [
+  "Per tallar a daus: talla llesques, posa-les planes i talla tires, i després talla les tires de través en daus petits."
+ ],
+ "tech_dice_2": [
+  "Intenta que siguin de la mateixa mida, així es couen igual. Els dits doblegats, com una urpa."
+ ],
+ "tech_slice_1": [
+  "Per tallar a rodanxes: talla recte cap avall de través, del mateix gruix cada vegada."
+ ],
+ "tech_slice_2": [
+  "Talla primer un costat pla, així queda quiet a la post. Els dits doblegats, com una urpa."
+ ],
+ "tech_peel_1": [
+  "Per pelar: aguanta bé la verdura i passa el pelador allunyant-lo de tu, al llarg."
+ ],
+ "tech_peel_2": [
+  "Gira-la una mica cada vegada, fins a treure tota la pell."
+ ],
+ "tech_grate_1": [
+  "Per ratllar: aguanta el ratllador quiet damunt una post i frega l'aliment cap avall pels forats."
+ ],
+ "tech_grate_2": [
+  "Para abans que els dits s'acostin als forats – l'últim trosset es pot quedar."
+ ],
+ "tech_whisk_1": [
+  "Per batre: inclina una mica el bol i mou les varetes de pressa en cercles, aixecant-les perquè hi entri aire."
+ ],
+ "tech_whisk_2": [
+  "La nata està llesta quan fa pics suaus – para abans que es torni mantega."
+ ],
+ "tech_knead_1": [
+  "Per pastar: empeny la massa amb el palmell, doblega-la cap enrere, gira-la un quart de volta, i un altre cop."
+ ],
+ "tech_knead_2": [
+  "Continua uns deu minuts, fins que sigui llisa i torni a la seva forma quan la premis."
+ ],
+ "tech_simmer_1": [
+  "Per coure a foc lent: fes-ho arrencar el bull i després abaixa el foc fins que només pugin bombolletes de tant en tant."
+ ],
+ "tech_fry_1": [
+  "Per fregir: escalfa primer la paella amb una mica d'oli o mantega, després hi poses el menjar – ha de xiuxiuejar."
+ ],
+ "tech_fry_2": [
+  "No hi posis massa cosa alhora, i deixa el mànec cap endins."
+ ],
+ "tech_thicken_1": [
+  "Per espessir una salsa: desfés una mica de farina o midó de blat de moro en aigua freda, i després bat-la dins la salsa calenta."
+ ],
+ "tech_thicken_2": [
+  "Deixa-la bullir una estona mentre remenes – així s'espesseix."
+ ],
+ "tech_boil_1": [
+  "Per bullir: bombolles grosses tota l'estona. Amb la tapa posada bull abans i gasta menys llum."
+ ],
+ "tech_boil_2": [
+  "El vapor crema – aixeca la tapa allunyant-la de tu."
+ ],
+ "cook_intro": [
+  "Fem {title} junts!",
+  "{title} – cuinem-ho junts."
+ ],
+ "cook_hands": [
+  "Primer ens rentem les mans amb sabó – uns 20 segons. Els cabells llargs, recollits."
+ ],
+ "cook_grown_up": [
+  "I demana a una persona adulta que estigui amb tu – sobretot amb ganivets, els fogons i el forn."
+ ],
+ "cook_find": [
+  "Després traiem tot el que necessitem:"
+ ],
+ "cook_ready": [
+  "Avisa'm quan ho tinguis tot.",
+  "Digues 'a punt' quan tot estigui a fora."
+ ],
+ "cook_how": [
+  "Aniré pas a pas. Digues 'següent' quan estiguis a punt, i 'una altra vegada' si ho he de repetir."
+ ],
+ "cook_back": [
+  "Hola de nou amb {title}! Anàvem pel pas {n}."
+ ],
+ "cook_knife_grown_up": [
+  "En aquest pas es fa servir un ganivet esmolat – assegura't que hi ha una persona adulta amb tu."
+ ],
+ "cook_offer_show": [
+  "En aquest pas cal {technique}. Vols que t'ensenyi com es fa?"
+ ],
+ "cook_raw_meat": [
+  "Aquí hi ha carn o peix. Si és cru, renta't les mans després de tocar-lo i fes servir una post només per a això."
+ ],
+ "cook_raw_egg": [
+  "Aquí hi ha ou – renta't les mans després de trencar ous crus."
+ ],
+ "cook_step": [
+  "Pas {n}: {text}"
+ ],
+ "cook_step_last": [
+  "Últim pas, el {n}: {text}"
+ ],
+ "cook_done": [
+  "Molt bé – {title} ja està fet!",
+  "Aquí el tens: {title}. Molt bé!"
+ ],
+ "cook_learned": [
+  "Avui has après a {techniques}."
+ ],
+ "cook_clean": [
+  "Ara endrecem i rentem els plats – això també forma part de cuinar."
+ ],
+ "need_recipe_helper": [
+  "Per a les receptes necessito l'assistent de receptes – es pot instal·lar des de la botiga."
+ ],
+ "cook_no_recipe": [
+  "No he trobat cap recepta de {dish}."
+ ],
+ "cook_which": [
+  "Quina recepta fem? Digues per exemple 'fem creps junts'."
+ ],
+ "qa_fat_fire": [
+  "Apaga el foc i posa una tapa a la paella – sense aire, el foc s'apaga. Mai aigua: fa que l'oli encès exploti. No moguis la paella. Si el foc s'escampa, feu sortir tothom i truca al 112."
+ ],
+ "qa_rinse_chicken": [
+  "No – rentar el pollastre cru esquitxa els microbis per tota la pica. Cuinar-lo bé els mata. És el consell de l'agència nord-americana USDA."
+ ],
+ "qa_chicken_temp": [
+  "El pollastre ha d'estar ben cuit: 74 °C a la part més gruixuda, gens rosat i amb el suc clar. És el consell de l'agència nord-americana USDA."
+ ],
+ "qa_fridge_temp": [
+  "La nevera ha d'estar a 4 °C o menys. És el consell de l'agència nord-americana USDA."
+ ],
+ "qa_thaw": [
+  "Descongela-ho a la nevera – es manté fred, així no hi creixen microbis. Triga més o menys un dia, així que planifica-ho. És el consell de l'agència nord-americana USDA."
+ ],
+ "qa_leftovers": [
+  "Refreda les sobres de pressa: a la nevera abans de dues hores. És el consell de l'agència nord-americana USDA."
+ ],
+ "qa_diet": [
+  "En això no hi ajudo – quant ha de menjar algú depèn d'aquella persona. Parla amb una persona adulta de confiança, o amb un metge o la infermera de l'escola."
+ ],
+ "qa_food_groups": [
+  "Els aliments s'ordenen en grups segons el que donen al cos: verdures, fruita, pa i patates, carn i peix, llet i formatge, greixos – i llaminadures de tant en tant. La meitat del plat haurien de ser verdures i fruita."
+ ],
+ "qa_food_pyramid": [
+  "La piràmide dels aliments és un dibuix del que cal menjar: més del que hi ha a baix – verdures, fruita, pa – i menys del que hi ha a dalt. Molts països ara dibuixen un plat."
+ ],
+ "qa_dietary_advice": [
+  "MyPlate, el consell dels Estats Units, diu: la meitat del plat verdures i fruita, un quart cereals – almenys la meitat integrals – un quart proteïna, i lactis al costat."
+ ],
+ "qa_protein": [
+  "La proteïna construeix i repara el cos – músculs, pell i cabells. És a la carn, el peix, els ous, les mongetes, les llenties, la llet i el formatge."
+ ],
+ "qa_carbohydrate": [
+  "Els hidrats de carboni són el combustible principal del cos. Són al pa, l'arròs, la pasta, les patates i la fruita. L'integral dona energia que dura més."
+ ],
+ "qa_fat": [
+  "El greix dona energia i ajuda el cos a absorbir algunes vitamines. Se'n necessita una mica – millor d'olis, fruits secs i peix."
+ ],
+ "qa_fibre": [
+  "La fibra és a les verdures, la fruita, els cereals integrals i els llegums. Fa que la panxa funcioni bé i t'omple més estona."
+ ],
+ "qa_vitamins": [
+  "Les vitamines són coses petitíssimes que el cos necessita per funcionar – de molts tipus, en quantitats petites. Les verdures i fruites de colors en donen moltes."
+ ],
+ "qa_energy": [
+  "El menjar dona al cos energia per créixer, jugar i pensar. Es mesura en quilojoules o quilocalories – el que la gent anomena calories. Quanta en necessita algú depèn d'aquella persona."
+ ],
+ "qa_wash_hands": [
+  "Renta't les mans amb aigua i sabó uns 20 segons – abans de cuinar, després de tocar carn o ous crus i després d'anar al lavabo."
+ ],
+ "qa_best_before_use_by": [
+  "El consum preferent parla de la qualitat: sovint encara està bé després – mira, olora i tasta primer. La data de caducitat parla de la seguretat: després d'aquesta data, es llença."
+ ],
+ "qa_group_yes": [
+  "Sí – {food} va amb {group}."
+ ],
+ "qa_group_no": [
+  "Al plat, {food} compta amb {group}, no amb {asked}."
+ ],
+ "qa_group_is": [
+  "Al plat, {food} va amb {group}."
+ ],
+ "qa_unit_tbsp": [
+  "Una cullerada són 15 mil·lilitres – el mateix que 3 culleradetes."
+ ],
+ "qa_unit_tsp": [
+  "Una culleradeta són 5 mil·lilitres."
+ ],
+ "qa_unit_dl": [
+  "Un decilitre són 100 mil·lilitres – la desena part d'un litre."
+ ],
+ "qa_unit_l": [
+  "Un litre són 10 decilitres, o 1000 mil·lilitres."
+ ],
+ "qa_unit_ml": [
+  "Un mil·lilitre és la mil·lèsima part d'un litre – en una culleradeta n'hi caben 5."
+ ],
+ "qa_measure": [
+  "{amount} són {result}."
+ ],
+ "goal_safe_in_the_kitchen": [
+  "segur a la cuina"
+ ],
+ "goal_five_food_groups": [
+  "els cinc grups d'aliments"
+ ],
+ "goal_wash_hands_properly": [
+  "rentar-se bé les mans"
+ ],
+ "goal_cook_with_a_grown_up": [
+  "cuinar amb una persona adulta"
+ ],
+ "goal_clean_and_raw": [
+  "mans netes i carn crua"
+ ],
+ "goal_all_food_groups": [
+  "tots els grups d'aliments"
+ ],
+ "goal_spoons": [
+  "cullerades i culleradetes"
+ ],
+ "goal_litres_and_decilitres": [
+  "litres i decilitres"
+ ],
+ "goal_read_a_recipe": [
+  "llegir una recepta"
+ ],
+ "goal_kitchen_and_dates": [
+  "la cuina i les dates de l'envàs"
+ ],
+ "goal_tricky_foods": [
+  "aliments que enganyen"
+ ],
+ "goal_double_and_half": [
+  "una recepta doble o la meitat"
+ ],
+ "goal_recipe_for_more": [
+  "una recepta per a més o menys persones"
+ ],
+ "activity_wash_hands": [
+  "Renta't les mans amb una persona adulta: sabó, frega el dors, entre els dits i els polzes, uns 20 segons – canta una cançó curta mentrestant."
+ ],
+ "activity_cook_together": [
+  "Cuina alguna cosa fàcil amb una persona adulta – digues 'fem creps junts' i et guio."
+ ],
+ "answer_convert": [
+  "Per tant, {amount} són {result}."
+ ],
+ "answer_scale": [
+  "Per tant, per a {people} necessites {total}."
+ ],
+ "answer_scene": [
+  "El més segur: {answer}."
+ ],
+ "plain_carrot": [
+  "la pastanaga"
+ ],
+ "plain_broccoli": [
+  "el bròquil"
+ ],
+ "plain_cucumber": [
+  "el cogombre"
+ ],
+ "plain_lettuce": [
+  "l'enciam"
+ ],
+ "plain_onion": [
+  "la ceba"
+ ],
+ "plain_tomato": [
+  "el tomàquet"
+ ],
+ "plain_pepper": [
+  "el pebrot"
+ ],
+ "plain_apple": [
+  "la poma"
+ ],
+ "plain_banana": [
+  "el plàtan"
+ ],
+ "plain_orange": [
+  "la taronja"
+ ],
+ "plain_strawberry": [
+  "les maduixes"
+ ],
+ "plain_pear": [
+  "la pera"
+ ],
+ "plain_bread": [
+  "el pa"
+ ],
+ "plain_rye_bread": [
+  "el pa de sègol"
+ ],
+ "plain_rice": [
+  "l'arròs"
+ ],
+ "plain_pasta": [
+  "la pasta"
+ ],
+ "plain_oats": [
+  "els flocs de civada"
+ ],
+ "plain_potato": [
+  "les patates"
+ ],
+ "plain_chicken": [
+  "el pollastre"
+ ],
+ "plain_fish": [
+  "el peix"
+ ],
+ "plain_egg": [
+  "l'ou"
+ ],
+ "plain_beans": [
+  "les mongetes"
+ ],
+ "plain_lentils": [
+  "les llenties"
+ ],
+ "plain_milk": [
+  "la llet"
+ ],
+ "plain_cheese": [
+  "el formatge"
+ ],
+ "plain_yoghurt": [
+  "el iogurt"
+ ],
+ "plain_butter": [
+  "la mantega"
+ ],
+ "plain_oil": [
+  "l'oli"
+ ],
+ "plain_sweets": [
+  "les llaminadures"
+ ],
+ "plain_cake": [
+  "el pastís"
+ ],
+ "plain_fizzy_drink": [
+  "la cola"
+ ],
+ "plain_salmon": [
+  "el salmó"
+ ],
+ "plain_beef": [
+  "la vedella"
+ ],
+ "plain_nuts": [
+  "les ametlles"
+ ],
+ "plain_peas": [
+  "els pèsols"
+ ],
+ "plain_spinach": [
+  "els espinacs"
+ ],
+ "plain_kiwi": [
+  "el kiwi"
+ ],
+ "plain_blueberries": [
+  "els nabius"
+ ],
+ "plain_avocado": [
+  "l'alvocat"
+ ],
+ "plain_chocolate": [
+  "la xocolata negra"
+ ],
+ "plain_crisps": [
+  "les patates xips"
+ ],
+ "plain_orange_juice": [
+  "el suc de taronja"
+ ],
+ "plain_honey": [
+  "la mel"
+ ],
+ "plain_liver_paste": [
+  "el paté de fetge"
+ ],
+ "plain_peanut_butter": [
+  "la crema de cacauet"
+ ],
+ "food_salmon": [
+  "el salmó"
+ ],
+ "food_beef": [
+  "la vedella"
+ ],
+ "food_nuts": [
+  "les ametlles"
+ ],
+ "food_peas": [
+  "els pèsols"
+ ],
+ "food_spinach": [
+  "els espinacs"
+ ],
+ "food_kiwi": [
+  "un kiwi"
+ ],
+ "food_blueberries": [
+  "els nabius"
+ ],
+ "food_avocado": [
+  "un alvocat"
+ ],
+ "food_chocolate": [
+  "la xocolata"
+ ],
+ "food_crisps": [
+  "les patates xips"
+ ],
+ "food_orange_juice": [
+  "el suc de taronja"
+ ],
+ "food_honey": [
+  "la mel"
+ ],
+ "food_liver_paste": [
+  "el paté de fetge"
+ ],
+ "food_peanut_butter": [
+  "la crema de cacauet"
+ ],
+ "piece_carrot": [
+  "Una pastanaga"
+ ],
+ "piece_cucumber": [
+  "Un cogombre"
+ ],
+ "piece_onion": [
+  "Una ceba"
+ ],
+ "piece_tomato": [
+  "Un tomàquet"
+ ],
+ "piece_pepper": [
+  "Un pebrot"
+ ],
+ "piece_apple": [
+  "Una poma"
+ ],
+ "piece_banana": [
+  "Un plàtan"
+ ],
+ "piece_orange": [
+  "Una taronja"
+ ],
+ "piece_strawberry": [
+  "Una maduixa"
+ ],
+ "piece_pear": [
+  "Una pera"
+ ],
+ "piece_bread": [
+  "Una llesca de pa"
+ ],
+ "piece_rye_bread": [
+  "Una llesca de pa de sègol"
+ ],
+ "piece_potato": [
+  "Una patata"
+ ],
+ "piece_egg": [
+  "Un ou"
+ ],
+ "piece_milk": [
+  "Un got de llet"
+ ],
+ "piece_cheese": [
+  "Una llesca de formatge"
+ ],
+ "piece_sweets": [
+  "Un caramel"
+ ],
+ "piece_cake": [
+  "Un tros de pastís"
+ ],
+ "piece_fizzy_drink": [
+  "Una llauna de cola"
+ ],
+ "piece_kiwi": [
+  "Un kiwi"
+ ],
+ "piece_avocado": [
+  "Un alvocat"
+ ],
+ "piece_orange_juice": [
+  "Un got de suc de taronja"
+ ],
+ "nutrient_energy_kcal": [
+  "energia"
+ ],
+ "nutrient_energy_kj": [
+  "energia"
+ ],
+ "nutrient_protein": [
+  "proteïna"
+ ],
+ "nutrient_carbohydrate": [
+  "hidrats de carboni"
+ ],
+ "nutrient_fat": [
+  "greix"
+ ],
+ "nutrient_fibre": [
+  "fibra"
+ ],
+ "nutrient_sugar": [
+  "sucre"
+ ],
+ "nutrient_vitamin_c": [
+  "vitamina C"
+ ],
+ "nutrient_vitamin_a": [
+  "vitamina A"
+ ],
+ "nutrient_vitamin_d": [
+  "vitamina D"
+ ],
+ "nutrient_vitamin_b12": [
+  "vitamina B12"
+ ],
+ "nutrient_folate": [
+  "folat"
+ ],
+ "nutrient_calcium": [
+  "calci"
+ ],
+ "nutrient_iron": [
+  "ferro"
+ ],
+ "nutrient_potassium": [
+  "potassi"
+ ],
+ "nutrient_sodium": [
+  "sodi"
+ ],
+ "nutrient_magnesium": [
+  "magnesi"
+ ],
+ "nutrient_zinc": [
+  "zinc"
+ ],
+ "unit_one_mg": [
+  "mil·ligram"
+ ],
+ "unit_many_mg": [
+  "mil·ligrams"
+ ],
+ "unit_one_µg": [
+  "microgram"
+ ],
+ "unit_many_µg": [
+  "micrograms"
+ ],
+ "unit_one_kcal": [
+  "quilocaloria"
+ ],
+ "unit_many_kcal": [
+  "quilocalories"
+ ],
+ "unit_one_kJ": [
+  "quilojoule"
+ ],
+ "unit_many_kJ": [
+  "quilojoules"
+ ],
+ "unit_short_tbsp": [
+  "cull."
+ ],
+ "unit_short_tsp": [
+  "cull. p."
+ ],
+ "unit_short_ml": [
+  "ml"
+ ],
+ "unit_short_dl": [
+  "dl"
+ ],
+ "unit_short_l": [
+  "l"
+ ],
+ "topic_compare": [
+  "el que hi ha al menjar"
+ ],
+ "intro_compare": [
+  "Ara mirarem què hi ha al menjar. Els números són per cada 100 grams."
+ ],
+ "q_compare": [
+  "Què té més {nutrient}: {choices}?",
+  "On hi ha més {nutrient}: {choices}?"
+ ],
+ "step_per_100g": [
+  "Per cada 100 grams, {a} té {amount_a} de {nutrient}, i {b} en té {amount_b}."
+ ],
+ "step_what_protein": [
+  "La proteïna construeix el cos – músculs, pell i cabells."
+ ],
+ "step_what_sugar": [
+  "El sucre dona energia ràpida però res més – i als microbis de la boca els encanta."
+ ],
+ "step_what_fibre": [
+  "La fibra fa que la panxa funcioni bé i t'omple molta estona."
+ ],
+ "step_what_fat": [
+  "El greix dona molta energia – se'n necessita una mica, millor d'olis, fruits secs i peix."
+ ],
+ "step_what_vitamin_c": [
+  "La vitamina C ajuda el cos a estar sa i a curar ferides."
+ ],
+ "step_what_calcium": [
+  "El calci construeix ossos i dents forts."
+ ],
+ "step_what_iron": [
+  "El ferro ajuda la sang a portar oxigen per tot el cos."
+ ],
+ "step_what_vitamin_d": [
+  "La vitamina D ajuda el cos a fer servir el calci per als ossos."
+ ],
+ "hint_protein": [
+  "Hi ha molta proteïna al menjar que ve dels animals – i a les mongetes i les llenties."
+ ],
+ "hint_sugar": [
+  "Quin té un gust més dolç?"
+ ],
+ "hint_fibre": [
+  "La fibra és a les plantes – sobretot a l'integral, els llegums i les verdures."
+ ],
+ "hint_fat": [
+  "Quin és més greixós?"
+ ],
+ "hint_vitamin_c": [
+  "Hi ha molta vitamina C a la fruita i les verdures crues."
+ ],
+ "hint_calcium": [
+  "Hi ha molt calci a la llet i el formatge."
+ ],
+ "hint_iron": [
+  "El ferro és a la carn, els llegums i les fulles verdes."
+ ],
+ "hint_vitamin_d": [
+  "La vitamina D és al peix blau – i el sol la fabrica a la teva pell."
+ ],
+ "topic_plate": [
+  "un àpat variat"
+ ],
+ "intro_plate": [
+  "Un àpat variat té una mica de tot. Et dic què hi ha al plat i tu em dius què hi falta."
+ ],
+ "q_plate": [
+  "Al plat hi ha {on_plate}. Què hi falta per a un àpat variat: {choices}?"
+ ],
+ "step_plate_rule": [
+  "Un plat variat és la meitat verdures, un quart pa, patates, arròs o pasta, i un quart carn, peix, ous o llegums."
+ ],
+ "step_plate_add": [
+  "Hi falta {missing} – per exemple {idea}."
+ ],
+ "hint_plate_vegetables": [
+  "On és el verd?"
+ ],
+ "hint_plate_starch": [
+  "Què t'omple – pa, arròs o patates?"
+ ],
+ "hint_plate_protein": [
+  "On és la proteïna?"
+ ],
+ "plate_vegetables": [
+  "Verdures"
+ ],
+ "plate_starch": [
+  "Pa i patates"
+ ],
+ "plate_protein": [
+  "Carn i peix"
+ ],
+ "plate_drink": [
+  "Aigua i llet"
+ ],
+ "plate_little": [
+  "Una mica"
+ ],
+ "pyramid_bottom": [
+  "El que més"
+ ],
+ "pyramid_middle": [
+  "Una mica més"
+ ],
+ "pyramid_top": [
+  "Una mica"
+ ],
+ "tour_title_pyramid": [
+  "La piràmide dels aliments"
+ ],
+ "tour_title_plate": [
+  "El plat"
+ ],
+ "tour_pyramid_intro": [
+  "Una piràmide dels aliments mostra de què cal menjar molt i de què poc. El que més a baix, el que menys a dalt."
+ ],
+ "tour_pyramid_bottom": [
+  "A baix: verdures, fruita, cereals integrals com el pa integral i la civada, patates, mongetes i llenties. D'això en mengem el que més."
+ ],
+ "tour_pyramid_middle": [
+  "Al mig: peix, carn, ous, llet, iogurt i formatge. D'això en mengem una mica."
+ ],
+ "tour_pyramid_top": [
+  "A dalt: mantega i oli – i llaminadures, pastissos, patates xips i refrescos. D'això en mengem només una mica. L'oli és millor que la mantega, i les llaminadures són per de tant en tant."
+ ],
+ "tour_pyramid_water": [
+  "I aigua per beure quan tens set."
+ ],
+ "tour_pyramid_plate": [
+  "Molts països ara dibuixen un plat en lloc d'una piràmide – els mateixos consells, dibuixats d'una altra manera."
+ ],
+ "tour_plate_intro": [
+  "Un bon plat té tres parts."
+ ],
+ "tour_plate_vegetables": [
+  "La meitat són verdures – i fruita també."
+ ],
+ "tour_plate_starch": [
+  "Un quart és pa, patates, arròs o pasta – integral si pot ser."
+ ],
+ "tour_plate_protein": [
+  "Un quart és carn, peix, ous, mongetes o llenties."
+ ],
+ "tour_plate_drink": [
+  "Per beure: aigua – o un got de llet."
+ ],
+ "tour_plate_examples": [
+  "Aquí tens alguns exemples d'àpats variats:"
+ ],
+ "meal_1": [
+  "Croquetes de peix amb patates i amanida de pastanaga."
+ ],
+ "meal_2": [
+  "Pasta amb salsa bolonyesa i una amanida gran."
+ ],
+ "meal_3": [
+  "Pollastre al curri amb arròs i bròquil."
+ ],
+ "meal_4": [
+  "Pa integral amb ou, cogombre i pebrot."
+ ],
+ "meal_5": [
+  "Llenties estofades amb pa."
+ ],
+ "meal_6": [
+  "Salmó amb patates i pèsols."
+ ],
+ "meal_7": [
+  "Un saltat al wok de verdures amb fideus i tofu."
+ ],
+ "meal_8": [
+  "Farinetes de civada amb poma i un got de llet."
+ ],
+ "tour_offer": [
+  "Practiquem {topic}?"
+ ],
+ "tour_bye": [
+  "Molt bé – ara ja ho saps!"
+ ],
+ "qa_offer_tour": [
+  "Vols que t'ho expliqui amb un dibuix?"
+ ],
+ "qa_varied_meal": [
+  "Un àpat variat té una mica de tot: la meitat verdures, un quart pa, patates, arròs o pasta, i un quart carn, peix, ous o llegums. I aigua per beure."
+ ],
+ "qa_meal_example": [
+  "Per exemple: {meal}"
+ ],
+ "qa_rich_in": [
+  "Molts aliments en tenen, sobretot {foods}."
+ ],
+ "qa_compare": [
+  "Té més {nutrient} {more}."
+ ],
+ "qa_in_piece": [
+  "{piece} de {grams} grams té {in_piece} de {nutrient} – això són {in_100} per cada 100 grams."
+ ],
+ "qa_in_piece_energy": [
+  "{piece} de {grams} grams dona {in_piece} – això són {in_100} per cada 100 grams."
+ ],
+ "qa_in_100": [
+  "Per cada 100 grams, {plain} té {in_100} de {nutrient}."
+ ],
+ "qa_in_100_energy": [
+  "Per cada 100 grams, {plain} dona {in_100}."
+ ],
+ "qa_almost_none": [
+  "Gairebé no hi ha {nutrient} dins {plain}."
+ ],
+ "qa_what_in": [
+  "Per cada 100 grams, {plain} té {kcal}, {protein} de proteïna, {carbohydrate} d'hidrats de carboni, {fat} de greix i {fibre} de fibra."
+ ],
+ "qa_vitamin_c": [
+  "La vitamina C ajuda el cos a estar sa, a curar ferides i a absorbir el ferro."
+ ],
+ "qa_vitamin_d": [
+  "La vitamina D ajuda el cos a fer servir el calci, perquè els ossos i les dents estiguin forts. A l'estiu, el sol fabrica vitamina D a la teva pell."
+ ],
+ "qa_vitamin_a": [
+  "La vitamina A és bona per als ulls – sobretot per veure a les fosques – i per a la pell."
+ ],
+ "qa_vitamin_b12": [
+  "El cos necessita vitamina B12 per a la sang i els nervis. És gairebé només al menjar que ve dels animals: carn, peix, ous i llet."
+ ],
+ "qa_folate": [
+  "El cos necessita folat per fer cèl·lules noves i sang."
+ ],
+ "qa_calcium": [
+  "El calci construeix ossos i dents forts."
+ ],
+ "qa_iron": [
+  "El ferro ajuda la sang a portar oxigen per tot el cos."
+ ],
+ "qa_salt": [
+  "La sal dona gust, i el cos en necessita una mica. Molta sal no és bona per a la pressió de la sang."
+ ],
+ "qa_sugar": [
+  "El sucre dona energia ràpida però no vitamines. La fruita també té sucre, però amb fibra i vitamines. I als microbis de la boca els encanta el sucre, així que poden sortir càries."
+ ],
+ "qa_e_numbers": [
+  "Els números E són additius aprovats a la UE – la E és d'Europa. Alguns es fan en una fàbrica, d'altres són a la natura: l'E300 és vitamina C, i l'E330 és l'àcid de la llimona. Hi ha normes sobre quant se'n pot fer servir. Digues-me un número E i et dic què és."
+ ],
+ "qa_additives": [
+  "Els additius es posen al menjar per donar-li color, mantenir-lo fresc, espessir-lo o donar-li gust. A l'envàs surten amb un nom o un número E – i molts també són a la natura."
+ ],
+ "qa_sweeteners": [
+  "Els edulcorants tenen gust dolç sense ser sucre. Alguns es fan en una fàbrica, com l'aspartam i la sucralosa, d'altres vénen de plantes, com l'estèvia. Gairebé no donen energia."
+ ],
+ "qa_e_known": [
+  "{code} és {name}: {what}"
+ ],
+ "qa_e_kind": [
+  "{code} és {name} – {kind}."
+ ],
+ "qa_e_more": [
+  "I {n} més."
+ ],
+ "e_kind_colour": [
+  "normalment un colorant que dona color al menjar"
+ ],
+ "e_kind_preservative": [
+  "normalment un conservant que manté el menjar fresc més temps"
+ ],
+ "e_kind_antioxidant": [
+  "normalment un antioxidant o un àcid que manté el menjar fresc i dona gust àcid"
+ ],
+ "e_kind_thickener": [
+  "normalment un espessidor, un estabilitzant o un emulsionant que dona la textura adequada"
+ ],
+ "e_kind_acidity": [
+  "normalment un àcid, una base o alguna cosa contra els grumolls"
+ ],
+ "e_kind_flavour": [
+  "normalment un potenciador del gust"
+ ],
+ "e_kind_sweetener_glaze": [
+  "normalment un edulcorant, un agent de recobriment o un gas de l'envàs"
+ ],
+ "e_kind_other": [
+  "normalment un midó modificat o un altre ajudant"
+ ],
+ "e_e100": [
+  "un colorant groc de l'espècia cúrcuma."
+ ],
+ "e_e120": [
+  "un colorant vermell fet d'insectes petits, la cotxinilla."
+ ],
+ "e_e150a": [
+  "caramel – color marró de sucre escalfat."
+ ],
+ "e_e160a": [
+  "un colorant taronja – el mateix que fa taronges les pastanagues."
+ ],
+ "e_e162": [
+  "un colorant vermell de la remolatxa."
+ ],
+ "e_e170": [
+  "guix – un colorant blanc que també dona calci."
+ ],
+ "e_e200": [
+  "un conservant que manté lluny la floridura."
+ ],
+ "e_e202": [
+  "un conservant que manté lluny la floridura."
+ ],
+ "e_e211": [
+  "un conservant que es fa servir sobretot en begudes i salses àcides."
+ ],
+ "e_e220": [
+  "un conservant que es fa servir al vi i la fruita seca."
+ ],
+ "e_e250": [
+  "es fa servir en embotits i salsitxes – manté lluny microbis perillosos i manté vermella la carn."
+ ],
+ "e_e260": [
+  "l'àcid del vinagre."
+ ],
+ "e_e270": [
+  "un àcid que també apareix quan la llet es torna iogurt."
+ ],
+ "e_e290": [
+  "diòxid de carboni – les bombolles dels refrescos."
+ ],
+ "e_e300": [
+  "és vitamina C. Manté el menjar fresc."
+ ],
+ "e_e306": [
+  "és vitamina E. Manté frescos els greixos."
+ ],
+ "e_e322": [
+  "una cosa que fa que es barregin el greix i l'aigua – és al rovell d'ou i a la soja."
+ ],
+ "e_e330": [
+  "l'àcid de la llimona. Dona gust àcid i manté el menjar fresc."
+ ],
+ "e_e334": [
+  "un àcid del raïm."
+ ],
+ "e_e401": [
+  "un espessidor d'algues brunes."
+ ],
+ "e_e406": [
+  "un gelificant d'algues vermelles."
+ ],
+ "e_e407": [
+  "un espessidor d'algues vermelles."
+ ],
+ "e_e410": [
+  "un espessidor de les llavors del garrofer."
+ ],
+ "e_e412": [
+  "un espessidor de la llavor de guar."
+ ],
+ "e_e415": [
+  "un espessidor que fan els bacteris amb sucre."
+ ],
+ "e_e422": [
+  "una cosa que manté el menjar tou i sucós."
+ ],
+ "e_e440": [
+  "un gelificant de les pomes i els cítrics – fa que qualli la melmelada."
+ ],
+ "e_e471": [
+  "un emulsionant fet de greix – fa que es barregin el greix i l'aigua."
+ ],
+ "e_e500": [
+  "entre d'altres el bicarbonat, que fa pujar els pastissos."
+ ],
+ "e_e503": [
+  "l'amoníac de rebosteria, que fa pujar les galetes."
+ ],
+ "e_e621": [
+  "un potenciador del gust que dona umami – el glutamat també és als tomàquets i el formatge."
+ ],
+ "e_e901": [
+  "cera d'abella, que fa brillar els caramels."
+ ],
+ "e_e903": [
+  "cera de fulles de palmera, que fa brillar els caramels."
+ ],
+ "e_e920": [
+  "una cosa que fa que la massa sigui més fàcil de treballar."
+ ],
+ "e_e950": [
+  "un edulcorant artificial – molt més dolç que el sucre, gairebé sense energia."
+ ],
+ "e_e951": [
+  "un edulcorant artificial – molt més dolç que el sucre, gairebé sense energia. Conté fenilalanina, i l'envàs ho ha de dir."
+ ],
+ "e_e954": [
+  "un edulcorant artificial – molt més dolç que el sucre, gairebé sense energia."
+ ],
+ "e_e955": [
+  "un edulcorant artificial – molt més dolç que el sucre, gairebé sense energia."
+ ],
+ "e_e960": [
+  "un edulcorant de la planta de l'estèvia."
+ ],
+ "e_e965": [
+  "un edulcorant, un tipus de poliol. Si en menges molt, et pot fer mal de panxa."
+ ],
+ "e_e967": [
+  "un edulcorant, un tipus de poliol que cuida les dents. Si en menges molt, et pot fer mal de panxa."
+ ],
+ "goal_a_varied_meal": [
+  "un àpat variat"
+ ],
+ "goal_what_is_in_the_food": [
+  "el que hi ha al menjar"
+ ],
+ "goal_vitamins_and_fibre": [
+  "vitamines i fibra"
+ ],
+ "goal_all_that_is_in_the_food": [
+  "tot el que hi ha al menjar"
+ ],
+ "write_q_food_group": [
+  "{food} → ?"
+ ],
+ "write_q_compare": [
+  "{nutrient}: {a} / {b}"
+ ],
+ "write_q_plate": [
+  "{on_plate} + ?"
+ ],
+ "write_q_convert": [
+  "{amount} = ? {unit}"
+ ],
+ "write_q_scale": [
+  "{have} {ingredient}: {base} → {people}"
+ ],
+ "write_q_scene": [
+  "Què fas?"
+ ],
+ "qa_source": [
+  "Els números són de {source}."
+ ]
+}

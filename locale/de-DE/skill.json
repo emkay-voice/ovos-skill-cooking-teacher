@@ -1,0 +1,38 @@
+{
+ "skill_id": "ovos-skill-cooking-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-cooking-teacher",
+ "package_name": "ovos-skill-cooking-teacher",
+ "pip_spec": "ovos-skill-cooking-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Kochlehrer",
+ "description": "Ein geduldiger Kochlehrer: sicher in der Küche, saubere Hände und rohes Fleisch, die Lebensmittelgruppen, Messen – und gemeinsam ein Rezept kochen, Schritt für Schritt, mit den Kochbüchern des Rezepthelfers.",
+ "examples": [
+  "Bring mir Kochen bei.",
+  "Bring mir Sicherheit in der Küche bei.",
+  "Lass uns die Lebensmittelgruppen üben.",
+  "Lass uns zusammen Pfannkuchen machen.",
+  "Ist eine Tomate ein Obst?",
+  "Wie viele Teelöffel sind ein Esslöffel?",
+  "Wie hackt man eine Zwiebel?",
+  "Was mache ich, wenn das Öl Feuer fängt?",
+  "Soll man rohes Hähnchen abspülen?",
+  "Was ist die Ernährungspyramide?",
+  "Wie viel Eiweiß ist in einem Ei?",
+  "Was ist E330?",
+  "Geh die Ernährungspyramide durch.",
+  "Was ist eine abwechslungsreiche Mahlzeit?",
+  "Was macht Vitamin C?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "cooking",
+  "food",
+  "recipes",
+  "food-safety",
+  "teacher",
+  "kids"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-cooking-teacher/main/icon.png"
+}

@@ -1,0 +1,1583 @@
+{
+ "subject": [
+  "sukaldaritza eta janaria"
+ ],
+ "topic_safe_or_not": [
+  "segurtasuna eta higienea sukaldean"
+ ],
+ "topic_food_group": [
+  "elikagai-taldeak"
+ ],
+ "topic_measure": [
+  "neurriak sukaldean"
+ ],
+ "intro_safe_or_not": [
+  "Sukaldean gauza batzuk jakin behar dira, inor ez dadin min hartu edo gaixotu. Egoera txiki bat kontatuko dizut, eta zuk zer egingo zenukeen esango didazu."
+ ],
+ "intro_food_group": [
+  "Elikagaiak taldeetan banatzen dira, gorputzari ematen diotenaren arabera: barazkiak, fruta, ogia eta patatak, haragia eta arraina, esnea eta gazta, gantzak – eta gozokiak. Plateraren zatirik handiena lehenengoak izan behar dira."
+ ],
+ "intro_measure": [
+  "Errezetek koilarekin, dezilitroekin eta gramoekin neurtzen dute. Koilarakada bat 15 mililitro da, koilaratxo bat 5, eta dezilitro bat 100."
+ ],
+ "q_food_group": [
+  "Zein elikagai-taldetan doa {food}: {choices}?",
+  "Eta {food}? Zein taldetakoa da: {choices}?"
+ ],
+ "step_food_is_in": [
+  "Platerean, {food} talde honetan doa: {group}."
+ ],
+ "step_about_group_vegetables": [
+  "Barazkiek bitaminak eta zuntza ematen dituzte – bete platerearen erdia barazkiz eta frutaz."
+ ],
+ "step_about_group_fruit": [
+  "Frutak ere bitaminak eta zuntza ematen ditu, eta ona da gose pixka bat duzunean."
+ ],
+ "step_about_group_starch": [
+  "Ogiak eta patatek – eta arrozak, pastak eta oloak – energia ematen diote gorputzari. Integralak denbora gehiagoz asetzen zaitu."
+ ],
+ "step_about_group_protein": [
+  "Haragiak eta arrainak – eta arrautzek, babarrunek eta dilistek – proteina ematen dute, gorputza eraikitzen duena."
+ ],
+ "step_about_group_dairy": [
+  "Esneak eta gaztak – eta jogurtak – kaltzioa ematen dute hezur sendoetarako, eta proteina."
+ ],
+ "step_about_group_fat": [
+  "Gantz pixka bat behar da, hobe olioak. Gurina eta olioa kantitate txikian doaz janarian."
+ ],
+ "step_about_group_treats": [
+  "Gozokiak noizean behin jateko dira – azukre edo gantz asko ematen dute, eta beste gauza gutxi."
+ ],
+ "step_why_tomato": [
+  "Botanikari batek esango dizu tomatea fruitu bat dela, haziak dituelako – baina sukaldean eta platerean barazki gisa kontatzen da."
+ ],
+ "step_why_potato": [
+  "Patatak lur azpian hazten dira barazkiak bezala, baina batez ere almidoia dira, beraz ogiarekin, arrozarekin eta pastarekin kontatzen dira."
+ ],
+ "step_why_beans": [
+  "Babarrunak landareak dira, baina proteinaz beteta daude, beraz haragiarekin eta arrainarekin kontatzen dira – haragiaren ordezko ona."
+ ],
+ "step_why_lentils": [
+  "Dilistak proteinaz beteta daude, babarrunak bezala, beraz haragiarekin eta arrainarekin kontatzen dira."
+ ],
+ "step_why_cheese": [
+  "Gaztak proteina asko du, baina esnez egiten da, beraz esnearen eta gaztaren taldean doa."
+ ],
+ "hint_group_vegetables": [
+  "Baratzean edo soroan hazten da, eta ez da gozoa fruta bezala."
+ ],
+ "hint_group_fruit": [
+  "Gozoa da eta zuhaitz edo zuhaixka batean hazten da."
+ ],
+ "hint_group_starch": [
+  "Energia ematen du – ogiak bezala."
+ ],
+ "hint_group_protein": [
+  "Proteinaz beteta dago, giharrak eraikitzen dituena."
+ ],
+ "hint_group_dairy": [
+  "Esnetik dator."
+ ],
+ "hint_group_fat": [
+  "Pixka bat bakarrik erabiltzen da, zartaginean edo ogian."
+ ],
+ "hint_group_treats": [
+  "Noizean behin jateko da."
+ ],
+ "mistake_tricky_tomato": [
+  "Jende askok hori uste du! Botanikariek fruitua dela diote – baina platerean barazkia da."
+ ],
+ "mistake_tricky_potato": [
+  "Ia denek hori uste dute – baina patatak ogiarekin kontatzen dira, batez ere almidoia direlako."
+ ],
+ "mistake_tricky_beans": [
+  "Landareak dira, bai – baina proteinaz beteta daude, beraz haragiarekin eta arrainarekin kontatzen dira."
+ ],
+ "mistake_tricky_lentils": [
+  "Landareak dira – baina proteinaz beteta, beraz haragiarekin eta arrainarekin kontatzen dira."
+ ],
+ "mistake_tricky_cheese": [
+  "Gaztak proteina asko du, egia – baina esnez egiten da."
+ ],
+ "q_convert": [
+  "{amount}: zenbat {unit} dira?",
+  "Zenbat {unit} dira {amount}?"
+ ],
+ "step_one_is": [
+  "{one} = {one_is}."
+ ],
+ "step_times": [
+  "{n} bider {factor} = {answer}. Beraz, {amount} = {result}."
+ ],
+ "ask_times": [
+  "Zenbat da {n} bider {factor}?"
+ ],
+ "hint_times": [
+  "Biderkatu {n} eta {factor}."
+ ],
+ "mistake_same_number": [
+  "Gogoratu: {amount} {n} baino {unit} gehiago dira – biderkatu behar da."
+ ],
+ "mistake_only_one": [
+  "Hori bakarra da. {n} dituzu."
+ ],
+ "q_scale": [
+  "Errezeta bat, {base}: {have} {ingredient}. Zenbat behar duzu honetarako: {people}?"
+ ],
+ "step_per_person": [
+  "Lehenik pertsona bat: zatitu {n_base} artean, hau da {per}."
+ ],
+ "step_for_people": [
+  "Honetarako, {people}: {per} bider {n_people} = {total}."
+ ],
+ "ask_for_people": [
+  "Zenbat da {per} bider {n_people}?"
+ ],
+ "hint_per_person": [
+  "Lehenik, jakin pertsona batek zer behar duen."
+ ],
+ "mistake_forgot_divide": [
+  "Hori errezeta osoa da {n_people} aldiz. Zatitu lehenik {n_base} artean, pertsona bat aurkitzeko."
+ ],
+ "mistake_added_people": [
+  "Batzea ez da nahikoa – lehenik jakin pertsona batek zer behar duen, eta gero biderkatu."
+ ],
+ "people_one": [
+  "pertsona bat"
+ ],
+ "people_many": [
+  "{n} pertsona"
+ ],
+ "q_scene": [
+  "{scene} {choices}?"
+ ],
+ "scene_before_cooking": [
+  "Sukaldatzen hastera zoaz. Zer egiten duzu lehenik:"
+ ],
+ "scene_hot_dish": [
+  "Erretilu bat atera behar da labe berotik. Nola hartzen duzu:"
+ ],
+ "scene_knife_fingers": [
+  "Azenario bat mozten ari zara. Nola jartzen dituzu azenarioari eusten dion eskuko hatzak:"
+ ],
+ "scene_pan_handle": [
+  "Lapiko bat dago sutan. Nora begira egon behar du kirtenak:"
+ ],
+ "scene_raw_chicken_hands": [
+  "Oilasko gordina ukitu duzu. Eta orain zer:"
+ ],
+ "scene_fat_fire": [
+  "Zartaginaren olioak su hartu du! Zer egiten duzu:"
+ ],
+ "scene_raw_chicken_board": [
+  "Oilasko gordina moztu duzu ohol batean. Orain letxuga moztu behar da:"
+ ],
+ "scene_leftovers": [
+  "Afaritik janaria soberan geratu da. Zer egiten duzu harekin:"
+ ],
+ "scene_thaw": [
+  "Oilasko izoztua desizoztu behar da biharko. Non:"
+ ],
+ "scene_rinse_chicken": [
+  "Oilasko gordina garbitu behar al da txorrotaren azpian kozinatu aurretik:"
+ ],
+ "scene_best_before": [
+  "Jogurtak 'kontsumitu lehentasunez' data pasatu du. Zer egiten duzu:"
+ ],
+ "scene_use_by": [
+  "Haragi xehatuak iraungitze-data pasatu du. Zer egiten duzu:"
+ ],
+ "step_why_before_cooking": [
+  "Esku garbiek mikrobioak janaritik urrun mantentzen dituzte: ura eta xaboia, 20 segundo inguru."
+ ],
+ "step_why_hot_dish": [
+  "Labeko eskularruek beroa geldiarazten dute. Zapi heze bat lurrun bero bihurtzen da eta erre egiten du."
+ ],
+ "step_why_knife_fingers": [
+  "Tolestu hatz-muturrak barrurantz, atzapar baten moduan: labana koskorretan zehar irristatzen da eta ez da inoiz hatz-muturretara iristen."
+ ],
+ "step_why_pan_handle": [
+  "Kanpora irteten den kirten bat kolpatu edo norbaitek heldu egiten dio, eta janari beroa erori egiten da. Barrurantz ez du traba egiten."
+ ],
+ "step_why_raw_chicken_hands": [
+  "Oilasko gordinak gaixotzen zaituzten mikrobioak izan ditzake. Garbitu eskuak xaboiarekin beste ezer ukitu aurretik."
+ ],
+ "step_why_fat_fire": [
+  "Itzali sua eta jarri tapa bat – airerik gabe, sua itzali egiten da. Inoiz ez ura: olio sutan lehertu egiten da. Zabaltzen bada, irten eta deitu 112ra."
+ ],
+ "step_why_raw_chicken_board": [
+  "Oilasko gordinaren mikrobioak letxugara pasatuko lirateke, eta hori ez da kozinatzen. Garbitu ondo ohola edo erabili garbi bat."
+ ],
+ "step_why_leftovers": [
+  "Mikrobioak azkar hazten dira giro-tenperaturan. Hozkailura bi ordu baino lehen."
+ ],
+ "step_why_thaw": [
+  "Hozkailuan hotz mantentzen da desizozten den bitartean, beraz ez da mikroborik hazten. Pentsa ezazu aurretik – egun bat behar da."
+ ],
+ "step_why_rinse_chicken": [
+  "Ez: garbitzean, mikrobioak harraska osora zipriztintzen dira. Ondo kozinatzeak hiltzen ditu."
+ ],
+ "step_why_best_before": [
+  "'Kontsumitu lehentasunez' kalitateari buruzkoa da. Askotan ondo dago gero ere – begiratu, usaindu eta dastatu pixka bat lehenik."
+ ],
+ "step_why_use_by": [
+  "Iraungitze-data segurtasunari buruzkoa da. Data horren ondoren gaixotu zaitzake, itxura ona izan arren – bota ezazu."
+ ],
+ "hint_before_cooking": [
+  "Pentsa zure eskuetako mikrobioetan."
+ ],
+ "hint_hot_dish": [
+  "Zerk urruntzen du beroa zure eskuetatik?"
+ ],
+ "hint_knife_fingers": [
+  "Nora joango litzateke labana irristatuko balitz?"
+ ],
+ "hint_pan_handle": [
+  "Pentsa ondotik pasatzen den norbaitengan."
+ ],
+ "hint_raw_chicken_hands": [
+  "Oilasko gordinak mikrobioak izan ditzake."
+ ],
+ "hint_fat_fire": [
+  "Suak airea behar du."
+ ],
+ "hint_raw_chicken_board": [
+  "Letxuga ez da kozinatzen."
+ ],
+ "hint_leftovers": [
+  "Mikrobioei beroa gustatzen zaie."
+ ],
+ "hint_thaw": [
+  "Non dago hotz?"
+ ],
+ "hint_rinse_chicken": [
+  "Pentsa zipriztinetan."
+ ],
+ "hint_best_before": [
+  "'Lehentasunez' zein ona dagoen da."
+ ],
+ "hint_use_by": [
+  "Iraungitze-data segurtasuna da."
+ ],
+ "choice_wash_hands": [
+  "eskuak garbitu"
+ ],
+ "choice_just_start": [
+  "zuzenean hasi"
+ ],
+ "choice_oven_mitts": [
+  "labeko eskularruekin"
+ ],
+ "choice_bare_hands": [
+  "eskuekin"
+ ],
+ "choice_wet_cloth": [
+  "zapi heze batekin"
+ ],
+ "choice_claw": [
+  "tolestuta, atzapar baten moduan"
+ ],
+ "choice_flat": [
+  "zabalik azenarioaren gainean"
+ ],
+ "choice_handle_in": [
+  "barrurantz, sutegiaren gainean"
+ ],
+ "choice_handle_out": [
+  "kanporantz"
+ ],
+ "choice_wipe_apron": [
+  "amantalean garbitu"
+ ],
+ "choice_go_on": [
+  "jarraitu"
+ ],
+ "choice_lid_on": [
+  "sua itzali eta tapa jarri"
+ ],
+ "choice_water": [
+  "ura bota"
+ ],
+ "choice_carry": [
+  "zartagina kanpora eraman"
+ ],
+ "choice_clean_board": [
+  "ohola garbitu edo garbi bat erabili"
+ ],
+ "choice_same_board": [
+  "ohol bera erabili"
+ ],
+ "choice_fridge_soon": [
+  "laster hozkailuan sartu"
+ ],
+ "choice_counter_night": [
+  "gau osoan kanpoan utzi"
+ ],
+ "choice_in_fridge": [
+  "hozkailuan"
+ ],
+ "choice_on_counter": [
+  "sukaldeko mahaian"
+ ],
+ "choice_yes": [
+  "bai"
+ ],
+ "choice_no": [
+  "ez"
+ ],
+ "choice_look_smell": [
+  "lehenik begiratu, usaindu eta dastatu"
+ ],
+ "choice_throw_out": [
+  "bota"
+ ],
+ "group_vegetables": [
+  "barazkiak"
+ ],
+ "group_fruit": [
+  "fruta"
+ ],
+ "group_starch": [
+  "ogia eta patatak"
+ ],
+ "group_protein": [
+  "haragia eta arraina"
+ ],
+ "group_dairy": [
+  "esnea eta gazta"
+ ],
+ "group_fat": [
+  "gantzak"
+ ],
+ "group_treats": [
+  "gozokiak"
+ ],
+ "food_carrot": [
+  "azenario bat"
+ ],
+ "food_broccoli": [
+  "brokolia"
+ ],
+ "food_cucumber": [
+  "pepino bat"
+ ],
+ "food_lettuce": [
+  "letxuga"
+ ],
+ "food_onion": [
+  "tipula bat"
+ ],
+ "food_tomato": [
+  "tomate bat"
+ ],
+ "food_pepper": [
+  "piper bat"
+ ],
+ "food_apple": [
+  "sagar bat"
+ ],
+ "food_banana": [
+  "platano bat"
+ ],
+ "food_orange": [
+  "laranja bat"
+ ],
+ "food_strawberry": [
+  "marrubi bat"
+ ],
+ "food_pear": [
+  "udare bat"
+ ],
+ "food_bread": [
+  "ogia"
+ ],
+ "food_rye_bread": [
+  "zekale-ogia"
+ ],
+ "food_rice": [
+  "arroza"
+ ],
+ "food_pasta": [
+  "pasta"
+ ],
+ "food_oats": [
+  "olo-malutak"
+ ],
+ "food_potato": [
+  "patata bat"
+ ],
+ "food_chicken": [
+  "oilaskoa"
+ ],
+ "food_fish": [
+  "arraina"
+ ],
+ "food_egg": [
+  "arrautza bat"
+ ],
+ "food_beans": [
+  "babarrunak"
+ ],
+ "food_lentils": [
+  "dilistak"
+ ],
+ "food_milk": [
+  "esnea"
+ ],
+ "food_cheese": [
+  "gazta"
+ ],
+ "food_yoghurt": [
+  "jogurta"
+ ],
+ "food_butter": [
+  "gurina"
+ ],
+ "food_oil": [
+  "olioa"
+ ],
+ "food_sweets": [
+  "gozokiak"
+ ],
+ "food_cake": [
+  "tarta"
+ ],
+ "food_fizzy_drink": [
+  "freskagarriak"
+ ],
+ "ing_flour": [
+  "irina"
+ ],
+ "ing_sugar": [
+  "azukre"
+ ],
+ "ing_butter": [
+  "gurin"
+ ],
+ "ing_milk": [
+  "esne"
+ ],
+ "ing_oats": [
+  "olo-maluta"
+ ],
+ "ing_egg": [
+  "arrautza"
+ ],
+ "unit_one_tbsp": [
+  "koilarakada"
+ ],
+ "unit_many_tbsp": [
+  "koilarakada"
+ ],
+ "unit_one_tsp": [
+  "koilaratxo"
+ ],
+ "unit_many_tsp": [
+  "koilaratxo"
+ ],
+ "unit_one_ml": [
+  "mililitro"
+ ],
+ "unit_many_ml": [
+  "mililitro"
+ ],
+ "unit_one_dl": [
+  "dezilitro"
+ ],
+ "unit_many_dl": [
+  "dezilitro"
+ ],
+ "unit_one_l": [
+  "litro"
+ ],
+ "unit_many_l": [
+  "litro"
+ ],
+ "unit_one_g": [
+  "gramo"
+ ],
+ "unit_many_g": [
+  "gramo"
+ ],
+ "unit_food_one_g": [
+  "gramo"
+ ],
+ "unit_food_many_g": [
+  "gramo"
+ ],
+ "unit_food_one_dl": [
+  "dezilitro"
+ ],
+ "unit_food_many_dl": [
+  "dezilitro"
+ ],
+ "tech_name_chop": [
+  "txikitzea"
+ ],
+ "tech_name_dice": [
+  "dadotan moztea"
+ ],
+ "tech_name_slice": [
+  "xerratan moztea"
+ ],
+ "tech_name_peel": [
+  "zuritzea"
+ ],
+ "tech_name_grate": [
+  "birrintzea"
+ ],
+ "tech_name_whisk": [
+  "irabiatzea"
+ ],
+ "tech_name_knead": [
+  "oratzea"
+ ],
+ "tech_name_simmer": [
+  "su motelean egitea"
+ ],
+ "tech_name_fry": [
+  "frijitzea"
+ ],
+ "tech_name_thicken": [
+  "saltsa loditzea"
+ ],
+ "tech_name_boil": [
+  "irakitea"
+ ],
+ "tech_chop_1": [
+  "Txikitzeko: moztu janaria zerrenda meheetan, gero zeharka, eta gero kulunkatu labana aurrera eta atzera zati txikien gainean."
+ ],
+ "tech_chop_2": [
+  "Tipula baterako: erditik moztu sustraitik, zuritu, etzan eta moztu sustrairantz, gero zeharka. Sustraiak elkarrekin eusten dio."
+ ],
+ "tech_chop_3": [
+  "Eutsi beste eskuko hatzak tolestuta, atzapar baten moduan."
+ ],
+ "tech_dice_1": [
+  "Dadotan mozteko: moztu xerrak, etzan eta moztu zerrendak, eta gero moztu zerrendak zeharka dado txikitan."
+ ],
+ "tech_dice_2": [
+  "Saiatu tamaina berekoak izan daitezen, horrela berdin egiten dira. Hatzak tolestuta, atzapar baten moduan."
+ ],
+ "tech_slice_1": [
+  "Xerratan mozteko: moztu zuzen behera, zeharka, lodiera berarekin aldi bakoitzean."
+ ],
+ "tech_slice_2": [
+  "Moztu lehenik alde lau bat, horrela geldi geratzen da oholean. Hatzak tolestuta, atzapar baten moduan."
+ ],
+ "tech_peel_1": [
+  "Zuritzeko: eutsi ondo barazkiari eta pasatu zurigailua zugandik urrunduz, luzetara."
+ ],
+ "tech_peel_2": [
+  "Biratu pixka bat aldi bakoitzean, azal guztia kendu arte."
+ ],
+ "tech_grate_1": [
+  "Birrintzeko: eutsi birringailua geldi ohol baten gainean eta igurtzi janaria behera zuloen gainetik."
+ ],
+ "tech_grate_2": [
+  "Gelditu hatzak zuloetara hurbildu aurretik – azken zatitxoa gera daiteke."
+ ],
+ "tech_whisk_1": [
+  "Irabiatzeko: makurtu ontzia pixka bat eta mugitu irabiagailua azkar biribilka, altxatuz airea sar dadin."
+ ],
+ "tech_whisk_2": [
+  "Esnegaina prest dago punta bigunak egiten dituenean – gelditu gurin bihurtu aurretik."
+ ],
+ "tech_knead_1": [
+  "Oratzeko: bultzatu orea eskuaren oinarriarekin, tolestu atzera, eman laurden bira bat, eta berriro."
+ ],
+ "tech_knead_2": [
+  "Jarraitu hamar minutu inguru, leun egon arte eta sakatzean bere lekura itzuli arte."
+ ],
+ "tech_simmer_1": [
+  "Su motelean egiteko: irakin arte eraman, eta gero jaitsi sua burbuila txikiak noizean behin bakarrik igo arte."
+ ],
+ "tech_fry_1": [
+  "Frijitzeko: berotu lehenik zartagina olio edo gurin pixka batekin, gero jarri janaria – txirrintsa egin behar du."
+ ],
+ "tech_fry_2": [
+  "Ez jarri gehiegi aldi berean, eta utzi kirtena barrurantz."
+ ],
+ "tech_thicken_1": [
+  "Saltsa loditzeko: urtu irin edo arto-irin pixka bat ur hotzean, eta gero irabiatu saltsa beroan."
+ ],
+ "tech_thicken_2": [
+  "Utzi irakiten une batez nahasten duzun bitartean – horrela loditzen da."
+ ],
+ "tech_boil_1": [
+  "Irakiteko: burbuila handiak denbora guztian. Tapa jarrita, lehenago irakiten du eta argindar gutxiago gastatzen du."
+ ],
+ "tech_boil_2": [
+  "Lurrunak erre egiten du – altxatu tapa zugandik urrunduz."
+ ],
+ "cook_intro": [
+  "Egin dezagun elkarrekin: {title}!",
+  "{title} – egin dezagun elkarrekin."
+ ],
+ "cook_hands": [
+  "Lehenik eskuak garbitzen ditugu xaboiarekin – 20 segundo inguru. Ile luzea, bilduta."
+ ],
+ "cook_grown_up": [
+  "Eta eskatu heldu bati zurekin egoteko – batez ere labanekin, suarekin eta labearekin."
+ ],
+ "cook_find": [
+  "Gero, behar dugun guztia aterako dugu:"
+ ],
+ "cook_ready": [
+  "Esan iezadazu dena duzunean.",
+  "Esan 'prest' dena kanpoan dagoenean."
+ ],
+ "cook_how": [
+  "Urratsez urrats joango naiz. Esan 'hurrengoa' prest zaudenean, eta 'berriro' errepikatu behar badut."
+ ],
+ "cook_back": [
+  "Kaixo berriro – {title}! {n}. urratsean geunden."
+ ],
+ "cook_knife_grown_up": [
+  "Urrats honetan labana zorrotza erabiltzen da – ziurtatu heldu bat zurekin dagoela."
+ ],
+ "cook_offer_show": [
+  "Urrats honetan: {technique}. Nola egiten den erakutsiko dizut?"
+ ],
+ "cook_raw_meat": [
+  "Hemen haragia edo arraina dago. Gordina bada, garbitu eskuak ukitu ondoren, eta erabili ohol bat horretarako bakarrik."
+ ],
+ "cook_raw_egg": [
+  "Hemen arrautza dago – garbitu eskuak arrautza gordinak hautsi ondoren."
+ ],
+ "cook_step": [
+  "{n}. urratsa: {text}"
+ ],
+ "cook_step_last": [
+  "Azken urratsa, {n}.a: {text}"
+ ],
+ "cook_done": [
+  "Oso ondo – prest dago: {title}!",
+  "Hementxe: {title}. Oso ondo!"
+ ],
+ "cook_learned": [
+  "Gaur hau ikasi duzu: {techniques}."
+ ],
+ "cook_clean": [
+  "Orain jaso eta ontziak garbituko ditugu – hori ere sukaldaritzaren parte da."
+ ],
+ "need_recipe_helper": [
+  "Errezetetarako errezeta-laguntzailea behar dut – dendatik instala daiteke."
+ ],
+ "cook_no_recipe": [
+  "Ez dut errezetarik aurkitu honetarako: {dish}."
+ ],
+ "cook_which": [
+  "Zein errezeta egingo dugu? Esan, adibidez, 'egin ditzagun krepeak elkarrekin'."
+ ],
+ "qa_fat_fire": [
+  "Itzali sua eta jarri tapa bat zartaginean – airerik gabe, sua itzali egiten da. Inoiz ez ura: olio sutan lehertu egiten da. Ez mugitu zartagina. Sua zabaltzen bada, atera denak kanpora eta deitu 112ra."
+ ],
+ "qa_rinse_chicken": [
+  "Ez – oilasko gordina garbitzeak mikrobioak harraska osora zipriztintzen ditu. Ondo kozinatzeak hiltzen ditu. AEBetako USDA agentziaren aholkua da."
+ ],
+ "qa_chicken_temp": [
+  "Oilaskoak ondo egina egon behar du: 74 °C zatirik lodienean, batere arrosarik gabe eta zuku gardenarekin. AEBetako USDA agentziaren aholkua da."
+ ],
+ "qa_fridge_temp": [
+  "Hozkailuak 4 °C-tan edo hotzago egon behar du. AEBetako USDA agentziaren aholkua da."
+ ],
+ "qa_thaw": [
+  "Desizoztu hozkailuan – hotz mantentzen da, beraz ez da mikroborik hazten. Egun bat inguru behar da, beraz pentsa ezazu aurretik. AEBetako USDA agentziaren aholkua da."
+ ],
+ "qa_leftovers": [
+  "Hoztu soberakinak azkar: hozkailura bi ordu baino lehen. AEBetako USDA agentziaren aholkua da."
+ ],
+ "qa_diet": [
+  "Horretan ez dut laguntzen – norbaitek zenbat jan behar duen pertsona horren araberakoa da. Hitz egin konfiantzazko heldu batekin, edo mediku batekin edo eskolako erizainarekin."
+ ],
+ "qa_food_groups": [
+  "Elikagaiak taldeetan banatzen dira, gorputzari ematen diotenaren arabera: barazkiak, fruta, ogia eta patatak, haragia eta arraina, esnea eta gazta, gantzak – eta gozokiak noizean behin. Platerearen erdia barazkiak eta fruta izan behar dira."
+ ],
+ "qa_food_pyramid": [
+  "Elikadura-piramidea zer jan behar den erakusten duen marrazki bat da: behean dagoenetik gehiago – barazkiak, fruta, ogia – eta goian dagoenetik gutxiago. Herrialde askok platera marrazten dute orain horren ordez."
+ ],
+ "qa_dietary_advice": [
+  "MyPlate-k, AEBetako aholkuak, hau dio: platerearen erdia barazkiak eta fruta, laurden bat zerealak – gutxienez erdiak integralak – laurden bat proteina, eta esnekiak ondoan."
+ ],
+ "qa_protein": [
+  "Proteinak gorputza eraiki eta konpontzen du – giharrak, azala eta ilea. Haragian, arrainean, arrautzetan, babarrunetan, dilistetan, esnean eta gaztan dago."
+ ],
+ "qa_carbohydrate": [
+  "Karbohidratoak gorputzaren erregai nagusia dira. Ogian, arrozean, pastan, pataten eta frutan daude. Integralak gehiago irauten duen energia ematen du."
+ ],
+ "qa_fat": [
+  "Gantzak energia ematen du eta gorputzari bitamina batzuk xurgatzen laguntzen dio. Pixka bat behar da – hobe olioetatik, fruitu lehorretatik eta arrainetik."
+ ],
+ "qa_fibre": [
+  "Zuntza barazkietan, frutan, zereal integraletan eta lekaleetan dago. Sabela ondo ibilarazten du eta denbora gehiagoz asetzen zaitu."
+ ],
+ "qa_vitamins": [
+  "Bitaminak gorputzak funtzionatzeko behar dituen gauza txiki-txikiak dira – mota asko, kantitate txikitan. Koloretako barazkiek eta frutek asko ematen dituzte."
+ ],
+ "qa_energy": [
+  "Janariak energia ematen dio gorputzari hazteko, jolasteko eta pentsatzeko. Kilojouletan edo kilokaloriatan neurtzen da – jendeak kaloria esaten diona. Norbaitek zenbat behar duen pertsona horren araberakoa da."
+ ],
+ "qa_wash_hands": [
+  "Garbitu eskuak urarekin eta xaboiarekin 20 segundo inguru – sukaldatu aurretik, haragi edo arrautza gordina ukitu ondoren, eta komunera joan ondoren."
+ ],
+ "qa_best_before_use_by": [
+  "'Kontsumitu lehentasunez' kalitateari buruzkoa da: askotan ondo dago gero ere – begiratu, usaindu eta dastatu lehenik. Iraungitze-data segurtasunari buruzkoa da: data horren ondoren, bota egiten da."
+ ],
+ "qa_group_yes": [
+  "Bai – {food} talde honetan doa: {group}."
+ ],
+ "qa_group_no": [
+  "Platerean, {food} talde honetan kontatzen da: {group} – ez {asked}."
+ ],
+ "qa_group_is": [
+  "Platerean, {food} talde honetan doa: {group}."
+ ],
+ "qa_unit_tbsp": [
+  "Koilarakada bat 15 mililitro da – 3 koilaratxo bezainbeste."
+ ],
+ "qa_unit_tsp": [
+  "Koilaratxo bat 5 mililitro da."
+ ],
+ "qa_unit_dl": [
+  "Dezilitro bat 100 mililitro da – litro baten hamarrena."
+ ],
+ "qa_unit_l": [
+  "Litro bat 10 dezilitro da, edo 1000 mililitro."
+ ],
+ "qa_unit_ml": [
+  "Mililitro bat litro baten milarena da – koilaratxo batean 5 sartzen dira."
+ ],
+ "qa_measure": [
+  "{amount} = {result}."
+ ],
+ "goal_safe_in_the_kitchen": [
+  "seguru sukaldean"
+ ],
+ "goal_five_food_groups": [
+  "bost elikagai-taldeak"
+ ],
+ "goal_wash_hands_properly": [
+  "eskuak ondo garbitzea"
+ ],
+ "goal_cook_with_a_grown_up": [
+  "heldu batekin sukaldatzea"
+ ],
+ "goal_clean_and_raw": [
+  "esku garbiak eta haragi gordina"
+ ],
+ "goal_all_food_groups": [
+  "elikagai-talde guztiak"
+ ],
+ "goal_spoons": [
+  "koilarakadak eta koilaratxoak"
+ ],
+ "goal_litres_and_decilitres": [
+  "litroak eta dezilitroak"
+ ],
+ "goal_read_a_recipe": [
+  "errezeta bat irakurtzea"
+ ],
+ "goal_kitchen_and_dates": [
+  "sukaldea eta ontziko datak"
+ ],
+ "goal_tricky_foods": [
+  "engainatzen duten elikagaiak"
+ ],
+ "goal_double_and_half": [
+  "errezeta bat bikoiztuta edo erdira"
+ ],
+ "goal_recipe_for_more": [
+  "errezeta bat pertsona gehiago edo gutxiagorentzat"
+ ],
+ "activity_wash_hands": [
+  "Garbitu eskuak heldu batekin: xaboia, igurtzi eskuen atzealdea, hatz artean eta erpuruak, 20 segundo inguru – abestu abesti labur bat bitartean."
+ ],
+ "activity_cook_together": [
+  "Sukaldatu zerbait erraza heldu batekin – esan 'egin ditzagun krepeak elkarrekin', eta nik lagunduko dizut."
+ ],
+ "answer_convert": [
+  "Beraz, {amount} = {result}."
+ ],
+ "answer_scale": [
+  "Beraz, honetarako – {people} – {total} behar duzu."
+ ],
+ "answer_scene": [
+  "Seguruena: {answer}."
+ ],
+ "plain_carrot": [
+  "azenarioa"
+ ],
+ "plain_broccoli": [
+  "brokolia"
+ ],
+ "plain_cucumber": [
+  "pepinoa"
+ ],
+ "plain_lettuce": [
+  "letxuga"
+ ],
+ "plain_onion": [
+  "tipula"
+ ],
+ "plain_tomato": [
+  "tomatea"
+ ],
+ "plain_pepper": [
+  "piperra"
+ ],
+ "plain_apple": [
+  "sagarra"
+ ],
+ "plain_banana": [
+  "platanoa"
+ ],
+ "plain_orange": [
+  "laranja"
+ ],
+ "plain_strawberry": [
+  "marrubiak"
+ ],
+ "plain_pear": [
+  "udarea"
+ ],
+ "plain_bread": [
+  "ogia"
+ ],
+ "plain_rye_bread": [
+  "zekale-ogia"
+ ],
+ "plain_rice": [
+  "arroza"
+ ],
+ "plain_pasta": [
+  "pasta"
+ ],
+ "plain_oats": [
+  "olo-malutak"
+ ],
+ "plain_potato": [
+  "patatak"
+ ],
+ "plain_chicken": [
+  "oilaskoa"
+ ],
+ "plain_fish": [
+  "arraina"
+ ],
+ "plain_egg": [
+  "arrautza"
+ ],
+ "plain_beans": [
+  "babarrunak"
+ ],
+ "plain_lentils": [
+  "dilistak"
+ ],
+ "plain_milk": [
+  "esnea"
+ ],
+ "plain_cheese": [
+  "gazta"
+ ],
+ "plain_yoghurt": [
+  "jogurta"
+ ],
+ "plain_butter": [
+  "gurina"
+ ],
+ "plain_oil": [
+  "olioa"
+ ],
+ "plain_sweets": [
+  "gozokiak"
+ ],
+ "plain_cake": [
+  "tarta"
+ ],
+ "plain_fizzy_drink": [
+  "kola"
+ ],
+ "plain_salmon": [
+  "izokina"
+ ],
+ "plain_beef": [
+  "behi-haragia"
+ ],
+ "plain_nuts": [
+  "almendrak"
+ ],
+ "plain_peas": [
+  "ilarrak"
+ ],
+ "plain_spinach": [
+  "espinakak"
+ ],
+ "plain_kiwi": [
+  "kiwia"
+ ],
+ "plain_blueberries": [
+  "ahabiak"
+ ],
+ "plain_avocado": [
+  "ahuakatea"
+ ],
+ "plain_chocolate": [
+  "txokolate beltza"
+ ],
+ "plain_crisps": [
+  "patata frijituak"
+ ],
+ "plain_orange_juice": [
+  "laranja-zukua"
+ ],
+ "plain_honey": [
+  "eztia"
+ ],
+ "plain_liver_paste": [
+  "gibel-patea"
+ ],
+ "plain_peanut_butter": [
+  "kakahuete-krema"
+ ],
+ "food_salmon": [
+  "izokina"
+ ],
+ "food_beef": [
+  "behi-haragia"
+ ],
+ "food_nuts": [
+  "almendrak"
+ ],
+ "food_peas": [
+  "ilarrak"
+ ],
+ "food_spinach": [
+  "espinakak"
+ ],
+ "food_kiwi": [
+  "kiwi bat"
+ ],
+ "food_blueberries": [
+  "ahabiak"
+ ],
+ "food_avocado": [
+  "ahuakate bat"
+ ],
+ "food_chocolate": [
+  "txokolatea"
+ ],
+ "food_crisps": [
+  "patata frijituak"
+ ],
+ "food_orange_juice": [
+  "laranja-zukua"
+ ],
+ "food_honey": [
+  "eztia"
+ ],
+ "food_liver_paste": [
+  "gibel-patea"
+ ],
+ "food_peanut_butter": [
+  "kakahuete-krema"
+ ],
+ "piece_carrot": [
+  "Azenario bat"
+ ],
+ "piece_cucumber": [
+  "Pepino bat"
+ ],
+ "piece_onion": [
+  "Tipula bat"
+ ],
+ "piece_tomato": [
+  "Tomate bat"
+ ],
+ "piece_pepper": [
+  "Piper bat"
+ ],
+ "piece_apple": [
+  "Sagar bat"
+ ],
+ "piece_banana": [
+  "Platano bat"
+ ],
+ "piece_orange": [
+  "Laranja bat"
+ ],
+ "piece_strawberry": [
+  "Marrubi bat"
+ ],
+ "piece_pear": [
+  "Udare bat"
+ ],
+ "piece_bread": [
+  "Ogi-xerra bat"
+ ],
+ "piece_rye_bread": [
+  "Zekale-ogi xerra bat"
+ ],
+ "piece_potato": [
+  "Patata bat"
+ ],
+ "piece_egg": [
+  "Arrautza bat"
+ ],
+ "piece_milk": [
+  "Esne-baso bat"
+ ],
+ "piece_cheese": [
+  "Gazta-xerra bat"
+ ],
+ "piece_sweets": [
+  "Gozoki bat"
+ ],
+ "piece_cake": [
+  "Tarta zati bat"
+ ],
+ "piece_fizzy_drink": [
+  "Kola-lata bat"
+ ],
+ "piece_kiwi": [
+  "Kiwi bat"
+ ],
+ "piece_avocado": [
+  "Ahuakate bat"
+ ],
+ "piece_orange_juice": [
+  "Laranja-zuku baso bat"
+ ],
+ "nutrient_energy_kcal": [
+  "energia"
+ ],
+ "nutrient_energy_kj": [
+  "energia"
+ ],
+ "nutrient_protein": [
+  "proteina"
+ ],
+ "nutrient_carbohydrate": [
+  "karbohidrato"
+ ],
+ "nutrient_fat": [
+  "gantz"
+ ],
+ "nutrient_fibre": [
+  "zuntz"
+ ],
+ "nutrient_sugar": [
+  "azukre"
+ ],
+ "nutrient_vitamin_c": [
+  "C bitamina"
+ ],
+ "nutrient_vitamin_a": [
+  "A bitamina"
+ ],
+ "nutrient_vitamin_d": [
+  "D bitamina"
+ ],
+ "nutrient_vitamin_b12": [
+  "B12 bitamina"
+ ],
+ "nutrient_folate": [
+  "folato"
+ ],
+ "nutrient_calcium": [
+  "kaltzio"
+ ],
+ "nutrient_iron": [
+  "burdina"
+ ],
+ "nutrient_potassium": [
+  "potasio"
+ ],
+ "nutrient_sodium": [
+  "sodio"
+ ],
+ "nutrient_magnesium": [
+  "magnesio"
+ ],
+ "nutrient_zinc": [
+  "zink"
+ ],
+ "unit_one_mg": [
+  "miligramo"
+ ],
+ "unit_many_mg": [
+  "miligramo"
+ ],
+ "unit_one_µg": [
+  "mikrogramo"
+ ],
+ "unit_many_µg": [
+  "mikrogramo"
+ ],
+ "unit_one_kcal": [
+  "kilokaloria"
+ ],
+ "unit_many_kcal": [
+  "kilokaloria"
+ ],
+ "unit_one_kJ": [
+  "kilojoule"
+ ],
+ "unit_many_kJ": [
+  "kilojoule"
+ ],
+ "unit_short_tbsp": [
+  "koil."
+ ],
+ "unit_short_tsp": [
+  "koilt."
+ ],
+ "unit_short_ml": [
+  "ml"
+ ],
+ "unit_short_dl": [
+  "dl"
+ ],
+ "unit_short_l": [
+  "l"
+ ],
+ "topic_compare": [
+  "janarian dagoena"
+ ],
+ "intro_compare": [
+  "Orain ikusiko dugu zer dagoen janarian. Zenbakiak 100 gramoko dira."
+ ],
+ "q_compare": [
+  "Zerk du {nutrient} gehiago: {choices}?",
+  "Non dago {nutrient} gehiago: {choices}?"
+ ],
+ "step_per_100g": [
+  "100 gramotan: {a} – {amount_a} {nutrient}; {b} – {amount_b}."
+ ],
+ "step_what_protein": [
+  "Proteinak gorputza eraikitzen du – giharrak, azala eta ilea."
+ ],
+ "step_what_sugar": [
+  "Azukreak energia azkarra ematen du baina beste ezer ez – eta ahoko mikrobioek asko maite dute."
+ ],
+ "step_what_fibre": [
+  "Zuntzak sabela ondo ibilarazten du eta denbora luzez asetzen zaitu."
+ ],
+ "step_what_fat": [
+  "Gantzak energia asko ematen du – pixka bat behar da, hobe olioetatik, fruitu lehorretatik eta arrainetik."
+ ],
+ "step_what_vitamin_c": [
+  "C bitaminak gorputza osasuntsu egoten eta zauriak sendatzen laguntzen du."
+ ],
+ "step_what_calcium": [
+  "Kaltzioak hezur eta hortz sendoak eraikitzen ditu."
+ ],
+ "step_what_iron": [
+  "Burdinak odolari oxigenoa gorputz osora eramaten laguntzen dio."
+ ],
+ "step_what_vitamin_d": [
+  "D bitaminak gorputzari kaltzioa hezurretarako erabiltzen laguntzen dio."
+ ],
+ "hint_protein": [
+  "Animalietatik datorren janarian proteina asko dago – eta babarrunetan eta dilistetan."
+ ],
+ "hint_sugar": [
+  "Zeinek du zapore gozoagoa?"
+ ],
+ "hint_fibre": [
+  "Zuntza landareetan dago – batez ere integraletan, lekaleetan eta barazkietan."
+ ],
+ "hint_fat": [
+  "Zein da koipetsuagoa?"
+ ],
+ "hint_vitamin_c": [
+  "Frutan eta barazki gordinetan C bitamina asko dago."
+ ],
+ "hint_calcium": [
+  "Esnean eta gaztan kaltzio asko dago."
+ ],
+ "hint_iron": [
+  "Burdina haragian, lekaleetan eta hosto berdeetan dago."
+ ],
+ "hint_vitamin_d": [
+  "D bitamina arrain urdinean dago – eta eguzkiak zure azalean egiten du."
+ ],
+ "topic_plate": [
+  "otordu askotarikoa"
+ ],
+ "intro_plate": [
+  "Otordu askotariko batek denetarik pixka bat du. Platerean zer dagoen esango dizut, eta zuk zer falta den esango didazu."
+ ],
+ "q_plate": [
+  "Platerean hau dago: {on_plate}. Zer falta da otordu askotariko baterako: {choices}?"
+ ],
+ "step_plate_rule": [
+  "Plater askotariko bat erdia barazkiak da, laurden bat ogia, patatak, arroza edo pasta, eta laurden bat haragia, arraina, arrautzak edo lekaleak."
+ ],
+ "step_plate_add": [
+  "Hau falta da: {missing} – adibidez {idea}."
+ ],
+ "hint_plate_vegetables": [
+  "Non dago berdea?"
+ ],
+ "hint_plate_starch": [
+  "Zerk asetzen zaitu – ogiak, arrozak edo patatek?"
+ ],
+ "hint_plate_protein": [
+  "Non dago proteina?"
+ ],
+ "plate_vegetables": [
+  "Barazkiak"
+ ],
+ "plate_starch": [
+  "Ogia eta patatak"
+ ],
+ "plate_protein": [
+  "Haragia eta arraina"
+ ],
+ "plate_drink": [
+  "Ura eta esnea"
+ ],
+ "plate_little": [
+  "Pixka bat"
+ ],
+ "pyramid_bottom": [
+  "Gehien"
+ ],
+ "pyramid_middle": [
+  "Zerbait"
+ ],
+ "pyramid_top": [
+  "Pixka bat"
+ ],
+ "tour_title_pyramid": [
+  "Elikadura-piramidea"
+ ],
+ "tour_title_plate": [
+  "Platera"
+ ],
+ "tour_pyramid_intro": [
+  "Elikadura-piramide batek erakusten du zer jan behar den asko eta zer gutxi. Gehien behean, gutxien goian."
+ ],
+ "tour_pyramid_bottom": [
+  "Behean: barazkiak, fruta, zereal integralak, ogi integrala eta oloa bezala, patatak, babarrunak eta dilistak. Hauetatik jaten dugu gehien."
+ ],
+ "tour_pyramid_middle": [
+  "Erdian: arraina, haragia, arrautzak, esnea, jogurta eta gazta. Hauetatik zerbait jaten dugu."
+ ],
+ "tour_pyramid_top": [
+  "Goian: gurina eta olioa – eta gozokiak, tartak, patata frijituak eta freskagarriak. Hauetatik pixka bat bakarrik jaten dugu. Olioa gurina baino hobea da, eta gozokiak noizean behin jateko dira."
+ ],
+ "tour_pyramid_water": [
+  "Eta ura edateko egarri zarenean."
+ ],
+ "tour_pyramid_plate": [
+  "Herrialde askok platera marrazten dute orain piramidearen ordez – aholku berak, beste modu batera marraztuta."
+ ],
+ "tour_plate_intro": [
+  "Plater on batek hiru zati ditu."
+ ],
+ "tour_plate_vegetables": [
+  "Erdia barazkiak dira – eta fruta ere bai."
+ ],
+ "tour_plate_starch": [
+  "Laurden bat ogia, patatak, arroza edo pasta da – integrala, ahal bada."
+ ],
+ "tour_plate_protein": [
+  "Laurden bat haragia, arraina, arrautzak, babarrunak edo dilistak da."
+ ],
+ "tour_plate_drink": [
+  "Edateko: ura – edo esne-baso bat."
+ ],
+ "tour_plate_examples": [
+  "Hona otordu askotarikoen adibide batzuk:"
+ ],
+ "meal_1": [
+  "Arrain-kroketak patatekin eta azenario-entsaladarekin."
+ ],
+ "meal_2": [
+  "Pasta haragi-saltsarekin eta entsalada handi batekin."
+ ],
+ "meal_3": [
+  "Oilasko curry-a arrozarekin eta brokoliarekin."
+ ],
+ "meal_4": [
+  "Ogi integrala arrautzarekin, pepinoarekin eta piperrarekin."
+ ],
+ "meal_5": [
+  "Dilista-zopa ogiarekin."
+ ],
+ "meal_6": [
+  "Izokina patatekin eta ilarrekin."
+ ],
+ "meal_7": [
+  "Wok-ean salteatutako barazkiak fideoekin eta tofuarekin."
+ ],
+ "meal_8": [
+  "Olo-ahia sagarrarekin eta esne-baso batekin."
+ ],
+ "tour_offer": [
+  "Praktikatuko dugu? {topic}"
+ ],
+ "tour_bye": [
+  "Ondo – orain badakizu!"
+ ],
+ "qa_offer_tour": [
+  "Marrazki batekin azalduko dizut?"
+ ],
+ "qa_varied_meal": [
+  "Otordu askotariko batek denetarik pixka bat du: erdia barazkiak, laurden bat ogia, patatak, arroza edo pasta, eta laurden bat haragia, arraina, arrautzak edo lekaleak. Eta ura edateko."
+ ],
+ "qa_meal_example": [
+  "Adibidez: {meal}"
+ ],
+ "qa_rich_in": [
+  "Elikagai askok dute, batez ere hauek: {foods}."
+ ],
+ "qa_compare": [
+  "{nutrient} gehiago du: {more}."
+ ],
+ "qa_in_piece": [
+  "{piece} ({grams} gramo): {in_piece} {nutrient} – hau da, {in_100} 100 gramotan."
+ ],
+ "qa_in_piece_energy": [
+  "{piece} ({grams} gramo): {in_piece} – hau da, {in_100} 100 gramotan."
+ ],
+ "qa_in_100": [
+  "{plain}, 100 gramotan: {in_100} {nutrient}."
+ ],
+ "qa_in_100_energy": [
+  "{plain}, 100 gramotan: {in_100}."
+ ],
+ "qa_almost_none": [
+  "Ia ezer ez: {plain} – {nutrient} oso gutxi."
+ ],
+ "qa_what_in": [
+  "{plain}, 100 gramotan: {kcal}, {protein} proteina, {carbohydrate} karbohidrato, {fat} gantz eta {fibre} zuntz."
+ ],
+ "qa_vitamin_c": [
+  "C bitaminak gorputza osasuntsu egoten, zauriak sendatzen eta burdina xurgatzen laguntzen du."
+ ],
+ "qa_vitamin_d": [
+  "D bitaminak gorputzari kaltzioa erabiltzen laguntzen dio, hezurrak eta hortzak sendo egon daitezen. Udan, eguzkiak D bitamina egiten du zure azalean."
+ ],
+ "qa_vitamin_a": [
+  "A bitamina ona da begientzat – batez ere ilunpetan ikusteko – eta azalarentzat."
+ ],
+ "qa_vitamin_b12": [
+  "Gorputzak B12 bitamina behar du odolerako eta nerbioetarako. Ia animalietatik datorren janarian bakarrik dago: haragia, arraina, arrautzak eta esnea."
+ ],
+ "qa_folate": [
+  "Gorputzak folatoa behar du zelula berriak eta odola egiteko."
+ ],
+ "qa_calcium": [
+  "Kaltzioak hezur eta hortz sendoak eraikitzen ditu."
+ ],
+ "qa_iron": [
+  "Burdinak odolari oxigenoa gorputz osora eramaten laguntzen dio."
+ ],
+ "qa_salt": [
+  "Gatzak zaporea ematen du, eta gorputzak pixka bat behar du. Gatz asko ez da ona odol-presiorako."
+ ],
+ "qa_sugar": [
+  "Azukreak energia azkarra ematen du baina bitaminarik ez. Frutak ere azukrea du, baina zuntzarekin eta bitaminekin. Eta ahoko mikrobioek azukrea asko maite dute, beraz hortzetan txantxarrak ager daitezke."
+ ],
+ "qa_e_numbers": [
+  "E zenbakiak EBn onartutako gehigarriak dira – E Europarena da. Batzuk fabrika batean egiten dira, beste batzuk naturan daude: E300 C bitamina da, eta E330 limoiaren azidoa. Zenbat erabil daitekeen arauak daude. Esan E zenbaki bat, eta zer den esango dizut."
+ ],
+ "qa_additives": [
+  "Gehigarriak janarian jartzen dira kolorea emateko, fresko mantentzeko, loditzeko edo zaporea emateko. Ontzian izen batekin edo E zenbaki batekin agertzen dira – eta asko naturan ere badaude."
+ ],
+ "qa_sweeteners": [
+  "Edulkoratzaileek zapore gozoa dute azukrea izan gabe. Batzuk fabrika batean egiten dira, aspartamoa eta sukralosa bezala, beste batzuk landareetatik datoz, estevia bezala. Ia ez dute energiarik ematen."
+ ],
+ "qa_e_known": [
+  "{code}: {name} – {what}"
+ ],
+ "qa_e_kind": [
+  "{code}: {name} – {kind}."
+ ],
+ "qa_e_more": [
+  "Eta beste {n}."
+ ],
+ "e_kind_colour": [
+  "normalean janariari kolorea ematen dion koloratzaile bat"
+ ],
+ "e_kind_preservative": [
+  "normalean janaria denbora gehiagoz fresko mantentzen duen kontserbatzaile bat"
+ ],
+ "e_kind_antioxidant": [
+  "normalean janaria fresko mantentzen duen eta zapore garratza ematen duen antioxidatzaile edo azido bat"
+ ],
+ "e_kind_thickener": [
+  "normalean ehundura egokia ematen duen loditzaile, egonkortzaile edo emultsionatzaile bat"
+ ],
+ "e_kind_acidity": [
+  "normalean azido bat, base bat edo pikorren aurkako zerbait"
+ ],
+ "e_kind_flavour": [
+  "normalean zapore-indartzaile bat"
+ ],
+ "e_kind_sweetener_glaze": [
+  "normalean edulkoratzaile bat, estaltzeko agente bat edo ontziko gas bat"
+ ],
+ "e_kind_other": [
+  "normalean almidoi aldatu bat edo beste laguntzaile bat"
+ ],
+ "e_e100": [
+  "kurkuma espeziatik datorren koloratzaile horia."
+ ],
+ "e_e120": [
+  "intsektu txikiekin egindako koloratzaile gorria, koxinila."
+ ],
+ "e_e150a": [
+  "karamelua – azukre berotuaren kolore marroia."
+ ],
+ "e_e160a": [
+  "koloratzaile laranja – azenarioak laranja egiten dituen gauza bera."
+ ],
+ "e_e162": [
+  "erremolatxatik datorren koloratzaile gorria."
+ ],
+ "e_e170": [
+  "klera – kaltzioa ere ematen duen koloratzaile zuria."
+ ],
+ "e_e200": [
+  "lizuna urrun mantentzen duen kontserbatzailea."
+ ],
+ "e_e202": [
+  "lizuna urrun mantentzen duen kontserbatzailea."
+ ],
+ "e_e211": [
+  "batez ere edari eta saltsa garratzetan erabiltzen den kontserbatzailea."
+ ],
+ "e_e220": [
+  "ardoan eta fruta lehorrean erabiltzen den kontserbatzailea."
+ ],
+ "e_e250": [
+  "hestebeteetan eta saltxitxetan erabiltzen da – mikrobio arriskutsuak urrun mantentzen ditu eta haragia gorri mantentzen du."
+ ],
+ "e_e260": [
+  "ozpinaren azidoa."
+ ],
+ "e_e270": [
+  "esnea jogurt bihurtzen denean ere agertzen den azidoa."
+ ],
+ "e_e290": [
+  "karbono dioxidoa – freskagarrien burbuilak."
+ ],
+ "e_e300": [
+  "C bitamina da. Janaria fresko mantentzen du."
+ ],
+ "e_e306": [
+  "E bitamina da. Gantzak fresko mantentzen ditu."
+ ],
+ "e_e322": [
+  "gantza eta ura nahasten dituen zerbait – arrautza-gorringoan eta sojan dago."
+ ],
+ "e_e330": [
+  "limoiaren azidoa. Zapore garratza ematen du eta janaria fresko mantentzen du."
+ ],
+ "e_e334": [
+  "mahatsaren azido bat."
+ ],
+ "e_e401": [
+  "alga arreetatik datorren loditzailea."
+ ],
+ "e_e406": [
+  "alga gorrietatik datorren gelifikatzailea."
+ ],
+ "e_e407": [
+  "alga gorrietatik datorren loditzailea."
+ ],
+ "e_e410": [
+  "algarrobondoaren hazietatik datorren loditzailea."
+ ],
+ "e_e412": [
+  "guar haziaren loditzailea."
+ ],
+ "e_e415": [
+  "bakterioek azukrearekin egiten duten loditzailea."
+ ],
+ "e_e422": [
+  "janaria bigun eta heze mantentzen duen zerbait."
+ ],
+ "e_e440": [
+  "sagarretatik eta zitrikoetatik datorren gelifikatzailea – marmelada gogortzen du."
+ ],
+ "e_e471": [
+  "gantzarekin egindako emultsionatzailea – gantza eta ura nahasten ditu."
+ ],
+ "e_e500": [
+  "besteak beste bikarbonatoa, opilak harrotzen dituena."
+ ],
+ "e_e503": [
+  "gozogintzako amoniakoa, gailetak harrotzen dituena."
+ ],
+ "e_e621": [
+  "umamia ematen duen zapore-indartzailea – glutamatoa tomateetan eta gaztan ere badago."
+ ],
+ "e_e901": [
+  "erle-argizaria, gozokiak distiratsu egiten dituena."
+ ],
+ "e_e903": [
+  "palmondo-hostoen argizaria, gozokiak distiratsu egiten dituena."
+ ],
+ "e_e920": [
+  "orea lantzeko errazagoa egiten duen zerbait."
+ ],
+ "e_e950": [
+  "edulkoratzaile artifiziala – azukrea baino askoz gozoagoa, ia energiarik gabe."
+ ],
+ "e_e951": [
+  "edulkoratzaile artifiziala – azukrea baino askoz gozoagoa, ia energiarik gabe. Fenilalanina du, eta ontziak hala esan behar du."
+ ],
+ "e_e954": [
+  "edulkoratzaile artifiziala – azukrea baino askoz gozoagoa, ia energiarik gabe."
+ ],
+ "e_e955": [
+  "edulkoratzaile artifiziala – azukrea baino askoz gozoagoa, ia energiarik gabe."
+ ],
+ "e_e960": [
+  "estevia landaretik datorren edulkoratzailea."
+ ],
+ "e_e965": [
+  "edulkoratzailea, poliol mota bat. Asko janez gero, sabeleko mina eman dezake."
+ ],
+ "e_e967": [
+  "edulkoratzailea, hortzak zaintzen dituen poliol mota bat. Asko janez gero, sabeleko mina eman dezake."
+ ],
+ "goal_a_varied_meal": [
+  "otordu askotarikoa"
+ ],
+ "goal_what_is_in_the_food": [
+  "janarian dagoena"
+ ],
+ "goal_vitamins_and_fibre": [
+  "bitaminak eta zuntza"
+ ],
+ "goal_all_that_is_in_the_food": [
+  "janarian dagoen guztia"
+ ],
+ "write_q_food_group": [
+  "{food} → ?"
+ ],
+ "write_q_compare": [
+  "{nutrient}: {a} / {b}"
+ ],
+ "write_q_plate": [
+  "{on_plate} + ?"
+ ],
+ "write_q_convert": [
+  "{amount} = ? {unit}"
+ ],
+ "write_q_scale": [
+  "{have} {ingredient}: {base} → {people}"
+ ],
+ "write_q_scene": [
+  "Zer egiten duzu?"
+ ],
+ "qa_source": [
+  "Zenbakien iturria: {source}."
+ ]
+}

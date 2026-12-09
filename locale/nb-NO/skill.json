@@ -1,0 +1,38 @@
+{
+ "skill_id": "ovos-skill-cooking-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-cooking-teacher",
+ "package_name": "ovos-skill-cooking-teacher",
+ "pip_spec": "ovos-skill-cooking-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Matlagingslæreren",
+ "description": "En tålmodig matlagingslærer: trygg på kjøkkenet, rene hender og rått kjøtt, matvaregruppene, mål – og å lage en oppskrift sammen, trinn for trinn, med oppskriftshjelperens kokebøker.",
+ "examples": [
+  "Lær meg matlaging.",
+  "Lær meg om sikkerhet på kjøkkenet.",
+  "Vi øver på matvaregruppene.",
+  "Vi lager pannekaker sammen.",
+  "Er tomat en frukt?",
+  "Hvor mange teskjeer er en spiseskje?",
+  "Hvordan hakker man en løk?",
+  "Hva gjør jeg hvis oljen tar fyr?",
+  "Skal man skylle rå kylling?",
+  "Hva er matpyramiden?",
+  "Hvor mye protein er det i et egg?",
+  "Hva er E330?",
+  "Gå gjennom matpyramiden.",
+  "Hva er et variert måltid?",
+  "Hva gjør C-vitamin?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "cooking",
+  "food",
+  "recipes",
+  "food-safety",
+  "teacher",
+  "kids"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-cooking-teacher/main/icon.png"
+}

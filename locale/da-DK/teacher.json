@@ -1145,7 +1145,7 @@
   "hvad der er i maden"
  ],
  "intro_compare": [
-  "Nu ser vi på, hvad der er i maden. Tallene er for 100 gram og kommer fra USDA's fødevaredatabase."
+  "Nu ser vi på, hvad der er i maden. Tallene er for 100 gram."
  ],
  "q_compare": [
   "Hvad har mest {nutrient}: {choices}?",

@@ -1,0 +1,38 @@
+{
+ "skill_id": "ovos-skill-cooking-teacher.emkay-voice",
+ "source": "https://github.com/emkay-voice/ovos-skill-cooking-teacher",
+ "package_name": "ovos-skill-cooking-teacher",
+ "pip_spec": "ovos-skill-cooking-teacher",
+ "license": "Apache-2.0",
+ "author": "emkay-voice",
+ "name": "Sukaldaritza-irakaslea",
+ "description": "Sukaldaritza-irakasle pazientzia handikoa: segurtasuna sukaldean, esku garbiak eta haragi gordina, elikagai-taldeak, neurriak – eta errezeta bat elkarrekin prestatzea, urratsez urrats, errezeta-laguntzailearen sukaldaritza-liburuekin.",
+ "examples": [
+  "Irakatsi sukaldatzen.",
+  "Irakatsi segurtasuna sukaldean.",
+  "Praktikatu ditzagun elikagai-taldeak.",
+  "Egin ditzagun krepeak elkarrekin.",
+  "Tomatea fruta da?",
+  "Zenbat koilaratxo dira koilarakada bat?",
+  "Nola txikitzen da tipula bat?",
+  "Zer egin olioak su hartzen badu?",
+  "Oilasko gordina garbitu behar al da?",
+  "Zer da elikadura-piramidea?",
+  "Zenbat proteina du arrautza batek?",
+  "Zer da E330?",
+  "Azaldu elikadura-piramidea.",
+  "Zer da otordu askotarikoa?",
+  "Zertarako da C bitamina?"
+ ],
+ "tags": [
+  "emkay",
+  "education",
+  "cooking",
+  "food",
+  "recipes",
+  "food-safety",
+  "teacher",
+  "kids"
+ ],
+ "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-cooking-teacher/main/icon.png"
+}

@@ -1145,7 +1145,7 @@
   "what is in the food"
  ],
  "intro_compare": [
-  "Now let's look at what is in the food. The numbers are for 100 grams, from USDA's food database."
+  "Now let's look at what is in the food. The numbers are for 100 grams."
  ],
  "q_compare": [
   "Which has more {nutrient}: {choices}?",

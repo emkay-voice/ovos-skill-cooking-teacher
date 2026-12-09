@@ -11,10 +11,25 @@ uses the cookbooks of the
 
 [![Build](https://github.com/emkay-voice/ovos-skill-cooking-teacher/actions/workflows/publish.yml/badge.svg)](https://github.com/emkay-voice/ovos-skill-cooking-teacher/actions/workflows/publish.yml)
 
-> **Early alpha.** The kitchen-safety and hygiene texts have not yet been read
-> through by people who know food safety and children (#2). Cooking together
-> needs a recipe helper that speaks the bus messages below
-> (ovos-skill-recipe-helper#12) – until then the teacher says it needs it.
+> **⚠️ Early alpha – please read before you let a child use it.**
+> Some parts of this teacher still need a read-through by people who know
+> them (#2). Until then, treat them as a first draft:
+>
+> - **Kitchen safety and hygiene** – fat fires, raw chicken, fridge
+>   temperature, thawing, leftovers, dates on the packet. The advice follows
+>   the USDA (and Fødevarestyrelsen in Danish); in the other languages it
+>   still names the USDA, not the country's own food agency, and the
+>   emergency number is the general 112 (193 in Brazil).
+> - **Nutrition, vitamins and E numbers in plain words** – written for
+>   children, short on purpose, not checked by a dietitian.
+> - **The diet line** – what the teacher says when asked about losing weight.
+> - **12 of the 14 languages** – Swedish, Norwegian, German, Dutch, French,
+>   Spanish, Catalan, Galician, Basque, Italian, Portuguese and Brazilian
+>   Portuguese were translated without a native speaker. Danish and English
+>   are the originals. Basque and Brazilian Portuguese are the roughest.
+>
+> The numbers themselves come from public food tables and say where they are
+> from. Corrections are very welcome – open an issue.
 
 ## Examples
 
@@ -219,10 +234,16 @@ time to think, "write on the screen", "answer questions" – and **Recipes**.
 
 ## Languages
 
-English and Danish to begin with; the other Emkay languages follow when the
-idea has been tried. The texts are plain OpenVoiceOS files – one
-`teacher.json` and one `words.json` per language – so OVOS Localize can
-translate them.
+All 14 Emkay languages: Danish, English, Swedish, Norwegian, German, Dutch,
+French, Spanish, Catalan, Galician, Basque, Italian, Portuguese and
+Brazilian Portuguese. Danish and English are the originals; the other twelve
+are first translations that need a native read-through (see the warning at
+the top). The texts are plain OpenVoiceOS files – one `teacher.json` and one
+`words.json` per language – so OVOS Localize can take them over.
+
+The recipes come from the recipe helper, which has its cookbooks in all
+14 languages. The numbers come from the nearest food table for the language
+(see *What is in the food*).
 
 ## Category
 

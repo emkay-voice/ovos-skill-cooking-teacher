@@ -1,0 +1,1583 @@
+{
+ "subject": [
+  "la cucina e il cibo"
+ ],
+ "topic_safe_or_not": [
+  "la sicurezza e l'igiene in cucina"
+ ],
+ "topic_food_group": [
+  "i gruppi alimentari"
+ ],
+ "topic_measure": [
+  "le misure in cucina"
+ ],
+ "intro_safe_or_not": [
+  "In cucina ci sono alcune cose da sapere, così nessuno si fa male o si ammala. Ti racconto una piccola situazione e tu mi dici cosa faresti."
+ ],
+ "intro_food_group": [
+  "I cibi si dividono in gruppi secondo quello che danno al corpo: verdura, frutta, pane e patate, carne e pesce, latte e formaggio, grassi – e dolciumi. La parte più grande del piatto dovrebbero essere i primi."
+ ],
+ "intro_measure": [
+  "Le ricette misurano con cucchiai, decilitri e grammi. Un cucchiaio è 15 millilitri, un cucchiaino 5 e un decilitro 100."
+ ],
+ "q_food_group": [
+  "In quale gruppo alimentare va {food}: {choices}?",
+  "E {food}? A quale gruppo appartiene: {choices}?"
+ ],
+ "step_food_is_in": [
+  "Nel piatto, {food} va con {group}."
+ ],
+ "step_about_group_vegetables": [
+  "La verdura dà vitamine e fibre – riempi metà del piatto di verdura e frutta."
+ ],
+ "step_about_group_fruit": [
+  "Anche la frutta dà vitamine e fibre, ed è buona quando hai un po' di fame."
+ ],
+ "step_about_group_starch": [
+  "Il pane e le patate – e il riso, la pasta e l'avena – danno energia al corpo. L'integrale ti sazia più a lungo."
+ ],
+ "step_about_group_protein": [
+  "La carne e il pesce – e le uova, i fagioli e le lenticchie – danno proteine, che costruiscono il corpo."
+ ],
+ "step_about_group_dairy": [
+  "Il latte e il formaggio – e lo yogurt – danno calcio per avere ossa forti, e proteine."
+ ],
+ "step_about_group_fat": [
+  "Serve un po' di grasso, meglio gli oli. Il burro e l'olio vanno nel cibo in piccole quantità."
+ ],
+ "step_about_group_treats": [
+  "I dolciumi sono per ogni tanto – danno tanto zucchero o grasso e poco altro."
+ ],
+ "step_why_tomato": [
+  "Una botanica dice che il pomodoro è un frutto, perché ha i semi – ma in cucina e nel piatto conta come verdura."
+ ],
+ "step_why_potato": [
+  "Le patate crescono sotto terra come la verdura, ma sono soprattutto amido, quindi contano con il pane, il riso e la pasta."
+ ],
+ "step_why_beans": [
+  "I fagioli sono piante, ma sono pieni di proteine, quindi contano con la carne e il pesce – un buon cambio per la carne."
+ ],
+ "step_why_lentils": [
+  "Le lenticchie sono piene di proteine, come i fagioli, quindi contano con la carne e il pesce."
+ ],
+ "step_why_cheese": [
+  "Il formaggio ha tante proteine, ma si fa con il latte, quindi va nel gruppo del latte e del formaggio."
+ ],
+ "hint_group_vegetables": [
+  "Cresce nell'orto o nel campo, e non è dolce come la frutta."
+ ],
+ "hint_group_fruit": [
+  "È dolce e cresce su un albero o un cespuglio."
+ ],
+ "hint_group_starch": [
+  "Dà energia – come il pane."
+ ],
+ "hint_group_protein": [
+  "È pieno di proteine, che costruiscono i muscoli."
+ ],
+ "hint_group_dairy": [
+  "Viene dal latte."
+ ],
+ "hint_group_fat": [
+  "Se ne usa solo un po', in padella o sul pane."
+ ],
+ "hint_group_treats": [
+  "È per ogni tanto."
+ ],
+ "mistake_tricky_tomato": [
+  "Lo pensano in tanti! I botanici dicono che è un frutto – ma nel piatto è una verdura."
+ ],
+ "mistake_tricky_potato": [
+  "Lo pensano quasi tutti – ma le patate contano con il pane, perché sono soprattutto amido."
+ ],
+ "mistake_tricky_beans": [
+  "Sono piante, sì – ma sono piene di proteine, quindi contano con la carne e il pesce."
+ ],
+ "mistake_tricky_lentils": [
+  "Sono piante – ma piene di proteine, quindi contano con la carne e il pesce."
+ ],
+ "mistake_tricky_cheese": [
+  "Il formaggio ha davvero tante proteine – ma si fa con il latte."
+ ],
+ "q_convert": [
+  "Quanti {unit} sono {amount}?",
+  "{amount} – quanti {unit} sono?"
+ ],
+ "step_one_is": [
+  "{one} sono {one_is}."
+ ],
+ "step_times": [
+  "{n} per {factor} fa {answer}. Quindi {amount} sono {result}."
+ ],
+ "ask_times": [
+  "Quanto fa {n} per {factor}?"
+ ],
+ "hint_times": [
+  "Moltiplica {n} per {factor}."
+ ],
+ "mistake_same_number": [
+  "Ricorda: {amount} sono più {unit} di {n} – bisogna moltiplicare."
+ ],
+ "mistake_only_one": [
+  "Questo è solo uno. Ne hai {n}."
+ ],
+ "q_scale": [
+  "Una ricetta per {base} vuole {have} {ingredient}. Quanto te ne serve per {people}?"
+ ],
+ "step_per_person": [
+  "Prima una persona: dividi per {n_base}, cioè {per}."
+ ],
+ "step_for_people": [
+  "Per {people}: {per} per {n_people} fa {total}."
+ ],
+ "ask_for_people": [
+  "Quanto fa {per} per {n_people}?"
+ ],
+ "hint_per_person": [
+  "Scopri prima cosa serve a una persona."
+ ],
+ "mistake_forgot_divide": [
+  "Questo è {n_people} volte la ricetta intera. Dividi prima per {n_base} per trovare una persona."
+ ],
+ "mistake_added_people": [
+  "Aggiungere non basta – scopri prima cosa serve a una persona, poi moltiplica."
+ ],
+ "people_one": [
+  "una persona"
+ ],
+ "people_many": [
+  "{n} persone"
+ ],
+ "q_scene": [
+  "{scene} {choices}?"
+ ],
+ "scene_before_cooking": [
+  "Stai per cominciare a cucinare. Cosa fai per prima cosa:"
+ ],
+ "scene_hot_dish": [
+  "Una teglia deve uscire dal forno caldo. Come la prendi:"
+ ],
+ "scene_knife_fingers": [
+  "Stai tagliando una carota. Come tieni le dita della mano che tiene la carota:"
+ ],
+ "scene_pan_handle": [
+  "C'è una pentola sul fornello. Da che parte deve stare il manico:"
+ ],
+ "scene_raw_chicken_hands": [
+  "Hai toccato del pollo crudo. E adesso:"
+ ],
+ "scene_fat_fire": [
+  "L'olio nella padella prende fuoco! Cosa fai:"
+ ],
+ "scene_raw_chicken_board": [
+  "Hai tagliato del pollo crudo su un tagliere. Ora bisogna tagliare l'insalata:"
+ ],
+ "scene_leftovers": [
+  "È avanzato del cibo dalla cena. Cosa ne fai:"
+ ],
+ "scene_thaw": [
+  "Del pollo surgelato deve scongelarsi per domani. Dove:"
+ ],
+ "scene_rinse_chicken": [
+  "Bisogna sciacquare il pollo crudo sotto il rubinetto prima di cucinarlo:"
+ ],
+ "scene_best_before": [
+  "Lo yogurt ha superato la data 'da consumarsi preferibilmente entro'. Cosa fai:"
+ ],
+ "scene_use_by": [
+  "La carne macinata ha superato la data 'da consumarsi entro'. Cosa fai:"
+ ],
+ "step_why_before_cooking": [
+  "Le mani pulite tengono i germi lontani dal cibo: acqua e sapone, per circa 20 secondi."
+ ],
+ "step_why_hot_dish": [
+  "Le presine tengono fuori il calore. Uno strofinaccio bagnato diventa vapore bollente e scotta."
+ ],
+ "step_why_knife_fingers": [
+  "Piega la punta delle dita verso l'interno, come un artiglio: il coltello scivola lungo le nocche e non tocca mai la punta delle dita."
+ ],
+ "step_why_pan_handle": [
+  "Un manico che sporge si urta o qualcuno lo afferra, e il cibo caldo si rovescia. Girato verso l'interno non dà fastidio."
+ ],
+ "step_why_raw_chicken_hands": [
+  "Il pollo crudo può avere germi che fanno ammalare. Lavati le mani con il sapone prima di toccare altro."
+ ],
+ "step_why_fat_fire": [
+  "Spegni il fuoco e metti un coperchio – senz'aria il fuoco si spegne. Mai acqua: fa esplodere l'olio che brucia. Se si allarga, esci e chiama il 112."
+ ],
+ "step_why_raw_chicken_board": [
+  "I germi del pollo crudo andrebbero nell'insalata, che non si cuoce. Lava bene il tagliere o prendine uno pulito."
+ ],
+ "step_why_leftovers": [
+  "I germi crescono in fretta a temperatura ambiente. In frigo entro due ore."
+ ],
+ "step_why_thaw": [
+  "In frigo resta freddo mentre si scongela, così i germi non crescono. Pensaci prima – ci vuole un giorno."
+ ],
+ "step_why_rinse_chicken": [
+  "No: sciacquandolo, i germi schizzano dappertutto nel lavandino. Cuocerlo bene li uccide."
+ ],
+ "step_why_best_before": [
+  "'Preferibilmente entro' riguarda la qualità. Spesso va ancora bene dopo – guarda, annusa e assaggia un pochino prima."
+ ],
+ "step_why_use_by": [
+  "'Da consumarsi entro' riguarda la sicurezza. Dopo quella data può far star male, anche se sembra buono – buttalo."
+ ],
+ "hint_before_cooking": [
+  "Pensa ai germi sulle tue mani."
+ ],
+ "hint_hot_dish": [
+  "Cosa tiene il calore lontano dalle mani?"
+ ],
+ "hint_knife_fingers": [
+  "Dove andrebbe il coltello se scivolasse?"
+ ],
+ "hint_pan_handle": [
+  "Pensa a qualcuno che passa."
+ ],
+ "hint_raw_chicken_hands": [
+  "Il pollo crudo può avere germi."
+ ],
+ "hint_fat_fire": [
+  "Il fuoco ha bisogno d'aria."
+ ],
+ "hint_raw_chicken_board": [
+  "L'insalata non si cuoce."
+ ],
+ "hint_leftovers": [
+  "Ai germi piace il caldo."
+ ],
+ "hint_thaw": [
+  "Dove fa freddo?"
+ ],
+ "hint_rinse_chicken": [
+  "Pensa agli schizzi."
+ ],
+ "hint_best_before": [
+  "'Preferibilmente' riguarda quanto è buono."
+ ],
+ "hint_use_by": [
+  "'Entro' riguarda la sicurezza."
+ ],
+ "choice_wash_hands": [
+  "lavarti le mani"
+ ],
+ "choice_just_start": [
+  "cominciare subito"
+ ],
+ "choice_oven_mitts": [
+  "con le presine"
+ ],
+ "choice_bare_hands": [
+  "con le mani"
+ ],
+ "choice_wet_cloth": [
+  "con uno strofinaccio bagnato"
+ ],
+ "choice_claw": [
+  "piegate, come un artiglio"
+ ],
+ "choice_flat": [
+  "piatte sulla carota"
+ ],
+ "choice_handle_in": [
+  "verso l'interno, sopra i fornelli"
+ ],
+ "choice_handle_out": [
+  "verso l'esterno"
+ ],
+ "choice_wipe_apron": [
+  "pulirle sul grembiule"
+ ],
+ "choice_go_on": [
+  "andare avanti"
+ ],
+ "choice_lid_on": [
+  "spegnere il fuoco e mettere un coperchio"
+ ],
+ "choice_water": [
+  "buttarci acqua"
+ ],
+ "choice_carry": [
+  "portare fuori la padella"
+ ],
+ "choice_clean_board": [
+  "lavare il tagliere o prenderne uno pulito"
+ ],
+ "choice_same_board": [
+  "usare lo stesso tagliere"
+ ],
+ "choice_fridge_soon": [
+  "metterlo presto in frigo"
+ ],
+ "choice_counter_night": [
+  "lasciarlo fuori tutta la notte"
+ ],
+ "choice_in_fridge": [
+  "in frigo"
+ ],
+ "choice_on_counter": [
+  "sul piano di lavoro"
+ ],
+ "choice_yes": [
+  "sì"
+ ],
+ "choice_no": [
+  "no"
+ ],
+ "choice_look_smell": [
+  "guardare, annusare e assaggiare prima"
+ ],
+ "choice_throw_out": [
+  "buttarlo"
+ ],
+ "group_vegetables": [
+  "verdura"
+ ],
+ "group_fruit": [
+  "frutta"
+ ],
+ "group_starch": [
+  "pane e patate"
+ ],
+ "group_protein": [
+  "carne e pesce"
+ ],
+ "group_dairy": [
+  "latte e formaggio"
+ ],
+ "group_fat": [
+  "grassi"
+ ],
+ "group_treats": [
+  "dolciumi"
+ ],
+ "food_carrot": [
+  "una carota"
+ ],
+ "food_broccoli": [
+  "i broccoli"
+ ],
+ "food_cucumber": [
+  "un cetriolo"
+ ],
+ "food_lettuce": [
+  "l'insalata"
+ ],
+ "food_onion": [
+  "una cipolla"
+ ],
+ "food_tomato": [
+  "un pomodoro"
+ ],
+ "food_pepper": [
+  "un peperone"
+ ],
+ "food_apple": [
+  "una mela"
+ ],
+ "food_banana": [
+  "una banana"
+ ],
+ "food_orange": [
+  "un'arancia"
+ ],
+ "food_strawberry": [
+  "una fragola"
+ ],
+ "food_pear": [
+  "una pera"
+ ],
+ "food_bread": [
+  "il pane"
+ ],
+ "food_rye_bread": [
+  "il pane di segale"
+ ],
+ "food_rice": [
+  "il riso"
+ ],
+ "food_pasta": [
+  "la pasta"
+ ],
+ "food_oats": [
+  "i fiocchi d'avena"
+ ],
+ "food_potato": [
+  "una patata"
+ ],
+ "food_chicken": [
+  "il pollo"
+ ],
+ "food_fish": [
+  "il pesce"
+ ],
+ "food_egg": [
+  "un uovo"
+ ],
+ "food_beans": [
+  "i fagioli"
+ ],
+ "food_lentils": [
+  "le lenticchie"
+ ],
+ "food_milk": [
+  "il latte"
+ ],
+ "food_cheese": [
+  "il formaggio"
+ ],
+ "food_yoghurt": [
+  "lo yogurt"
+ ],
+ "food_butter": [
+  "il burro"
+ ],
+ "food_oil": [
+  "l'olio"
+ ],
+ "food_sweets": [
+  "le caramelle"
+ ],
+ "food_cake": [
+  "la torta"
+ ],
+ "food_fizzy_drink": [
+  "le bibite gassate"
+ ],
+ "ing_flour": [
+  "farina"
+ ],
+ "ing_sugar": [
+  "zucchero"
+ ],
+ "ing_butter": [
+  "burro"
+ ],
+ "ing_milk": [
+  "latte"
+ ],
+ "ing_oats": [
+  "fiocchi d'avena"
+ ],
+ "ing_egg": [
+  "uova"
+ ],
+ "unit_one_tbsp": [
+  "cucchiaio"
+ ],
+ "unit_many_tbsp": [
+  "cucchiai"
+ ],
+ "unit_one_tsp": [
+  "cucchiaino"
+ ],
+ "unit_many_tsp": [
+  "cucchiaini"
+ ],
+ "unit_one_ml": [
+  "millilitro"
+ ],
+ "unit_many_ml": [
+  "millilitri"
+ ],
+ "unit_one_dl": [
+  "decilitro"
+ ],
+ "unit_many_dl": [
+  "decilitri"
+ ],
+ "unit_one_l": [
+  "litro"
+ ],
+ "unit_many_l": [
+  "litri"
+ ],
+ "unit_one_g": [
+  "grammo"
+ ],
+ "unit_many_g": [
+  "grammi"
+ ],
+ "unit_food_one_g": [
+  "grammo di"
+ ],
+ "unit_food_many_g": [
+  "grammi di"
+ ],
+ "unit_food_one_dl": [
+  "decilitro di"
+ ],
+ "unit_food_many_dl": [
+  "decilitri di"
+ ],
+ "tech_name_chop": [
+  "tritare"
+ ],
+ "tech_name_dice": [
+  "tagliare a dadini"
+ ],
+ "tech_name_slice": [
+  "tagliare a fette"
+ ],
+ "tech_name_peel": [
+  "sbucciare"
+ ],
+ "tech_name_grate": [
+  "grattugiare"
+ ],
+ "tech_name_whisk": [
+  "sbattere"
+ ],
+ "tech_name_knead": [
+  "impastare"
+ ],
+ "tech_name_simmer": [
+  "cuocere a fuoco lento"
+ ],
+ "tech_name_fry": [
+  "rosolare"
+ ],
+ "tech_name_thicken": [
+  "addensare una salsa"
+ ],
+ "tech_name_boil": [
+  "bollire"
+ ],
+ "tech_chop_1": [
+  "Per tritare: taglia il cibo a striscioline sottili, poi di traverso, poi fai dondolare il coltello avanti e indietro sui pezzettini."
+ ],
+ "tech_chop_2": [
+  "Per una cipolla: tagliala a metà passando per la radice, sbucciala, appoggiala piatta e taglia verso la radice, poi di traverso. La radice la tiene insieme."
+ ],
+ "tech_chop_3": [
+  "Tieni le dita dell'altra mano piegate, come un artiglio."
+ ],
+ "tech_dice_1": [
+  "Per tagliare a dadini: taglia delle fette, appoggiale piatte e taglia delle strisce, poi taglia le strisce di traverso in cubetti."
+ ],
+ "tech_dice_2": [
+  "Cerca di farli tutti uguali, così cuociono insieme. Le dita piegate, come un artiglio."
+ ],
+ "tech_slice_1": [
+  "Per tagliare a fette: taglia dritto verso il basso, attraverso il cibo, sempre dello stesso spessore."
+ ],
+ "tech_slice_2": [
+  "Taglia prima un lato piatto, così sta fermo sul tagliere. Le dita piegate, come un artiglio."
+ ],
+ "tech_peel_1": [
+  "Per sbucciare: tieni bene la verdura e passa il pelapatate allontanandolo da te, per il lungo."
+ ],
+ "tech_peel_2": [
+  "Girala un po' ogni volta, finché tutta la buccia è venuta via."
+ ],
+ "tech_grate_1": [
+  "Per grattugiare: tieni ferma la grattugia su un tagliere e strofina il cibo verso il basso sui buchi."
+ ],
+ "tech_grate_2": [
+  "Fermati prima che le dita si avvicinino ai buchi – l'ultimo pezzetto può restare."
+ ],
+ "tech_whisk_1": [
+  "Per sbattere: inclina un po' la ciotola e muovi la frusta veloce in cerchio, sollevandola per far entrare aria."
+ ],
+ "tech_whisk_2": [
+  "La panna è pronta quando fa delle punte morbide – fermati prima che diventi burro."
+ ],
+ "tech_knead_1": [
+  "Per impastare: spingi l'impasto con il palmo della mano, ripiegalo, giralo di un quarto, e ancora."
+ ],
+ "tech_knead_2": [
+  "Continua per circa dieci minuti, finché è liscio e torna su quando lo premi."
+ ],
+ "tech_simmer_1": [
+  "Per cuocere a fuoco lento: porta a bollore, poi abbassa il fuoco finché salgono solo bollicine ogni tanto."
+ ],
+ "tech_fry_1": [
+  "Per rosolare: scalda prima la padella con un po' d'olio o di burro, poi metti il cibo – deve sfrigolare."
+ ],
+ "tech_fry_2": [
+  "Non metterne troppo insieme, e tieni il manico girato verso l'interno."
+ ],
+ "tech_thicken_1": [
+  "Per addensare una salsa: sciogli un po' di farina o di amido di mais in acqua fredda, poi sbattilo nella salsa calda."
+ ],
+ "tech_thicken_2": [
+  "Lascia bollire un momento mentre giri – così si addensa."
+ ],
+ "tech_boil_1": [
+  "Per bollire: bolle grandi tutto il tempo. Con il coperchio bolle prima e consuma meno corrente."
+ ],
+ "tech_boil_2": [
+  "Il vapore scotta – solleva il coperchio lontano da te."
+ ],
+ "cook_intro": [
+  "Facciamo {title} insieme!",
+  "{title} – cuciniamolo insieme."
+ ],
+ "cook_hands": [
+  "Prima ci laviamo le mani con il sapone – per circa 20 secondi. I capelli lunghi, legati."
+ ],
+ "cook_grown_up": [
+  "E chiedi a un adulto di stare con te – soprattutto per coltelli, fornelli e forno."
+ ],
+ "cook_find": [
+  "Poi prendiamo tutto quello che ci serve:"
+ ],
+ "cook_ready": [
+  "Dimmi quando hai tutto.",
+  "Di' 'pronto' quando è tutto fuori."
+ ],
+ "cook_how": [
+  "Ti dico un passo alla volta. Di' 'avanti' quando sei pronto, e 'ancora' se devo ripeterlo."
+ ],
+ "cook_back": [
+  "Bentornato a {title}! Eravamo al passo {n}."
+ ],
+ "cook_knife_grown_up": [
+  "In questo passo si usa un coltello affilato – assicurati che ci sia un adulto con te."
+ ],
+ "cook_offer_show": [
+  "In questo passo bisogna {technique}. Vuoi che ti faccia vedere come si fa?"
+ ],
+ "cook_raw_meat": [
+  "Qui c'è carne o pesce. Se è crudo, lavati le mani dopo averlo toccato, e usa un tagliere solo per quello."
+ ],
+ "cook_raw_egg": [
+  "Qui c'è l'uovo – lavati le mani dopo aver rotto uova crude."
+ ],
+ "cook_step": [
+  "Passo {n}: {text}"
+ ],
+ "cook_step_last": [
+  "Ultimo passo, il {n}: {text}"
+ ],
+ "cook_done": [
+  "Bravo – {title} è pronto!",
+  "Eccolo: {title}. Bravo!"
+ ],
+ "cook_learned": [
+  "Oggi hai imparato a {techniques}."
+ ],
+ "cook_clean": [
+  "Adesso mettiamo in ordine e laviamo i piatti – anche questo fa parte del cucinare."
+ ],
+ "need_recipe_helper": [
+  "Per le ricette mi serve l'assistente ricette – si può installare dallo store."
+ ],
+ "cook_no_recipe": [
+  "Non ho trovato nessuna ricetta per {dish}."
+ ],
+ "cook_which": [
+  "Quale ricetta facciamo? Di' per esempio 'facciamo i pancake insieme'."
+ ],
+ "qa_fat_fire": [
+  "Spegni il fuoco e metti un coperchio sulla padella – senz'aria il fuoco si spegne. Mai acqua: fa esplodere l'olio che brucia. Non spostare la padella. Se il fuoco si allarga, fate uscire tutti e chiama il 112."
+ ],
+ "qa_rinse_chicken": [
+  "No – sciacquare il pollo crudo fa schizzare i germi dappertutto nel lavandino. Cuocerlo bene li uccide. È il consiglio dell'agenzia americana USDA."
+ ],
+ "qa_chicken_temp": [
+  "Il pollo deve essere ben cotto: 74 °C nella parte più spessa, niente di rosa e con il succo chiaro. È il consiglio dell'agenzia americana USDA."
+ ],
+ "qa_fridge_temp": [
+  "Il frigo deve stare a 4 °C o meno. È il consiglio dell'agenzia americana USDA."
+ ],
+ "qa_thaw": [
+  "Scongelalo in frigo – resta freddo, così i germi non crescono. Ci vuole circa un giorno, quindi pensaci prima. È il consiglio dell'agenzia americana USDA."
+ ],
+ "qa_leftovers": [
+  "Raffredda gli avanzi in fretta: in frigo entro due ore. È il consiglio dell'agenzia americana USDA."
+ ],
+ "qa_diet": [
+  "In questo non aiuto – quanto deve mangiare qualcuno dipende da quella persona. Parlane con un adulto di cui ti fidi, o con un medico o il pediatra."
+ ],
+ "qa_food_groups": [
+  "I cibi si dividono in gruppi secondo quello che danno al corpo: verdura, frutta, pane e patate, carne e pesce, latte e formaggio, grassi – e dolciumi ogni tanto. Metà del piatto dovrebbe essere verdura e frutta."
+ ],
+ "qa_food_pyramid": [
+  "La piramide alimentare è un disegno di quello che bisogna mangiare: di più di quello che sta in basso – verdura, frutta, pane – e di meno di quello che sta in alto. Molti paesi oggi disegnano un piatto al suo posto."
+ ],
+ "qa_dietary_advice": [
+  "MyPlate, il consiglio americano, dice: metà del piatto verdura e frutta, un quarto cereali – almeno la metà integrali – un quarto proteine, e latticini a fianco."
+ ],
+ "qa_protein": [
+  "Le proteine costruiscono e riparano il corpo – muscoli, pelle e capelli. Si trovano nella carne, nel pesce, nelle uova, nei fagioli, nelle lenticchie, nel latte e nel formaggio."
+ ],
+ "qa_carbohydrate": [
+  "I carboidrati sono il carburante principale del corpo. Si trovano nel pane, nel riso, nella pasta, nelle patate e nella frutta. L'integrale dà energia che dura di più."
+ ],
+ "qa_fat": [
+  "I grassi danno energia e aiutano il corpo ad assorbire alcune vitamine. Ne serve un po' – meglio da oli, frutta secca e pesce."
+ ],
+ "qa_fibre": [
+  "Le fibre sono nella verdura, nella frutta, nei cereali integrali e nei legumi. Fanno funzionare bene la pancia e saziano più a lungo."
+ ],
+ "qa_vitamins": [
+  "Le vitamine sono cose piccolissime che servono al corpo per funzionare – tanti tipi, in piccole quantità. Verdura e frutta colorate ne danno tante."
+ ],
+ "qa_energy": [
+  "Il cibo dà al corpo energia per crescere, giocare e pensare. Si misura in kilojoule o chilocalorie – quelle che si chiamano calorie. Quanta ne serve a qualcuno dipende da quella persona."
+ ],
+ "qa_wash_hands": [
+  "Lavati le mani con acqua e sapone per circa 20 secondi – prima di cucinare, dopo aver toccato carne o uova crude, e dopo il bagno."
+ ],
+ "qa_best_before_use_by": [
+  "'Da consumarsi preferibilmente entro' riguarda la qualità: spesso va ancora bene dopo – guarda, annusa e assaggia prima. 'Da consumarsi entro' riguarda la sicurezza: dopo quella data, si butta."
+ ],
+ "qa_group_yes": [
+  "Sì – {food} va con {group}."
+ ],
+ "qa_group_no": [
+  "Nel piatto, {food} conta come {group}, non come {asked}."
+ ],
+ "qa_group_is": [
+  "Nel piatto, {food} va con {group}."
+ ],
+ "qa_unit_tbsp": [
+  "Un cucchiaio è 15 millilitri – come 3 cucchiaini."
+ ],
+ "qa_unit_tsp": [
+  "Un cucchiaino è 5 millilitri."
+ ],
+ "qa_unit_dl": [
+  "Un decilitro è 100 millilitri – un decimo di litro."
+ ],
+ "qa_unit_l": [
+  "Un litro è 10 decilitri, o 1000 millilitri."
+ ],
+ "qa_unit_ml": [
+  "Un millilitro è un millesimo di litro – in un cucchiaino ce ne stanno 5."
+ ],
+ "qa_measure": [
+  "{amount} sono {result}."
+ ],
+ "goal_safe_in_the_kitchen": [
+  "sicuro in cucina"
+ ],
+ "goal_five_food_groups": [
+  "i cinque gruppi alimentari"
+ ],
+ "goal_wash_hands_properly": [
+  "lavarsi bene le mani"
+ ],
+ "goal_cook_with_a_grown_up": [
+  "cucinare con un adulto"
+ ],
+ "goal_clean_and_raw": [
+  "mani pulite e carne cruda"
+ ],
+ "goal_all_food_groups": [
+  "tutti i gruppi alimentari"
+ ],
+ "goal_spoons": [
+  "cucchiai e cucchiaini"
+ ],
+ "goal_litres_and_decilitres": [
+  "litri e decilitri"
+ ],
+ "goal_read_a_recipe": [
+  "leggere una ricetta"
+ ],
+ "goal_kitchen_and_dates": [
+  "la cucina e le date sulla confezione"
+ ],
+ "goal_tricky_foods": [
+  "cibi che ingannano"
+ ],
+ "goal_double_and_half": [
+  "una ricetta doppia o a metà"
+ ],
+ "goal_recipe_for_more": [
+  "una ricetta per più o meno persone"
+ ],
+ "activity_wash_hands": [
+  "Lavati le mani con un adulto: sapone, strofina il dorso, tra le dita e i pollici, per circa 20 secondi – canta una canzoncina intanto."
+ ],
+ "activity_cook_together": [
+  "Cucina qualcosa di facile con un adulto – di' 'facciamo i pancake insieme' e ti guido io."
+ ],
+ "answer_convert": [
+  "Quindi {amount} sono {result}."
+ ],
+ "answer_scale": [
+  "Quindi per {people} ti servono {total}."
+ ],
+ "answer_scene": [
+  "La cosa sicura: {answer}."
+ ],
+ "plain_carrot": [
+  "la carota"
+ ],
+ "plain_broccoli": [
+  "i broccoli"
+ ],
+ "plain_cucumber": [
+  "il cetriolo"
+ ],
+ "plain_lettuce": [
+  "l'insalata"
+ ],
+ "plain_onion": [
+  "la cipolla"
+ ],
+ "plain_tomato": [
+  "il pomodoro"
+ ],
+ "plain_pepper": [
+  "il peperone"
+ ],
+ "plain_apple": [
+  "la mela"
+ ],
+ "plain_banana": [
+  "la banana"
+ ],
+ "plain_orange": [
+  "l'arancia"
+ ],
+ "plain_strawberry": [
+  "le fragole"
+ ],
+ "plain_pear": [
+  "la pera"
+ ],
+ "plain_bread": [
+  "il pane"
+ ],
+ "plain_rye_bread": [
+  "il pane di segale"
+ ],
+ "plain_rice": [
+  "il riso"
+ ],
+ "plain_pasta": [
+  "la pasta"
+ ],
+ "plain_oats": [
+  "i fiocchi d'avena"
+ ],
+ "plain_potato": [
+  "le patate"
+ ],
+ "plain_chicken": [
+  "il pollo"
+ ],
+ "plain_fish": [
+  "il pesce"
+ ],
+ "plain_egg": [
+  "l'uovo"
+ ],
+ "plain_beans": [
+  "i fagioli"
+ ],
+ "plain_lentils": [
+  "le lenticchie"
+ ],
+ "plain_milk": [
+  "il latte"
+ ],
+ "plain_cheese": [
+  "il formaggio"
+ ],
+ "plain_yoghurt": [
+  "lo yogurt"
+ ],
+ "plain_butter": [
+  "il burro"
+ ],
+ "plain_oil": [
+  "l'olio"
+ ],
+ "plain_sweets": [
+  "le caramelle"
+ ],
+ "plain_cake": [
+  "la torta"
+ ],
+ "plain_fizzy_drink": [
+  "la cola"
+ ],
+ "plain_salmon": [
+  "il salmone"
+ ],
+ "plain_beef": [
+  "il manzo"
+ ],
+ "plain_nuts": [
+  "le mandorle"
+ ],
+ "plain_peas": [
+  "i piselli"
+ ],
+ "plain_spinach": [
+  "gli spinaci"
+ ],
+ "plain_kiwi": [
+  "il kiwi"
+ ],
+ "plain_blueberries": [
+  "i mirtilli"
+ ],
+ "plain_avocado": [
+  "l'avocado"
+ ],
+ "plain_chocolate": [
+  "il cioccolato fondente"
+ ],
+ "plain_crisps": [
+  "le patatine"
+ ],
+ "plain_orange_juice": [
+  "il succo d'arancia"
+ ],
+ "plain_honey": [
+  "il miele"
+ ],
+ "plain_liver_paste": [
+  "il paté di fegato"
+ ],
+ "plain_peanut_butter": [
+  "il burro di arachidi"
+ ],
+ "food_salmon": [
+  "il salmone"
+ ],
+ "food_beef": [
+  "il manzo"
+ ],
+ "food_nuts": [
+  "le mandorle"
+ ],
+ "food_peas": [
+  "i piselli"
+ ],
+ "food_spinach": [
+  "gli spinaci"
+ ],
+ "food_kiwi": [
+  "un kiwi"
+ ],
+ "food_blueberries": [
+  "i mirtilli"
+ ],
+ "food_avocado": [
+  "un avocado"
+ ],
+ "food_chocolate": [
+  "il cioccolato"
+ ],
+ "food_crisps": [
+  "le patatine"
+ ],
+ "food_orange_juice": [
+  "il succo d'arancia"
+ ],
+ "food_honey": [
+  "il miele"
+ ],
+ "food_liver_paste": [
+  "il paté di fegato"
+ ],
+ "food_peanut_butter": [
+  "il burro di arachidi"
+ ],
+ "piece_carrot": [
+  "Una carota"
+ ],
+ "piece_cucumber": [
+  "Un cetriolo"
+ ],
+ "piece_onion": [
+  "Una cipolla"
+ ],
+ "piece_tomato": [
+  "Un pomodoro"
+ ],
+ "piece_pepper": [
+  "Un peperone"
+ ],
+ "piece_apple": [
+  "Una mela"
+ ],
+ "piece_banana": [
+  "Una banana"
+ ],
+ "piece_orange": [
+  "Un'arancia"
+ ],
+ "piece_strawberry": [
+  "Una fragola"
+ ],
+ "piece_pear": [
+  "Una pera"
+ ],
+ "piece_bread": [
+  "Una fetta di pane"
+ ],
+ "piece_rye_bread": [
+  "Una fetta di pane di segale"
+ ],
+ "piece_potato": [
+  "Una patata"
+ ],
+ "piece_egg": [
+  "Un uovo"
+ ],
+ "piece_milk": [
+  "Un bicchiere di latte"
+ ],
+ "piece_cheese": [
+  "Una fetta di formaggio"
+ ],
+ "piece_sweets": [
+  "Una caramella"
+ ],
+ "piece_cake": [
+  "Una fetta di torta"
+ ],
+ "piece_fizzy_drink": [
+  "Una lattina di cola"
+ ],
+ "piece_kiwi": [
+  "Un kiwi"
+ ],
+ "piece_avocado": [
+  "Un avocado"
+ ],
+ "piece_orange_juice": [
+  "Un bicchiere di succo d'arancia"
+ ],
+ "nutrient_energy_kcal": [
+  "energia"
+ ],
+ "nutrient_energy_kj": [
+  "energia"
+ ],
+ "nutrient_protein": [
+  "proteine"
+ ],
+ "nutrient_carbohydrate": [
+  "carboidrati"
+ ],
+ "nutrient_fat": [
+  "grassi"
+ ],
+ "nutrient_fibre": [
+  "fibre"
+ ],
+ "nutrient_sugar": [
+  "zucchero"
+ ],
+ "nutrient_vitamin_c": [
+  "vitamina C"
+ ],
+ "nutrient_vitamin_a": [
+  "vitamina A"
+ ],
+ "nutrient_vitamin_d": [
+  "vitamina D"
+ ],
+ "nutrient_vitamin_b12": [
+  "vitamina B12"
+ ],
+ "nutrient_folate": [
+  "folati"
+ ],
+ "nutrient_calcium": [
+  "calcio"
+ ],
+ "nutrient_iron": [
+  "ferro"
+ ],
+ "nutrient_potassium": [
+  "potassio"
+ ],
+ "nutrient_sodium": [
+  "sodio"
+ ],
+ "nutrient_magnesium": [
+  "magnesio"
+ ],
+ "nutrient_zinc": [
+  "zinco"
+ ],
+ "unit_one_mg": [
+  "milligrammo"
+ ],
+ "unit_many_mg": [
+  "milligrammi"
+ ],
+ "unit_one_µg": [
+  "microgrammo"
+ ],
+ "unit_many_µg": [
+  "microgrammi"
+ ],
+ "unit_one_kcal": [
+  "chilocaloria"
+ ],
+ "unit_many_kcal": [
+  "chilocalorie"
+ ],
+ "unit_one_kJ": [
+  "kilojoule"
+ ],
+ "unit_many_kJ": [
+  "kilojoule"
+ ],
+ "unit_short_tbsp": [
+  "cucch."
+ ],
+ "unit_short_tsp": [
+  "cucchiaino"
+ ],
+ "unit_short_ml": [
+  "ml"
+ ],
+ "unit_short_dl": [
+  "dl"
+ ],
+ "unit_short_l": [
+  "l"
+ ],
+ "topic_compare": [
+  "cosa c'è nel cibo"
+ ],
+ "intro_compare": [
+  "Adesso vediamo cosa c'è nel cibo. I numeri sono per 100 grammi."
+ ],
+ "q_compare": [
+  "Cosa ha più {nutrient}: {choices}?",
+  "Dove ci sono più {nutrient}: {choices}?"
+ ],
+ "step_per_100g": [
+  "Per 100 grammi, {a} ha {amount_a} di {nutrient}, e {b} ne ha {amount_b}."
+ ],
+ "step_what_protein": [
+  "Le proteine costruiscono il corpo – muscoli, pelle e capelli."
+ ],
+ "step_what_sugar": [
+  "Lo zucchero dà energia veloce ma nient'altro – e ai germi della bocca piace tantissimo."
+ ],
+ "step_what_fibre": [
+  "Le fibre fanno funzionare bene la pancia e saziano a lungo."
+ ],
+ "step_what_fat": [
+  "I grassi danno tanta energia – ne serve un po', meglio da oli, frutta secca e pesce."
+ ],
+ "step_what_vitamin_c": [
+  "La vitamina C aiuta il corpo a stare bene e a guarire le ferite."
+ ],
+ "step_what_calcium": [
+  "Il calcio costruisce ossa e denti forti."
+ ],
+ "step_what_iron": [
+  "Il ferro aiuta il sangue a portare l'ossigeno in tutto il corpo."
+ ],
+ "step_what_vitamin_d": [
+  "La vitamina D aiuta il corpo a usare il calcio per le ossa."
+ ],
+ "hint_protein": [
+  "Ci sono tante proteine nel cibo che viene dagli animali – e nei fagioli e nelle lenticchie."
+ ],
+ "hint_sugar": [
+  "Quale ha il sapore più dolce?"
+ ],
+ "hint_fibre": [
+  "Le fibre sono nelle piante – soprattutto nell'integrale, nei legumi e nella verdura."
+ ],
+ "hint_fat": [
+  "Quale è più unto?"
+ ],
+ "hint_vitamin_c": [
+  "C'è tanta vitamina C nella frutta e nella verdura cruda."
+ ],
+ "hint_calcium": [
+  "C'è tanto calcio nel latte e nel formaggio."
+ ],
+ "hint_iron": [
+  "Il ferro è nella carne, nei legumi e nelle foglie verdi."
+ ],
+ "hint_vitamin_d": [
+  "La vitamina D è nel pesce grasso – e il sole la produce nella tua pelle."
+ ],
+ "topic_plate": [
+  "un pasto vario"
+ ],
+ "intro_plate": [
+  "Un pasto vario ha un po' di tutto. Ti dico cosa c'è nel piatto e tu mi dici cosa manca."
+ ],
+ "q_plate": [
+  "Nel piatto c'è {on_plate}. Cosa manca per un pasto vario: {choices}?"
+ ],
+ "step_plate_rule": [
+  "Un piatto vario è per metà verdura, per un quarto pane, patate, riso o pasta, e per un quarto carne, pesce, uova o legumi."
+ ],
+ "step_plate_add": [
+  "Manca {missing} – per esempio {idea}."
+ ],
+ "hint_plate_vegetables": [
+  "Dov'è il verde?"
+ ],
+ "hint_plate_starch": [
+  "Cosa ti sazia – pane, riso o patate?"
+ ],
+ "hint_plate_protein": [
+  "Dove sono le proteine?"
+ ],
+ "plate_vegetables": [
+  "Verdura"
+ ],
+ "plate_starch": [
+  "Pane e patate"
+ ],
+ "plate_protein": [
+  "Carne e pesce"
+ ],
+ "plate_drink": [
+  "Acqua e latte"
+ ],
+ "plate_little": [
+  "Un po'"
+ ],
+ "pyramid_bottom": [
+  "Di più"
+ ],
+ "pyramid_middle": [
+  "Un po' di più"
+ ],
+ "pyramid_top": [
+  "Un po'"
+ ],
+ "tour_title_pyramid": [
+  "La piramide alimentare"
+ ],
+ "tour_title_plate": [
+  "Il piatto"
+ ],
+ "tour_pyramid_intro": [
+  "Una piramide alimentare mostra cosa mangiare tanto e cosa mangiare poco. Il più in basso, il meno in alto."
+ ],
+ "tour_pyramid_bottom": [
+  "In basso: verdura, frutta, cereali integrali come il pane integrale e l'avena, patate, fagioli e lenticchie. Di questi mangiamo di più."
+ ],
+ "tour_pyramid_middle": [
+  "In mezzo: pesce, carne, uova, latte, yogurt e formaggio. Di questi mangiamo un po'."
+ ],
+ "tour_pyramid_top": [
+  "In alto: burro e olio – e caramelle, torte, patatine e bibite gassate. Di questi mangiamo solo un po'. L'olio è meglio del burro, e i dolciumi sono per ogni tanto."
+ ],
+ "tour_pyramid_water": [
+  "E acqua da bere quando hai sete."
+ ],
+ "tour_pyramid_plate": [
+  "Molti paesi oggi disegnano un piatto invece di una piramide – gli stessi consigli, disegnati in un altro modo."
+ ],
+ "tour_plate_intro": [
+  "Un buon piatto ha tre parti."
+ ],
+ "tour_plate_vegetables": [
+  "Metà è verdura – e anche frutta."
+ ],
+ "tour_plate_starch": [
+  "Un quarto è pane, patate, riso o pasta – integrale se puoi."
+ ],
+ "tour_plate_protein": [
+  "Un quarto è carne, pesce, uova, fagioli o lenticchie."
+ ],
+ "tour_plate_drink": [
+  "Da bere: acqua – o un bicchiere di latte."
+ ],
+ "tour_plate_examples": [
+  "Ecco alcuni esempi di pasto vario:"
+ ],
+ "meal_1": [
+  "Polpette di pesce con patate e insalata di carote."
+ ],
+ "meal_2": [
+  "Pasta al ragù e una grande insalata."
+ ],
+ "meal_3": [
+  "Pollo al curry con riso e broccoli."
+ ],
+ "meal_4": [
+  "Pane integrale con uovo, cetriolo e peperone."
+ ],
+ "meal_5": [
+  "Zuppa di lenticchie con pane."
+ ],
+ "meal_6": [
+  "Salmone con patate e piselli."
+ ],
+ "meal_7": [
+  "Verdure saltate nel wok con noodles e tofu."
+ ],
+ "meal_8": [
+  "Porridge con mela e un bicchiere di latte."
+ ],
+ "tour_offer": [
+  "Ci alleniamo su {topic}?"
+ ],
+ "tour_bye": [
+  "Bene – adesso lo sai!"
+ ],
+ "qa_offer_tour": [
+  "Vuoi che te lo spieghi con un disegno?"
+ ],
+ "qa_varied_meal": [
+  "Un pasto vario ha un po' di tutto: metà verdura, un quarto pane, patate, riso o pasta, e un quarto carne, pesce, uova o legumi. E acqua da bere."
+ ],
+ "qa_meal_example": [
+  "Per esempio: {meal}"
+ ],
+ "qa_rich_in": [
+  "Molti cibi ne hanno, soprattutto {foods}."
+ ],
+ "qa_compare": [
+  "Ha più {nutrient} {more}."
+ ],
+ "qa_in_piece": [
+  "{piece} di {grams} grammi ha {in_piece} di {nutrient} – cioè {in_100} per 100 grammi."
+ ],
+ "qa_in_piece_energy": [
+  "{piece} di {grams} grammi dà {in_piece} – cioè {in_100} per 100 grammi."
+ ],
+ "qa_in_100": [
+  "Per 100 grammi, {plain} ha {in_100} di {nutrient}."
+ ],
+ "qa_in_100_energy": [
+  "Per 100 grammi, {plain} dà {in_100}."
+ ],
+ "qa_almost_none": [
+  "Quasi niente: {plain} non ha quasi {nutrient}."
+ ],
+ "qa_what_in": [
+  "Per 100 grammi, {plain} ha {kcal}, {protein} di proteine, {carbohydrate} di carboidrati, {fat} di grassi e {fibre} di fibre."
+ ],
+ "qa_vitamin_c": [
+  "La vitamina C aiuta il corpo a stare bene, a guarire le ferite e ad assorbire il ferro."
+ ],
+ "qa_vitamin_d": [
+  "La vitamina D aiuta il corpo a usare il calcio, così ossa e denti diventano forti. D'estate il sole produce vitamina D nella tua pelle."
+ ],
+ "qa_vitamin_a": [
+  "La vitamina A fa bene agli occhi – soprattutto per vedere al buio – e alla pelle."
+ ],
+ "qa_vitamin_b12": [
+  "Il corpo ha bisogno di vitamina B12 per il sangue e i nervi. Si trova quasi solo nel cibo che viene dagli animali: carne, pesce, uova e latte."
+ ],
+ "qa_folate": [
+  "Il corpo ha bisogno di folati per fare nuove cellule e sangue."
+ ],
+ "qa_calcium": [
+  "Il calcio costruisce ossa e denti forti."
+ ],
+ "qa_iron": [
+  "Il ferro aiuta il sangue a portare l'ossigeno in tutto il corpo."
+ ],
+ "qa_salt": [
+  "Il sale dà sapore, e il corpo ne ha bisogno un po'. Tanto sale non fa bene alla pressione."
+ ],
+ "qa_sugar": [
+  "Lo zucchero dà energia veloce ma niente vitamine. Anche la frutta ha zucchero, ma con fibre e vitamine. E ai germi della bocca lo zucchero piace tantissimo, così vengono le carie."
+ ],
+ "qa_e_numbers": [
+  "Le sigle E sono additivi approvati nell'UE – la E sta per Europa. Alcuni si fanno in fabbrica, altri si trovano in natura: E300 è la vitamina C, ed E330 è l'acido del limone. Ci sono regole su quanto se ne può usare. Dimmi una sigla E e ti dico cos'è."
+ ],
+ "qa_additives": [
+  "Gli additivi si mettono nel cibo per dargli colore, tenerlo fresco, renderlo denso o dargli sapore. Sulla confezione ci sono con un nome o una sigla E – e molti si trovano anche in natura."
+ ],
+ "qa_sweeteners": [
+  "I dolcificanti hanno un sapore dolce senza essere zucchero. Alcuni si fanno in fabbrica, come l'aspartame e il sucralosio, altri vengono dalle piante, come la stevia. Non danno quasi energia."
+ ],
+ "qa_e_known": [
+  "{code} è {name}: {what}"
+ ],
+ "qa_e_kind": [
+  "{code} è {name} – {kind}."
+ ],
+ "qa_e_more": [
+  "E altri {n}."
+ ],
+ "e_kind_colour": [
+  "di solito un colorante che dà colore al cibo"
+ ],
+ "e_kind_preservative": [
+  "di solito un conservante che tiene il cibo fresco più a lungo"
+ ],
+ "e_kind_antioxidant": [
+  "di solito un antiossidante o un acido che tiene il cibo fresco e dà un sapore aspro"
+ ],
+ "e_kind_thickener": [
+  "di solito un addensante, uno stabilizzante o un emulsionante che dà la consistenza giusta"
+ ],
+ "e_kind_acidity": [
+  "di solito un acido, una base o qualcosa contro i grumi"
+ ],
+ "e_kind_flavour": [
+  "di solito un esaltatore di sapidità"
+ ],
+ "e_kind_sweetener_glaze": [
+  "di solito un dolcificante, un agente di rivestimento o un gas nella confezione"
+ ],
+ "e_kind_other": [
+  "di solito un amido modificato o un altro aiutante"
+ ],
+ "e_e100": [
+  "un colorante giallo dalla spezia curcuma."
+ ],
+ "e_e120": [
+  "un colorante rosso fatto con piccoli insetti, la cocciniglia."
+ ],
+ "e_e150a": [
+  "caramello – colore marrone dallo zucchero scaldato."
+ ],
+ "e_e160a": [
+  "un colorante arancione – la stessa cosa che rende arancioni le carote."
+ ],
+ "e_e162": [
+  "un colorante rosso dalla barbabietola."
+ ],
+ "e_e170": [
+  "gesso – un colorante bianco che dà anche calcio."
+ ],
+ "e_e200": [
+  "un conservante che tiene lontana la muffa."
+ ],
+ "e_e202": [
+  "un conservante che tiene lontana la muffa."
+ ],
+ "e_e211": [
+  "un conservante usato soprattutto in bibite e salse acide."
+ ],
+ "e_e220": [
+  "un conservante usato nel vino e nella frutta secca."
+ ],
+ "e_e250": [
+  "si usa nei salumi e nelle salsicce – tiene lontani germi pericolosi e mantiene rossa la carne."
+ ],
+ "e_e260": [
+  "l'acido dell'aceto."
+ ],
+ "e_e270": [
+  "un acido che si forma anche quando il latte diventa yogurt."
+ ],
+ "e_e290": [
+  "anidride carbonica – le bollicine delle bibite gassate."
+ ],
+ "e_e300": [
+  "è vitamina C. Tiene il cibo fresco."
+ ],
+ "e_e306": [
+  "è vitamina E. Tiene freschi i grassi."
+ ],
+ "e_e322": [
+  "qualcosa che fa mescolare grasso e acqua – si trova nel tuorlo d'uovo e nella soia."
+ ],
+ "e_e330": [
+  "l'acido del limone. Dà un sapore aspro e tiene il cibo fresco."
+ ],
+ "e_e334": [
+  "un acido dall'uva."
+ ],
+ "e_e401": [
+  "un addensante dalle alghe brune."
+ ],
+ "e_e406": [
+  "un gelificante dalle alghe rosse."
+ ],
+ "e_e407": [
+  "un addensante dalle alghe rosse."
+ ],
+ "e_e410": [
+  "un addensante dai semi del carrubo."
+ ],
+ "e_e412": [
+  "un addensante dai semi di guar."
+ ],
+ "e_e415": [
+  "un addensante che i batteri fanno dallo zucchero."
+ ],
+ "e_e422": [
+  "qualcosa che tiene il cibo morbido e umido."
+ ],
+ "e_e440": [
+  "un gelificante da mele e agrumi – fa rapprendere la marmellata."
+ ],
+ "e_e471": [
+  "un emulsionante fatto di grasso – fa mescolare grasso e acqua."
+ ],
+ "e_e500": [
+  "tra questi il bicarbonato, che fa lievitare le torte."
+ ],
+ "e_e503": [
+  "l'ammoniaca per dolci, che fa lievitare i biscotti."
+ ],
+ "e_e621": [
+  "un esaltatore di sapidità che dà l'umami – il glutammato c'è anche nei pomodori e nel formaggio."
+ ],
+ "e_e901": [
+  "cera d'api, che fa brillare le caramelle."
+ ],
+ "e_e903": [
+  "cera di foglie di palma, che fa brillare le caramelle."
+ ],
+ "e_e920": [
+  "qualcosa che rende l'impasto più facile da lavorare."
+ ],
+ "e_e950": [
+  "un dolcificante artificiale – molto più dolce dello zucchero, quasi senza energia."
+ ],
+ "e_e951": [
+  "un dolcificante artificiale – molto più dolce dello zucchero, quasi senza energia. Contiene fenilalanina, e la confezione deve dirlo."
+ ],
+ "e_e954": [
+  "un dolcificante artificiale – molto più dolce dello zucchero, quasi senza energia."
+ ],
+ "e_e955": [
+  "un dolcificante artificiale – molto più dolce dello zucchero, quasi senza energia."
+ ],
+ "e_e960": [
+  "un dolcificante dalla pianta della stevia."
+ ],
+ "e_e965": [
+  "un dolcificante, un tipo di polialcole. Mangiarne tanto può far venire mal di pancia."
+ ],
+ "e_e967": [
+  "un dolcificante, un tipo di polialcole che non rovina i denti. Mangiarne tanto può far venire mal di pancia."
+ ],
+ "goal_a_varied_meal": [
+  "un pasto vario"
+ ],
+ "goal_what_is_in_the_food": [
+  "cosa c'è nel cibo"
+ ],
+ "goal_vitamins_and_fibre": [
+  "vitamine e fibre"
+ ],
+ "goal_all_that_is_in_the_food": [
+  "tutto quello che c'è nel cibo"
+ ],
+ "write_q_food_group": [
+  "{food} → ?"
+ ],
+ "write_q_compare": [
+  "{nutrient}: {a} / {b}"
+ ],
+ "write_q_plate": [
+  "{on_plate} + ?"
+ ],
+ "write_q_convert": [
+  "{amount} = ? {unit}"
+ ],
+ "write_q_scale": [
+  "{have} {ingredient}: {base} → {people}"
+ ],
+ "write_q_scene": [
+  "Cosa fai?"
+ ],
+ "qa_source": [
+  "I numeri vengono da {source}."
+ ]
+}

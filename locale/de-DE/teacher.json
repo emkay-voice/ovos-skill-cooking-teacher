@@ -1,0 +1,1583 @@
+{
+ "subject": [
+  "Kochen und Essen"
+ ],
+ "topic_safe_or_not": [
+  "Sicherheit und Hygiene in der Küche"
+ ],
+ "topic_food_group": [
+  "die Lebensmittelgruppen"
+ ],
+ "topic_measure": [
+  "Messen in der Küche"
+ ],
+ "intro_safe_or_not": [
+  "In der Küche muss man ein paar Dinge wissen, damit sich niemand verletzt oder krank wird. Ich erzähle dir eine kleine Situation, und du sagst, was du tun würdest."
+ ],
+ "intro_food_group": [
+  "Essen wird in Gruppen eingeteilt, je nachdem, was es dem Körper gibt: Gemüse, Obst, Brot und Kartoffeln, Fleisch und Fisch, Milch und Käse, Fette – und Süßigkeiten. Das meiste auf dem Teller sollten die ersten sein."
+ ],
+ "intro_measure": [
+  "Rezepte messen mit Löffeln, Millilitern und Gramm. Ein Esslöffel sind 15 Milliliter, ein Teelöffel 5 und ein Deziliter 100."
+ ],
+ "q_food_group": [
+  "Zu welcher Lebensmittelgruppe gehört {food}: {choices}?",
+  "Und {food} – zu welcher Gruppe gehört das: {choices}?"
+ ],
+ "step_food_is_in": [
+  "Auf dem Teller gehört {food} zu {group}."
+ ],
+ "step_about_group_vegetables": [
+  "Gemüse gibt Vitamine und Ballaststoffe – fülle den halben Teller mit Gemüse und Obst."
+ ],
+ "step_about_group_fruit": [
+  "Obst gibt auch Vitamine und Ballaststoffe und ist gut, wenn man ein bisschen Hunger hat."
+ ],
+ "step_about_group_starch": [
+  "Brot und Kartoffeln – und Reis, Nudeln und Haferflocken – geben dem Körper Energie. Vollkorn macht länger satt."
+ ],
+ "step_about_group_protein": [
+  "Fleisch und Fisch – und Eier, Bohnen und Linsen – geben Eiweiß, das den Körper aufbaut."
+ ],
+ "step_about_group_dairy": [
+  "Milch und Käse – und Joghurt – geben Kalzium für starke Knochen, und Eiweiß."
+ ],
+ "step_about_group_fat": [
+  "Ein bisschen Fett braucht man, am besten Öle. Butter und Öl kommen in kleinen Mengen ins Essen."
+ ],
+ "step_about_group_treats": [
+  "Süßigkeiten sind für ab und zu – sie geben viel Zucker oder Fett und sonst nicht viel."
+ ],
+ "step_why_tomato": [
+  "Eine Botanikerin nennt die Tomate eine Frucht, weil sie die Samen hat – aber in der Küche und auf dem Teller zählt sie als Gemüse."
+ ],
+ "step_why_potato": [
+  "Kartoffeln wachsen in der Erde wie Gemüse, aber sie sind vor allem Stärke, deshalb zählen sie zu Brot, Reis und Nudeln."
+ ],
+ "step_why_beans": [
+  "Bohnen sind Pflanzen, aber sie sind voller Eiweiß, deshalb zählen sie zu Fleisch und Fisch – ein guter Ersatz für Fleisch."
+ ],
+ "step_why_lentils": [
+  "Linsen sind voller Eiweiß, wie Bohnen, deshalb zählen sie zu Fleisch und Fisch."
+ ],
+ "step_why_cheese": [
+  "Käse hat viel Eiweiß, aber er wird aus Milch gemacht, deshalb gehört er zur Gruppe Milch und Käse."
+ ],
+ "hint_group_vegetables": [
+  "Es wächst im Garten oder auf dem Feld, und es ist nicht süß wie Obst."
+ ],
+ "hint_group_fruit": [
+  "Es ist süß und wächst an einem Baum oder Strauch."
+ ],
+ "hint_group_starch": [
+  "Es gibt Energie – so wie Brot."
+ ],
+ "hint_group_protein": [
+  "Es ist voller Eiweiß, das Muskeln aufbaut."
+ ],
+ "hint_group_dairy": [
+  "Es kommt aus Milch."
+ ],
+ "hint_group_fat": [
+  "Man nimmt nur ein bisschen davon, in die Pfanne oder aufs Brot."
+ ],
+ "hint_group_treats": [
+  "Es ist für ab und zu."
+ ],
+ "mistake_tricky_tomato": [
+  "Das denken viele! Botaniker nennen sie eine Frucht – aber auf dem Teller ist sie Gemüse."
+ ],
+ "mistake_tricky_potato": [
+  "Das denken fast alle – aber Kartoffeln zählen zu Brot, weil sie vor allem Stärke sind."
+ ],
+ "mistake_tricky_beans": [
+  "Sie sind Pflanzen, ja – aber sie sind voller Eiweiß, deshalb zählen sie zu Fleisch und Fisch."
+ ],
+ "mistake_tricky_lentils": [
+  "Sie sind Pflanzen – aber voller Eiweiß, deshalb zählen sie zu Fleisch und Fisch."
+ ],
+ "mistake_tricky_cheese": [
+  "Käse hat wirklich viel Eiweiß – aber er wird aus Milch gemacht."
+ ],
+ "q_convert": [
+  "Wie viele {unit} sind {amount}?",
+  "{amount} – wie viele {unit} sind das?"
+ ],
+ "step_one_is": [
+  "{one} sind {one_is}."
+ ],
+ "step_times": [
+  "{n} mal {factor} ist {answer}. Also sind {amount} {result}."
+ ],
+ "ask_times": [
+  "Was ist {n} mal {factor}?"
+ ],
+ "hint_times": [
+  "Rechne {n} mal {factor}."
+ ],
+ "mistake_same_number": [
+  "Denk daran: {amount} sind mehr {unit} als {n} – mal nehmen."
+ ],
+ "mistake_only_one": [
+  "Das ist nur einer davon. Du hast {n}."
+ ],
+ "q_scale": [
+  "Ein Rezept für {base} braucht {have} {ingredient}. Wie viel brauchst du für {people}?"
+ ],
+ "step_per_person": [
+  "Zuerst eine Person: durch {n_base} teilen, das sind {per}."
+ ],
+ "step_for_people": [
+  "Für {people}: {per} mal {n_people} sind {total}."
+ ],
+ "ask_for_people": [
+  "Was ist {per} mal {n_people}?"
+ ],
+ "hint_per_person": [
+  "Finde zuerst heraus, was eine Person braucht."
+ ],
+ "mistake_forgot_divide": [
+  "Das ist {n_people}-mal das ganze Rezept. Teile zuerst durch {n_base}, um eine Person zu finden."
+ ],
+ "mistake_added_people": [
+  "Dazuzählen reicht nicht – finde zuerst heraus, was eine Person braucht, und nimm es dann mal."
+ ],
+ "people_one": [
+  "eine Person"
+ ],
+ "people_many": [
+  "{n} Personen"
+ ],
+ "q_scene": [
+  "{scene} {choices}?"
+ ],
+ "scene_before_cooking": [
+  "Du willst anfangen zu kochen. Was machst du zuerst:"
+ ],
+ "scene_hot_dish": [
+  "Eine Form muss aus dem heißen Ofen. Wie nimmst du sie:"
+ ],
+ "scene_knife_fingers": [
+  "Du schneidest eine Möhre. Wie hältst du die Finger der Hand, die die Möhre hält:"
+ ],
+ "scene_pan_handle": [
+  "Ein Topf steht auf dem Herd. Wohin soll der Griff zeigen:"
+ ],
+ "scene_raw_chicken_hands": [
+  "Du hast rohes Hähnchen angefasst. Was jetzt:"
+ ],
+ "scene_fat_fire": [
+  "Das Öl in der Pfanne fängt Feuer! Was machst du:"
+ ],
+ "scene_raw_chicken_board": [
+  "Du hast rohes Hähnchen auf einem Brett geschnitten. Jetzt muss der Salat geschnitten werden:"
+ ],
+ "scene_leftovers": [
+  "Vom Abendessen ist Essen übrig. Was machst du damit:"
+ ],
+ "scene_thaw": [
+  "Gefrorenes Hähnchen soll bis morgen auftauen. Wo:"
+ ],
+ "scene_rinse_chicken": [
+  "Soll man rohes Hähnchen vor dem Kochen unter dem Wasserhahn abspülen:"
+ ],
+ "scene_best_before": [
+  "Der Joghurt ist über das Mindesthaltbarkeitsdatum. Was machst du:"
+ ],
+ "scene_use_by": [
+  "Das Hackfleisch ist über das Verbrauchsdatum. Was machst du:"
+ ],
+ "step_why_before_cooking": [
+  "Saubere Hände halten Keime vom Essen fern: Seife und Wasser, ungefähr 20 Sekunden lang."
+ ],
+ "step_why_hot_dish": [
+  "Topflappen halten die Hitze ab. Ein nasses Tuch wird zu heißem Dampf und verbrennt."
+ ],
+ "step_why_knife_fingers": [
+  "Krümm die Fingerspitzen ein, wie eine Kralle: Das Messer gleitet an den Knöcheln entlang und trifft nie die Fingerspitzen."
+ ],
+ "step_why_pan_handle": [
+  "Ein Griff, der heraussteht, wird angestoßen oder gepackt, und heißes Essen läuft heraus. Nach innen gedreht ist er aus dem Weg."
+ ],
+ "step_why_raw_chicken_hands": [
+  "Rohes Hähnchen kann Keime haben, die krank machen. Wasch dir die Hände mit Seife, bevor du etwas anderes anfasst."
+ ],
+ "step_why_fat_fire": [
+  "Schalte die Hitze aus und leg einen Deckel drauf – ohne Luft geht das Feuer aus. Nie Wasser: Es lässt brennendes Öl explodieren. Wenn es sich ausbreitet, geh raus und ruf 112 an."
+ ],
+ "step_why_raw_chicken_board": [
+  "Die Keime vom rohen Hähnchen kämen in den Salat, der nicht gekocht wird. Wasch das Brett gründlich ab oder nimm ein sauberes."
+ ],
+ "step_why_leftovers": [
+  "Keime wachsen schnell bei Zimmertemperatur. Innerhalb von zwei Stunden in den Kühlschrank."
+ ],
+ "step_why_thaw": [
+  "Im Kühlschrank bleibt es kalt, während es auftaut, so wachsen keine Keime. Plane voraus – es dauert einen Tag."
+ ],
+ "step_why_rinse_chicken": [
+  "Nein: Beim Abspülen spritzen die Keime im Spülbecken herum. Durchgaren tötet sie."
+ ],
+ "step_why_best_before": [
+  "'Mindestens haltbar bis' geht um Qualität. Oft ist es danach noch gut – erst anschauen, riechen und ein bisschen probieren."
+ ],
+ "step_why_use_by": [
+  "'Zu verbrauchen bis' geht um Sicherheit. Nach dem Datum kann es krank machen, auch wenn es gut aussieht – wirf es weg."
+ ],
+ "hint_before_cooking": [
+  "Denk an die Keime an deinen Händen."
+ ],
+ "hint_hot_dish": [
+  "Was hält die Hitze von deinen Händen fern?"
+ ],
+ "hint_knife_fingers": [
+  "Wohin würde das Messer gehen, wenn es abrutscht?"
+ ],
+ "hint_pan_handle": [
+  "Denk an jemanden, der vorbeigeht."
+ ],
+ "hint_raw_chicken_hands": [
+  "Rohes Hähnchen kann Keime haben."
+ ],
+ "hint_fat_fire": [
+  "Ein Feuer braucht Luft."
+ ],
+ "hint_raw_chicken_board": [
+  "Der Salat wird nicht gekocht."
+ ],
+ "hint_leftovers": [
+  "Keime mögen es warm."
+ ],
+ "hint_thaw": [
+  "Wo ist es kalt?"
+ ],
+ "hint_rinse_chicken": [
+  "Denk an die Spritzer."
+ ],
+ "hint_best_before": [
+  "'Mindestens haltbar bis' geht darum, wie gut es ist."
+ ],
+ "hint_use_by": [
+  "'Zu verbrauchen bis' geht um Sicherheit."
+ ],
+ "choice_wash_hands": [
+  "Hände waschen"
+ ],
+ "choice_just_start": [
+  "einfach anfangen"
+ ],
+ "choice_oven_mitts": [
+  "mit Topflappen"
+ ],
+ "choice_bare_hands": [
+  "mit den Händen"
+ ],
+ "choice_wet_cloth": [
+  "mit einem nassen Tuch"
+ ],
+ "choice_claw": [
+  "eingekrümmt, wie eine Kralle"
+ ],
+ "choice_flat": [
+  "flach auf der Möhre"
+ ],
+ "choice_handle_in": [
+  "nach innen über den Herd"
+ ],
+ "choice_handle_out": [
+  "nach außen"
+ ],
+ "choice_wipe_apron": [
+  "an der Schürze abwischen"
+ ],
+ "choice_go_on": [
+  "einfach weitermachen"
+ ],
+ "choice_lid_on": [
+  "Hitze aus und Deckel drauf"
+ ],
+ "choice_water": [
+  "Wasser draufschütten"
+ ],
+ "choice_carry": [
+  "die Pfanne nach draußen tragen"
+ ],
+ "choice_clean_board": [
+  "das Brett abwaschen oder ein sauberes nehmen"
+ ],
+ "choice_same_board": [
+  "dasselbe Brett nehmen"
+ ],
+ "choice_fridge_soon": [
+  "bald in den Kühlschrank stellen"
+ ],
+ "choice_counter_night": [
+  "über Nacht stehen lassen"
+ ],
+ "choice_in_fridge": [
+  "im Kühlschrank"
+ ],
+ "choice_on_counter": [
+  "auf der Arbeitsplatte"
+ ],
+ "choice_yes": [
+  "ja"
+ ],
+ "choice_no": [
+  "nein"
+ ],
+ "choice_look_smell": [
+  "erst anschauen, riechen und probieren"
+ ],
+ "choice_throw_out": [
+  "wegwerfen"
+ ],
+ "group_vegetables": [
+  "Gemüse"
+ ],
+ "group_fruit": [
+  "Obst"
+ ],
+ "group_starch": [
+  "Brot und Kartoffeln"
+ ],
+ "group_protein": [
+  "Fleisch und Fisch"
+ ],
+ "group_dairy": [
+  "Milch und Käse"
+ ],
+ "group_fat": [
+  "Fette"
+ ],
+ "group_treats": [
+  "Süßigkeiten"
+ ],
+ "food_carrot": [
+  "eine Möhre"
+ ],
+ "food_broccoli": [
+  "Brokkoli"
+ ],
+ "food_cucumber": [
+  "eine Gurke"
+ ],
+ "food_lettuce": [
+  "Salat"
+ ],
+ "food_onion": [
+  "eine Zwiebel"
+ ],
+ "food_tomato": [
+  "eine Tomate"
+ ],
+ "food_pepper": [
+  "eine Paprika"
+ ],
+ "food_apple": [
+  "ein Apfel"
+ ],
+ "food_banana": [
+  "eine Banane"
+ ],
+ "food_orange": [
+  "eine Orange"
+ ],
+ "food_strawberry": [
+  "eine Erdbeere"
+ ],
+ "food_pear": [
+  "eine Birne"
+ ],
+ "food_bread": [
+  "Brot"
+ ],
+ "food_rye_bread": [
+  "Roggenbrot"
+ ],
+ "food_rice": [
+  "Reis"
+ ],
+ "food_pasta": [
+  "Nudeln"
+ ],
+ "food_oats": [
+  "Haferflocken"
+ ],
+ "food_potato": [
+  "eine Kartoffel"
+ ],
+ "food_chicken": [
+  "Hähnchen"
+ ],
+ "food_fish": [
+  "Fisch"
+ ],
+ "food_egg": [
+  "ein Ei"
+ ],
+ "food_beans": [
+  "Bohnen"
+ ],
+ "food_lentils": [
+  "Linsen"
+ ],
+ "food_milk": [
+  "Milch"
+ ],
+ "food_cheese": [
+  "Käse"
+ ],
+ "food_yoghurt": [
+  "Joghurt"
+ ],
+ "food_butter": [
+  "Butter"
+ ],
+ "food_oil": [
+  "Öl"
+ ],
+ "food_sweets": [
+  "Süßigkeiten"
+ ],
+ "food_cake": [
+  "Kuchen"
+ ],
+ "food_fizzy_drink": [
+  "Limonade"
+ ],
+ "ing_flour": [
+  "Mehl"
+ ],
+ "ing_sugar": [
+  "Zucker"
+ ],
+ "ing_butter": [
+  "Butter"
+ ],
+ "ing_milk": [
+  "Milch"
+ ],
+ "ing_oats": [
+  "Haferflocken"
+ ],
+ "ing_egg": [
+  "Eier"
+ ],
+ "unit_one_tbsp": [
+  "Esslöffel"
+ ],
+ "unit_many_tbsp": [
+  "Esslöffel"
+ ],
+ "unit_one_tsp": [
+  "Teelöffel"
+ ],
+ "unit_many_tsp": [
+  "Teelöffel"
+ ],
+ "unit_one_ml": [
+  "Milliliter"
+ ],
+ "unit_many_ml": [
+  "Milliliter"
+ ],
+ "unit_one_dl": [
+  "Deziliter"
+ ],
+ "unit_many_dl": [
+  "Deziliter"
+ ],
+ "unit_one_l": [
+  "Liter"
+ ],
+ "unit_many_l": [
+  "Liter"
+ ],
+ "unit_one_g": [
+  "Gramm"
+ ],
+ "unit_many_g": [
+  "Gramm"
+ ],
+ "unit_food_one_g": [
+  "Gramm"
+ ],
+ "unit_food_many_g": [
+  "Gramm"
+ ],
+ "unit_food_one_dl": [
+  "Deziliter"
+ ],
+ "unit_food_many_dl": [
+  "Deziliter"
+ ],
+ "tech_name_chop": [
+  "Hacken"
+ ],
+ "tech_name_dice": [
+  "Würfeln"
+ ],
+ "tech_name_slice": [
+  "In-Scheiben-Schneiden"
+ ],
+ "tech_name_peel": [
+  "Schälen"
+ ],
+ "tech_name_grate": [
+  "Reiben"
+ ],
+ "tech_name_whisk": [
+  "Schlagen"
+ ],
+ "tech_name_knead": [
+  "Kneten"
+ ],
+ "tech_name_simmer": [
+  "Köcheln"
+ ],
+ "tech_name_fry": [
+  "Braten"
+ ],
+ "tech_name_thicken": [
+  "Andicken einer Soße"
+ ],
+ "tech_name_boil": [
+  "Kochen"
+ ],
+ "tech_chop_1": [
+  "Zum Hacken: Schneide das Essen in dünne Streifen, dann quer, und wiege das Messer dann über den kleinen Stücken hin und her."
+ ],
+ "tech_chop_2": [
+  "Bei einer Zwiebel: Halbiere sie durch die Wurzel, schäle sie, leg sie flach hin und schneide zur Wurzel hin ein, dann quer. Die Wurzel hält sie zusammen."
+ ],
+ "tech_chop_3": [
+  "Halte die Finger der anderen Hand eingekrümmt, wie eine Kralle."
+ ],
+ "tech_dice_1": [
+  "Zum Würfeln: Schneide Scheiben, leg sie flach und schneide Streifen, dann schneide die Streifen quer in kleine Würfel."
+ ],
+ "tech_dice_2": [
+  "Versuch, sie gleich groß zu machen, dann garen sie gleichmäßig. Finger eingekrümmt, wie eine Kralle."
+ ],
+ "tech_slice_1": [
+  "Für Scheiben: Schneide gerade nach unten quer durch das Essen, jedes Mal gleich dick."
+ ],
+ "tech_slice_2": [
+  "Schneide zuerst eine flache Seite, dann liegt es ruhig auf dem Brett. Finger eingekrümmt, wie eine Kralle."
+ ],
+ "tech_peel_1": [
+  "Zum Schälen: Halte das Gemüse gut fest und zieh den Schäler von dir weg, an ihm entlang."
+ ],
+ "tech_peel_2": [
+  "Dreh es jedes Mal ein bisschen, bis die ganze Schale ab ist."
+ ],
+ "tech_grate_1": [
+  "Zum Reiben: Halte die Reibe ruhig auf einem Brett und reib das Essen über die Löcher nach unten."
+ ],
+ "tech_grate_2": [
+  "Hör auf, bevor deine Finger den Löchern nahe kommen – das letzte kleine Stück darf bleiben."
+ ],
+ "tech_whisk_1": [
+  "Zum Schlagen: Kipp die Schüssel ein bisschen und beweg den Schneebesen schnell im Kreis, und heb ihn an, damit Luft hineinkommt."
+ ],
+ "tech_whisk_2": [
+  "Sahne ist fertig, wenn sie weiche Spitzen bildet – hör auf, bevor sie zu Butter wird."
+ ],
+ "tech_knead_1": [
+  "Zum Kneten: Drück den Teig mit dem Handballen weg, klapp ihn zurück, dreh ihn eine Vierteldrehung, und noch mal."
+ ],
+ "tech_knead_2": [
+  "Mach etwa zehn Minuten weiter, bis er glatt ist und zurückfedert, wenn du draufdrückst."
+ ],
+ "tech_simmer_1": [
+  "Zum Köcheln: Bring es zum Kochen und dreh dann die Hitze herunter, bis nur ab und zu kleine Blasen aufsteigen."
+ ],
+ "tech_fry_1": [
+  "Zum Braten: Erhitze die Pfanne zuerst mit etwas Öl oder Butter, dann kommt das Essen hinein – es soll brutzeln."
+ ],
+ "tech_fry_2": [
+  "Leg nicht zu viel auf einmal hinein, und dreh den Griff nach innen."
+ ],
+ "tech_thicken_1": [
+  "Zum Andicken einer Soße: Rühr etwas Mehl oder Speisestärke in kaltes Wasser und schlag es dann in die heiße Soße."
+ ],
+ "tech_thicken_2": [
+  "Lass es kurz kochen, während du rührst – dann wird sie dick."
+ ],
+ "tech_boil_1": [
+  "Zum Kochen: die ganze Zeit große Blasen. Mit Deckel kocht es schneller und braucht weniger Strom."
+ ],
+ "tech_boil_2": [
+  "Dampf verbrennt – heb den Deckel von dir weg."
+ ],
+ "cook_intro": [
+  "Lass uns {title} zusammen machen!",
+  "{title} – lass es uns zusammen kochen."
+ ],
+ "cook_hands": [
+  "Zuerst waschen wir die Hände mit Seife – ungefähr 20 Sekunden. Lange Haare werden zusammengebunden."
+ ],
+ "cook_grown_up": [
+  "Und bitte einen Erwachsenen, dabei zu sein – besonders bei Messern, Herd und Ofen."
+ ],
+ "cook_find": [
+  "Dann holen wir alles heraus, was wir brauchen:"
+ ],
+ "cook_ready": [
+  "Sag mir, wenn du alles hast.",
+  "Sag 'fertig', wenn alles bereitsteht."
+ ],
+ "cook_how": [
+  "Ich sage einen Schritt nach dem anderen. Sag 'weiter', wenn du bereit bist, und 'noch mal', wenn ich es wiederholen soll."
+ ],
+ "cook_back": [
+  "Willkommen zurück bei {title}! Wir waren bei Schritt {n}."
+ ],
+ "cook_knife_grown_up": [
+  "In diesem Schritt braucht man ein scharfes Messer – sorg dafür, dass ein Erwachsener dabei ist."
+ ],
+ "cook_offer_show": [
+  "In diesem Schritt geht es ums {technique}. Soll ich dir zeigen, wie es geht?"
+ ],
+ "cook_raw_meat": [
+  "Hier ist Fleisch oder Fisch dabei. Wenn es roh ist, wasch dir die Hände, nachdem du es angefasst hast, und nimm ein eigenes Brett dafür."
+ ],
+ "cook_raw_egg": [
+  "Hier ist Ei dabei – wasch dir die Hände, nachdem du rohe Eier aufgeschlagen hast."
+ ],
+ "cook_step": [
+  "Schritt {n}: {text}"
+ ],
+ "cook_step_last": [
+  "Letzter Schritt, {n}: {text}"
+ ],
+ "cook_done": [
+  "Gut gemacht – {title} ist fertig!",
+  "Da ist es: {title}. Gut gemacht!"
+ ],
+ "cook_learned": [
+  "Heute hast du geübt: {techniques}."
+ ],
+ "cook_clean": [
+  "Jetzt räumen wir auf und spülen ab – das gehört auch zum Kochen."
+ ],
+ "need_recipe_helper": [
+  "Für die Rezepte brauche ich den Rezepthelfer – er kann im Store installiert werden."
+ ],
+ "cook_no_recipe": [
+  "Ich habe kein Rezept für {dish} gefunden."
+ ],
+ "cook_which": [
+  "Welches Rezept sollen wir machen? Sag zum Beispiel 'lass uns zusammen Pfannkuchen machen'."
+ ],
+ "qa_fat_fire": [
+  "Schalte die Hitze aus und leg einen Deckel auf die Pfanne – ohne Luft geht das Feuer aus. Nie Wasser: Es lässt brennendes Öl explodieren. Trag die Pfanne nicht weg. Wenn sich das Feuer ausbreitet, bring alle nach draußen und ruf 112 an."
+ ],
+ "qa_rinse_chicken": [
+  "Nein – beim Abspülen von rohem Hähnchen spritzen die Keime im Spülbecken herum. Durchgaren tötet sie. Das rät die US-Lebensmittelbehörde USDA."
+ ],
+ "qa_chicken_temp": [
+  "Hähnchen muss durchgegart sein: 74 °C an der dicksten Stelle, nichts Rosa mehr und klarer Fleischsaft. Das rät die US-Lebensmittelbehörde USDA."
+ ],
+ "qa_fridge_temp": [
+  "Der Kühlschrank sollte 4 °C oder kälter sein. Das rät die US-Lebensmittelbehörde USDA."
+ ],
+ "qa_thaw": [
+  "Tau es im Kühlschrank auf – dort bleibt es kalt, so wachsen keine Keime. Es dauert etwa einen Tag, also plane voraus. Das rät die US-Lebensmittelbehörde USDA."
+ ],
+ "qa_leftovers": [
+  "Reste schnell kühlen: innerhalb von zwei Stunden in den Kühlschrank. Das rät die US-Lebensmittelbehörde USDA."
+ ],
+ "qa_diet": [
+  "Dabei helfe ich nicht – wie viel jemand essen sollte, hängt von der Person ab. Sprich mit einem Erwachsenen, dem du vertraust, oder mit einer Ärztin oder einem Arzt."
+ ],
+ "qa_food_groups": [
+  "Essen wird in Gruppen eingeteilt, je nachdem, was es dem Körper gibt: Gemüse, Obst, Brot und Kartoffeln, Fleisch und Fisch, Milch und Käse, Fette – und Süßigkeiten für ab und zu. Der halbe Teller sollte Gemüse und Obst sein."
+ ],
+ "qa_food_pyramid": [
+  "Die Ernährungspyramide ist eine Zeichnung davon, was man essen sollte: am meisten von dem, was unten ist – Gemüse, Obst, Brot – und am wenigsten von dem, was oben ist. Viele Länder zeichnen heute stattdessen einen Teller."
+ ],
+ "qa_dietary_advice": [
+  "MyPlate, die US-Empfehlung, sagt: der halbe Teller Gemüse und Obst, ein Viertel Getreide – mindestens die Hälfte davon Vollkorn – ein Viertel Eiweiß, und Milchprodukte daneben."
+ ],
+ "qa_protein": [
+  "Eiweiß baut den Körper auf und repariert ihn – Muskeln, Haut und Haare. Es steckt in Fleisch, Fisch, Eiern, Bohnen, Linsen, Milch und Käse."
+ ],
+ "qa_carbohydrate": [
+  "Kohlenhydrate sind der wichtigste Brennstoff des Körpers. Sie stecken in Brot, Reis, Nudeln, Kartoffeln und Obst. Vollkorn gibt Energie, die länger hält."
+ ],
+ "qa_fat": [
+  "Fett gibt Energie und hilft dem Körper, einige Vitamine aufzunehmen. Ein bisschen braucht man – am besten aus Ölen, Nüssen und Fisch."
+ ],
+ "qa_fibre": [
+  "Ballaststoffe stecken in Gemüse, Obst, Vollkorn und Bohnen. Sie halten den Bauch in Gang und machen länger satt."
+ ],
+ "qa_vitamins": [
+  "Vitamine sind winzige Stoffe, die der Körper braucht, um zu funktionieren – viele Arten, in kleinen Mengen. Buntes Gemüse und Obst geben viele davon."
+ ],
+ "qa_energy": [
+  "Essen gibt dem Körper Energie zum Wachsen, Spielen und Denken. Sie wird in Kilojoule oder Kilokalorien gemessen – was man Kalorien nennt. Wie viel jemand braucht, hängt von der Person ab."
+ ],
+ "qa_wash_hands": [
+  "Wasch dir die Hände mit Seife und Wasser, ungefähr 20 Sekunden lang – vor dem Kochen, nachdem du rohes Fleisch oder Eier angefasst hast, und nach der Toilette."
+ ],
+ "qa_best_before_use_by": [
+  "'Mindestens haltbar bis' geht um Qualität: oft danach noch gut – erst anschauen, riechen und probieren. 'Zu verbrauchen bis' geht um Sicherheit: nach dem Datum wegwerfen."
+ ],
+ "qa_group_yes": [
+  "Ja – {food} gehört zu {group}."
+ ],
+ "qa_group_no": [
+  "Auf dem Teller zählt {food} zu {group}, nicht zu {asked}."
+ ],
+ "qa_group_is": [
+  "Auf dem Teller gehört {food} zu {group}."
+ ],
+ "qa_unit_tbsp": [
+  "Ein Esslöffel sind 15 Milliliter – so viel wie 3 Teelöffel."
+ ],
+ "qa_unit_tsp": [
+  "Ein Teelöffel sind 5 Milliliter."
+ ],
+ "qa_unit_dl": [
+  "Ein Deziliter sind 100 Milliliter – ein Zehntel Liter."
+ ],
+ "qa_unit_l": [
+  "Ein Liter sind 10 Deziliter oder 1000 Milliliter."
+ ],
+ "qa_unit_ml": [
+  "Ein Milliliter ist ein Tausendstel Liter – in einen Teelöffel passen 5."
+ ],
+ "qa_measure": [
+  "{amount} sind {result}."
+ ],
+ "goal_safe_in_the_kitchen": [
+  "sicher in der Küche"
+ ],
+ "goal_five_food_groups": [
+  "die fünf Lebensmittelgruppen"
+ ],
+ "goal_wash_hands_properly": [
+  "richtig Hände waschen"
+ ],
+ "goal_cook_with_a_grown_up": [
+  "mit einem Erwachsenen kochen"
+ ],
+ "goal_clean_and_raw": [
+  "saubere Hände und rohes Fleisch"
+ ],
+ "goal_all_food_groups": [
+  "alle Lebensmittelgruppen"
+ ],
+ "goal_spoons": [
+  "Esslöffel und Teelöffel"
+ ],
+ "goal_litres_and_decilitres": [
+  "Liter und Deziliter"
+ ],
+ "goal_read_a_recipe": [
+  "ein Rezept lesen"
+ ],
+ "goal_kitchen_and_dates": [
+  "die Küche und die Daten auf der Packung"
+ ],
+ "goal_tricky_foods": [
+  "Lebensmittel, die einen reinlegen"
+ ],
+ "goal_double_and_half": [
+  "ein Rezept verdoppelt oder halbiert"
+ ],
+ "goal_recipe_for_more": [
+  "ein Rezept für mehr oder weniger Leute"
+ ],
+ "activity_wash_hands": [
+  "Wasch dir mit einem Erwachsenen die Hände: Seife, die Handrücken reiben, zwischen den Fingern und die Daumen, ungefähr 20 Sekunden – sing dabei ein kurzes Lied."
+ ],
+ "activity_cook_together": [
+  "Koch etwas Einfaches mit einem Erwachsenen – sag 'lass uns zusammen Pfannkuchen machen', dann führe ich dich durch."
+ ],
+ "answer_convert": [
+  "Also sind {amount} {result}."
+ ],
+ "answer_scale": [
+  "Also brauchst du für {people} {total}."
+ ],
+ "answer_scene": [
+  "Das Sichere: {answer}."
+ ],
+ "plain_carrot": [
+  "Möhre"
+ ],
+ "plain_broccoli": [
+  "Brokkoli"
+ ],
+ "plain_cucumber": [
+  "Gurke"
+ ],
+ "plain_lettuce": [
+  "Salat"
+ ],
+ "plain_onion": [
+  "Zwiebel"
+ ],
+ "plain_tomato": [
+  "Tomate"
+ ],
+ "plain_pepper": [
+  "Paprika"
+ ],
+ "plain_apple": [
+  "Apfel"
+ ],
+ "plain_banana": [
+  "Banane"
+ ],
+ "plain_orange": [
+  "Orange"
+ ],
+ "plain_strawberry": [
+  "Erdbeeren"
+ ],
+ "plain_pear": [
+  "Birne"
+ ],
+ "plain_bread": [
+  "Brot"
+ ],
+ "plain_rye_bread": [
+  "Roggenbrot"
+ ],
+ "plain_rice": [
+  "Reis"
+ ],
+ "plain_pasta": [
+  "Nudeln"
+ ],
+ "plain_oats": [
+  "Haferflocken"
+ ],
+ "plain_potato": [
+  "Kartoffeln"
+ ],
+ "plain_chicken": [
+  "Hähnchen"
+ ],
+ "plain_fish": [
+  "Fisch"
+ ],
+ "plain_egg": [
+  "Ei"
+ ],
+ "plain_beans": [
+  "Bohnen"
+ ],
+ "plain_lentils": [
+  "Linsen"
+ ],
+ "plain_milk": [
+  "Milch"
+ ],
+ "plain_cheese": [
+  "Käse"
+ ],
+ "plain_yoghurt": [
+  "Joghurt"
+ ],
+ "plain_butter": [
+  "Butter"
+ ],
+ "plain_oil": [
+  "Öl"
+ ],
+ "plain_sweets": [
+  "Süßigkeiten"
+ ],
+ "plain_cake": [
+  "Kuchen"
+ ],
+ "plain_fizzy_drink": [
+  "Cola"
+ ],
+ "plain_salmon": [
+  "Lachs"
+ ],
+ "plain_beef": [
+  "Rindfleisch"
+ ],
+ "plain_nuts": [
+  "Mandeln"
+ ],
+ "plain_peas": [
+  "Erbsen"
+ ],
+ "plain_spinach": [
+  "Spinat"
+ ],
+ "plain_kiwi": [
+  "Kiwi"
+ ],
+ "plain_blueberries": [
+  "Heidelbeeren"
+ ],
+ "plain_avocado": [
+  "Avocado"
+ ],
+ "plain_chocolate": [
+  "Zartbitterschokolade"
+ ],
+ "plain_crisps": [
+  "Chips"
+ ],
+ "plain_orange_juice": [
+  "Orangensaft"
+ ],
+ "plain_honey": [
+  "Honig"
+ ],
+ "plain_liver_paste": [
+  "Leberwurst"
+ ],
+ "plain_peanut_butter": [
+  "Erdnussbutter"
+ ],
+ "food_salmon": [
+  "Lachs"
+ ],
+ "food_beef": [
+  "Rindfleisch"
+ ],
+ "food_nuts": [
+  "Mandeln"
+ ],
+ "food_peas": [
+  "Erbsen"
+ ],
+ "food_spinach": [
+  "Spinat"
+ ],
+ "food_kiwi": [
+  "eine Kiwi"
+ ],
+ "food_blueberries": [
+  "Heidelbeeren"
+ ],
+ "food_avocado": [
+  "eine Avocado"
+ ],
+ "food_chocolate": [
+  "Schokolade"
+ ],
+ "food_crisps": [
+  "Chips"
+ ],
+ "food_orange_juice": [
+  "Orangensaft"
+ ],
+ "food_honey": [
+  "Honig"
+ ],
+ "food_liver_paste": [
+  "Leberwurst"
+ ],
+ "food_peanut_butter": [
+  "Erdnussbutter"
+ ],
+ "piece_carrot": [
+  "Eine Möhre"
+ ],
+ "piece_cucumber": [
+  "Eine Gurke"
+ ],
+ "piece_onion": [
+  "Eine Zwiebel"
+ ],
+ "piece_tomato": [
+  "Eine Tomate"
+ ],
+ "piece_pepper": [
+  "Eine Paprika"
+ ],
+ "piece_apple": [
+  "Ein Apfel"
+ ],
+ "piece_banana": [
+  "Eine Banane"
+ ],
+ "piece_orange": [
+  "Eine Orange"
+ ],
+ "piece_strawberry": [
+  "Eine Erdbeere"
+ ],
+ "piece_pear": [
+  "Eine Birne"
+ ],
+ "piece_bread": [
+  "Eine Scheibe Brot"
+ ],
+ "piece_rye_bread": [
+  "Eine Scheibe Roggenbrot"
+ ],
+ "piece_potato": [
+  "Eine Kartoffel"
+ ],
+ "piece_egg": [
+  "Ein Ei"
+ ],
+ "piece_milk": [
+  "Ein Glas Milch"
+ ],
+ "piece_cheese": [
+  "Eine Scheibe Käse"
+ ],
+ "piece_sweets": [
+  "Ein Bonbon"
+ ],
+ "piece_cake": [
+  "Ein Stück Kuchen"
+ ],
+ "piece_fizzy_drink": [
+  "Eine Dose Cola"
+ ],
+ "piece_kiwi": [
+  "Eine Kiwi"
+ ],
+ "piece_avocado": [
+  "Eine Avocado"
+ ],
+ "piece_orange_juice": [
+  "Ein Glas Orangensaft"
+ ],
+ "nutrient_energy_kcal": [
+  "Energie"
+ ],
+ "nutrient_energy_kj": [
+  "Energie"
+ ],
+ "nutrient_protein": [
+  "Eiweiß"
+ ],
+ "nutrient_carbohydrate": [
+  "Kohlenhydrate"
+ ],
+ "nutrient_fat": [
+  "Fett"
+ ],
+ "nutrient_fibre": [
+  "Ballaststoffe"
+ ],
+ "nutrient_sugar": [
+  "Zucker"
+ ],
+ "nutrient_vitamin_c": [
+  "Vitamin C"
+ ],
+ "nutrient_vitamin_a": [
+  "Vitamin A"
+ ],
+ "nutrient_vitamin_d": [
+  "Vitamin D"
+ ],
+ "nutrient_vitamin_b12": [
+  "Vitamin B12"
+ ],
+ "nutrient_folate": [
+  "Folat"
+ ],
+ "nutrient_calcium": [
+  "Kalzium"
+ ],
+ "nutrient_iron": [
+  "Eisen"
+ ],
+ "nutrient_potassium": [
+  "Kalium"
+ ],
+ "nutrient_sodium": [
+  "Natrium"
+ ],
+ "nutrient_magnesium": [
+  "Magnesium"
+ ],
+ "nutrient_zinc": [
+  "Zink"
+ ],
+ "unit_one_mg": [
+  "Milligramm"
+ ],
+ "unit_many_mg": [
+  "Milligramm"
+ ],
+ "unit_one_µg": [
+  "Mikrogramm"
+ ],
+ "unit_many_µg": [
+  "Mikrogramm"
+ ],
+ "unit_one_kcal": [
+  "Kilokalorie"
+ ],
+ "unit_many_kcal": [
+  "Kilokalorien"
+ ],
+ "unit_one_kJ": [
+  "Kilojoule"
+ ],
+ "unit_many_kJ": [
+  "Kilojoule"
+ ],
+ "unit_short_tbsp": [
+  "EL"
+ ],
+ "unit_short_tsp": [
+  "TL"
+ ],
+ "unit_short_ml": [
+  "ml"
+ ],
+ "unit_short_dl": [
+  "dl"
+ ],
+ "unit_short_l": [
+  "l"
+ ],
+ "topic_compare": [
+  "was im Essen steckt"
+ ],
+ "intro_compare": [
+  "Jetzt schauen wir, was im Essen steckt. Die Zahlen gelten für 100 Gramm."
+ ],
+ "q_compare": [
+  "Was hat mehr {nutrient}: {choices}?",
+  "Wo ist mehr {nutrient} drin: {choices}?"
+ ],
+ "step_per_100g": [
+  "100 Gramm {a} haben {amount_a} {nutrient}, und 100 Gramm {b} haben {amount_b}."
+ ],
+ "step_what_protein": [
+  "Eiweiß baut den Körper auf – Muskeln, Haut und Haare."
+ ],
+ "step_what_sugar": [
+  "Zucker gibt schnelle Energie, aber sonst nichts – und die Keime im Mund lieben ihn."
+ ],
+ "step_what_fibre": [
+  "Ballaststoffe halten den Bauch in Gang und machen lange satt."
+ ],
+ "step_what_fat": [
+  "Fett gibt viel Energie – ein bisschen braucht man, am besten aus Ölen, Nüssen und Fisch."
+ ],
+ "step_what_vitamin_c": [
+  "Vitamin C hilft dem Körper, gesund zu bleiben und Wunden zu heilen."
+ ],
+ "step_what_calcium": [
+  "Kalzium baut starke Knochen und Zähne."
+ ],
+ "step_what_iron": [
+  "Eisen hilft dem Blut, Sauerstoff durch den Körper zu tragen."
+ ],
+ "step_what_vitamin_d": [
+  "Vitamin D hilft dem Körper, Kalzium für die Knochen zu nutzen."
+ ],
+ "hint_protein": [
+  "In Essen von Tieren ist viel Eiweiß – und in Bohnen und Linsen."
+ ],
+ "hint_sugar": [
+  "Was schmeckt süßer?"
+ ],
+ "hint_fibre": [
+  "Ballaststoffe stecken in Pflanzen – am meisten in Vollkorn, Bohnen und Gemüse."
+ ],
+ "hint_fat": [
+  "Was fühlt sich fettig an?"
+ ],
+ "hint_vitamin_c": [
+  "In Obst und rohem Gemüse ist viel Vitamin C."
+ ],
+ "hint_calcium": [
+  "In Milch und Käse ist viel Kalzium."
+ ],
+ "hint_iron": [
+  "Eisen steckt in Fleisch, Bohnen und grünen Blättern."
+ ],
+ "hint_vitamin_d": [
+  "Vitamin D steckt in fettem Fisch – und die Sonne macht es in deiner Haut."
+ ],
+ "topic_plate": [
+  "eine abwechslungsreiche Mahlzeit"
+ ],
+ "intro_plate": [
+  "Eine abwechslungsreiche Mahlzeit hat von allem etwas. Ich sage, was auf dem Teller ist, und du sagst, was fehlt."
+ ],
+ "q_plate": [
+  "Auf dem Teller ist {on_plate}. Was fehlt für eine abwechslungsreiche Mahlzeit: {choices}?"
+ ],
+ "step_plate_rule": [
+  "Ein abwechslungsreicher Teller ist zur Hälfte Gemüse, zu einem Viertel Brot, Kartoffeln, Reis oder Nudeln und zu einem Viertel Fleisch, Fisch, Eier oder Bohnen."
+ ],
+ "step_plate_add": [
+  "Es fehlt {missing} – zum Beispiel {idea}."
+ ],
+ "hint_plate_vegetables": [
+  "Wo ist das Grüne?"
+ ],
+ "hint_plate_starch": [
+  "Was macht satt – Brot, Reis oder Kartoffeln?"
+ ],
+ "hint_plate_protein": [
+  "Wo ist das Eiweiß?"
+ ],
+ "plate_vegetables": [
+  "Gemüse"
+ ],
+ "plate_starch": [
+  "Brot & Kartoffeln"
+ ],
+ "plate_protein": [
+  "Fleisch & Fisch"
+ ],
+ "plate_drink": [
+  "Wasser & Milch"
+ ],
+ "plate_little": [
+  "Ein bisschen"
+ ],
+ "pyramid_bottom": [
+  "Am meisten"
+ ],
+ "pyramid_middle": [
+  "Etwas"
+ ],
+ "pyramid_top": [
+  "Ein bisschen"
+ ],
+ "tour_title_pyramid": [
+  "Die Ernährungspyramide"
+ ],
+ "tour_title_plate": [
+  "Der Teller"
+ ],
+ "tour_pyramid_intro": [
+  "Eine Ernährungspyramide zeigt, wovon man viel essen sollte und wovon wenig. Am meisten unten, am wenigsten oben."
+ ],
+ "tour_pyramid_bottom": [
+  "Unten: Gemüse, Obst, Vollkorn wie Vollkornbrot und Haferflocken, Kartoffeln, Bohnen und Linsen. Davon essen wir am meisten."
+ ],
+ "tour_pyramid_middle": [
+  "In der Mitte: Fisch, Fleisch, Eier, Milch, Joghurt und Käse. Davon essen wir etwas."
+ ],
+ "tour_pyramid_top": [
+  "Oben: Butter und Öl – und Süßigkeiten, Kuchen, Chips und Limonade. Davon essen wir nur ein bisschen. Öl ist besser als Butter, und Süßigkeiten sind für ab und zu."
+ ],
+ "tour_pyramid_water": [
+  "Und Wasser zum Trinken, wenn man Durst hat."
+ ],
+ "tour_pyramid_plate": [
+  "Viele Länder zeichnen heute einen Teller statt einer Pyramide – dieselben Ratschläge, anders gezeichnet."
+ ],
+ "tour_plate_intro": [
+  "Ein guter Teller hat drei Teile."
+ ],
+ "tour_plate_vegetables": [
+  "Die Hälfte ist Gemüse – und auch Obst."
+ ],
+ "tour_plate_starch": [
+  "Ein Viertel ist Brot, Kartoffeln, Reis oder Nudeln – Vollkorn, wenn es geht."
+ ],
+ "tour_plate_protein": [
+  "Ein Viertel ist Fleisch, Fisch, Eier, Bohnen oder Linsen."
+ ],
+ "tour_plate_drink": [
+  "Zum Trinken: Wasser – oder ein Glas Milch."
+ ],
+ "tour_plate_examples": [
+  "Hier sind ein paar Beispiele für eine abwechslungsreiche Mahlzeit:"
+ ],
+ "meal_1": [
+  "Fischfrikadellen mit Kartoffeln und Möhrensalat."
+ ],
+ "meal_2": [
+  "Nudeln mit Hackfleischsoße und einem großen Salat."
+ ],
+ "meal_3": [
+  "Hähnchencurry mit Reis und Brokkoli."
+ ],
+ "meal_4": [
+  "Vollkornbrot mit Ei, Gurke und Paprika."
+ ],
+ "meal_5": [
+  "Linsensuppe mit Brot."
+ ],
+ "meal_6": [
+  "Lachs mit Kartoffeln und grünen Erbsen."
+ ],
+ "meal_7": [
+  "Gebratenes Gemüse aus dem Wok mit Nudeln und Tofu."
+ ],
+ "meal_8": [
+  "Haferbrei mit Apfel und einem Glas Milch."
+ ],
+ "tour_offer": [
+  "Sollen wir {topic} üben?"
+ ],
+ "tour_bye": [
+  "Gut – jetzt weißt du es!"
+ ],
+ "qa_offer_tour": [
+  "Soll ich es mit einer Zeichnung durchgehen?"
+ ],
+ "qa_varied_meal": [
+  "Eine abwechslungsreiche Mahlzeit hat von allem etwas: die Hälfte Gemüse, ein Viertel Brot, Kartoffeln, Reis oder Nudeln, und ein Viertel Fleisch, Fisch, Eier oder Bohnen. Und Wasser zum Trinken."
+ ],
+ "qa_meal_example": [
+  "Zum Beispiel: {meal}"
+ ],
+ "qa_rich_in": [
+  "Viel davon steckt in {foods}."
+ ],
+ "qa_compare": [
+  "{more} hat mehr {nutrient}."
+ ],
+ "qa_in_piece": [
+  "{piece} mit {grams} Gramm hat {in_piece} {nutrient} – das sind {in_100} in 100 Gramm."
+ ],
+ "qa_in_piece_energy": [
+  "{piece} mit {grams} Gramm gibt {in_piece} – das sind {in_100} in 100 Gramm."
+ ],
+ "qa_in_100": [
+  "100 Gramm {plain} haben {in_100} {nutrient}."
+ ],
+ "qa_in_100_energy": [
+  "100 Gramm {plain} geben {in_100}."
+ ],
+ "qa_almost_none": [
+  "In {plain} steckt kaum {nutrient}."
+ ],
+ "qa_what_in": [
+  "100 Gramm {plain} haben {kcal}, {protein} Eiweiß, {carbohydrate} Kohlenhydrate, {fat} Fett und {fibre} Ballaststoffe."
+ ],
+ "qa_vitamin_c": [
+  "Vitamin C hilft dem Körper, gesund zu bleiben, Wunden zu heilen und Eisen aufzunehmen."
+ ],
+ "qa_vitamin_d": [
+  "Vitamin D hilft dem Körper, Kalzium zu nutzen, damit Knochen und Zähne stark werden. Im Sommer macht die Sonne Vitamin D in deiner Haut."
+ ],
+ "qa_vitamin_a": [
+  "Vitamin A ist gut für die Augen – besonders zum Sehen im Dunkeln – und für die Haut."
+ ],
+ "qa_vitamin_b12": [
+  "Der Körper braucht Vitamin B12 für das Blut und die Nerven. Es steckt fast nur in Essen von Tieren: Fleisch, Fisch, Eiern und Milch."
+ ],
+ "qa_folate": [
+  "Der Körper braucht Folat, um neue Zellen und Blut zu machen."
+ ],
+ "qa_calcium": [
+  "Kalzium baut starke Knochen und Zähne."
+ ],
+ "qa_iron": [
+  "Eisen hilft dem Blut, Sauerstoff durch den Körper zu tragen."
+ ],
+ "qa_salt": [
+  "Salz gibt Geschmack, und der Körper braucht ein bisschen davon. Viel Salz ist nicht gut für den Blutdruck."
+ ],
+ "qa_sugar": [
+  "Zucker gibt schnelle Energie, aber keine Vitamine. Obst hat auch Zucker, aber mit Ballaststoffen und Vitaminen. Und die Keime im Mund lieben Zucker, so können Zähne Löcher bekommen."
+ ],
+ "qa_e_numbers": [
+  "E-Nummern sind Zusatzstoffe, die in der EU zugelassen sind – das E steht für Europa. Manche werden in einer Fabrik gemacht, andere gibt es in der Natur: E300 ist Vitamin C, und E330 ist die Säure aus Zitronen. Es gibt Regeln, wie viel verwendet werden darf. Sag eine E-Nummer, und ich sage dir, was sie ist."
+ ],
+ "qa_additives": [
+  "Zusatzstoffe kommen ins Essen, um ihm Farbe zu geben, es frisch zu halten, es dick zu machen oder ihm Geschmack zu geben. Auf der Packung stehen sie als Name oder E-Nummer – und viele gibt es auch in der Natur."
+ ],
+ "qa_sweeteners": [
+  "Süßstoffe schmecken süß, ohne Zucker zu sein. Manche werden in einer Fabrik gemacht, wie Aspartam und Sucralose, andere kommen aus Pflanzen, wie Stevia. Sie geben fast keine Energie."
+ ],
+ "qa_e_known": [
+  "{code} ist {name}: {what}"
+ ],
+ "qa_e_kind": [
+  "{code} ist {name} – {kind}."
+ ],
+ "qa_e_more": [
+  "Und noch {n}."
+ ],
+ "e_kind_colour": [
+  "meistens ein Farbstoff, der dem Essen Farbe gibt"
+ ],
+ "e_kind_preservative": [
+  "meistens ein Konservierungsstoff, der Essen länger frisch hält"
+ ],
+ "e_kind_antioxidant": [
+  "meistens ein Antioxidationsmittel oder eine Säure, die Essen frisch hält und sauer schmeckt"
+ ],
+ "e_kind_thickener": [
+  "meistens ein Verdickungsmittel, Stabilisator oder Emulgator, der dem Essen die richtige Beschaffenheit gibt"
+ ],
+ "e_kind_acidity": [
+  "meistens eine Säure, eine Base oder etwas gegen Klumpen"
+ ],
+ "e_kind_flavour": [
+  "meistens ein Geschmacksverstärker"
+ ],
+ "e_kind_sweetener_glaze": [
+  "meistens ein Süßstoff, ein Überzugsmittel oder ein Gas in der Packung"
+ ],
+ "e_kind_other": [
+  "meistens eine veränderte Stärke oder ein anderer Helfer"
+ ],
+ "e_e100": [
+  "ein gelber Farbstoff aus dem Gewürz Kurkuma."
+ ],
+ "e_e120": [
+  "ein roter Farbstoff aus kleinen Insekten, Cochenille."
+ ],
+ "e_e150a": [
+  "Zuckerkulör – braune Farbe aus erhitztem Zucker."
+ ],
+ "e_e160a": [
+  "ein orangefarbener Farbstoff – derselbe Stoff, der Möhren orange macht."
+ ],
+ "e_e162": [
+  "ein roter Farbstoff aus Roter Bete."
+ ],
+ "e_e170": [
+  "Kreide – ein weißer Farbstoff, der auch Kalzium gibt."
+ ],
+ "e_e200": [
+  "ein Konservierungsstoff, der Schimmel fernhält."
+ ],
+ "e_e202": [
+  "ein Konservierungsstoff, der Schimmel fernhält."
+ ],
+ "e_e211": [
+  "ein Konservierungsstoff, vor allem in sauren Getränken und Soßen."
+ ],
+ "e_e220": [
+  "ein Konservierungsstoff in Wein und Trockenobst."
+ ],
+ "e_e250": [
+  "wird in Pökelfleisch und Würstchen verwendet – es hält gefährliche Keime fern und hält das Fleisch rot."
+ ],
+ "e_e260": [
+  "die Säure im Essig."
+ ],
+ "e_e270": [
+  "eine Säure, die auch entsteht, wenn aus Milch Joghurt wird."
+ ],
+ "e_e290": [
+  "Kohlendioxid – die Bläschen in der Limonade."
+ ],
+ "e_e300": [
+  "das ist Vitamin C. Es hält Essen frisch."
+ ],
+ "e_e306": [
+  "das ist Vitamin E. Es hält Fette frisch."
+ ],
+ "e_e322": [
+  "etwas, das Fett und Wasser mischt – es steckt in Eigelb und Soja."
+ ],
+ "e_e330": [
+  "die Säure aus Zitronen. Sie schmeckt sauer und hält Essen frisch."
+ ],
+ "e_e334": [
+  "eine Säure aus Weintrauben."
+ ],
+ "e_e401": [
+  "ein Verdickungsmittel aus Braunalgen."
+ ],
+ "e_e406": [
+  "ein Geliermittel aus Rotalgen."
+ ],
+ "e_e407": [
+  "ein Verdickungsmittel aus Rotalgen."
+ ],
+ "e_e410": [
+  "ein Verdickungsmittel aus den Samen des Johannisbrotbaums."
+ ],
+ "e_e412": [
+  "ein Verdickungsmittel aus Guarbohnen."
+ ],
+ "e_e415": [
+  "ein Verdickungsmittel, das Bakterien aus Zucker machen."
+ ],
+ "e_e422": [
+  "etwas, das Essen weich und feucht hält."
+ ],
+ "e_e440": [
+  "ein Geliermittel aus Äpfeln und Zitrusfrüchten – es lässt Marmelade fest werden."
+ ],
+ "e_e471": [
+  "ein Emulgator aus Fett – er lässt Fett und Wasser sich mischen."
+ ],
+ "e_e500": [
+  "darunter Natron, das Kuchen aufgehen lässt."
+ ],
+ "e_e503": [
+  "Hirschhornsalz, das Kekse aufgehen lässt."
+ ],
+ "e_e621": [
+  "ein Geschmacksverstärker, der Umami gibt – Glutamat steckt auch in Tomaten und Käse."
+ ],
+ "e_e901": [
+  "Bienenwachs, das Süßigkeiten glänzen lässt."
+ ],
+ "e_e903": [
+  "Wachs aus Palmblättern, das Süßigkeiten glänzen lässt."
+ ],
+ "e_e920": [
+  "etwas, das Teig leichter zu verarbeiten macht."
+ ],
+ "e_e950": [
+  "ein künstlicher Süßstoff – viel süßer als Zucker, mit fast keiner Energie."
+ ],
+ "e_e951": [
+  "ein künstlicher Süßstoff – viel süßer als Zucker, mit fast keiner Energie. Er enthält Phenylalanin, und das muss auf der Packung stehen."
+ ],
+ "e_e954": [
+  "ein künstlicher Süßstoff – viel süßer als Zucker, mit fast keiner Energie."
+ ],
+ "e_e955": [
+  "ein künstlicher Süßstoff – viel süßer als Zucker, mit fast keiner Energie."
+ ],
+ "e_e960": [
+  "ein Süßstoff aus der Steviapflanze."
+ ],
+ "e_e965": [
+  "ein Süßungsmittel, eine Art Zuckeralkohol. Viel davon kann den Bauch durcheinanderbringen."
+ ],
+ "e_e967": [
+  "ein Süßungsmittel, eine Art Zuckeralkohol, der die Zähne schont. Viel davon kann den Bauch durcheinanderbringen."
+ ],
+ "goal_a_varied_meal": [
+  "eine abwechslungsreiche Mahlzeit"
+ ],
+ "goal_what_is_in_the_food": [
+  "was im Essen steckt"
+ ],
+ "goal_vitamins_and_fibre": [
+  "Vitamine und Ballaststoffe"
+ ],
+ "goal_all_that_is_in_the_food": [
+  "alles, was im Essen steckt"
+ ],
+ "write_q_food_group": [
+  "{food} → ?"
+ ],
+ "write_q_compare": [
+  "{nutrient}: {a} / {b}"
+ ],
+ "write_q_plate": [
+  "{on_plate} + ?"
+ ],
+ "write_q_convert": [
+  "{amount} = ? {unit}"
+ ],
+ "write_q_scale": [
+  "{have} {ingredient}: {base} → {people}"
+ ],
+ "write_q_scene": [
+  "Was machst du?"
+ ],
+ "qa_source": [
+  "Die Zahlen stammen von {source}."
+ ]
+}

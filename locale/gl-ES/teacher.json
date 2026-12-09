@@ -1,0 +1,1583 @@
+{
+ "subject": [
+  "a cociña e a comida"
+ ],
+ "topic_safe_or_not": [
+  "a seguridade e a hixiene na cociña"
+ ],
+ "topic_food_group": [
+  "os grupos de alimentos"
+ ],
+ "topic_measure": [
+  "as medidas na cociña"
+ ],
+ "intro_safe_or_not": [
+  "Na cociña hai algunhas cousas que cómpre saber para que ninguén se faga mal nin se poña enfermo. Cóntoche unha pequena situación e ti dime que farías."
+ ],
+ "intro_food_group": [
+  "Os alimentos ordénanse en grupos segundo o que lle dan ao corpo: verduras, froita, pan e patacas, carne e peixe, leite e queixo, graxas – e lambetadas. A maior parte do prato deberían ser os primeiros."
+ ],
+ "intro_measure": [
+  "As receitas miden con culleres, decilitros e gramos. Unha culler de sopa son 15 mililitros, unha culler de café 5 e un decilitro 100."
+ ],
+ "q_food_group": [
+  "En que grupo de alimentos vai {food}: {choices}?",
+  "E {food}? A que grupo pertence: {choices}?"
+ ],
+ "step_food_is_in": [
+  "No prato, {food} vai con {group}."
+ ],
+ "step_about_group_vegetables": [
+  "As verduras dan vitaminas e fibra – enche a metade do prato de verduras e froita."
+ ],
+ "step_about_group_fruit": [
+  "A froita tamén dá vitaminas e fibra, e vai ben cando tes un pouco de fame."
+ ],
+ "step_about_group_starch": [
+  "O pan e as patacas – e o arroz, a pasta e a avea – dan enerxía ao corpo. O integral énchete máis tempo."
+ ],
+ "step_about_group_protein": [
+  "A carne e o peixe – e os ovos, as fabas e as lentellas – dan proteína, que constrúe o corpo."
+ ],
+ "step_about_group_dairy": [
+  "O leite e o queixo – e o iogur – dan calcio para ter ósos fortes, e proteína."
+ ],
+ "step_about_group_fat": [
+  "Cómpre un pouco de graxa, mellor aceites. A manteiga e o aceite van na comida en pouca cantidade."
+ ],
+ "step_about_group_treats": [
+  "As lambetadas son para de cando en vez – dan moito azucre ou graxa e pouco máis."
+ ],
+ "step_why_tomato": [
+  "Unha botánica di que o tomate é unha froita, porque ten as sementes – pero na cociña e no prato conta como verdura."
+ ],
+ "step_why_potato": [
+  "As patacas medran baixo terra coma as verduras, pero son sobre todo amidón, así que contan co pan, o arroz e a pasta."
+ ],
+ "step_why_beans": [
+  "As fabas son plantas, pero están cheas de proteína, así que contan coa carne e o peixe – un bo cambio pola carne."
+ ],
+ "step_why_lentils": [
+  "As lentellas están cheas de proteína, coma as fabas, así que contan coa carne e o peixe."
+ ],
+ "step_why_cheese": [
+  "O queixo ten moita proteína, pero faise con leite, así que vai no grupo do leite e o queixo."
+ ],
+ "hint_group_vegetables": [
+  "Medra na horta ou no campo, e non é doce coma a froita."
+ ],
+ "hint_group_fruit": [
+  "É doce e medra nunha árbore ou nun arbusto."
+ ],
+ "hint_group_starch": [
+  "Dá enerxía – coma o pan."
+ ],
+ "hint_group_protein": [
+  "Está cheo de proteína, que constrúe os músculos."
+ ],
+ "hint_group_dairy": [
+  "Vén do leite."
+ ],
+ "hint_group_fat": [
+  "Só se usa un pouco, na tixola ou no pan."
+ ],
+ "hint_group_treats": [
+  "É para de cando en vez."
+ ],
+ "mistake_tricky_tomato": [
+  "Iso pensa moita xente! Os botánicos din que é unha froita – pero no prato é unha verdura."
+ ],
+ "mistake_tricky_potato": [
+  "Iso pensa case todo o mundo – pero as patacas contan co pan, porque son sobre todo amidón."
+ ],
+ "mistake_tricky_beans": [
+  "Son plantas, si – pero están cheas de proteína, así que contan coa carne e o peixe."
+ ],
+ "mistake_tricky_lentils": [
+  "Son plantas – pero cheas de proteína, así que contan coa carne e o peixe."
+ ],
+ "mistake_tricky_cheese": [
+  "O queixo si que ten moita proteína – pero faise con leite."
+ ],
+ "q_convert": [
+  "Cantas {unit} son {amount}?",
+  "{amount} – cantas {unit} son?"
+ ],
+ "step_one_is": [
+  "{one} son {one_is}."
+ ],
+ "step_times": [
+  "{n} por {factor} son {answer}. Así que {amount} son {result}."
+ ],
+ "ask_times": [
+  "Canto é {n} por {factor}?"
+ ],
+ "hint_times": [
+  "Multiplica {n} por {factor}."
+ ],
+ "mistake_same_number": [
+  "Lembra: {amount} son máis {unit} ca {n} – hai que multiplicar."
+ ],
+ "mistake_only_one": [
+  "Iso é só unha. Tes {n}."
+ ],
+ "q_scale": [
+  "Unha receita para {base} leva {have} {ingredient}. Canto necesitas para {people}?"
+ ],
+ "step_per_person": [
+  "Primeiro unha persoa: divide entre {n_base}, iso é {per}."
+ ],
+ "step_for_people": [
+  "Para {people}: {per} por {n_people} son {total}."
+ ],
+ "ask_for_people": [
+  "Canto é {per} por {n_people}?"
+ ],
+ "hint_per_person": [
+  "Descobre primeiro o que necesita unha persoa."
+ ],
+ "mistake_forgot_divide": [
+  "Iso é {n_people} veces a receita enteira. Divide primeiro entre {n_base} para atopar unha persoa."
+ ],
+ "mistake_added_people": [
+  "Sumar non chega – descobre primeiro o que necesita unha persoa e logo multiplica."
+ ],
+ "people_one": [
+  "unha persoa"
+ ],
+ "people_many": [
+  "{n} persoas"
+ ],
+ "q_scene": [
+  "{scene} {choices}?"
+ ],
+ "scene_before_cooking": [
+  "Vas comezar a cociñar. Que fas primeiro:"
+ ],
+ "scene_hot_dish": [
+  "Hai que sacar unha bandexa do forno quente. Como a collés:"
+ ],
+ "scene_knife_fingers": [
+  "Estás cortando unha cenoria. Como pos os dedos da man que suxeita a cenoria:"
+ ],
+ "scene_pan_handle": [
+  "Hai unha pota no lume. Cara a onde debe estar o mango:"
+ ],
+ "scene_raw_chicken_hands": [
+  "Tocaches polo cru. E agora que:"
+ ],
+ "scene_fat_fire": [
+  "O aceite da tixola prende lume! Que fas:"
+ ],
+ "scene_raw_chicken_board": [
+  "Cortaches polo cru nunha táboa. Agora hai que cortar a leituga:"
+ ],
+ "scene_leftovers": [
+  "Sobrou comida da cea. Que fas con ela:"
+ ],
+ "scene_thaw": [
+  "Hai que desconxelar polo conxelado para mañá. Onde:"
+ ],
+ "scene_rinse_chicken": [
+  "Hai que lavar o polo cru baixo a billa antes de cociñalo:"
+ ],
+ "scene_best_before": [
+  "O iogur pasou a data de consumo preferente. Que fas:"
+ ],
+ "scene_use_by": [
+  "A carne picada pasou a data de caducidade. Que fas:"
+ ],
+ "step_why_before_cooking": [
+  "As mans limpas manteñen os xermes lonxe da comida: auga e xabón, uns 20 segundos."
+ ],
+ "step_why_hot_dish": [
+  "As manoplas illan da calor. Un pano mollado convértese en vapor quente e queima."
+ ],
+ "step_why_knife_fingers": [
+  "Dobra as puntas dos dedos cara a dentro, coma unha gadoupa: o coitelo esvara polos nocellos e nunca chega ás puntas dos dedos."
+ ],
+ "step_why_pan_handle": [
+  "Un mango que sobresae golpéase ou alguén o colle, e a comida quente cae. Cara a dentro non molesta."
+ ],
+ "step_why_raw_chicken_hands": [
+  "O polo cru pode levar xermes que fan enfermar. Lava as mans con xabón antes de tocar outra cousa."
+ ],
+ "step_why_fat_fire": [
+  "Apaga o lume e pon unha tapa – sen aire, o lume apágase. Nunca auga: fai que o aceite ardendo estoupe. Se se estende, sae e chama ao 112."
+ ],
+ "step_why_raw_chicken_board": [
+  "Os xermes do polo cru pasarían á leituga, que non se cociña. Lava ben a táboa ou usa unha limpa."
+ ],
+ "step_why_leftovers": [
+  "Os xermes medran rápido á temperatura ambiente. Á neveira antes de dúas horas."
+ ],
+ "step_why_thaw": [
+  "Na neveira mantense frío mentres se desconxela, así non medran xermes. Planéao antes – leva un día."
+ ],
+ "step_why_rinse_chicken": [
+  "Non: ao lavalo, os xermes salpican por todo o vertedoiro. Cociñalo ben mátaos."
+ ],
+ "step_why_best_before": [
+  "O consumo preferente fala da calidade. Moitas veces aínda está ben despois – mira, cheira e proba un pouco primeiro."
+ ],
+ "step_why_use_by": [
+  "A data de caducidade fala da seguridade. Despois desa data pode facerche mal, aínda que pareza bo – tírao."
+ ],
+ "hint_before_cooking": [
+  "Pensa nos xermes das túas mans."
+ ],
+ "hint_hot_dish": [
+  "Que afasta a calor das túas mans?"
+ ],
+ "hint_knife_fingers": [
+  "Onde iría o coitelo se esvarase?"
+ ],
+ "hint_pan_handle": [
+  "Pensa en alguén que pasa."
+ ],
+ "hint_raw_chicken_hands": [
+  "O polo cru pode levar xermes."
+ ],
+ "hint_fat_fire": [
+  "O lume necesita aire."
+ ],
+ "hint_raw_chicken_board": [
+  "A leituga non se cociña."
+ ],
+ "hint_leftovers": [
+  "Aos xermes góstalles a calor."
+ ],
+ "hint_thaw": [
+  "Onde vai frío?"
+ ],
+ "hint_rinse_chicken": [
+  "Pensa nas salpicaduras."
+ ],
+ "hint_best_before": [
+  "O consumo preferente fala do bo que está."
+ ],
+ "hint_use_by": [
+  "A caducidade fala da seguridade."
+ ],
+ "choice_wash_hands": [
+  "lavar as mans"
+ ],
+ "choice_just_start": [
+  "comezar sen máis"
+ ],
+ "choice_oven_mitts": [
+  "con manoplas"
+ ],
+ "choice_bare_hands": [
+  "coas mans"
+ ],
+ "choice_wet_cloth": [
+  "cun pano mollado"
+ ],
+ "choice_claw": [
+  "dobrados, coma unha gadoupa"
+ ],
+ "choice_flat": [
+  "planos sobre a cenoria"
+ ],
+ "choice_handle_in": [
+  "cara a dentro, sobre a cociña"
+ ],
+ "choice_handle_out": [
+  "cara a fóra"
+ ],
+ "choice_wipe_apron": [
+  "limpalas no mandil"
+ ],
+ "choice_go_on": [
+  "seguir sen máis"
+ ],
+ "choice_lid_on": [
+  "apagar o lume e poñer unha tapa"
+ ],
+ "choice_water": [
+  "botar auga"
+ ],
+ "choice_carry": [
+  "sacar a tixola fóra"
+ ],
+ "choice_clean_board": [
+  "lavar a táboa ou usar unha limpa"
+ ],
+ "choice_same_board": [
+  "usar a mesma táboa"
+ ],
+ "choice_fridge_soon": [
+  "metela axiña na neveira"
+ ],
+ "choice_counter_night": [
+  "deixala fóra toda a noite"
+ ],
+ "choice_in_fridge": [
+  "na neveira"
+ ],
+ "choice_on_counter": [
+  "no mesado"
+ ],
+ "choice_yes": [
+  "si"
+ ],
+ "choice_no": [
+  "non"
+ ],
+ "choice_look_smell": [
+  "mirar, cheirar e probar primeiro"
+ ],
+ "choice_throw_out": [
+  "tiralo"
+ ],
+ "group_vegetables": [
+  "verduras"
+ ],
+ "group_fruit": [
+  "froita"
+ ],
+ "group_starch": [
+  "pan e patacas"
+ ],
+ "group_protein": [
+  "carne e peixe"
+ ],
+ "group_dairy": [
+  "leite e queixo"
+ ],
+ "group_fat": [
+  "graxas"
+ ],
+ "group_treats": [
+  "lambetadas"
+ ],
+ "food_carrot": [
+  "unha cenoria"
+ ],
+ "food_broccoli": [
+  "o brócoli"
+ ],
+ "food_cucumber": [
+  "un pepino"
+ ],
+ "food_lettuce": [
+  "a leituga"
+ ],
+ "food_onion": [
+  "unha cebola"
+ ],
+ "food_tomato": [
+  "un tomate"
+ ],
+ "food_pepper": [
+  "un pemento"
+ ],
+ "food_apple": [
+  "unha mazá"
+ ],
+ "food_banana": [
+  "un plátano"
+ ],
+ "food_orange": [
+  "unha laranxa"
+ ],
+ "food_strawberry": [
+  "un amorodo"
+ ],
+ "food_pear": [
+  "unha pera"
+ ],
+ "food_bread": [
+  "o pan"
+ ],
+ "food_rye_bread": [
+  "o pan de centeo"
+ ],
+ "food_rice": [
+  "o arroz"
+ ],
+ "food_pasta": [
+  "a pasta"
+ ],
+ "food_oats": [
+  "os copos de avea"
+ ],
+ "food_potato": [
+  "unha pataca"
+ ],
+ "food_chicken": [
+  "o polo"
+ ],
+ "food_fish": [
+  "o peixe"
+ ],
+ "food_egg": [
+  "un ovo"
+ ],
+ "food_beans": [
+  "as fabas"
+ ],
+ "food_lentils": [
+  "as lentellas"
+ ],
+ "food_milk": [
+  "o leite"
+ ],
+ "food_cheese": [
+  "o queixo"
+ ],
+ "food_yoghurt": [
+  "o iogur"
+ ],
+ "food_butter": [
+  "a manteiga"
+ ],
+ "food_oil": [
+  "o aceite"
+ ],
+ "food_sweets": [
+  "as lambetadas"
+ ],
+ "food_cake": [
+  "a torta"
+ ],
+ "food_fizzy_drink": [
+  "os refrescos"
+ ],
+ "ing_flour": [
+  "fariña"
+ ],
+ "ing_sugar": [
+  "azucre"
+ ],
+ "ing_butter": [
+  "manteiga"
+ ],
+ "ing_milk": [
+  "leite"
+ ],
+ "ing_oats": [
+  "copos de avea"
+ ],
+ "ing_egg": [
+  "ovos"
+ ],
+ "unit_one_tbsp": [
+  "culler de sopa"
+ ],
+ "unit_many_tbsp": [
+  "culleres de sopa"
+ ],
+ "unit_one_tsp": [
+  "culler de café"
+ ],
+ "unit_many_tsp": [
+  "culleres de café"
+ ],
+ "unit_one_ml": [
+  "mililitro"
+ ],
+ "unit_many_ml": [
+  "mililitros"
+ ],
+ "unit_one_dl": [
+  "decilitro"
+ ],
+ "unit_many_dl": [
+  "decilitros"
+ ],
+ "unit_one_l": [
+  "litro"
+ ],
+ "unit_many_l": [
+  "litros"
+ ],
+ "unit_one_g": [
+  "gramo"
+ ],
+ "unit_many_g": [
+  "gramos"
+ ],
+ "unit_food_one_g": [
+  "gramo de"
+ ],
+ "unit_food_many_g": [
+  "gramos de"
+ ],
+ "unit_food_one_dl": [
+  "decilitro de"
+ ],
+ "unit_food_many_dl": [
+  "decilitros de"
+ ],
+ "tech_name_chop": [
+  "picar"
+ ],
+ "tech_name_dice": [
+  "cortar en dados"
+ ],
+ "tech_name_slice": [
+  "cortar en rodas"
+ ],
+ "tech_name_peel": [
+  "pelar"
+ ],
+ "tech_name_grate": [
+  "relar"
+ ],
+ "tech_name_whisk": [
+  "bater"
+ ],
+ "tech_name_knead": [
+  "amasar"
+ ],
+ "tech_name_simmer": [
+  "cocer a lume lento"
+ ],
+ "tech_name_fry": [
+  "fritir"
+ ],
+ "tech_name_thicken": [
+  "espesar unha salsa"
+ ],
+ "tech_name_boil": [
+  "ferver"
+ ],
+ "tech_chop_1": [
+  "Para picar: corta o alimento en tiras finas, logo de través, e despois abanea o coitelo adiante e atrás sobre os anaquiños."
+ ],
+ "tech_chop_2": [
+  "Para unha cebola: pártea pola metade pola raíz, pélaa, ponla plana e corta cara á raíz, logo de través. A raíz mantena unida."
+ ],
+ "tech_chop_3": [
+  "Mantén os dedos da outra man dobrados, coma unha gadoupa."
+ ],
+ "tech_dice_1": [
+  "Para cortar en dados: corta lonchas, ponas planas e corta tiras, e logo corta as tiras de través en daditos."
+ ],
+ "tech_dice_2": [
+  "Tenta que sexan do mesmo tamaño, así fanse igual. Os dedos dobrados, coma unha gadoupa."
+ ],
+ "tech_slice_1": [
+  "Para cortar en rodas: corta recto cara abaixo de través, do mesmo grosor cada vez."
+ ],
+ "tech_slice_2": [
+  "Corta primeiro un lado plano, así queda quedo na táboa. Os dedos dobrados, coma unha gadoupa."
+ ],
+ "tech_peel_1": [
+  "Para pelar: suxeita ben a verdura e pasa o pelador afastándoo de ti, ao longo."
+ ],
+ "tech_peel_2": [
+  "Xírala un pouco cada vez, ata quitar toda a pel."
+ ],
+ "tech_grate_1": [
+  "Para relar: suxeita o relador quedo sobre unha táboa e frega o alimento cara abaixo polos buratos."
+ ],
+ "tech_grate_2": [
+  "Para antes de que os dedos se acheguen aos buratos – o último anaquiño pode quedar."
+ ],
+ "tech_whisk_1": [
+  "Para bater: inclina un pouco a cunca e move as variñas rápido en círculos, levantándoas para que entre aire."
+ ],
+ "tech_whisk_2": [
+  "A nata está lista cando fai picos suaves – para antes de que se converta en manteiga."
+ ],
+ "tech_knead_1": [
+  "Para amasar: empurra a masa coa base da man, dóbraa cara atrás, dálle un cuarto de volta, e outra vez."
+ ],
+ "tech_knead_2": [
+  "Segue uns dez minutos, ata que estea lisa e volva á súa forma cando a premas."
+ ],
+ "tech_simmer_1": [
+  "Para cocer a lume lento: lévao a ferver e logo baixa o lume ata que só suban burbullas pequenas de cando en vez."
+ ],
+ "tech_fry_1": [
+  "Para fritir: quenta primeiro a tixola cun pouco de aceite ou manteiga, logo bota a comida – ten que chiar."
+ ],
+ "tech_fry_2": [
+  "Non botes demasiado á vez, e deixa o mango cara a dentro."
+ ],
+ "tech_thicken_1": [
+  "Para espesar unha salsa: desfai un pouco de fariña ou fécula en auga fría e logo bátea na salsa quente."
+ ],
+ "tech_thicken_2": [
+  "Déixaa ferver un momento mentres remexes – así espesa."
+ ],
+ "tech_boil_1": [
+  "Para ferver: burbullas grandes todo o tempo. Coa tapa posta ferve antes e gasta menos luz."
+ ],
+ "tech_boil_2": [
+  "O vapor queima – levanta a tapa afastándoa de ti."
+ ],
+ "cook_intro": [
+  "Imos facer {title} xuntos!",
+  "{title} – imos cociñalo xuntos."
+ ],
+ "cook_hands": [
+  "Primeiro lavamos as mans con xabón – uns 20 segundos. O pelo longo, recollido."
+ ],
+ "cook_grown_up": [
+  "E pídelle a unha persoa adulta que estea contigo – sobre todo con coitelos, o lume e o forno."
+ ],
+ "cook_find": [
+  "Logo sacamos todo o que necesitamos:"
+ ],
+ "cook_ready": [
+  "Avísame cando o teñas todo.",
+  "Di 'listo' cando estea todo fóra."
+ ],
+ "cook_how": [
+  "Irei paso a paso. Di 'seguinte' cando esteas listo, e 'outra vez' se o teño que repetir."
+ ],
+ "cook_back": [
+  "Ola outra vez con {title}! Iamos polo paso {n}."
+ ],
+ "cook_knife_grown_up": [
+  "Neste paso úsase un coitelo afiado – asegúrate de que hai unha persoa adulta contigo."
+ ],
+ "cook_offer_show": [
+  "Neste paso hai que {technique}. Ensínoche como se fai?"
+ ],
+ "cook_raw_meat": [
+  "Aquí hai carne ou peixe. Se está cru, lava as mans despois de tocalo e usa unha táboa só para iso."
+ ],
+ "cook_raw_egg": [
+  "Aquí hai ovo – lava as mans despois de crebar ovos crus."
+ ],
+ "cook_step": [
+  "Paso {n}: {text}"
+ ],
+ "cook_step_last": [
+  "Último paso, o {n}: {text}"
+ ],
+ "cook_done": [
+  "Moi ben – {title} está listo!",
+  "Aquí está: {title}. Moi ben!"
+ ],
+ "cook_learned": [
+  "Hoxe aprendiches a {techniques}."
+ ],
+ "cook_clean": [
+  "Agora recollemos e fregamos – iso tamén é parte de cociñar."
+ ],
+ "need_recipe_helper": [
+  "Para as receitas necesito o asistente de receitas – pódese instalar dende a tenda."
+ ],
+ "cook_no_recipe": [
+  "Non atopei ningunha receita de {dish}."
+ ],
+ "cook_which": [
+  "Que receita facemos? Di por exemplo 'imos facer filloas xuntos'."
+ ],
+ "qa_fat_fire": [
+  "Apaga o lume e pon unha tapa na tixola – sen aire, o lume apágase. Nunca auga: fai que o aceite ardendo estoupe. Non movas a tixola. Se o lume se estende, sacade a todo o mundo fóra e chama ao 112."
+ ],
+ "qa_rinse_chicken": [
+  "Non – lavar o polo cru salpica os xermes por todo o vertedoiro. Cociñalo ben mátaos. É o consello da axencia estadounidense USDA."
+ ],
+ "qa_chicken_temp": [
+  "O polo ten que estar ben feito: 74 °C na parte máis grosa, nada rosado e co zume claro. É o consello da axencia estadounidense USDA."
+ ],
+ "qa_fridge_temp": [
+  "A neveira debe estar a 4 °C ou menos. É o consello da axencia estadounidense USDA."
+ ],
+ "qa_thaw": [
+  "Desconxélao na neveira – mantense frío, así non medran xermes. Leva máis ou menos un día, así que planéao antes. É o consello da axencia estadounidense USDA."
+ ],
+ "qa_leftovers": [
+  "Arrefría as sobras rápido: á neveira antes de dúas horas. É o consello da axencia estadounidense USDA."
+ ],
+ "qa_diet": [
+  "Niso non axudo – canto debe comer alguén depende desa persoa. Fala cunha persoa adulta de confianza, ou cun médico ou coa enfermeira do colexio."
+ ],
+ "qa_food_groups": [
+  "Os alimentos ordénanse en grupos segundo o que lle dan ao corpo: verduras, froita, pan e patacas, carne e peixe, leite e queixo, graxas – e lambetadas de cando en vez. A metade do prato deberían ser verduras e froita."
+ ],
+ "qa_food_pyramid": [
+  "A pirámide dos alimentos é un debuxo do que hai que comer: máis do que está abaixo – verduras, froita, pan – e menos do que está arriba. Moitos países debuxan agora un prato no seu lugar."
+ ],
+ "qa_dietary_advice": [
+  "MyPlate, o consello dos Estados Unidos, di: a metade do prato verduras e froita, un cuarto cereais – polo menos a metade integrais – un cuarto proteína, e lácteos ao lado."
+ ],
+ "qa_protein": [
+  "A proteína constrúe e arranxa o corpo – músculos, pel e pelo. Está na carne, o peixe, os ovos, as fabas, as lentellas, o leite e o queixo."
+ ],
+ "qa_carbohydrate": [
+  "Os hidratos de carbono son o combustible principal do corpo. Están no pan, o arroz, a pasta, as patacas e a froita. O integral dá enerxía que dura máis."
+ ],
+ "qa_fat": [
+  "A graxa dá enerxía e axuda ao corpo a absorber algunhas vitaminas. Cómpre un pouco – mellor de aceites, froitos secos e peixe."
+ ],
+ "qa_fibre": [
+  "A fibra está nas verduras, a froita, os cereais integrais e os legumes. Fai que a barriga funcione ben e énchete máis tempo."
+ ],
+ "qa_vitamins": [
+  "As vitaminas son cousiñas moi pequenas que o corpo necesita para funcionar – de moitos tipos, en cantidades pequenas. As verduras e froitas de cores dan moitas."
+ ],
+ "qa_energy": [
+  "A comida dálle ao corpo enerxía para medrar, xogar e pensar. Mídese en quilojoules ou quilocalorías – o que a xente chama calorías. Canta necesita alguén depende desa persoa."
+ ],
+ "qa_wash_hands": [
+  "Lava as mans con auga e xabón uns 20 segundos – antes de cociñar, despois de tocar carne ou ovos crus e despois de ir ao baño."
+ ],
+ "qa_best_before_use_by": [
+  "O consumo preferente fala da calidade: moitas veces aínda está ben despois – mira, cheira e proba primeiro. A data de caducidade fala da seguridade: despois desa data, tírase."
+ ],
+ "qa_group_yes": [
+  "Si – {food} vai con {group}."
+ ],
+ "qa_group_no": [
+  "No prato, {food} conta con {group}, non con {asked}."
+ ],
+ "qa_group_is": [
+  "No prato, {food} vai con {group}."
+ ],
+ "qa_unit_tbsp": [
+  "Unha culler de sopa son 15 mililitros – o mesmo que 3 culleres de café."
+ ],
+ "qa_unit_tsp": [
+  "Unha culler de café son 5 mililitros."
+ ],
+ "qa_unit_dl": [
+  "Un decilitro son 100 mililitros – a décima parte dun litro."
+ ],
+ "qa_unit_l": [
+  "Un litro son 10 decilitros, ou 1000 mililitros."
+ ],
+ "qa_unit_ml": [
+  "Un mililitro é a milésima parte dun litro – nunha culler de café caben 5."
+ ],
+ "qa_measure": [
+  "{amount} son {result}."
+ ],
+ "goal_safe_in_the_kitchen": [
+  "seguro na cociña"
+ ],
+ "goal_five_food_groups": [
+  "os cinco grupos de alimentos"
+ ],
+ "goal_wash_hands_properly": [
+  "lavar ben as mans"
+ ],
+ "goal_cook_with_a_grown_up": [
+  "cociñar cunha persoa adulta"
+ ],
+ "goal_clean_and_raw": [
+  "mans limpas e carne crúa"
+ ],
+ "goal_all_food_groups": [
+  "todos os grupos de alimentos"
+ ],
+ "goal_spoons": [
+  "culleres de sopa e de café"
+ ],
+ "goal_litres_and_decilitres": [
+  "litros e decilitros"
+ ],
+ "goal_read_a_recipe": [
+  "ler unha receita"
+ ],
+ "goal_kitchen_and_dates": [
+  "a cociña e as datas do envase"
+ ],
+ "goal_tricky_foods": [
+  "alimentos que enganan"
+ ],
+ "goal_double_and_half": [
+  "unha receita dobre ou á metade"
+ ],
+ "goal_recipe_for_more": [
+  "unha receita para máis ou menos persoas"
+ ],
+ "activity_wash_hands": [
+  "Lava as mans cunha persoa adulta: xabón, frega o dorso, entre os dedos e os polgares, uns 20 segundos – canta unha canción curta mentres tanto."
+ ],
+ "activity_cook_together": [
+  "Cociña algo doado cunha persoa adulta – di 'imos facer filloas xuntos' e guíote."
+ ],
+ "answer_convert": [
+  "Así que {amount} son {result}."
+ ],
+ "answer_scale": [
+  "Así que para {people} necesitas {total}."
+ ],
+ "answer_scene": [
+  "O seguro: {answer}."
+ ],
+ "plain_carrot": [
+  "a cenoria"
+ ],
+ "plain_broccoli": [
+  "o brócoli"
+ ],
+ "plain_cucumber": [
+  "o pepino"
+ ],
+ "plain_lettuce": [
+  "a leituga"
+ ],
+ "plain_onion": [
+  "a cebola"
+ ],
+ "plain_tomato": [
+  "o tomate"
+ ],
+ "plain_pepper": [
+  "o pemento"
+ ],
+ "plain_apple": [
+  "a mazá"
+ ],
+ "plain_banana": [
+  "o plátano"
+ ],
+ "plain_orange": [
+  "a laranxa"
+ ],
+ "plain_strawberry": [
+  "os amorodos"
+ ],
+ "plain_pear": [
+  "a pera"
+ ],
+ "plain_bread": [
+  "o pan"
+ ],
+ "plain_rye_bread": [
+  "o pan de centeo"
+ ],
+ "plain_rice": [
+  "o arroz"
+ ],
+ "plain_pasta": [
+  "a pasta"
+ ],
+ "plain_oats": [
+  "os copos de avea"
+ ],
+ "plain_potato": [
+  "as patacas"
+ ],
+ "plain_chicken": [
+  "o polo"
+ ],
+ "plain_fish": [
+  "o peixe"
+ ],
+ "plain_egg": [
+  "o ovo"
+ ],
+ "plain_beans": [
+  "as fabas"
+ ],
+ "plain_lentils": [
+  "as lentellas"
+ ],
+ "plain_milk": [
+  "o leite"
+ ],
+ "plain_cheese": [
+  "o queixo"
+ ],
+ "plain_yoghurt": [
+  "o iogur"
+ ],
+ "plain_butter": [
+  "a manteiga"
+ ],
+ "plain_oil": [
+  "o aceite"
+ ],
+ "plain_sweets": [
+  "as lambetadas"
+ ],
+ "plain_cake": [
+  "a torta"
+ ],
+ "plain_fizzy_drink": [
+  "a cola"
+ ],
+ "plain_salmon": [
+  "o salmón"
+ ],
+ "plain_beef": [
+  "a tenreira"
+ ],
+ "plain_nuts": [
+  "as améndoas"
+ ],
+ "plain_peas": [
+  "os chícharos"
+ ],
+ "plain_spinach": [
+  "as espinacas"
+ ],
+ "plain_kiwi": [
+  "o kiwi"
+ ],
+ "plain_blueberries": [
+  "os arandos"
+ ],
+ "plain_avocado": [
+  "o aguacate"
+ ],
+ "plain_chocolate": [
+  "o chocolate negro"
+ ],
+ "plain_crisps": [
+  "as patacas fritidas de bolsa"
+ ],
+ "plain_orange_juice": [
+  "o zume de laranxa"
+ ],
+ "plain_honey": [
+  "o mel"
+ ],
+ "plain_liver_paste": [
+  "o paté de fígado"
+ ],
+ "plain_peanut_butter": [
+  "a crema de cacahuete"
+ ],
+ "food_salmon": [
+  "o salmón"
+ ],
+ "food_beef": [
+  "a tenreira"
+ ],
+ "food_nuts": [
+  "as améndoas"
+ ],
+ "food_peas": [
+  "os chícharos"
+ ],
+ "food_spinach": [
+  "as espinacas"
+ ],
+ "food_kiwi": [
+  "un kiwi"
+ ],
+ "food_blueberries": [
+  "os arandos"
+ ],
+ "food_avocado": [
+  "un aguacate"
+ ],
+ "food_chocolate": [
+  "o chocolate"
+ ],
+ "food_crisps": [
+  "as patacas fritidas de bolsa"
+ ],
+ "food_orange_juice": [
+  "o zume de laranxa"
+ ],
+ "food_honey": [
+  "o mel"
+ ],
+ "food_liver_paste": [
+  "o paté de fígado"
+ ],
+ "food_peanut_butter": [
+  "a crema de cacahuete"
+ ],
+ "piece_carrot": [
+  "Unha cenoria"
+ ],
+ "piece_cucumber": [
+  "Un pepino"
+ ],
+ "piece_onion": [
+  "Unha cebola"
+ ],
+ "piece_tomato": [
+  "Un tomate"
+ ],
+ "piece_pepper": [
+  "Un pemento"
+ ],
+ "piece_apple": [
+  "Unha mazá"
+ ],
+ "piece_banana": [
+  "Un plátano"
+ ],
+ "piece_orange": [
+  "Unha laranxa"
+ ],
+ "piece_strawberry": [
+  "Un amorodo"
+ ],
+ "piece_pear": [
+  "Unha pera"
+ ],
+ "piece_bread": [
+  "Unha rebanda de pan"
+ ],
+ "piece_rye_bread": [
+  "Unha rebanda de pan de centeo"
+ ],
+ "piece_potato": [
+  "Unha pataca"
+ ],
+ "piece_egg": [
+  "Un ovo"
+ ],
+ "piece_milk": [
+  "Un vaso de leite"
+ ],
+ "piece_cheese": [
+  "Unha porción de queixo"
+ ],
+ "piece_sweets": [
+  "Un caramelo"
+ ],
+ "piece_cake": [
+  "Un anaco de torta"
+ ],
+ "piece_fizzy_drink": [
+  "Unha lata de cola"
+ ],
+ "piece_kiwi": [
+  "Un kiwi"
+ ],
+ "piece_avocado": [
+  "Un aguacate"
+ ],
+ "piece_orange_juice": [
+  "Un vaso de zume de laranxa"
+ ],
+ "nutrient_energy_kcal": [
+  "enerxía"
+ ],
+ "nutrient_energy_kj": [
+  "enerxía"
+ ],
+ "nutrient_protein": [
+  "proteína"
+ ],
+ "nutrient_carbohydrate": [
+  "hidratos de carbono"
+ ],
+ "nutrient_fat": [
+  "graxa"
+ ],
+ "nutrient_fibre": [
+  "fibra"
+ ],
+ "nutrient_sugar": [
+  "azucre"
+ ],
+ "nutrient_vitamin_c": [
+  "vitamina C"
+ ],
+ "nutrient_vitamin_a": [
+  "vitamina A"
+ ],
+ "nutrient_vitamin_d": [
+  "vitamina D"
+ ],
+ "nutrient_vitamin_b12": [
+  "vitamina B12"
+ ],
+ "nutrient_folate": [
+  "folato"
+ ],
+ "nutrient_calcium": [
+  "calcio"
+ ],
+ "nutrient_iron": [
+  "ferro"
+ ],
+ "nutrient_potassium": [
+  "potasio"
+ ],
+ "nutrient_sodium": [
+  "sodio"
+ ],
+ "nutrient_magnesium": [
+  "magnesio"
+ ],
+ "nutrient_zinc": [
+  "cinc"
+ ],
+ "unit_one_mg": [
+  "miligramo"
+ ],
+ "unit_many_mg": [
+  "miligramos"
+ ],
+ "unit_one_µg": [
+  "microgramo"
+ ],
+ "unit_many_µg": [
+  "microgramos"
+ ],
+ "unit_one_kcal": [
+  "quilocaloría"
+ ],
+ "unit_many_kcal": [
+  "quilocalorías"
+ ],
+ "unit_one_kJ": [
+  "quilojoule"
+ ],
+ "unit_many_kJ": [
+  "quilojoules"
+ ],
+ "unit_short_tbsp": [
+  "c. sopa"
+ ],
+ "unit_short_tsp": [
+  "c. café"
+ ],
+ "unit_short_ml": [
+  "ml"
+ ],
+ "unit_short_dl": [
+  "dl"
+ ],
+ "unit_short_l": [
+  "l"
+ ],
+ "topic_compare": [
+  "o que hai na comida"
+ ],
+ "intro_compare": [
+  "Agora imos ver o que hai na comida. Os números son por cada 100 gramos."
+ ],
+ "q_compare": [
+  "Que ten máis {nutrient}: {choices}?",
+  "Onde hai máis {nutrient}: {choices}?"
+ ],
+ "step_per_100g": [
+  "Por cada 100 gramos, {a} ten {amount_a} de {nutrient}, e {b} ten {amount_b}."
+ ],
+ "step_what_protein": [
+  "A proteína constrúe o corpo – músculos, pel e pelo."
+ ],
+ "step_what_sugar": [
+  "O azucre dá enerxía rápida pero nada máis – e aos xermes da boca encántalles."
+ ],
+ "step_what_fibre": [
+  "A fibra fai que a barriga funcione ben e énchete moito tempo."
+ ],
+ "step_what_fat": [
+  "A graxa dá moita enerxía – cómpre un pouco, mellor de aceites, froitos secos e peixe."
+ ],
+ "step_what_vitamin_c": [
+  "A vitamina C axuda ao corpo a estar san e a curar feridas."
+ ],
+ "step_what_calcium": [
+  "O calcio constrúe ósos e dentes fortes."
+ ],
+ "step_what_iron": [
+  "O ferro axuda ao sangue a levar osíxeno por todo o corpo."
+ ],
+ "step_what_vitamin_d": [
+  "A vitamina D axuda ao corpo a usar o calcio para os ósos."
+ ],
+ "hint_protein": [
+  "Hai moita proteína na comida que vén dos animais – e nas fabas e as lentellas."
+ ],
+ "hint_sugar": [
+  "Cal sabe máis doce?"
+ ],
+ "hint_fibre": [
+  "A fibra está nas plantas – sobre todo no integral, os legumes e as verduras."
+ ],
+ "hint_fat": [
+  "Cal é máis graxento?"
+ ],
+ "hint_vitamin_c": [
+  "Hai moita vitamina C na froita e nas verduras crúas."
+ ],
+ "hint_calcium": [
+  "Hai moito calcio no leite e no queixo."
+ ],
+ "hint_iron": [
+  "O ferro está na carne, os legumes e as follas verdes."
+ ],
+ "hint_vitamin_d": [
+  "A vitamina D está no peixe azul – e o sol fabrícaa na túa pel."
+ ],
+ "topic_plate": [
+  "unha comida variada"
+ ],
+ "intro_plate": [
+  "Unha comida variada ten un pouco de todo. Dígoche que hai no prato e ti dime que falta."
+ ],
+ "q_plate": [
+  "No prato hai {on_plate}. Que falta para unha comida variada: {choices}?"
+ ],
+ "step_plate_rule": [
+  "Un prato variado é a metade verduras, un cuarto pan, patacas, arroz ou pasta, e un cuarto carne, peixe, ovos ou legumes."
+ ],
+ "step_plate_add": [
+  "Falta {missing} – por exemplo {idea}."
+ ],
+ "hint_plate_vegetables": [
+  "Onde está o verde?"
+ ],
+ "hint_plate_starch": [
+  "Que te enche – pan, arroz ou patacas?"
+ ],
+ "hint_plate_protein": [
+  "Onde está a proteína?"
+ ],
+ "plate_vegetables": [
+  "Verduras"
+ ],
+ "plate_starch": [
+  "Pan e patacas"
+ ],
+ "plate_protein": [
+  "Carne e peixe"
+ ],
+ "plate_drink": [
+  "Auga e leite"
+ ],
+ "plate_little": [
+  "Un pouco"
+ ],
+ "pyramid_bottom": [
+  "O que máis"
+ ],
+ "pyramid_middle": [
+  "Algo"
+ ],
+ "pyramid_top": [
+  "Un pouco"
+ ],
+ "tour_title_pyramid": [
+  "A pirámide dos alimentos"
+ ],
+ "tour_title_plate": [
+  "O prato"
+ ],
+ "tour_pyramid_intro": [
+  "Unha pirámide dos alimentos amosa de que hai que comer moito e de que pouco. O que máis abaixo, o que menos arriba."
+ ],
+ "tour_pyramid_bottom": [
+  "Abaixo: verduras, froita, cereais integrais coma o pan integral e a avea, patacas, fabas e lentellas. Disto comemos o que máis."
+ ],
+ "tour_pyramid_middle": [
+  "No medio: peixe, carne, ovos, leite, iogur e queixo. Disto comemos algo."
+ ],
+ "tour_pyramid_top": [
+  "Arriba: manteiga e aceite – e lambetadas, tortas, patacas de bolsa e refrescos. Disto comemos só un pouco. O aceite é mellor ca a manteiga, e as lambetadas son para de cando en vez."
+ ],
+ "tour_pyramid_water": [
+  "E auga para beber cando tes sede."
+ ],
+ "tour_pyramid_plate": [
+  "Moitos países debuxan agora un prato en lugar dunha pirámide – os mesmos consellos, debuxados doutra forma."
+ ],
+ "tour_plate_intro": [
+  "Un bo prato ten tres partes."
+ ],
+ "tour_plate_vegetables": [
+  "A metade son verduras – e froita tamén."
+ ],
+ "tour_plate_starch": [
+  "Un cuarto é pan, patacas, arroz ou pasta – integral se pode ser."
+ ],
+ "tour_plate_protein": [
+  "Un cuarto é carne, peixe, ovos, fabas ou lentellas."
+ ],
+ "tour_plate_drink": [
+  "Para beber: auga – ou un vaso de leite."
+ ],
+ "tour_plate_examples": [
+  "Aquí tes algúns exemplos dunha comida variada:"
+ ],
+ "meal_1": [
+  "Croquetas de peixe con patacas e ensalada de cenoria."
+ ],
+ "meal_2": [
+  "Pasta con salsa boloñesa e unha ensalada grande."
+ ],
+ "meal_3": [
+  "Polo ao curry con arroz e brócoli."
+ ],
+ "meal_4": [
+  "Pan integral con ovo, pepino e pemento."
+ ],
+ "meal_5": [
+  "Lentellas guisadas con pan."
+ ],
+ "meal_6": [
+  "Salmón con patacas e chícharos."
+ ],
+ "meal_7": [
+  "Un salteado ao wok de verduras con fideos e tofu."
+ ],
+ "meal_8": [
+  "Papas de avea con mazá e un vaso de leite."
+ ],
+ "tour_offer": [
+  "Practicamos {topic}?"
+ ],
+ "tour_bye": [
+  "Ben – xa o sabes!"
+ ],
+ "qa_offer_tour": [
+  "Explícocho cun debuxo?"
+ ],
+ "qa_varied_meal": [
+  "Unha comida variada ten un pouco de todo: a metade verduras, un cuarto pan, patacas, arroz ou pasta, e un cuarto carne, peixe, ovos ou legumes. E auga para beber."
+ ],
+ "qa_meal_example": [
+  "Por exemplo: {meal}"
+ ],
+ "qa_rich_in": [
+  "Moitos alimentos teñen, sobre todo {foods}."
+ ],
+ "qa_compare": [
+  "Ten máis {nutrient} {more}."
+ ],
+ "qa_in_piece": [
+  "{piece} de {grams} gramos ten {in_piece} de {nutrient} – iso son {in_100} por cada 100 gramos."
+ ],
+ "qa_in_piece_energy": [
+  "{piece} de {grams} gramos dá {in_piece} – iso son {in_100} por cada 100 gramos."
+ ],
+ "qa_in_100": [
+  "Por cada 100 gramos, {plain} ten {in_100} de {nutrient}."
+ ],
+ "qa_in_100_energy": [
+  "Por cada 100 gramos, {plain} dá {in_100}."
+ ],
+ "qa_almost_none": [
+  "Case nada: {plain} apenas ten {nutrient}."
+ ],
+ "qa_what_in": [
+  "Por cada 100 gramos, {plain} ten {kcal}, {protein} de proteína, {carbohydrate} de hidratos de carbono, {fat} de graxa e {fibre} de fibra."
+ ],
+ "qa_vitamin_c": [
+  "A vitamina C axuda ao corpo a estar san, a curar feridas e a absorber o ferro."
+ ],
+ "qa_vitamin_d": [
+  "A vitamina D axuda ao corpo a usar o calcio, para que os ósos e os dentes estean fortes. No verán, o sol fabrica vitamina D na túa pel."
+ ],
+ "qa_vitamin_a": [
+  "A vitamina A é boa para os ollos – sobre todo para ver ás escuras – e para a pel."
+ ],
+ "qa_vitamin_b12": [
+  "O corpo necesita vitamina B12 para o sangue e os nervios. Está case só na comida que vén dos animais: carne, peixe, ovos e leite."
+ ],
+ "qa_folate": [
+  "O corpo necesita folato para facer células novas e sangue."
+ ],
+ "qa_calcium": [
+  "O calcio constrúe ósos e dentes fortes."
+ ],
+ "qa_iron": [
+  "O ferro axuda ao sangue a levar osíxeno por todo o corpo."
+ ],
+ "qa_salt": [
+  "O sal dá sabor, e o corpo necesita un pouco. Moito sal non é bo para a tensión."
+ ],
+ "qa_sugar": [
+  "O azucre dá enerxía rápida pero non vitaminas. A froita tamén ten azucre, pero con fibra e vitaminas. E aos xermes da boca encántalles o azucre, así que poden saír caries."
+ ],
+ "qa_e_numbers": [
+  "Os números E son aditivos aprobados na UE – o E é de Europa. Algúns fanse nunha fábrica, outros están na natureza: o E300 é vitamina C, e o E330 é o ácido do limón. Hai normas sobre canto se pode usar. Dime un número E e dígoche que é."
+ ],
+ "qa_additives": [
+  "Os aditivos póñense na comida para darlle cor, mantela fresca, espesala ou darlle sabor. No envase aparecen cun nome ou un número E – e moitos tamén están na natureza."
+ ],
+ "qa_sweeteners": [
+  "Os edulcorantes saben doce sen ser azucre. Algúns fanse nunha fábrica, coma o aspartamo e a sucralosa, outros veñen de plantas, coma a estevia. Case non dan enerxía."
+ ],
+ "qa_e_known": [
+  "{code} é {name}: {what}"
+ ],
+ "qa_e_kind": [
+  "{code} é {name} – {kind}."
+ ],
+ "qa_e_more": [
+  "E {n} máis."
+ ],
+ "e_kind_colour": [
+  "normalmente un colorante que dá cor á comida"
+ ],
+ "e_kind_preservative": [
+  "normalmente un conservante que mantén a comida fresca máis tempo"
+ ],
+ "e_kind_antioxidant": [
+  "normalmente un antioxidante ou un ácido que mantén a comida fresca e dá sabor ácido"
+ ],
+ "e_kind_thickener": [
+  "normalmente un espesante, un estabilizante ou un emulsionante que dá a textura axeitada"
+ ],
+ "e_kind_acidity": [
+  "normalmente un ácido, unha base ou algo contra os grumos"
+ ],
+ "e_kind_flavour": [
+  "normalmente un potenciador do sabor"
+ ],
+ "e_kind_sweetener_glaze": [
+  "normalmente un edulcorante, un axente de recubrimento ou un gas do envase"
+ ],
+ "e_kind_other": [
+  "normalmente un amidón modificado ou outro axudante"
+ ],
+ "e_e100": [
+  "un colorante amarelo da especia cúrcuma."
+ ],
+ "e_e120": [
+  "un colorante vermello feito de insectos pequenos, a cochinilla."
+ ],
+ "e_e150a": [
+  "caramelo – cor marrón de azucre quentado."
+ ],
+ "e_e160a": [
+  "un colorante laranxa – o mesmo que fai laranxas as cenorias."
+ ],
+ "e_e162": [
+  "un colorante vermello da remolacha."
+ ],
+ "e_e170": [
+  "xiz – un colorante branco que tamén dá calcio."
+ ],
+ "e_e200": [
+  "un conservante que mantén lonxe o mofo."
+ ],
+ "e_e202": [
+  "un conservante que mantén lonxe o mofo."
+ ],
+ "e_e211": [
+  "un conservante que se usa sobre todo en bebidas e salsas ácidas."
+ ],
+ "e_e220": [
+  "un conservante que se usa no viño e na froita seca."
+ ],
+ "e_e250": [
+  "úsase en embutidos e salchichas – mantén lonxe xermes perigosos e mantén vermella a carne."
+ ],
+ "e_e260": [
+  "o ácido do vinagre."
+ ],
+ "e_e270": [
+  "un ácido que tamén aparece cando o leite se converte en iogur."
+ ],
+ "e_e290": [
+  "dióxido de carbono – as burbullas dos refrescos."
+ ],
+ "e_e300": [
+  "é vitamina C. Mantén a comida fresca."
+ ],
+ "e_e306": [
+  "é vitamina E. Mantén frescas as graxas."
+ ],
+ "e_e322": [
+  "algo que fai que se mesturen a graxa e a auga – está na xema do ovo e na soia."
+ ],
+ "e_e330": [
+  "o ácido do limón. Dá sabor ácido e mantén a comida fresca."
+ ],
+ "e_e334": [
+  "un ácido das uvas."
+ ],
+ "e_e401": [
+  "un espesante de algas pardas."
+ ],
+ "e_e406": [
+  "un xelificante de algas vermellas."
+ ],
+ "e_e407": [
+  "un espesante de algas vermellas."
+ ],
+ "e_e410": [
+  "un espesante das sementes da alfarrobeira."
+ ],
+ "e_e412": [
+  "un espesante da semente de guar."
+ ],
+ "e_e415": [
+  "un espesante que fan as bacterias con azucre."
+ ],
+ "e_e422": [
+  "algo que mantén a comida branda e zumarenta."
+ ],
+ "e_e440": [
+  "un xelificante das mazás e os cítricos – fai que callen as marmeladas."
+ ],
+ "e_e471": [
+  "un emulsionante feito de graxa – fai que se mesturen a graxa e a auga."
+ ],
+ "e_e500": [
+  "entre eles o bicarbonato, que fai subir os biscoitos."
+ ],
+ "e_e503": [
+  "o amoníaco de repostaría, que fai subir as galletas."
+ ],
+ "e_e621": [
+  "un potenciador do sabor que dá umami – o glutamato tamén está nos tomates e no queixo."
+ ],
+ "e_e901": [
+  "cera de abella, que fai brillar os caramelos."
+ ],
+ "e_e903": [
+  "cera de follas de palmeira, que fai brillar os caramelos."
+ ],
+ "e_e920": [
+  "algo que fai que a masa sexa máis doada de traballar."
+ ],
+ "e_e950": [
+  "un edulcorante artificial – moito máis doce ca o azucre, case sen enerxía."
+ ],
+ "e_e951": [
+  "un edulcorante artificial – moito máis doce ca o azucre, case sen enerxía. Contén fenilalanina, e o envase ten que dicilo."
+ ],
+ "e_e954": [
+  "un edulcorante artificial – moito máis doce ca o azucre, case sen enerxía."
+ ],
+ "e_e955": [
+  "un edulcorante artificial – moito máis doce ca o azucre, case sen enerxía."
+ ],
+ "e_e960": [
+  "un edulcorante da planta da estevia."
+ ],
+ "e_e965": [
+  "un edulcorante, un tipo de poliol. Se comes moito, pode sentarlle mal á barriga."
+ ],
+ "e_e967": [
+  "un edulcorante, un tipo de poliol que coida os dentes. Se comes moito, pode sentarlle mal á barriga."
+ ],
+ "goal_a_varied_meal": [
+  "unha comida variada"
+ ],
+ "goal_what_is_in_the_food": [
+  "o que hai na comida"
+ ],
+ "goal_vitamins_and_fibre": [
+  "vitaminas e fibra"
+ ],
+ "goal_all_that_is_in_the_food": [
+  "todo o que hai na comida"
+ ],
+ "write_q_food_group": [
+  "{food} → ?"
+ ],
+ "write_q_compare": [
+  "{nutrient}: {a} / {b}"
+ ],
+ "write_q_plate": [
+  "{on_plate} + ?"
+ ],
+ "write_q_convert": [
+  "{amount} = ? {unit}"
+ ],
+ "write_q_scale": [
+  "{have} {ingredient}: {base} → {people}"
+ ],
+ "write_q_scene": [
+  "Que fas?"
+ ],
+ "qa_source": [
+  "Os números son de {source}."
+ ]
+}

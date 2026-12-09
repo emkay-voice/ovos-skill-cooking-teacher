@@ -1,0 +1,1583 @@
+{
+ "subject": [
+  "matlagning och mat"
+ ],
+ "topic_safe_or_not": [
+  "säkerhet och hygien i köket"
+ ],
+ "topic_food_group": [
+  "livsmedelsgrupperna"
+ ],
+ "topic_measure": [
+  "mått i köket"
+ ],
+ "intro_safe_or_not": [
+  "I köket finns det några saker man behöver veta, så att ingen gör sig illa eller blir sjuk. Jag berättar om en liten situation, och du säger vad du skulle göra."
+ ],
+ "intro_food_group": [
+  "Maten delas in i grupper efter vad den ger kroppen: grönsaker, frukt, bröd och potatis, kött och fisk, mjölk och ost, fett – och godis. Det mesta på tallriken ska vara de första."
+ ],
+ "intro_measure": [
+  "Recept mäter med skedar, deciliter och gram. En matsked är 15 milliliter, en tesked 5 och en deciliter 100."
+ ],
+ "q_food_group": [
+  "Vilken livsmedelsgrupp hör {food} till: {choices}?",
+  "Och {food} – vilken grupp hör det till: {choices}?"
+ ],
+ "step_food_is_in": [
+  "På tallriken hör {food} till {group}."
+ ],
+ "step_about_group_vegetables": [
+  "Grönsaker ger vitaminer och fibrer – fyll halva tallriken med grönsaker och frukt."
+ ],
+ "step_about_group_fruit": [
+  "Frukt ger också vitaminer och fibrer, och är bra när man är lite hungrig."
+ ],
+ "step_about_group_starch": [
+  "Bröd och potatis – och ris, pasta och havre – ger kroppen energi. Fullkorn håller en mätt längre."
+ ],
+ "step_about_group_protein": [
+  "Kött och fisk – och ägg, bönor och linser – ger protein, som bygger kroppen."
+ ],
+ "step_about_group_dairy": [
+  "Mjölk och ost – och yoghurt – ger kalcium till starka ben, och protein."
+ ],
+ "step_about_group_fat": [
+  "Lite fett behövs, helst olja. Smör och olja ska i maten i små mängder."
+ ],
+ "step_about_group_treats": [
+  "Godis är till ibland – det ger mycket socker eller fett och inte mycket annat."
+ ],
+ "step_why_tomato": [
+  "En botaniker kallar tomaten en frukt, eftersom den har fröna – men i köket och på tallriken räknas den som en grönsak."
+ ],
+ "step_why_potato": [
+  "Potatis växer i jorden som grönsaker, men den är mest stärkelse, så den räknas med bröd, ris och pasta."
+ ],
+ "step_why_beans": [
+  "Bönor är växter, men de är fulla av protein, så de räknas med kött och fisk – ett bra byte mot kött."
+ ],
+ "step_why_lentils": [
+  "Linser är fulla av protein, som bönor, så de räknas med kött och fisk."
+ ],
+ "step_why_cheese": [
+  "Ost har mycket protein, men den görs av mjölk, så den hör till gruppen mjölk och ost."
+ ],
+ "hint_group_vegetables": [
+  "Det växer i trädgården eller på åkern, och det är inte sött som frukt."
+ ],
+ "hint_group_fruit": [
+  "Det är sött och växer på ett träd eller en buske."
+ ],
+ "hint_group_starch": [
+  "Det ger energi – som bröd gör."
+ ],
+ "hint_group_protein": [
+  "Det är fullt av protein, som bygger muskler."
+ ],
+ "hint_group_dairy": [
+  "Det kommer från mjölk."
+ ],
+ "hint_group_fat": [
+  "Man använder bara lite av det, i stekpannan eller på brödet."
+ ],
+ "hint_group_treats": [
+  "Det är till ibland."
+ ],
+ "mistake_tricky_tomato": [
+  "Det tror många! Botaniker kallar den en frukt – men på tallriken är den en grönsak."
+ ],
+ "mistake_tricky_potato": [
+  "Det tror nästan alla – men potatis räknas med bröd, eftersom den mest är stärkelse."
+ ],
+ "mistake_tricky_beans": [
+  "De är växter, ja – men de är fulla av protein, så de räknas med kött och fisk."
+ ],
+ "mistake_tricky_lentils": [
+  "De är växter – men fulla av protein, så de räknas med kött och fisk."
+ ],
+ "mistake_tricky_cheese": [
+  "Ost har mycket protein – men den görs av mjölk."
+ ],
+ "q_convert": [
+  "Hur många {unit} är {amount}?",
+  "{amount} – hur många {unit} är det?"
+ ],
+ "step_one_is": [
+  "{one} är {one_is}."
+ ],
+ "step_times": [
+  "{n} gånger {factor} är {answer}. Så {amount} är {result}."
+ ],
+ "ask_times": [
+  "Vad är {n} gånger {factor}?"
+ ],
+ "hint_times": [
+  "Multiplicera {n} med {factor}."
+ ],
+ "mistake_same_number": [
+  "Kom ihåg: {amount} är fler {unit} än {n} – multiplicera."
+ ],
+ "mistake_only_one": [
+  "Det är bara en av dem. Du har {n}."
+ ],
+ "q_scale": [
+  "Ett recept för {base} behöver {have} {ingredient}. Hur mycket behöver du för {people}?"
+ ],
+ "step_per_person": [
+  "Först en person: dela med {n_base}, det blir {per}."
+ ],
+ "step_for_people": [
+  "För {people}: {per} gånger {n_people} är {total}."
+ ],
+ "ask_for_people": [
+  "Vad är {per} gånger {n_people}?"
+ ],
+ "hint_per_person": [
+  "Ta först reda på vad en person behöver."
+ ],
+ "mistake_forgot_divide": [
+  "Det är för {n_people} gånger hela receptet. Dela först med {n_base} för att hitta en person."
+ ],
+ "mistake_added_people": [
+  "Att lägga till räcker inte – ta först reda på vad en person behöver, och multiplicera sedan."
+ ],
+ "people_one": [
+  "en person"
+ ],
+ "people_many": [
+  "{n} personer"
+ ],
+ "q_scene": [
+  "{scene} {choices}?"
+ ],
+ "scene_before_cooking": [
+  "Du ska börja laga mat. Vad gör du först:"
+ ],
+ "scene_hot_dish": [
+  "En form ska ut ur den varma ugnen. Hur tar du den:"
+ ],
+ "scene_knife_fingers": [
+  "Du skär en morot. Hur håller du fingrarna på handen som håller moroten:"
+ ],
+ "scene_pan_handle": [
+  "En kastrull står på spisen. Åt vilket håll ska handtaget peka:"
+ ],
+ "scene_raw_chicken_hands": [
+  "Du har tagit i rå kyckling. Vad nu:"
+ ],
+ "scene_fat_fire": [
+  "Oljan i stekpannan tar eld! Vad gör du:"
+ ],
+ "scene_raw_chicken_board": [
+  "Du skar rå kyckling på en skärbräda. Nu ska salladen skäras:"
+ ],
+ "scene_leftovers": [
+  "Det blev mat över från middagen. Vad gör du med den:"
+ ],
+ "scene_thaw": [
+  "Fryst kyckling ska tina till i morgon. Var:"
+ ],
+ "scene_rinse_chicken": [
+  "Ska man skölja rå kyckling under kranen innan man lagar den:"
+ ],
+ "scene_best_before": [
+  "Yoghurten har passerat 'bäst före'. Vad gör du:"
+ ],
+ "scene_use_by": [
+  "Köttfärsen har passerat 'sista förbrukningsdag'. Vad gör du:"
+ ],
+ "step_why_before_cooking": [
+  "Rena händer håller bakterier borta från maten: tvål och vatten, i ungefär 20 sekunder."
+ ],
+ "step_why_hot_dish": [
+  "Grytlappar håller värmen ute. En våt trasa blir till het ånga och bränner."
+ ],
+ "step_why_knife_fingers": [
+  "Böj in fingertopparna, som en klo: kniven glider längs knogarna och möter aldrig fingertopparna."
+ ],
+ "step_why_pan_handle": [
+  "Ett handtag som sticker ut blir stött till eller greppat, och het mat rinner ut. Inåtvänt är det ur vägen."
+ ],
+ "step_why_raw_chicken_hands": [
+  "Rå kyckling kan bära bakterier som gör en sjuk. Tvätta händerna med tvål innan du rör något annat."
+ ],
+ "step_why_fat_fire": [
+  "Stäng av värmen och lägg på ett lock – elden slocknar utan luft. Aldrig vatten: det får brinnande olja att explodera. Om det sprider sig, gå ut och ring 112."
+ ],
+ "step_why_raw_chicken_board": [
+  "Bakterierna från den råa kycklingen skulle hamna i salladen, som inte tillagas. Diska skärbrädan ordentligt, eller ta en ren."
+ ],
+ "step_why_leftovers": [
+  "Bakterier växer snabbt i rumstemperatur. In i kylskåpet inom två timmar."
+ ],
+ "step_why_thaw": [
+  "I kylskåpet förblir den kall medan den tinar, så bakterier inte växer. Planera i förväg – det tar ett dygn."
+ ],
+ "step_why_rinse_chicken": [
+  "Nej: när man sköljer stänker bakterierna runt diskhon. När den tillagas helt dör de."
+ ],
+ "step_why_best_before": [
+  "'Bäst före' handlar om kvalitet. Det är ofta bra efteråt – titta, lukta och smaka lite först."
+ ],
+ "step_why_use_by": [
+  "'Sista förbrukningsdag' handlar om säkerhet. Efter det datumet kan man bli sjuk, även om det ser bra ut – släng det."
+ ],
+ "hint_before_cooking": [
+  "Tänk på bakterierna på dina händer."
+ ],
+ "hint_hot_dish": [
+  "Vad håller värmen borta från händerna?"
+ ],
+ "hint_knife_fingers": [
+  "Vart skulle kniven ta vägen om den slant?"
+ ],
+ "hint_pan_handle": [
+  "Tänk på någon som går förbi."
+ ],
+ "hint_raw_chicken_hands": [
+  "Rå kyckling kan bära bakterier."
+ ],
+ "hint_fat_fire": [
+  "En eld behöver luft."
+ ],
+ "hint_raw_chicken_board": [
+  "Salladen tillagas inte."
+ ],
+ "hint_leftovers": [
+  "Bakterier gillar värme."
+ ],
+ "hint_thaw": [
+  "Var är det kallt?"
+ ],
+ "hint_rinse_chicken": [
+  "Tänk på stänken."
+ ],
+ "hint_best_before": [
+  "'Bäst före' handlar om hur god den är."
+ ],
+ "hint_use_by": [
+  "'Sista förbrukningsdag' handlar om säkerhet."
+ ],
+ "choice_wash_hands": [
+  "tvätta händerna"
+ ],
+ "choice_just_start": [
+  "bara sätta igång"
+ ],
+ "choice_oven_mitts": [
+  "med grytlappar"
+ ],
+ "choice_bare_hands": [
+  "med händerna"
+ ],
+ "choice_wet_cloth": [
+  "med en våt trasa"
+ ],
+ "choice_claw": [
+  "inböjda, som en klo"
+ ],
+ "choice_flat": [
+  "platt på moroten"
+ ],
+ "choice_handle_in": [
+  "inåt över spisen"
+ ],
+ "choice_handle_out": [
+  "utåt"
+ ],
+ "choice_wipe_apron": [
+  "torka dem på förklädet"
+ ],
+ "choice_go_on": [
+  "bara fortsätta"
+ ],
+ "choice_lid_on": [
+  "stänga av värmen och lägga på ett lock"
+ ],
+ "choice_water": [
+  "hälla vatten på"
+ ],
+ "choice_carry": [
+  "bära ut stekpannan"
+ ],
+ "choice_clean_board": [
+  "diska skärbrädan eller ta en ren"
+ ],
+ "choice_same_board": [
+  "använda samma skärbräda"
+ ],
+ "choice_fridge_soon": [
+  "ställa in den i kylen snart"
+ ],
+ "choice_counter_night": [
+  "låta den stå framme över natten"
+ ],
+ "choice_in_fridge": [
+  "i kylskåpet"
+ ],
+ "choice_on_counter": [
+  "på köksbänken"
+ ],
+ "choice_yes": [
+  "ja"
+ ],
+ "choice_no": [
+  "nej"
+ ],
+ "choice_look_smell": [
+  "titta, lukta och smaka först"
+ ],
+ "choice_throw_out": [
+  "slänga den"
+ ],
+ "group_vegetables": [
+  "grönsaker"
+ ],
+ "group_fruit": [
+  "frukt"
+ ],
+ "group_starch": [
+  "bröd och potatis"
+ ],
+ "group_protein": [
+  "kött och fisk"
+ ],
+ "group_dairy": [
+  "mjölk och ost"
+ ],
+ "group_fat": [
+  "fett"
+ ],
+ "group_treats": [
+  "godis och snacks"
+ ],
+ "food_carrot": [
+  "en morot"
+ ],
+ "food_broccoli": [
+  "broccoli"
+ ],
+ "food_cucumber": [
+  "en gurka"
+ ],
+ "food_lettuce": [
+  "sallad"
+ ],
+ "food_onion": [
+  "en lök"
+ ],
+ "food_tomato": [
+  "en tomat"
+ ],
+ "food_pepper": [
+  "en paprika"
+ ],
+ "food_apple": [
+  "ett äpple"
+ ],
+ "food_banana": [
+  "en banan"
+ ],
+ "food_orange": [
+  "en apelsin"
+ ],
+ "food_strawberry": [
+  "en jordgubbe"
+ ],
+ "food_pear": [
+  "ett päron"
+ ],
+ "food_bread": [
+  "bröd"
+ ],
+ "food_rye_bread": [
+  "rågbröd"
+ ],
+ "food_rice": [
+  "ris"
+ ],
+ "food_pasta": [
+  "pasta"
+ ],
+ "food_oats": [
+  "havregryn"
+ ],
+ "food_potato": [
+  "en potatis"
+ ],
+ "food_chicken": [
+  "kyckling"
+ ],
+ "food_fish": [
+  "fisk"
+ ],
+ "food_egg": [
+  "ett ägg"
+ ],
+ "food_beans": [
+  "bönor"
+ ],
+ "food_lentils": [
+  "linser"
+ ],
+ "food_milk": [
+  "mjölk"
+ ],
+ "food_cheese": [
+  "ost"
+ ],
+ "food_yoghurt": [
+  "yoghurt"
+ ],
+ "food_butter": [
+  "smör"
+ ],
+ "food_oil": [
+  "olja"
+ ],
+ "food_sweets": [
+  "godis"
+ ],
+ "food_cake": [
+  "tårta"
+ ],
+ "food_fizzy_drink": [
+  "läsk"
+ ],
+ "ing_flour": [
+  "mjöl"
+ ],
+ "ing_sugar": [
+  "socker"
+ ],
+ "ing_butter": [
+  "smör"
+ ],
+ "ing_milk": [
+  "mjölk"
+ ],
+ "ing_oats": [
+  "havregryn"
+ ],
+ "ing_egg": [
+  "ägg"
+ ],
+ "unit_one_tbsp": [
+  "matsked"
+ ],
+ "unit_many_tbsp": [
+  "matskedar"
+ ],
+ "unit_one_tsp": [
+  "tesked"
+ ],
+ "unit_many_tsp": [
+  "teskedar"
+ ],
+ "unit_one_ml": [
+  "milliliter"
+ ],
+ "unit_many_ml": [
+  "milliliter"
+ ],
+ "unit_one_dl": [
+  "deciliter"
+ ],
+ "unit_many_dl": [
+  "deciliter"
+ ],
+ "unit_one_l": [
+  "liter"
+ ],
+ "unit_many_l": [
+  "liter"
+ ],
+ "unit_one_g": [
+  "gram"
+ ],
+ "unit_many_g": [
+  "gram"
+ ],
+ "unit_food_one_g": [
+  "gram"
+ ],
+ "unit_food_many_g": [
+  "gram"
+ ],
+ "unit_food_one_dl": [
+  "deciliter"
+ ],
+ "unit_food_many_dl": [
+  "deciliter"
+ ],
+ "tech_name_chop": [
+  "hacka"
+ ],
+ "tech_name_dice": [
+  "tärna"
+ ],
+ "tech_name_slice": [
+  "skiva"
+ ],
+ "tech_name_peel": [
+  "skala"
+ ],
+ "tech_name_grate": [
+  "riva"
+ ],
+ "tech_name_whisk": [
+  "vispa"
+ ],
+ "tech_name_knead": [
+  "knåda"
+ ],
+ "tech_name_simmer": [
+  "sjuda"
+ ],
+ "tech_name_fry": [
+  "steka"
+ ],
+ "tech_name_thicken": [
+  "reda en sås"
+ ],
+ "tech_name_boil": [
+  "koka"
+ ],
+ "tech_chop_1": [
+  "Att hacka: skär maten i tunna strimlor, sedan på tvären, och gunga sedan kniven fram och tillbaka över de små bitarna."
+ ],
+ "tech_chop_2": [
+  "För en lök: dela den genom roten, skala den, lägg den platt och skär ner mot roten, sedan på tvären. Roten håller ihop den."
+ ],
+ "tech_chop_3": [
+  "Håll fingrarna på den andra handen inböjda, som en klo."
+ ],
+ "tech_dice_1": [
+  "Att tärna: skär skivor, lägg dem platt och skär strimlor, och skär sedan strimlorna på tvären i små tärningar."
+ ],
+ "tech_dice_2": [
+  "Försök göra dem lika stora, så blir de klara samtidigt. Fingrarna inböjda, som en klo."
+ ],
+ "tech_slice_1": [
+  "Att skiva: skär rakt ner tvärs över maten, lika tjockt varje gång."
+ ],
+ "tech_slice_2": [
+  "Skär först en platt sida, så ligger den still på skärbrädan. Fingrarna inböjda, som en klo."
+ ],
+ "tech_peel_1": [
+  "Att skala: håll grönsaken stadigt och dra skalaren bort från dig, längs med den."
+ ],
+ "tech_peel_2": [
+  "Vrid den lite varje gång, tills allt skal är borta."
+ ],
+ "tech_grate_1": [
+  "Att riva: håll rivjärnet stilla på en skärbräda och dra maten ner över hålen."
+ ],
+ "tech_grate_2": [
+  "Sluta innan fingrarna kommer nära hålen – den sista lilla biten får vara kvar."
+ ],
+ "tech_whisk_1": [
+  "Att vispa: luta skålen lite och rör vispen snabbt i cirklar, och lyft den så att luft kommer in."
+ ],
+ "tech_whisk_2": [
+  "Grädde är klar när den står i mjuka toppar – sluta innan den blir smör."
+ ],
+ "tech_knead_1": [
+  "Att knåda: tryck degen ifrån dig med handloven, vik tillbaka den, vrid den ett kvarts varv, och igen."
+ ],
+ "tech_knead_2": [
+  "Fortsätt i ungefär tio minuter, tills den är slät och fjädrar tillbaka när du trycker på den."
+ ],
+ "tech_simmer_1": [
+  "Att sjuda: låt det koka upp, och sänk sedan värmen tills det bara kommer upp små bubblor då och då."
+ ],
+ "tech_fry_1": [
+  "Att steka: värm stekpannan med lite olja eller smör först, och lägg sedan i maten – det ska fräsa."
+ ],
+ "tech_fry_2": [
+  "Lägg inte i för mycket på en gång, och håll handtaget inåt."
+ ],
+ "tech_thicken_1": [
+  "Att reda en sås: rör ut lite mjöl eller maizena i kallt vatten, och vispa sedan ner det i den varma såsen."
+ ],
+ "tech_thicken_2": [
+  "Låt det koka en stund medan du rör – då tjocknar den."
+ ],
+ "tech_boil_1": [
+  "Att koka: stora bubblor hela tiden. Lägg på locket, så kokar det snabbare och drar mindre ström."
+ ],
+ "tech_boil_2": [
+  "Ånga bränns – lyft locket bort från dig."
+ ],
+ "cook_intro": [
+  "Vi lagar {title} tillsammans!",
+  "{title} – vi lagar det tillsammans."
+ ],
+ "cook_hands": [
+  "Först tvättar vi händerna med tvål – i ungefär 20 sekunder. Långt hår sätts upp."
+ ],
+ "cook_grown_up": [
+  "Och be en vuxen vara med – särskilt vid knivar, spisen och ugnen."
+ ],
+ "cook_find": [
+  "Sedan letar vi fram allt vi behöver:"
+ ],
+ "cook_ready": [
+  "Säg till när du har allt.",
+  "Säg 'klar' när allt är framme."
+ ],
+ "cook_how": [
+  "Jag tar ett steg i taget. Säg 'nästa' när du är redo, och 'igen' om jag ska säga det en gång till."
+ ],
+ "cook_back": [
+  "Välkommen tillbaka till {title}! Vi var på steg {n}."
+ ],
+ "cook_knife_grown_up": [
+  "I det här steget används en vass kniv – se till att en vuxen är med."
+ ],
+ "cook_offer_show": [
+  "I det här steget ska man {technique}. Ska jag visa hur man gör?"
+ ],
+ "cook_raw_meat": [
+  "Här finns kött eller fisk. Om det är rått, tvätta händerna efter att du rört vid det, och ha det på en egen skärbräda."
+ ],
+ "cook_raw_egg": [
+  "Här finns ägg – tvätta händerna efter att du knäckt råa ägg."
+ ],
+ "cook_step": [
+  "Steg {n}: {text}"
+ ],
+ "cook_step_last": [
+  "Sista steget, {n}: {text}"
+ ],
+ "cook_done": [
+  "Bra jobbat – {title} är klar!",
+  "Där är den: {title}. Bra jobbat!"
+ ],
+ "cook_learned": [
+  "I dag fick du {techniques}."
+ ],
+ "cook_clean": [
+  "Nu städar vi och diskar – det hör också till att laga mat."
+ ],
+ "need_recipe_helper": [
+  "Jag behöver receptassistenten för recepten – den kan installeras från butiken."
+ ],
+ "cook_no_recipe": [
+  "Jag hittade inget recept på {dish}."
+ ],
+ "cook_which": [
+  "Vilket recept ska vi laga? Säg till exempel 'vi lagar pannkakor tillsammans'."
+ ],
+ "qa_fat_fire": [
+  "Stäng av värmen och lägg ett lock på stekpannan – utan luft slocknar elden. Aldrig vatten: det får brinnande olja att explodera. Bär inte stekpannan. Om elden sprider sig, få ut alla och ring 112."
+ ],
+ "qa_rinse_chicken": [
+  "Nej – när man sköljer rå kyckling stänker bakterierna runt diskhon. När den tillagas helt dör de. Det är råd från USA:s livsmedelsmyndighet USDA."
+ ],
+ "qa_chicken_temp": [
+  "Kyckling ska vara genomstekt: 74 °C i den tjockaste delen, utan något rosa och med klar köttsaft. Det är råd från USA:s livsmedelsmyndighet USDA."
+ ],
+ "qa_fridge_temp": [
+  "Kylskåpet ska vara 4 °C eller kallare. Det är råd från USA:s livsmedelsmyndighet USDA."
+ ],
+ "qa_thaw": [
+  "Tina det i kylskåpet – då förblir det kallt, så bakterier inte växer. Det tar ungefär ett dygn, så planera i förväg. Det är råd från USA:s livsmedelsmyndighet USDA."
+ ],
+ "qa_leftovers": [
+  "Kyl ner rester snabbt: in i kylskåpet inom två timmar. Det är råd från USA:s livsmedelsmyndighet USDA."
+ ],
+ "qa_diet": [
+  "Det är inget jag hjälper till med – hur mycket någon ska äta beror på personen. Prata med en vuxen du litar på, eller en läkare eller skolsköterskan."
+ ],
+ "qa_food_groups": [
+  "Maten delas in i grupper efter vad den ger kroppen: grönsaker, frukt, bröd och potatis, kött och fisk, mjölk och ost, fett – och godis till ibland. Halva tallriken ska vara grönsaker och frukt."
+ ],
+ "qa_food_pyramid": [
+  "Matpyramiden är en teckning av vad man ska äta: mest av det som är längst ner – grönsaker, frukt, bröd – och minst av det som är högst upp. Många länder ritar nu en tallrik i stället."
+ ],
+ "qa_dietary_advice": [
+  "MyPlate, de amerikanska råden, säger: halva tallriken grönsaker och frukt, en fjärdedel spannmål – minst hälften fullkorn – en fjärdedel protein, och mejeriprodukter bredvid."
+ ],
+ "qa_protein": [
+  "Protein bygger och reparerar kroppen – muskler, hud och hår. Det finns i kött, fisk, ägg, bönor, linser, mjölk och ost."
+ ],
+ "qa_carbohydrate": [
+  "Kolhydrater är kroppens viktigaste bränsle. De finns i bröd, ris, pasta, potatis och frukt. Fullkorn ger energi som räcker längre."
+ ],
+ "qa_fat": [
+  "Fett ger energi och hjälper kroppen att ta upp vissa vitaminer. Lite behövs – helst från oljor, nötter och fisk."
+ ],
+ "qa_fibre": [
+  "Fibrer finns i grönsaker, frukt, fullkorn och bönor. De håller magen igång och håller en mätt längre."
+ ],
+ "qa_vitamins": [
+  "Vitaminer är små ämnen som kroppen behöver för att fungera – många sorter, i små mängder. Färgglada grönsaker och frukter ger många av dem."
+ ],
+ "qa_energy": [
+  "Maten ger kroppen energi att växa, leka och tänka. Den mäts i kilojoule eller kilokalorier – det som kallas kalorier. Hur mycket någon behöver beror på personen."
+ ],
+ "qa_wash_hands": [
+  "Tvätta händerna med tvål och vatten i ungefär 20 sekunder – innan du lagar mat, efter att du rört rått kött eller ägg, och efter toaletten."
+ ],
+ "qa_best_before_use_by": [
+  "'Bäst före' handlar om kvalitet: ofta bra efteråt – titta, lukta och smaka först. 'Sista förbrukningsdag' handlar om säkerhet: efter det datumet ska det slängas."
+ ],
+ "qa_group_yes": [
+  "Ja – {food} hör till {group}."
+ ],
+ "qa_group_no": [
+  "På tallriken räknas {food} som {group}, inte {asked}."
+ ],
+ "qa_group_is": [
+  "På tallriken hör {food} till {group}."
+ ],
+ "qa_unit_tbsp": [
+  "En matsked är 15 milliliter – lika mycket som 3 teskedar."
+ ],
+ "qa_unit_tsp": [
+  "En tesked är 5 milliliter."
+ ],
+ "qa_unit_dl": [
+  "En deciliter är 100 milliliter – en tiondel av en liter."
+ ],
+ "qa_unit_l": [
+  "En liter är 10 deciliter, eller 1000 milliliter."
+ ],
+ "qa_unit_ml": [
+  "En milliliter är en tusendel av en liter – en tesked rymmer 5."
+ ],
+ "qa_measure": [
+  "{amount} är {result}."
+ ],
+ "goal_safe_in_the_kitchen": [
+  "säker i köket"
+ ],
+ "goal_five_food_groups": [
+  "de fem livsmedelsgrupperna"
+ ],
+ "goal_wash_hands_properly": [
+  "att tvätta händerna ordentligt"
+ ],
+ "goal_cook_with_a_grown_up": [
+  "att laga mat med en vuxen"
+ ],
+ "goal_clean_and_raw": [
+  "rena händer och rått kött"
+ ],
+ "goal_all_food_groups": [
+  "alla livsmedelsgrupperna"
+ ],
+ "goal_spoons": [
+  "matskedar och teskedar"
+ ],
+ "goal_litres_and_decilitres": [
+  "liter och deciliter"
+ ],
+ "goal_read_a_recipe": [
+  "att läsa ett recept"
+ ],
+ "goal_kitchen_and_dates": [
+  "köket och datumen på förpackningen"
+ ],
+ "goal_tricky_foods": [
+  "mat som lurar en"
+ ],
+ "goal_double_and_half": [
+  "ett recept dubbelt eller hälften"
+ ],
+ "goal_recipe_for_more": [
+  "ett recept för fler eller färre"
+ ],
+ "activity_wash_hands": [
+  "Tvätta händerna med en vuxen: tvål, gnugga på ovansidan, mellan fingrarna och tummarna, i ungefär 20 sekunder – sjung en kort sång medan du gör det."
+ ],
+ "activity_cook_together": [
+  "Laga något enkelt med en vuxen – säg 'vi lagar pannkakor tillsammans', så tar jag dig igenom det."
+ ],
+ "answer_convert": [
+  "Så {amount} är {result}."
+ ],
+ "answer_scale": [
+  "Så för {people} behöver du {total}."
+ ],
+ "answer_scene": [
+  "Det säkra: {answer}."
+ ],
+ "plain_carrot": [
+  "morot"
+ ],
+ "plain_broccoli": [
+  "broccoli"
+ ],
+ "plain_cucumber": [
+  "gurka"
+ ],
+ "plain_lettuce": [
+  "sallad"
+ ],
+ "plain_onion": [
+  "lök"
+ ],
+ "plain_tomato": [
+  "tomat"
+ ],
+ "plain_pepper": [
+  "paprika"
+ ],
+ "plain_apple": [
+  "äpple"
+ ],
+ "plain_banana": [
+  "banan"
+ ],
+ "plain_orange": [
+  "apelsin"
+ ],
+ "plain_strawberry": [
+  "jordgubbar"
+ ],
+ "plain_pear": [
+  "päron"
+ ],
+ "plain_bread": [
+  "bröd"
+ ],
+ "plain_rye_bread": [
+  "rågbröd"
+ ],
+ "plain_rice": [
+  "ris"
+ ],
+ "plain_pasta": [
+  "pasta"
+ ],
+ "plain_oats": [
+  "havregryn"
+ ],
+ "plain_potato": [
+  "potatis"
+ ],
+ "plain_chicken": [
+  "kyckling"
+ ],
+ "plain_fish": [
+  "fisk"
+ ],
+ "plain_egg": [
+  "ägg"
+ ],
+ "plain_beans": [
+  "bönor"
+ ],
+ "plain_lentils": [
+  "linser"
+ ],
+ "plain_milk": [
+  "mjölk"
+ ],
+ "plain_cheese": [
+  "ost"
+ ],
+ "plain_yoghurt": [
+  "yoghurt"
+ ],
+ "plain_butter": [
+  "smör"
+ ],
+ "plain_oil": [
+  "olja"
+ ],
+ "plain_sweets": [
+  "godis"
+ ],
+ "plain_cake": [
+  "tårta"
+ ],
+ "plain_fizzy_drink": [
+  "cola"
+ ],
+ "plain_salmon": [
+  "lax"
+ ],
+ "plain_beef": [
+  "nötkött"
+ ],
+ "plain_nuts": [
+  "mandlar"
+ ],
+ "plain_peas": [
+  "ärtor"
+ ],
+ "plain_spinach": [
+  "spenat"
+ ],
+ "plain_kiwi": [
+  "kiwi"
+ ],
+ "plain_blueberries": [
+  "blåbär"
+ ],
+ "plain_avocado": [
+  "avokado"
+ ],
+ "plain_chocolate": [
+  "mörk choklad"
+ ],
+ "plain_crisps": [
+  "chips"
+ ],
+ "plain_orange_juice": [
+  "apelsinjuice"
+ ],
+ "plain_honey": [
+  "honung"
+ ],
+ "plain_liver_paste": [
+  "leverpastej"
+ ],
+ "plain_peanut_butter": [
+  "jordnötssmör"
+ ],
+ "food_salmon": [
+  "lax"
+ ],
+ "food_beef": [
+  "nötkött"
+ ],
+ "food_nuts": [
+  "mandlar"
+ ],
+ "food_peas": [
+  "ärtor"
+ ],
+ "food_spinach": [
+  "spenat"
+ ],
+ "food_kiwi": [
+  "en kiwi"
+ ],
+ "food_blueberries": [
+  "blåbär"
+ ],
+ "food_avocado": [
+  "en avokado"
+ ],
+ "food_chocolate": [
+  "choklad"
+ ],
+ "food_crisps": [
+  "chips"
+ ],
+ "food_orange_juice": [
+  "apelsinjuice"
+ ],
+ "food_honey": [
+  "honung"
+ ],
+ "food_liver_paste": [
+  "leverpastej"
+ ],
+ "food_peanut_butter": [
+  "jordnötssmör"
+ ],
+ "piece_carrot": [
+  "En morot"
+ ],
+ "piece_cucumber": [
+  "En gurka"
+ ],
+ "piece_onion": [
+  "En lök"
+ ],
+ "piece_tomato": [
+  "En tomat"
+ ],
+ "piece_pepper": [
+  "En paprika"
+ ],
+ "piece_apple": [
+  "Ett äpple"
+ ],
+ "piece_banana": [
+  "En banan"
+ ],
+ "piece_orange": [
+  "En apelsin"
+ ],
+ "piece_strawberry": [
+  "En jordgubbe"
+ ],
+ "piece_pear": [
+  "Ett päron"
+ ],
+ "piece_bread": [
+  "En brödskiva"
+ ],
+ "piece_rye_bread": [
+  "En skiva rågbröd"
+ ],
+ "piece_potato": [
+  "En potatis"
+ ],
+ "piece_egg": [
+  "Ett ägg"
+ ],
+ "piece_milk": [
+  "Ett glas mjölk"
+ ],
+ "piece_cheese": [
+  "En ostskiva"
+ ],
+ "piece_sweets": [
+  "En godisbit"
+ ],
+ "piece_cake": [
+  "En tårtbit"
+ ],
+ "piece_fizzy_drink": [
+  "En burk cola"
+ ],
+ "piece_kiwi": [
+  "En kiwi"
+ ],
+ "piece_avocado": [
+  "En avokado"
+ ],
+ "piece_orange_juice": [
+  "Ett glas apelsinjuice"
+ ],
+ "nutrient_energy_kcal": [
+  "energi"
+ ],
+ "nutrient_energy_kj": [
+  "energi"
+ ],
+ "nutrient_protein": [
+  "protein"
+ ],
+ "nutrient_carbohydrate": [
+  "kolhydrater"
+ ],
+ "nutrient_fat": [
+  "fett"
+ ],
+ "nutrient_fibre": [
+  "fibrer"
+ ],
+ "nutrient_sugar": [
+  "socker"
+ ],
+ "nutrient_vitamin_c": [
+  "C-vitamin"
+ ],
+ "nutrient_vitamin_a": [
+  "A-vitamin"
+ ],
+ "nutrient_vitamin_d": [
+  "D-vitamin"
+ ],
+ "nutrient_vitamin_b12": [
+  "B12-vitamin"
+ ],
+ "nutrient_folate": [
+  "folat"
+ ],
+ "nutrient_calcium": [
+  "kalcium"
+ ],
+ "nutrient_iron": [
+  "järn"
+ ],
+ "nutrient_potassium": [
+  "kalium"
+ ],
+ "nutrient_sodium": [
+  "natrium"
+ ],
+ "nutrient_magnesium": [
+  "magnesium"
+ ],
+ "nutrient_zinc": [
+  "zink"
+ ],
+ "unit_one_mg": [
+  "milligram"
+ ],
+ "unit_many_mg": [
+  "milligram"
+ ],
+ "unit_one_µg": [
+  "mikrogram"
+ ],
+ "unit_many_µg": [
+  "mikrogram"
+ ],
+ "unit_one_kcal": [
+  "kilokalori"
+ ],
+ "unit_many_kcal": [
+  "kilokalorier"
+ ],
+ "unit_one_kJ": [
+  "kilojoule"
+ ],
+ "unit_many_kJ": [
+  "kilojoule"
+ ],
+ "unit_short_tbsp": [
+  "msk"
+ ],
+ "unit_short_tsp": [
+  "tsk"
+ ],
+ "unit_short_ml": [
+  "ml"
+ ],
+ "unit_short_dl": [
+  "dl"
+ ],
+ "unit_short_l": [
+  "l"
+ ],
+ "topic_compare": [
+  "vad som finns i maten"
+ ],
+ "intro_compare": [
+  "Nu tittar vi på vad som finns i maten. Siffrorna gäller 100 gram."
+ ],
+ "q_compare": [
+  "Vilken har mest {nutrient}: {choices}?",
+  "Var finns det mest {nutrient}: {choices}?"
+ ],
+ "step_per_100g": [
+  "I 100 gram {a} finns {amount_a} {nutrient}, och i 100 gram {b} finns {amount_b}."
+ ],
+ "step_what_protein": [
+  "Protein bygger kroppen – muskler, hud och hår."
+ ],
+ "step_what_sugar": [
+  "Socker ger snabb energi men inget annat – och bakterierna i munnen älskar det."
+ ],
+ "step_what_fibre": [
+  "Fibrer håller magen igång och håller en mätt länge."
+ ],
+ "step_what_fat": [
+  "Fett ger mycket energi – lite behövs, helst från oljor, nötter och fisk."
+ ],
+ "step_what_vitamin_c": [
+  "C-vitamin hjälper kroppen att hålla sig frisk och läka sår."
+ ],
+ "step_what_calcium": [
+  "Kalcium bygger starka ben och tänder."
+ ],
+ "step_what_iron": [
+  "Järn hjälper blodet att bära syre runt i kroppen."
+ ],
+ "step_what_vitamin_d": [
+  "D-vitamin hjälper kroppen att använda kalcium till benen."
+ ],
+ "hint_protein": [
+  "Det finns mycket protein i mat från djur – och i bönor och linser."
+ ],
+ "hint_sugar": [
+  "Vilken smakar sötast?"
+ ],
+ "hint_fibre": [
+  "Fibrer finns i växter – mest i fullkorn, bönor och grönsaker."
+ ],
+ "hint_fat": [
+  "Vilken känns flottig?"
+ ],
+ "hint_vitamin_c": [
+  "Det finns mycket C-vitamin i frukt och råa grönsaker."
+ ],
+ "hint_calcium": [
+  "Det finns mycket kalcium i mjölk och ost."
+ ],
+ "hint_iron": [
+  "Järn finns i kött, bönor och gröna blad."
+ ],
+ "hint_vitamin_d": [
+  "D-vitamin finns i fet fisk – och solen gör det i huden."
+ ],
+ "topic_plate": [
+  "en allsidig måltid"
+ ],
+ "intro_plate": [
+  "En allsidig måltid har lite av allt. Jag säger vad som ligger på tallriken, och du säger vad som saknas."
+ ],
+ "q_plate": [
+  "På tallriken finns {on_plate}. Vad saknas för en allsidig måltid: {choices}?"
+ ],
+ "step_plate_rule": [
+  "En allsidig tallrik är hälften grönsaker, en fjärdedel bröd, potatis, ris eller pasta, och en fjärdedel kött, fisk, ägg eller bönor."
+ ],
+ "step_plate_add": [
+  "Det saknas {missing} – till exempel {idea}."
+ ],
+ "hint_plate_vegetables": [
+  "Var är det gröna?"
+ ],
+ "hint_plate_starch": [
+  "Vad mättar – bröd, ris eller potatis?"
+ ],
+ "hint_plate_protein": [
+  "Var är proteinet?"
+ ],
+ "plate_vegetables": [
+  "Grönt"
+ ],
+ "plate_starch": [
+  "Bröd & potatis"
+ ],
+ "plate_protein": [
+  "Kött & fisk"
+ ],
+ "plate_drink": [
+  "Vatten & mjölk"
+ ],
+ "plate_little": [
+  "Lite"
+ ],
+ "pyramid_bottom": [
+  "Mest"
+ ],
+ "pyramid_middle": [
+  "En del"
+ ],
+ "pyramid_top": [
+  "Lite"
+ ],
+ "tour_title_pyramid": [
+  "Matpyramiden"
+ ],
+ "tour_title_plate": [
+  "Tallriken"
+ ],
+ "tour_pyramid_intro": [
+  "En matpyramid visar vad man ska äta mycket av, och vad man ska äta lite av. Mest längst ner, minst högst upp."
+ ],
+ "tour_pyramid_bottom": [
+  "Längst ner: grönsaker, frukt, fullkorn som rågbröd och havregryn, potatis, bönor och linser. Av dem äter vi mest."
+ ],
+ "tour_pyramid_middle": [
+  "I mitten: fisk, kött, ägg, mjölk, yoghurt och ost. Av dem äter vi en del."
+ ],
+ "tour_pyramid_top": [
+  "Högst upp: smör och olja – och godis, tårta, chips och läsk. Av dem äter vi bara lite. Olja är bättre än smör, och godis är till ibland."
+ ],
+ "tour_pyramid_water": [
+  "Och vatten att dricka när man är törstig."
+ ],
+ "tour_pyramid_plate": [
+  "Många länder ritar nu en tallrik i stället för en pyramid – samma råd, ritat på ett annat sätt."
+ ],
+ "tour_plate_intro": [
+  "En bra tallrik har tre delar."
+ ],
+ "tour_plate_vegetables": [
+  "Hälften är grönsaker – och frukt också."
+ ],
+ "tour_plate_starch": [
+  "En fjärdedel är bröd, potatis, ris eller pasta – fullkorn om du kan."
+ ],
+ "tour_plate_protein": [
+  "En fjärdedel är kött, fisk, ägg, bönor eller linser."
+ ],
+ "tour_plate_drink": [
+  "Att dricka: vatten – eller ett glas mjölk."
+ ],
+ "tour_plate_examples": [
+  "Här är några exempel på en allsidig måltid:"
+ ],
+ "meal_1": [
+  "Fiskbullar med potatis och morotssallad."
+ ],
+ "meal_2": [
+  "Pasta med köttfärssås och en stor sallad."
+ ],
+ "meal_3": [
+  "Kycklinggryta med curry, ris och broccoli."
+ ],
+ "meal_4": [
+  "Rågbröd med ägg, gurka och paprika."
+ ],
+ "meal_5": [
+  "Linssoppa med bröd."
+ ],
+ "meal_6": [
+  "Lax med potatis och gröna ärtor."
+ ],
+ "meal_7": [
+  "En wok med grönsaker, nudlar och tofu."
+ ],
+ "meal_8": [
+  "Gröt med äpple och ett glas mjölk."
+ ],
+ "tour_offer": [
+  "Ska vi öva på {topic}?"
+ ],
+ "tour_bye": [
+  "Bra – nu vet du det!"
+ ],
+ "qa_offer_tour": [
+  "Ska jag gå igenom det med en teckning?"
+ ],
+ "qa_varied_meal": [
+  "En allsidig måltid har lite av allt: hälften grönsaker, en fjärdedel bröd, potatis, ris eller pasta, och en fjärdedel kött, fisk, ägg eller bönor. Och vatten att dricka."
+ ],
+ "qa_meal_example": [
+  "Till exempel: {meal}"
+ ],
+ "qa_rich_in": [
+  "Det finns mycket av det i {foods}."
+ ],
+ "qa_compare": [
+  "Det är {more} som har mest {nutrient}."
+ ],
+ "qa_in_piece": [
+  "{piece} på {grams} gram har {in_piece} {nutrient} – det är {in_100} i 100 gram."
+ ],
+ "qa_in_piece_energy": [
+  "{piece} på {grams} gram ger {in_piece} – det är {in_100} i 100 gram."
+ ],
+ "qa_in_100": [
+  "I 100 gram {plain} finns {in_100} {nutrient}."
+ ],
+ "qa_in_100_energy": [
+  "100 gram {plain} ger {in_100}."
+ ],
+ "qa_almost_none": [
+  "I {plain} finns det bara spår av {nutrient}."
+ ],
+ "qa_what_in": [
+  "I 100 gram {plain} finns {kcal}, {protein} protein, {carbohydrate} kolhydrater, {fat} fett och {fibre} fibrer."
+ ],
+ "qa_vitamin_c": [
+  "C-vitamin hjälper kroppen att hålla sig frisk, läka sår och ta upp järn."
+ ],
+ "qa_vitamin_d": [
+  "D-vitamin hjälper kroppen att använda kalcium, så att ben och tänder blir starka. Solen gör D-vitamin i huden på sommaren."
+ ],
+ "qa_vitamin_a": [
+  "A-vitamin är bra för ögonen – särskilt för att se i mörker – och för huden."
+ ],
+ "qa_vitamin_b12": [
+  "Kroppen behöver B12-vitamin till blodet och nerverna. Det finns nästan bara i mat från djur: kött, fisk, ägg och mjölk."
+ ],
+ "qa_folate": [
+  "Kroppen behöver folat för att göra nya celler och blod."
+ ],
+ "qa_calcium": [
+  "Kalcium bygger starka ben och tänder."
+ ],
+ "qa_iron": [
+  "Järn hjälper blodet att bära syre runt i kroppen."
+ ],
+ "qa_salt": [
+  "Salt ger smak, och kroppen behöver lite av det. Mycket salt är inte bra för blodtrycket."
+ ],
+ "qa_sugar": [
+  "Socker ger snabb energi men inga vitaminer. Frukt har också socker, men med fibrer och vitaminer. Och bakterierna i munnen älskar socker, så tänderna kan få hål."
+ ],
+ "qa_e_numbers": [
+  "E-nummer är tillsatser som är godkända i EU – E står för Europa. Vissa tillverkas i en fabrik, andra finns i naturen: E300 är C-vitamin, och E330 är syran från citroner. Det finns regler för hur mycket som får användas. Säg ett E-nummer, så berättar jag vad det är."
+ ],
+ "qa_additives": [
+  "Tillsatser kommer i maten för att ge den färg, hålla den fräsch, göra den tjock eller ge den smak. På förpackningen står de som ett namn eller ett E-nummer – och många finns också i naturen."
+ ],
+ "qa_sweeteners": [
+  "Sötningsmedel smakar sött utan att vara socker. Vissa tillverkas i en fabrik, som aspartam och sukralos, andra kommer från växter, som stevia. De ger nästan ingen energi."
+ ],
+ "qa_e_known": [
+  "{code} är {name}: {what}"
+ ],
+ "qa_e_kind": [
+  "{code} är {name} – {kind}."
+ ],
+ "qa_e_more": [
+  "Och {n} till."
+ ],
+ "e_kind_colour": [
+  "oftast ett färgämne som ger maten färg"
+ ],
+ "e_kind_preservative": [
+  "oftast ett konserveringsmedel som håller maten fräsch längre"
+ ],
+ "e_kind_antioxidant": [
+  "oftast ett antioxidationsmedel eller en syra som håller maten fräsch och ger syrlig smak"
+ ],
+ "e_kind_thickener": [
+  "oftast ett förtjockningsmedel, stabiliseringsmedel eller emulgeringsmedel som ger maten rätt konsistens"
+ ],
+ "e_kind_acidity": [
+  "oftast en syra, en bas eller något mot klumpar"
+ ],
+ "e_kind_flavour": [
+  "oftast en smakförstärkare"
+ ],
+ "e_kind_sweetener_glaze": [
+  "oftast ett sötningsmedel, ett ytbehandlingsmedel eller en gas i förpackningen"
+ ],
+ "e_kind_other": [
+  "oftast en ändrad stärkelse eller en annan hjälpare"
+ ],
+ "e_e100": [
+  "ett gult färgämne från kryddan gurkmeja."
+ ],
+ "e_e120": [
+  "ett rött färgämne gjort av små insekter, koschenill."
+ ],
+ "e_e150a": [
+  "karamellfärg – brun färg från upphettat socker."
+ ],
+ "e_e160a": [
+  "ett orange färgämne – samma ämne som gör morötter orange."
+ ],
+ "e_e162": [
+  "ett rött färgämne från rödbetor."
+ ],
+ "e_e170": [
+  "krita – ett vitt färgämne som också ger kalcium."
+ ],
+ "e_e200": [
+  "ett konserveringsmedel som håller mögel borta."
+ ],
+ "e_e202": [
+  "ett konserveringsmedel som håller mögel borta."
+ ],
+ "e_e211": [
+  "ett konserveringsmedel som mest används i sura drycker och såser."
+ ],
+ "e_e220": [
+  "ett konserveringsmedel som används i vin och torkad frukt."
+ ],
+ "e_e250": [
+  "används i charkuterier och korv – det håller farliga bakterier borta och håller köttet rött."
+ ],
+ "e_e260": [
+  "syran i ättika."
+ ],
+ "e_e270": [
+  "en syra som också bildas när mjölk blir till yoghurt."
+ ],
+ "e_e290": [
+  "koldioxid – bubblorna i läsk."
+ ],
+ "e_e300": [
+  "det är C-vitamin. Det håller maten fräsch."
+ ],
+ "e_e306": [
+  "det är E-vitamin. Det håller fett fräscht."
+ ],
+ "e_e322": [
+  "något som får fett och vatten att blandas – det finns i äggulor och soja."
+ ],
+ "e_e330": [
+  "syran från citroner. Den ger syrlig smak och håller maten fräsch."
+ ],
+ "e_e334": [
+  "en syra från vindruvor."
+ ],
+ "e_e401": [
+  "ett förtjockningsmedel från brunalger."
+ ],
+ "e_e406": [
+  "ett geléämne från rödalger."
+ ],
+ "e_e407": [
+  "ett förtjockningsmedel från rödalger."
+ ],
+ "e_e410": [
+  "ett förtjockningsmedel från fröna av johannesbrödträdet."
+ ],
+ "e_e412": [
+  "ett förtjockningsmedel från guarbönor."
+ ],
+ "e_e415": [
+  "ett förtjockningsmedel som bakterier gör av socker."
+ ],
+ "e_e422": [
+  "något som håller maten mjuk och fuktig."
+ ],
+ "e_e440": [
+  "ett geléämne från äpplen och citrusfrukter – det får sylt att stelna."
+ ],
+ "e_e471": [
+  "ett emulgeringsmedel gjort av fett – det får fett och vatten att blandas."
+ ],
+ "e_e500": [
+  "bland annat bikarbonat, som får kakor att jäsa."
+ ],
+ "e_e503": [
+  "hjorthornssalt, som får kakor att jäsa."
+ ],
+ "e_e621": [
+  "en smakförstärkare som ger umami – glutamat finns också i tomater och ost."
+ ],
+ "e_e901": [
+  "bivax, som gör godis blankt."
+ ],
+ "e_e903": [
+  "vax från palmblad, som gör godis blankt."
+ ],
+ "e_e920": [
+  "något som gör degen lättare att arbeta med."
+ ],
+ "e_e950": [
+  "ett konstgjort sötningsmedel – mycket sötare än socker, med nästan ingen energi."
+ ],
+ "e_e951": [
+  "ett konstgjort sötningsmedel – mycket sötare än socker, med nästan ingen energi. Det innehåller fenylalanin, och det måste stå på förpackningen."
+ ],
+ "e_e954": [
+  "ett konstgjort sötningsmedel – mycket sötare än socker, med nästan ingen energi."
+ ],
+ "e_e955": [
+  "ett konstgjort sötningsmedel – mycket sötare än socker, med nästan ingen energi."
+ ],
+ "e_e960": [
+  "ett sötningsmedel från steviaplantan."
+ ],
+ "e_e965": [
+  "ett sötningsmedel, en sorts sockeralkohol. Äter man mycket av det kan magen bli orolig."
+ ],
+ "e_e967": [
+  "ett sötningsmedel, en sorts sockeralkohol som är snäll mot tänderna. Äter man mycket av det kan magen bli orolig."
+ ],
+ "goal_a_varied_meal": [
+  "en allsidig måltid"
+ ],
+ "goal_what_is_in_the_food": [
+  "vad som finns i maten"
+ ],
+ "goal_vitamins_and_fibre": [
+  "vitaminer och fibrer"
+ ],
+ "goal_all_that_is_in_the_food": [
+  "allt som finns i maten"
+ ],
+ "write_q_food_group": [
+  "{food} → ?"
+ ],
+ "write_q_compare": [
+  "{nutrient}: {a} / {b}"
+ ],
+ "write_q_plate": [
+  "{on_plate} + ?"
+ ],
+ "write_q_convert": [
+  "{amount} = ? {unit}"
+ ],
+ "write_q_scale": [
+  "{have} {ingredient}: {base} → {people}"
+ ],
+ "write_q_scene": [
+  "Vad gör du?"
+ ],
+ "qa_source": [
+  "Siffrorna kommer från {source}."
+ ]
+}

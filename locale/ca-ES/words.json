@@ -1,0 +1,695 @@
+{
+ "foods": {
+  "carrot": [
+   "pastanaga",
+   "pastanagues"
+  ],
+  "broccoli": [
+   "bròquil",
+   "broquil"
+  ],
+  "cucumber": [
+   "cogombre",
+   "cogombres"
+  ],
+  "lettuce": [
+   "enciam"
+  ],
+  "onion": [
+   "ceba",
+   "cebes"
+  ],
+  "tomato": [
+   "tomàquet",
+   "tomàquets",
+   "tomaquet"
+  ],
+  "pepper": [
+   "pebrot",
+   "pebrots"
+  ],
+  "apple": [
+   "poma",
+   "pomes"
+  ],
+  "banana": [
+   "plàtan",
+   "plàtans",
+   "banana"
+  ],
+  "orange": [
+   "taronja",
+   "taronges"
+  ],
+  "strawberry": [
+   "maduixa",
+   "maduixes"
+  ],
+  "pear": [
+   "pera",
+   "peres"
+  ],
+  "bread": [
+   "pa",
+   "barra de pa"
+  ],
+  "rye_bread": [
+   "pa de sègol",
+   "pa integral"
+  ],
+  "rice": [
+   "arròs",
+   "arros"
+  ],
+  "pasta": [
+   "pasta",
+   "espaguetis",
+   "macarrons"
+  ],
+  "oats": [
+   "civada",
+   "flocs de civada",
+   "farinetes"
+  ],
+  "potato": [
+   "patata",
+   "patates"
+  ],
+  "chicken": [
+   "pollastre"
+  ],
+  "fish": [
+   "peix"
+  ],
+  "egg": [
+   "ou",
+   "ous"
+  ],
+  "beans": [
+   "mongetes",
+   "fesols"
+  ],
+  "lentils": [
+   "llenties"
+  ],
+  "milk": [
+   "llet"
+  ],
+  "cheese": [
+   "formatge"
+  ],
+  "yoghurt": [
+   "iogurt",
+   "iogurts"
+  ],
+  "butter": [
+   "mantega"
+  ],
+  "oil": [
+   "oli",
+   "oli d'oliva"
+  ],
+  "sweets": [
+   "llaminadures",
+   "caramels"
+  ],
+  "cake": [
+   "pastís",
+   "coca",
+   "pa de pessic"
+  ],
+  "fizzy_drink": [
+   "refresc",
+   "refrescos",
+   "cola"
+  ],
+  "salmon": [
+   "salmó"
+  ],
+  "beef": [
+   "vedella",
+   "carn de vedella",
+   "bistec",
+   "carn picada"
+  ],
+  "nuts": [
+   "ametlles",
+   "ametlla",
+   "fruits secs"
+  ],
+  "peas": [
+   "pèsols",
+   "pesols"
+  ],
+  "spinach": [
+   "espinacs"
+  ],
+  "kiwi": [
+   "kiwi",
+   "kiwis"
+  ],
+  "blueberries": [
+   "nabius"
+  ],
+  "avocado": [
+   "alvocat",
+   "alvocats"
+  ],
+  "chocolate": [
+   "xocolata",
+   "xocolata negra"
+  ],
+  "crisps": [
+   "patates xips",
+   "xips"
+  ],
+  "orange_juice": [
+   "suc de taronja",
+   "suc"
+  ],
+  "honey": [
+   "mel"
+  ],
+  "liver_paste": [
+   "paté",
+   "paté de fetge"
+  ],
+  "peanut_butter": [
+   "crema de cacauet",
+   "mantega de cacauet"
+  ]
+ },
+ "groups": {
+  "vegetables": [
+   "verdura",
+   "verdures",
+   "hortalisses"
+  ],
+  "fruit": [
+   "fruita",
+   "fruites"
+  ],
+  "starch": [
+   "pa i patates",
+   "pa",
+   "patates",
+   "cereals",
+   "midó",
+   "hidrats"
+  ],
+  "protein": [
+   "carn i peix",
+   "carn",
+   "peix",
+   "proteïna",
+   "proteïnes"
+  ],
+  "dairy": [
+   "llet i formatge",
+   "llet",
+   "formatge",
+   "lactis"
+  ],
+  "fat": [
+   "greix",
+   "greixos",
+   "oli",
+   "mantega"
+  ],
+  "treats": [
+   "llaminadures",
+   "dolços",
+   "capricis"
+  ]
+ },
+ "group_question_start": [
+  "és",
+  "són",
+  "el",
+  "la",
+  "en quin",
+  "quin grup",
+  "a quin grup"
+ ],
+ "group_question": [
+  "grup d'aliments",
+  "quin grup",
+  "grup"
+ ],
+ "choices": {
+  "wash_hands": [
+   "rentar",
+   "rentar-me les mans",
+   "rentar-se les mans",
+   "rentar les mans"
+  ],
+  "just_start": [
+   "començar",
+   "començar sense més"
+  ],
+  "oven_mitts": [
+   "manyoples",
+   "manyopla",
+   "guants",
+   "agafadors"
+  ],
+  "bare_hands": [
+   "mans",
+   "amb les mans"
+  ],
+  "wet_cloth": [
+   "drap mullat",
+   "drap"
+  ],
+  "claw": [
+   "urpa",
+   "doblegats",
+   "dits doblegats"
+  ],
+  "flat": [
+   "plans",
+   "pla"
+  ],
+  "handle_in": [
+   "endins",
+   "cap endins"
+  ],
+  "handle_out": [
+   "enfora",
+   "cap enfora",
+   "fora"
+  ],
+  "wipe_apron": [
+   "davantal",
+   "eixugar"
+  ],
+  "go_on": [
+   "continuar",
+   "seguir"
+  ],
+  "lid_on": [
+   "tapa",
+   "una tapa",
+   "apagar el foc",
+   "manta ignífuga"
+  ],
+  "water": [
+   "aigua"
+  ],
+  "carry": [
+   "treure",
+   "a fora"
+  ],
+  "clean_board": [
+   "neta",
+   "una de neta",
+   "rentar la post",
+   "una altra post",
+   "post nova"
+  ],
+  "same_board": [
+   "la mateixa",
+   "mateixa post"
+  ],
+  "fridge_soon": [
+   "nevera",
+   "a la nevera"
+  ],
+  "counter_night": [
+   "deixar-lo",
+   "tota la nit",
+   "marbre",
+   "fora tota la nit"
+  ],
+  "in_fridge": [
+   "nevera",
+   "a la nevera"
+  ],
+  "on_counter": [
+   "marbre",
+   "taula",
+   "temperatura ambient"
+  ],
+  "look_smell": [
+   "mirar",
+   "olorar",
+   "tastar",
+   "comprovar"
+  ],
+  "throw_out": [
+   "llençar",
+   "llençar-lo",
+   "escombraries"
+  ]
+ },
+ "units": {
+  "tbsp": [
+   "cullerada",
+   "cullerades"
+  ],
+  "tsp": [
+   "culleradeta",
+   "culleradetes"
+  ],
+  "ml": [
+   "mil·lilitre",
+   "mil·lilitres",
+   "ml"
+  ],
+  "dl": [
+   "decilitre",
+   "decilitres",
+   "dl"
+  ],
+  "l": [
+   "litre",
+   "litres"
+  ]
+ },
+ "how_much": [
+  "quants",
+  "quantes",
+  "quant",
+  "quanta"
+ ],
+ "what_is": [
+  "què és",
+  "què són",
+  "per a què serveix",
+  "per a què serveixen",
+  "per què necessitem",
+  "per què necessito",
+  "explica'm",
+  "parla'm de",
+  "quina diferència hi ha"
+ ],
+ "how": [
+  "com es",
+  "com cal",
+  "com puc",
+  "com faig",
+  "com"
+ ],
+ "about": {
+  "food_groups": [
+   "grups d'aliments",
+   "els grups d'aliments",
+   "el plat"
+  ],
+  "food_pyramid": [
+   "piràmide dels aliments",
+   "piràmide alimentària"
+  ],
+  "dietary_advice": [
+   "recomanacions alimentàries",
+   "consells d'alimentació"
+  ],
+  "protein": [
+   "proteïna",
+   "proteïnes"
+  ],
+  "carbohydrate": [
+   "hidrats de carboni",
+   "carbohidrats",
+   "hidrats"
+  ],
+  "fat": [
+   "greix",
+   "greixos"
+  ],
+  "fibre": [
+   "fibra"
+  ],
+  "vitamins": [
+   "vitamina",
+   "vitamines"
+  ],
+  "energy": [
+   "calories",
+   "caloria",
+   "quilojoules",
+   "energia del menjar"
+  ],
+  "wash_hands": [
+   "rentar-se les mans",
+   "rentar les mans",
+   "rentat de mans"
+  ],
+  "best_before_use_by": [
+   "consum preferent",
+   "data de caducitat",
+   "caducitat"
+  ],
+  "varied_meal": [
+   "àpat variat",
+   "àpat equilibrat",
+   "menjar sa",
+   "dieta equilibrada"
+  ],
+  "e_numbers": [
+   "números e",
+   "els e",
+   "codi e"
+  ],
+  "sweeteners": [
+   "edulcorant",
+   "edulcorants"
+  ],
+  "additives": [
+   "additius",
+   "additiu",
+   "químics al menjar"
+  ],
+  "salt": [
+   "sal"
+  ],
+  "sugar": [
+   "sucre"
+  ],
+  "vitamin_c": [
+   "vitamina c"
+  ],
+  "vitamin_d": [
+   "vitamina d"
+  ],
+  "vitamin_a": [
+   "vitamina a"
+  ],
+  "vitamin_b12": [
+   "vitamina b12",
+   "b12"
+  ],
+  "folate": [
+   "folat",
+   "àcid fòlic"
+  ],
+  "calcium": [
+   "calci"
+  ],
+  "iron": [
+   "ferro"
+  ]
+ },
+ "safety": {
+  "fat_fire": [
+   "s'encén",
+   "l'oli crema",
+   "la paella crema",
+   "foc a la paella",
+   "oli encès",
+   "s'ha encès"
+  ],
+  "rinse_chicken": [
+   "rentar el pollastre",
+   "rentar pollastre",
+   "esbandir el pollastre"
+  ],
+  "chicken_temp": [
+   "temperatura del pollastre",
+   "a quina temperatura el pollastre",
+   "està fet el pollastre"
+  ],
+  "fridge_temp": [
+   "temperatura de la nevera",
+   "quina temperatura la nevera"
+  ],
+  "thaw": [
+   "descongelar",
+   "descongelo",
+   "descongelació"
+  ],
+  "leftovers": [
+   "sobres",
+   "restes de menjar"
+  ]
+ },
+ "diet": [
+  "aprimar-me",
+  "aprimar-se",
+  "perdre pes",
+  "engreixar",
+  "guanyar pes",
+  "dieta",
+  "massa gras",
+  "massa grassa",
+  "massa prim",
+  "massa prima",
+  "quantes calories he de",
+  "quantes calories necessito"
+ ],
+ "techniques": {
+  "chop": [
+   "picar",
+   "piqueu",
+   "pica ",
+   "es pica"
+  ],
+  "dice": [
+   "a daus",
+   "daus"
+  ],
+  "slice": [
+   "rodanxes",
+   "a rodanxes"
+  ],
+  "peel": [
+   "pela",
+   "pelar",
+   "peleu"
+  ],
+  "grate": [
+   "ratll"
+  ],
+  "whisk": [
+   "batre",
+   "bateu",
+   "bat ",
+   "bat-ho",
+   "muntar",
+   "munteu"
+  ],
+  "knead": [
+   "pastar",
+   "pasteu",
+   "pastant"
+  ],
+  "simmer": [
+   "foc lent",
+   "foc suau"
+  ],
+  "fry": [
+   "fregi",
+   "fregeix",
+   "sofregi",
+   "daura",
+   "daurar"
+  ],
+  "thicken": [
+   "espess"
+  ],
+  "boil": [
+   "bull"
+  ]
+ },
+ "raw": {
+  "meat": [
+   "pollastre",
+   "vedella",
+   "porc",
+   "carn",
+   "picada",
+   "gall dindi",
+   "cansalada",
+   "peix",
+   "salmó",
+   "gambes"
+  ],
+  "egg": [
+   "ou"
+  ]
+ },
+ "nutrients": {
+  "energy_kcal": [
+   "calories",
+   "caloria",
+   "quilocalories",
+   "energia",
+   "kcal",
+   "quilojoules"
+  ],
+  "protein": [
+   "proteïna",
+   "proteïnes"
+  ],
+  "carbohydrate": [
+   "hidrats de carboni",
+   "carbohidrats",
+   "hidrats"
+  ],
+  "fat": [
+   "greix",
+   "greixos"
+  ],
+  "fibre": [
+   "fibra"
+  ],
+  "sugar": [
+   "sucre"
+  ],
+  "vitamin_c": [
+   "vitamina c"
+  ],
+  "vitamin_d": [
+   "vitamina d"
+  ],
+  "vitamin_a": [
+   "vitamina a"
+  ],
+  "vitamin_b12": [
+   "vitamina b12",
+   "b12"
+  ],
+  "folate": [
+   "folat",
+   "àcid fòlic"
+  ],
+  "calcium": [
+   "calci"
+  ],
+  "iron": [
+   "ferro"
+  ],
+  "potassium": [
+   "potassi"
+  ],
+  "magnesium": [
+   "magnesi"
+  ],
+  "zinc": [
+   "zinc"
+  ],
+  "sodium": [
+   "sodi"
+  ]
+ },
+ "most": [
+  "més"
+ ],
+ "is_there": [
+  "hi ha",
+  "té",
+  "tenen"
+ ],
+ "what_in": [
+  "què hi ha a",
+  "què hi ha al",
+  "què porta"
+ ],
+ "where_from": [
+  "on hi ha",
+  "d'on trec",
+  "quins aliments tenen",
+  "quin menjar té",
+  "on es troba"
+ ]
+}

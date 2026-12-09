@@ -1,0 +1,1583 @@
+{
+ "subject": [
+  "matlaging og mat"
+ ],
+ "topic_safe_or_not": [
+  "sikkerhet og hygiene på kjøkkenet"
+ ],
+ "topic_food_group": [
+  "matvaregruppene"
+ ],
+ "topic_measure": [
+  "mål på kjøkkenet"
+ ],
+ "intro_safe_or_not": [
+  "På kjøkkenet er det noen ting man må vite, så ingen skader seg eller blir syke. Jeg forteller om en liten situasjon, og du sier hva du ville gjort."
+ ],
+ "intro_food_group": [
+  "Maten deles inn i grupper etter hva den gir kroppen: grønnsaker, frukt, brød og poteter, kjøtt og fisk, melk og ost, fett – og godteri. Det meste på tallerkenen bør være de første."
+ ],
+ "intro_measure": [
+  "Oppskrifter måler med skjeer, desiliter og gram. En spiseskje er 15 milliliter, en teskje 5, og en desiliter 100."
+ ],
+ "q_food_group": [
+  "Hvilken matvaregruppe hører {food} til: {choices}?",
+  "Og {food} – hvilken gruppe hører det til: {choices}?"
+ ],
+ "step_food_is_in": [
+  "På tallerkenen hører {food} til {group}."
+ ],
+ "step_about_group_vegetables": [
+  "Grønnsaker gir vitaminer og fiber – fyll halve tallerkenen med grønnsaker og frukt."
+ ],
+ "step_about_group_fruit": [
+  "Frukt gir også vitaminer og fiber, og er godt når man er litt sulten."
+ ],
+ "step_about_group_starch": [
+  "Brød og poteter – og ris, pasta og havre – gir kroppen energi. Fullkorn holder deg mett lenger."
+ ],
+ "step_about_group_protein": [
+  "Kjøtt og fisk – og egg, bønner og linser – gir protein, som bygger kroppen."
+ ],
+ "step_about_group_dairy": [
+  "Melk og ost – og yoghurt – gir kalsium til sterke bein, og protein."
+ ],
+ "step_about_group_fat": [
+  "Litt fett trenger man, helst oljer. Smør og olje skal i maten i små mengder."
+ ],
+ "step_about_group_treats": [
+  "Godteri er for av og til – det gir mye sukker eller fett og lite annet."
+ ],
+ "step_why_tomato": [
+  "En botaniker kaller tomaten en frukt, fordi den har frøene – men på kjøkkenet og på tallerkenen regnes den som en grønnsak."
+ ],
+ "step_why_potato": [
+  "Poteter vokser i jorda som grønnsaker, men de er mest stivelse, så de regnes sammen med brød, ris og pasta."
+ ],
+ "step_why_beans": [
+  "Bønner er planter, men de er fulle av protein, så de regnes sammen med kjøtt og fisk – et godt bytte for kjøtt."
+ ],
+ "step_why_lentils": [
+  "Linser er fulle av protein, som bønner, så de regnes sammen med kjøtt og fisk."
+ ],
+ "step_why_cheese": [
+  "Ost har mye protein, men den lages av melk, så den hører til gruppen melk og ost."
+ ],
+ "hint_group_vegetables": [
+  "Det vokser i hagen eller på åkeren, og det er ikke søtt som frukt."
+ ],
+ "hint_group_fruit": [
+  "Det er søtt og vokser på et tre eller en busk."
+ ],
+ "hint_group_starch": [
+  "Det gir energi – slik brød gjør."
+ ],
+ "hint_group_protein": [
+  "Det er fullt av protein, som bygger muskler."
+ ],
+ "hint_group_dairy": [
+  "Det kommer fra melk."
+ ],
+ "hint_group_fat": [
+  "Man bruker bare litt av det, i stekepannen eller på brødet."
+ ],
+ "hint_group_treats": [
+  "Det er for av og til."
+ ],
+ "mistake_tricky_tomato": [
+  "Det tror mange! Botanikere kaller den en frukt – men på tallerkenen er den en grønnsak."
+ ],
+ "mistake_tricky_potato": [
+  "Det tror nesten alle – men poteter regnes med brød, fordi de mest er stivelse."
+ ],
+ "mistake_tricky_beans": [
+  "De er planter, ja – men de er fulle av protein, så de regnes med kjøtt og fisk."
+ ],
+ "mistake_tricky_lentils": [
+  "De er planter – men fulle av protein, så de regnes med kjøtt og fisk."
+ ],
+ "mistake_tricky_cheese": [
+  "Ost har mye protein – men den lages av melk."
+ ],
+ "q_convert": [
+  "Hvor mange {unit} er {amount}?",
+  "{amount} – hvor mange {unit} er det?"
+ ],
+ "step_one_is": [
+  "{one} er {one_is}."
+ ],
+ "step_times": [
+  "{n} ganger {factor} er {answer}. Så {amount} er {result}."
+ ],
+ "ask_times": [
+  "Hva er {n} ganger {factor}?"
+ ],
+ "hint_times": [
+  "Gang {n} med {factor}."
+ ],
+ "mistake_same_number": [
+  "Husk: {amount} er flere {unit} enn {n} – gang."
+ ],
+ "mistake_only_one": [
+  "Det er bare én av dem. Du har {n}."
+ ],
+ "q_scale": [
+  "En oppskrift for {base} trenger {have} {ingredient}. Hvor mye trenger du for {people}?"
+ ],
+ "step_per_person": [
+  "Først én person: del på {n_base}, det blir {per}."
+ ],
+ "step_for_people": [
+  "For {people}: {per} ganger {n_people} er {total}."
+ ],
+ "ask_for_people": [
+  "Hva er {per} ganger {n_people}?"
+ ],
+ "hint_per_person": [
+  "Finn først ut hva én person trenger."
+ ],
+ "mistake_forgot_divide": [
+  "Det er for {n_people} ganger hele oppskriften. Del først på {n_base} for å finne én person."
+ ],
+ "mistake_added_people": [
+  "Å legge til er ikke nok – finn først ut hva én person trenger, og gang så."
+ ],
+ "people_one": [
+  "én person"
+ ],
+ "people_many": [
+  "{n} personer"
+ ],
+ "q_scene": [
+  "{scene} {choices}?"
+ ],
+ "scene_before_cooking": [
+  "Du skal begynne å lage mat. Hva gjør du først:"
+ ],
+ "scene_hot_dish": [
+  "En form skal ut av den varme ovnen. Hvordan tar du den:"
+ ],
+ "scene_knife_fingers": [
+  "Du skjærer en gulrot. Hvordan holder du fingrene på hånden som holder gulroten:"
+ ],
+ "scene_pan_handle": [
+  "En kjele står på komfyren. Hvilken vei skal håndtaket peke:"
+ ],
+ "scene_raw_chicken_hands": [
+  "Du har tatt på rå kylling. Hva nå:"
+ ],
+ "scene_fat_fire": [
+  "Oljen i stekepannen tar fyr! Hva gjør du:"
+ ],
+ "scene_raw_chicken_board": [
+  "Du skar rå kylling på et skjærebrett. Nå skal salaten skjæres:"
+ ],
+ "scene_leftovers": [
+  "Det ble mat til overs fra middagen. Hva gjør du med den:"
+ ],
+ "scene_thaw": [
+  "Frossen kylling skal tines til i morgen. Hvor:"
+ ],
+ "scene_rinse_chicken": [
+  "Skal man skylle rå kylling under kranen før man lager den:"
+ ],
+ "scene_best_before": [
+  "Yoghurten har gått over 'best før'. Hva gjør du:"
+ ],
+ "scene_use_by": [
+  "Kjøttdeigen har gått over 'siste forbruksdag'. Hva gjør du:"
+ ],
+ "step_why_before_cooking": [
+  "Rene hender holder bakterier unna maten: såpe og vann, i omtrent 20 sekunder."
+ ],
+ "step_why_hot_dish": [
+  "Grillvotter holder varmen ute. En våt klut blir til varm damp og brenner."
+ ],
+ "step_why_knife_fingers": [
+  "Bøy fingertuppene inn, som en klo: kniven glir langs knokene og møter aldri fingertuppene."
+ ],
+ "step_why_pan_handle": [
+  "Et håndtak som stikker ut blir dyttet borti eller grepet, og varm mat renner ut. Vendt innover er det ute av veien."
+ ],
+ "step_why_raw_chicken_hands": [
+  "Rå kylling kan ha bakterier som gjør deg syk. Vask hendene med såpe før du tar på noe annet."
+ ],
+ "step_why_fat_fire": [
+  "Skru av varmen og legg på et lokk – brannen slukner uten luft. Aldri vann: det får brennende olje til å eksplodere. Sprer det seg, gå ut og ring 110."
+ ],
+ "step_why_raw_chicken_board": [
+  "Bakteriene fra den rå kyllingen ville havnet i salaten, som ikke varmes. Vask brettet godt, eller ta et rent."
+ ],
+ "step_why_leftovers": [
+  "Bakterier vokser fort i romtemperatur. Inn i kjøleskapet innen to timer."
+ ],
+ "step_why_thaw": [
+  "I kjøleskapet holder den seg kald mens den tiner, så bakterier ikke vokser. Planlegg – det tar et døgn."
+ ],
+ "step_why_rinse_chicken": [
+  "Nei: når man skyller, spruter bakteriene rundt vasken. Når den varmes gjennom, dør de."
+ ],
+ "step_why_best_before": [
+  "'Best før' handler om kvalitet. Det er ofte fint etterpå – se, lukt og smak litt først."
+ ],
+ "step_why_use_by": [
+  "'Siste forbruksdag' handler om sikkerhet. Etter den datoen kan man bli syk, selv om det ser fint ut – kast det."
+ ],
+ "hint_before_cooking": [
+  "Tenk på bakteriene på hendene dine."
+ ],
+ "hint_hot_dish": [
+  "Hva holder varmen unna hendene?"
+ ],
+ "hint_knife_fingers": [
+  "Hvor ville kniven gått hvis den skled?"
+ ],
+ "hint_pan_handle": [
+  "Tenk på noen som går forbi."
+ ],
+ "hint_raw_chicken_hands": [
+  "Rå kylling kan ha bakterier."
+ ],
+ "hint_fat_fire": [
+  "En brann trenger luft."
+ ],
+ "hint_raw_chicken_board": [
+  "Salaten varmes ikke."
+ ],
+ "hint_leftovers": [
+  "Bakterier liker varme."
+ ],
+ "hint_thaw": [
+  "Hvor er det kaldt?"
+ ],
+ "hint_rinse_chicken": [
+  "Tenk på sprutet."
+ ],
+ "hint_best_before": [
+  "'Best før' handler om hvor god den er."
+ ],
+ "hint_use_by": [
+  "'Siste forbruksdag' handler om sikkerhet."
+ ],
+ "choice_wash_hands": [
+  "vaske hendene"
+ ],
+ "choice_just_start": [
+  "bare sette i gang"
+ ],
+ "choice_oven_mitts": [
+  "med grillvotter"
+ ],
+ "choice_bare_hands": [
+  "med hendene"
+ ],
+ "choice_wet_cloth": [
+  "med en våt klut"
+ ],
+ "choice_claw": [
+  "bøyd inn, som en klo"
+ ],
+ "choice_flat": [
+  "flatt på gulroten"
+ ],
+ "choice_handle_in": [
+  "innover over komfyren"
+ ],
+ "choice_handle_out": [
+  "utover"
+ ],
+ "choice_wipe_apron": [
+  "tørke dem på forkleet"
+ ],
+ "choice_go_on": [
+  "bare fortsette"
+ ],
+ "choice_lid_on": [
+  "skru av varmen og legge på et lokk"
+ ],
+ "choice_water": [
+  "helle vann på"
+ ],
+ "choice_carry": [
+  "bære ut stekepannen"
+ ],
+ "choice_clean_board": [
+  "vaske brettet eller ta et rent"
+ ],
+ "choice_same_board": [
+  "bruke det samme brettet"
+ ],
+ "choice_fridge_soon": [
+  "sette den i kjøleskapet snart"
+ ],
+ "choice_counter_night": [
+  "la den stå fremme over natten"
+ ],
+ "choice_in_fridge": [
+  "i kjøleskapet"
+ ],
+ "choice_on_counter": [
+  "på kjøkkenbenken"
+ ],
+ "choice_yes": [
+  "ja"
+ ],
+ "choice_no": [
+  "nei"
+ ],
+ "choice_look_smell": [
+  "se, lukte og smake først"
+ ],
+ "choice_throw_out": [
+  "kaste den"
+ ],
+ "group_vegetables": [
+  "grønnsaker"
+ ],
+ "group_fruit": [
+  "frukt"
+ ],
+ "group_starch": [
+  "brød og poteter"
+ ],
+ "group_protein": [
+  "kjøtt og fisk"
+ ],
+ "group_dairy": [
+  "melk og ost"
+ ],
+ "group_fat": [
+  "fett"
+ ],
+ "group_treats": [
+  "godteri og snacks"
+ ],
+ "food_carrot": [
+  "en gulrot"
+ ],
+ "food_broccoli": [
+  "brokkoli"
+ ],
+ "food_cucumber": [
+  "en agurk"
+ ],
+ "food_lettuce": [
+  "salat"
+ ],
+ "food_onion": [
+  "en løk"
+ ],
+ "food_tomato": [
+  "en tomat"
+ ],
+ "food_pepper": [
+  "en paprika"
+ ],
+ "food_apple": [
+  "et eple"
+ ],
+ "food_banana": [
+  "en banan"
+ ],
+ "food_orange": [
+  "en appelsin"
+ ],
+ "food_strawberry": [
+  "et jordbær"
+ ],
+ "food_pear": [
+  "en pære"
+ ],
+ "food_bread": [
+  "brød"
+ ],
+ "food_rye_bread": [
+  "rugbrød"
+ ],
+ "food_rice": [
+  "ris"
+ ],
+ "food_pasta": [
+  "pasta"
+ ],
+ "food_oats": [
+  "havregryn"
+ ],
+ "food_potato": [
+  "en potet"
+ ],
+ "food_chicken": [
+  "kylling"
+ ],
+ "food_fish": [
+  "fisk"
+ ],
+ "food_egg": [
+  "et egg"
+ ],
+ "food_beans": [
+  "bønner"
+ ],
+ "food_lentils": [
+  "linser"
+ ],
+ "food_milk": [
+  "melk"
+ ],
+ "food_cheese": [
+  "ost"
+ ],
+ "food_yoghurt": [
+  "yoghurt"
+ ],
+ "food_butter": [
+  "smør"
+ ],
+ "food_oil": [
+  "olje"
+ ],
+ "food_sweets": [
+  "godteri"
+ ],
+ "food_cake": [
+  "kake"
+ ],
+ "food_fizzy_drink": [
+  "brus"
+ ],
+ "ing_flour": [
+  "mel"
+ ],
+ "ing_sugar": [
+  "sukker"
+ ],
+ "ing_butter": [
+  "smør"
+ ],
+ "ing_milk": [
+  "melk"
+ ],
+ "ing_oats": [
+  "havregryn"
+ ],
+ "ing_egg": [
+  "egg"
+ ],
+ "unit_one_tbsp": [
+  "spiseskje"
+ ],
+ "unit_many_tbsp": [
+  "spiseskjeer"
+ ],
+ "unit_one_tsp": [
+  "teskje"
+ ],
+ "unit_many_tsp": [
+  "teskjeer"
+ ],
+ "unit_one_ml": [
+  "milliliter"
+ ],
+ "unit_many_ml": [
+  "milliliter"
+ ],
+ "unit_one_dl": [
+  "desiliter"
+ ],
+ "unit_many_dl": [
+  "desiliter"
+ ],
+ "unit_one_l": [
+  "liter"
+ ],
+ "unit_many_l": [
+  "liter"
+ ],
+ "unit_one_g": [
+  "gram"
+ ],
+ "unit_many_g": [
+  "gram"
+ ],
+ "unit_food_one_g": [
+  "gram"
+ ],
+ "unit_food_many_g": [
+  "gram"
+ ],
+ "unit_food_one_dl": [
+  "desiliter"
+ ],
+ "unit_food_many_dl": [
+  "desiliter"
+ ],
+ "tech_name_chop": [
+  "hakke"
+ ],
+ "tech_name_dice": [
+  "skjære i terninger"
+ ],
+ "tech_name_slice": [
+  "skjære i skiver"
+ ],
+ "tech_name_peel": [
+  "skrelle"
+ ],
+ "tech_name_grate": [
+  "rive"
+ ],
+ "tech_name_whisk": [
+  "piske"
+ ],
+ "tech_name_knead": [
+  "elte"
+ ],
+ "tech_name_simmer": [
+  "småkoke"
+ ],
+ "tech_name_fry": [
+  "steke"
+ ],
+ "tech_name_thicken": [
+  "jevne en saus"
+ ],
+ "tech_name_boil": [
+  "koke"
+ ],
+ "tech_chop_1": [
+  "Å hakke: skjær maten i tynne strimler, så på tvers, og vugg så kniven fram og tilbake over de små bitene."
+ ],
+ "tech_chop_2": [
+  "For en løk: del den gjennom roten, skrell den, legg den flatt og skjær ned mot roten, så på tvers. Roten holder den sammen."
+ ],
+ "tech_chop_3": [
+  "Hold fingrene på den andre hånden bøyd inn, som en klo."
+ ],
+ "tech_dice_1": [
+  "Å skjære i terninger: skjær skiver, legg dem flatt og skjær strimler, og skjær så strimlene på tvers i små terninger."
+ ],
+ "tech_dice_2": [
+  "Prøv å gjøre dem like store, så blir de ferdige samtidig. Fingrene bøyd inn, som en klo."
+ ],
+ "tech_slice_1": [
+  "Å skjære i skiver: skjær rett ned på tvers av maten, like tykt hver gang."
+ ],
+ "tech_slice_2": [
+  "Skjær først en flat side, så ligger den stille på brettet. Fingrene bøyd inn, som en klo."
+ ],
+ "tech_peel_1": [
+  "Å skrelle: hold grønnsaken godt fast og trekk skrelleren bort fra deg, langs med den."
+ ],
+ "tech_peel_2": [
+  "Vri den litt hver gang, til alt skallet er borte."
+ ],
+ "tech_grate_1": [
+  "Å rive: hold rivjernet stille på et brett og dra maten ned over hullene."
+ ],
+ "tech_grate_2": [
+  "Stopp før fingrene kommer nær hullene – den siste lille biten får være igjen."
+ ],
+ "tech_whisk_1": [
+  "Å piske: vipp bollen litt og beveg vispen fort i sirkler, og løft den så det kommer luft inn."
+ ],
+ "tech_whisk_2": [
+  "Fløte er ferdig når den står i myke topper – stopp før den blir til smør."
+ ],
+ "tech_knead_1": [
+  "Å elte: press deigen bort med håndroten, brett den tilbake, vri den en kvart runde, og igjen."
+ ],
+ "tech_knead_2": [
+  "Fortsett i omtrent ti minutter, til den er glatt og spretter tilbake når du trykker på den."
+ ],
+ "tech_simmer_1": [
+  "Å småkoke: la det koke opp, og skru så ned varmen til det bare kommer små bobler nå og da."
+ ],
+ "tech_fry_1": [
+  "Å steke: varm stekepannen med litt olje eller smør først, og legg så i maten – det skal frese."
+ ],
+ "tech_fry_2": [
+  "Ikke legg i for mye på en gang, og hold håndtaket innover."
+ ],
+ "tech_thicken_1": [
+  "Å jevne en saus: rør litt mel eller maisenna ut i kaldt vann, og visp det så inn i den varme sausen."
+ ],
+ "tech_thicken_2": [
+  "La det koke litt mens du rører – da tykner den."
+ ],
+ "tech_boil_1": [
+  "Å koke: store bobler hele tiden. Legg på lokket, så koker det fortere og bruker mindre strøm."
+ ],
+ "tech_boil_2": [
+  "Damp brenner – løft lokket bort fra deg."
+ ],
+ "cook_intro": [
+  "Vi lager {title} sammen!",
+  "{title} – vi lager det sammen."
+ ],
+ "cook_hands": [
+  "Først vasker vi hendene med såpe – i omtrent 20 sekunder. Langt hår settes opp."
+ ],
+ "cook_grown_up": [
+  "Og be en voksen være med – særlig med kniver, komfyren og ovnen."
+ ],
+ "cook_find": [
+  "Så finner vi fram alt vi trenger:"
+ ],
+ "cook_ready": [
+  "Si fra når du har alt.",
+  "Si 'klar' når alt er fremme."
+ ],
+ "cook_how": [
+  "Jeg tar ett trinn om gangen. Si 'neste' når du er klar, og 'igjen' hvis jeg skal si det en gang til."
+ ],
+ "cook_back": [
+  "Velkommen tilbake til {title}! Vi var på trinn {n}."
+ ],
+ "cook_knife_grown_up": [
+  "I dette trinnet brukes en skarp kniv – sørg for at en voksen er med."
+ ],
+ "cook_offer_show": [
+  "I dette trinnet skal man {technique}. Skal jeg vise deg hvordan?"
+ ],
+ "cook_raw_meat": [
+  "Her er det kjøtt eller fisk. Er det rått, vask hendene etter at du har tatt på det, og ha det på et eget brett."
+ ],
+ "cook_raw_egg": [
+  "Her er det egg – vask hendene etter at du har knust rå egg."
+ ],
+ "cook_step": [
+  "Trinn {n}: {text}"
+ ],
+ "cook_step_last": [
+  "Siste trinn, {n}: {text}"
+ ],
+ "cook_done": [
+  "Godt jobbet – {title} er ferdig!",
+  "Der er den: {title}. Godt jobbet!"
+ ],
+ "cook_learned": [
+  "I dag fikk du {techniques}."
+ ],
+ "cook_clean": [
+  "Nå rydder vi og tar oppvasken – det hører også med til å lage mat."
+ ],
+ "need_recipe_helper": [
+  "Jeg trenger oppskriftshjelperen for oppskriftene – den kan installeres fra butikken."
+ ],
+ "cook_no_recipe": [
+  "Jeg fant ingen oppskrift på {dish}."
+ ],
+ "cook_which": [
+  "Hvilken oppskrift skal vi lage? Si for eksempel 'vi lager pannekaker sammen'."
+ ],
+ "qa_fat_fire": [
+  "Skru av varmen og legg et lokk på stekepannen – uten luft slukner brannen. Aldri vann: det får brennende olje til å eksplodere. Ikke bær stekepannen. Sprer brannen seg, få alle ut og ring 110."
+ ],
+ "qa_rinse_chicken": [
+  "Nei – når man skyller rå kylling, spruter bakteriene rundt vasken. Når den varmes gjennom, dør de. Det er rådet fra USAs mattilsyn USDA."
+ ],
+ "qa_chicken_temp": [
+  "Kylling skal være gjennomstekt: 74 °C i den tykkeste delen, uten noe rosa og med klar kjøttsaft. Det er rådet fra USAs mattilsyn USDA."
+ ],
+ "qa_fridge_temp": [
+  "Kjøleskapet skal være 4 °C eller kaldere. Det er rådet fra USAs mattilsyn USDA."
+ ],
+ "qa_thaw": [
+  "Tin det i kjøleskapet – da holder det seg kaldt, så bakterier ikke vokser. Det tar omtrent et døgn, så planlegg. Det er rådet fra USAs mattilsyn USDA."
+ ],
+ "qa_leftovers": [
+  "Kjøl ned rester raskt: inn i kjøleskapet innen to timer. Det er rådet fra USAs mattilsyn USDA."
+ ],
+ "qa_diet": [
+  "Det er ikke noe jeg hjelper med – hvor mye noen skal spise kommer an på personen. Snakk med en voksen du stoler på, eller en lege eller helsesykepleieren."
+ ],
+ "qa_food_groups": [
+  "Maten deles inn i grupper etter hva den gir kroppen: grønnsaker, frukt, brød og poteter, kjøtt og fisk, melk og ost, fett – og godteri for av og til. Halve tallerkenen bør være grønnsaker og frukt."
+ ],
+ "qa_food_pyramid": [
+  "Matpyramiden er en tegning av hva man bør spise: mest av det som er nederst – grønnsaker, frukt, brød – og minst av det som er øverst. Mange land tegner nå en tallerken i stedet."
+ ],
+ "qa_dietary_advice": [
+  "MyPlate, de amerikanske rådene, sier: halve tallerkenen grønnsaker og frukt, en fjerdedel korn – minst halvparten fullkorn – en fjerdedel protein, og meieriprodukter ved siden av."
+ ],
+ "qa_protein": [
+  "Protein bygger og reparerer kroppen – muskler, hud og hår. Det finnes i kjøtt, fisk, egg, bønner, linser, melk og ost."
+ ],
+ "qa_carbohydrate": [
+  "Karbohydrater er kroppens viktigste brensel. De finnes i brød, ris, pasta, poteter og frukt. Fullkorn gir energi som varer lenger."
+ ],
+ "qa_fat": [
+  "Fett gir energi og hjelper kroppen å ta opp noen vitaminer. Litt trengs – helst fra oljer, nøtter og fisk."
+ ],
+ "qa_fibre": [
+  "Fiber finnes i grønnsaker, frukt, fullkorn og bønner. Det holder magen i gang og holder deg mett lenger."
+ ],
+ "qa_vitamins": [
+  "Vitaminer er små stoffer kroppen trenger for å virke – mange slags, i små mengder. Fargerike grønnsaker og frukt gir mange av dem."
+ ],
+ "qa_energy": [
+  "Maten gir kroppen energi til å vokse, leke og tenke. Den måles i kilojoule eller kilokalorier – det folk kaller kalorier. Hvor mye noen trenger kommer an på personen."
+ ],
+ "qa_wash_hands": [
+  "Vask hendene med såpe og vann i omtrent 20 sekunder – før du lager mat, etter at du har tatt på rått kjøtt eller egg, og etter toalettet."
+ ],
+ "qa_best_before_use_by": [
+  "'Best før' handler om kvalitet: ofte fint etterpå – se, lukt og smak først. 'Siste forbruksdag' handler om sikkerhet: etter den datoen skal det kastes."
+ ],
+ "qa_group_yes": [
+  "Ja – {food} hører til {group}."
+ ],
+ "qa_group_no": [
+  "På tallerkenen regnes {food} som {group}, ikke {asked}."
+ ],
+ "qa_group_is": [
+  "På tallerkenen hører {food} til {group}."
+ ],
+ "qa_unit_tbsp": [
+  "En spiseskje er 15 milliliter – det samme som 3 teskjeer."
+ ],
+ "qa_unit_tsp": [
+  "En teskje er 5 milliliter."
+ ],
+ "qa_unit_dl": [
+  "En desiliter er 100 milliliter – en tidel av en liter."
+ ],
+ "qa_unit_l": [
+  "En liter er 10 desiliter, eller 1000 milliliter."
+ ],
+ "qa_unit_ml": [
+  "En milliliter er en tusendel av en liter – en teskje rommer 5."
+ ],
+ "qa_measure": [
+  "{amount} er {result}."
+ ],
+ "goal_safe_in_the_kitchen": [
+  "trygg på kjøkkenet"
+ ],
+ "goal_five_food_groups": [
+  "de fem matvaregruppene"
+ ],
+ "goal_wash_hands_properly": [
+  "å vaske hendene ordentlig"
+ ],
+ "goal_cook_with_a_grown_up": [
+  "å lage mat med en voksen"
+ ],
+ "goal_clean_and_raw": [
+  "rene hender og rått kjøtt"
+ ],
+ "goal_all_food_groups": [
+  "alle matvaregruppene"
+ ],
+ "goal_spoons": [
+  "spiseskjeer og teskjeer"
+ ],
+ "goal_litres_and_decilitres": [
+  "liter og desiliter"
+ ],
+ "goal_read_a_recipe": [
+  "å lese en oppskrift"
+ ],
+ "goal_kitchen_and_dates": [
+  "kjøkkenet og datoene på pakken"
+ ],
+ "goal_tricky_foods": [
+  "mat som lurer deg"
+ ],
+ "goal_double_and_half": [
+  "en oppskrift doblet eller halvert"
+ ],
+ "goal_recipe_for_more": [
+  "en oppskrift for flere eller færre"
+ ],
+ "activity_wash_hands": [
+  "Vask hendene sammen med en voksen: såpe, gni på oversiden, mellom fingrene og tomlene, i omtrent 20 sekunder – syng en kort sang mens du gjør det."
+ ],
+ "activity_cook_together": [
+  "Lag noe enkelt med en voksen – si 'vi lager pannekaker sammen', så tar jeg deg gjennom det."
+ ],
+ "answer_convert": [
+  "Så {amount} er {result}."
+ ],
+ "answer_scale": [
+  "Så for {people} trenger du {total}."
+ ],
+ "answer_scene": [
+  "Det trygge: {answer}."
+ ],
+ "plain_carrot": [
+  "gulrot"
+ ],
+ "plain_broccoli": [
+  "brokkoli"
+ ],
+ "plain_cucumber": [
+  "agurk"
+ ],
+ "plain_lettuce": [
+  "salat"
+ ],
+ "plain_onion": [
+  "løk"
+ ],
+ "plain_tomato": [
+  "tomat"
+ ],
+ "plain_pepper": [
+  "paprika"
+ ],
+ "plain_apple": [
+  "eple"
+ ],
+ "plain_banana": [
+  "banan"
+ ],
+ "plain_orange": [
+  "appelsin"
+ ],
+ "plain_strawberry": [
+  "jordbær"
+ ],
+ "plain_pear": [
+  "pære"
+ ],
+ "plain_bread": [
+  "brød"
+ ],
+ "plain_rye_bread": [
+  "rugbrød"
+ ],
+ "plain_rice": [
+  "ris"
+ ],
+ "plain_pasta": [
+  "pasta"
+ ],
+ "plain_oats": [
+  "havregryn"
+ ],
+ "plain_potato": [
+  "poteter"
+ ],
+ "plain_chicken": [
+  "kylling"
+ ],
+ "plain_fish": [
+  "fisk"
+ ],
+ "plain_egg": [
+  "egg"
+ ],
+ "plain_beans": [
+  "bønner"
+ ],
+ "plain_lentils": [
+  "linser"
+ ],
+ "plain_milk": [
+  "melk"
+ ],
+ "plain_cheese": [
+  "ost"
+ ],
+ "plain_yoghurt": [
+  "yoghurt"
+ ],
+ "plain_butter": [
+  "smør"
+ ],
+ "plain_oil": [
+  "olje"
+ ],
+ "plain_sweets": [
+  "godteri"
+ ],
+ "plain_cake": [
+  "kake"
+ ],
+ "plain_fizzy_drink": [
+  "cola"
+ ],
+ "plain_salmon": [
+  "laks"
+ ],
+ "plain_beef": [
+  "storfekjøtt"
+ ],
+ "plain_nuts": [
+  "mandler"
+ ],
+ "plain_peas": [
+  "erter"
+ ],
+ "plain_spinach": [
+  "spinat"
+ ],
+ "plain_kiwi": [
+  "kiwi"
+ ],
+ "plain_blueberries": [
+  "blåbær"
+ ],
+ "plain_avocado": [
+  "avokado"
+ ],
+ "plain_chocolate": [
+  "mørk sjokolade"
+ ],
+ "plain_crisps": [
+  "potetgull"
+ ],
+ "plain_orange_juice": [
+  "appelsinjuice"
+ ],
+ "plain_honey": [
+  "honning"
+ ],
+ "plain_liver_paste": [
+  "leverpostei"
+ ],
+ "plain_peanut_butter": [
+  "peanøttsmør"
+ ],
+ "food_salmon": [
+  "laks"
+ ],
+ "food_beef": [
+  "storfekjøtt"
+ ],
+ "food_nuts": [
+  "mandler"
+ ],
+ "food_peas": [
+  "erter"
+ ],
+ "food_spinach": [
+  "spinat"
+ ],
+ "food_kiwi": [
+  "en kiwi"
+ ],
+ "food_blueberries": [
+  "blåbær"
+ ],
+ "food_avocado": [
+  "en avokado"
+ ],
+ "food_chocolate": [
+  "sjokolade"
+ ],
+ "food_crisps": [
+  "potetgull"
+ ],
+ "food_orange_juice": [
+  "appelsinjuice"
+ ],
+ "food_honey": [
+  "honning"
+ ],
+ "food_liver_paste": [
+  "leverpostei"
+ ],
+ "food_peanut_butter": [
+  "peanøttsmør"
+ ],
+ "piece_carrot": [
+  "En gulrot"
+ ],
+ "piece_cucumber": [
+  "En agurk"
+ ],
+ "piece_onion": [
+  "En løk"
+ ],
+ "piece_tomato": [
+  "En tomat"
+ ],
+ "piece_pepper": [
+  "En paprika"
+ ],
+ "piece_apple": [
+  "Et eple"
+ ],
+ "piece_banana": [
+  "En banan"
+ ],
+ "piece_orange": [
+  "En appelsin"
+ ],
+ "piece_strawberry": [
+  "Et jordbær"
+ ],
+ "piece_pear": [
+  "En pære"
+ ],
+ "piece_bread": [
+  "En brødskive"
+ ],
+ "piece_rye_bread": [
+  "En skive rugbrød"
+ ],
+ "piece_potato": [
+  "En potet"
+ ],
+ "piece_egg": [
+  "Et egg"
+ ],
+ "piece_milk": [
+  "Et glass melk"
+ ],
+ "piece_cheese": [
+  "En osteskive"
+ ],
+ "piece_sweets": [
+  "Et godteri"
+ ],
+ "piece_cake": [
+  "Et kakestykke"
+ ],
+ "piece_fizzy_drink": [
+  "En boks cola"
+ ],
+ "piece_kiwi": [
+  "En kiwi"
+ ],
+ "piece_avocado": [
+  "En avokado"
+ ],
+ "piece_orange_juice": [
+  "Et glass appelsinjuice"
+ ],
+ "nutrient_energy_kcal": [
+  "energi"
+ ],
+ "nutrient_energy_kj": [
+  "energi"
+ ],
+ "nutrient_protein": [
+  "protein"
+ ],
+ "nutrient_carbohydrate": [
+  "karbohydrater"
+ ],
+ "nutrient_fat": [
+  "fett"
+ ],
+ "nutrient_fibre": [
+  "fiber"
+ ],
+ "nutrient_sugar": [
+  "sukker"
+ ],
+ "nutrient_vitamin_c": [
+  "C-vitamin"
+ ],
+ "nutrient_vitamin_a": [
+  "A-vitamin"
+ ],
+ "nutrient_vitamin_d": [
+  "D-vitamin"
+ ],
+ "nutrient_vitamin_b12": [
+  "B12-vitamin"
+ ],
+ "nutrient_folate": [
+  "folat"
+ ],
+ "nutrient_calcium": [
+  "kalsium"
+ ],
+ "nutrient_iron": [
+  "jern"
+ ],
+ "nutrient_potassium": [
+  "kalium"
+ ],
+ "nutrient_sodium": [
+  "natrium"
+ ],
+ "nutrient_magnesium": [
+  "magnesium"
+ ],
+ "nutrient_zinc": [
+  "sink"
+ ],
+ "unit_one_mg": [
+  "milligram"
+ ],
+ "unit_many_mg": [
+  "milligram"
+ ],
+ "unit_one_µg": [
+  "mikrogram"
+ ],
+ "unit_many_µg": [
+  "mikrogram"
+ ],
+ "unit_one_kcal": [
+  "kilokalori"
+ ],
+ "unit_many_kcal": [
+  "kilokalorier"
+ ],
+ "unit_one_kJ": [
+  "kilojoule"
+ ],
+ "unit_many_kJ": [
+  "kilojoule"
+ ],
+ "unit_short_tbsp": [
+  "ss"
+ ],
+ "unit_short_tsp": [
+  "ts"
+ ],
+ "unit_short_ml": [
+  "ml"
+ ],
+ "unit_short_dl": [
+  "dl"
+ ],
+ "unit_short_l": [
+  "l"
+ ],
+ "topic_compare": [
+  "hva som er i maten"
+ ],
+ "intro_compare": [
+  "Nå ser vi på hva som er i maten. Tallene gjelder 100 gram."
+ ],
+ "q_compare": [
+  "Hva har mest {nutrient}: {choices}?",
+  "Hvor er det mest {nutrient}: {choices}?"
+ ],
+ "step_per_100g": [
+  "I 100 gram {a} er det {amount_a} {nutrient}, og i 100 gram {b} er det {amount_b}."
+ ],
+ "step_what_protein": [
+  "Protein bygger kroppen – muskler, hud og hår."
+ ],
+ "step_what_sugar": [
+  "Sukker gir rask energi, men ikke noe annet – og bakteriene i munnen elsker det."
+ ],
+ "step_what_fibre": [
+  "Fiber holder magen i gang og holder deg mett lenge."
+ ],
+ "step_what_fat": [
+  "Fett gir mye energi – litt trengs, helst fra oljer, nøtter og fisk."
+ ],
+ "step_what_vitamin_c": [
+  "C-vitamin hjelper kroppen å holde seg frisk og lege sår."
+ ],
+ "step_what_calcium": [
+  "Kalsium bygger sterke bein og tenner."
+ ],
+ "step_what_iron": [
+  "Jern hjelper blodet å frakte oksygen rundt i kroppen."
+ ],
+ "step_what_vitamin_d": [
+  "D-vitamin hjelper kroppen å bruke kalsium til beina."
+ ],
+ "hint_protein": [
+  "Det er mye protein i mat fra dyr – og i bønner og linser."
+ ],
+ "hint_sugar": [
+  "Hva smaker søtest?"
+ ],
+ "hint_fibre": [
+  "Fiber finnes i planter – mest i fullkorn, bønner og grønnsaker."
+ ],
+ "hint_fat": [
+  "Hva føles fettete?"
+ ],
+ "hint_vitamin_c": [
+  "Det er mye C-vitamin i frukt og rå grønnsaker."
+ ],
+ "hint_calcium": [
+  "Det er mye kalsium i melk og ost."
+ ],
+ "hint_iron": [
+  "Jern finnes i kjøtt, bønner og grønne blader."
+ ],
+ "hint_vitamin_d": [
+  "D-vitamin finnes i fet fisk – og sola lager det i huden."
+ ],
+ "topic_plate": [
+  "et variert måltid"
+ ],
+ "intro_plate": [
+  "Et variert måltid har litt av alt. Jeg sier hva som er på tallerkenen, og du sier hva som mangler."
+ ],
+ "q_plate": [
+  "På tallerkenen er det {on_plate}. Hva mangler for et variert måltid: {choices}?"
+ ],
+ "step_plate_rule": [
+  "En variert tallerken er halvparten grønnsaker, en fjerdedel brød, poteter, ris eller pasta, og en fjerdedel kjøtt, fisk, egg eller bønner."
+ ],
+ "step_plate_add": [
+  "Det mangler {missing} – for eksempel {idea}."
+ ],
+ "hint_plate_vegetables": [
+  "Hvor er det grønne?"
+ ],
+ "hint_plate_starch": [
+  "Hva metter – brød, ris eller poteter?"
+ ],
+ "hint_plate_protein": [
+  "Hvor er proteinet?"
+ ],
+ "plate_vegetables": [
+  "Grønt"
+ ],
+ "plate_starch": [
+  "Brød & poteter"
+ ],
+ "plate_protein": [
+  "Kjøtt & fisk"
+ ],
+ "plate_drink": [
+  "Vann & melk"
+ ],
+ "plate_little": [
+  "Litt"
+ ],
+ "pyramid_bottom": [
+  "Mest"
+ ],
+ "pyramid_middle": [
+  "Noe"
+ ],
+ "pyramid_top": [
+  "Litt"
+ ],
+ "tour_title_pyramid": [
+  "Matpyramiden"
+ ],
+ "tour_title_plate": [
+  "Tallerkenen"
+ ],
+ "tour_pyramid_intro": [
+  "En matpyramide viser hva man bør spise mye av, og hva man bør spise lite av. Mest nederst, minst øverst."
+ ],
+ "tour_pyramid_bottom": [
+  "Nederst: grønnsaker, frukt, fullkorn som grovbrød og havregryn, poteter, bønner og linser. Av dem spiser vi mest."
+ ],
+ "tour_pyramid_middle": [
+  "I midten: fisk, kjøtt, egg, melk, yoghurt og ost. Av dem spiser vi noe."
+ ],
+ "tour_pyramid_top": [
+  "Øverst: smør og olje – og godteri, kake, potetgull og brus. Av dem spiser vi bare litt. Olje er bedre enn smør, og godteri er for av og til."
+ ],
+ "tour_pyramid_water": [
+  "Og vann å drikke når man er tørst."
+ ],
+ "tour_pyramid_plate": [
+  "Mange land tegner nå en tallerken i stedet for en pyramide – de samme rådene, tegnet på en annen måte."
+ ],
+ "tour_plate_intro": [
+  "En god tallerken har tre deler."
+ ],
+ "tour_plate_vegetables": [
+  "Halvparten er grønnsaker – og frukt også."
+ ],
+ "tour_plate_starch": [
+  "En fjerdedel er brød, poteter, ris eller pasta – fullkorn hvis du kan."
+ ],
+ "tour_plate_protein": [
+  "En fjerdedel er kjøtt, fisk, egg, bønner eller linser."
+ ],
+ "tour_plate_drink": [
+  "Å drikke: vann – eller et glass melk."
+ ],
+ "tour_plate_examples": [
+  "Her er noen eksempler på et variert måltid:"
+ ],
+ "meal_1": [
+  "Fiskekaker med poteter og gulrotsalat."
+ ],
+ "meal_2": [
+  "Pasta med kjøttsaus og en stor salat."
+ ],
+ "meal_3": [
+  "Kyllinggryte med karri, ris og brokkoli."
+ ],
+ "meal_4": [
+  "Grovbrød med egg, agurk og paprika."
+ ],
+ "meal_5": [
+  "Linsesuppe med brød."
+ ],
+ "meal_6": [
+  "Laks med poteter og grønne erter."
+ ],
+ "meal_7": [
+  "En wok med grønnsaker, nudler og tofu."
+ ],
+ "meal_8": [
+  "Grøt med eple og et glass melk."
+ ],
+ "tour_offer": [
+  "Skal vi øve på {topic}?"
+ ],
+ "tour_bye": [
+  "Fint – nå vet du det!"
+ ],
+ "qa_offer_tour": [
+  "Skal jeg gå gjennom det med en tegning?"
+ ],
+ "qa_varied_meal": [
+  "Et variert måltid har litt av alt: halvparten grønnsaker, en fjerdedel brød, poteter, ris eller pasta, og en fjerdedel kjøtt, fisk, egg eller bønner. Og vann å drikke."
+ ],
+ "qa_meal_example": [
+  "For eksempel: {meal}"
+ ],
+ "qa_rich_in": [
+  "Det er mye av det i {foods}."
+ ],
+ "qa_compare": [
+  "Det er {more} som har mest {nutrient}."
+ ],
+ "qa_in_piece": [
+  "{piece} på {grams} gram har {in_piece} {nutrient} – det er {in_100} i 100 gram."
+ ],
+ "qa_in_piece_energy": [
+  "{piece} på {grams} gram gir {in_piece} – det er {in_100} i 100 gram."
+ ],
+ "qa_in_100": [
+  "I 100 gram {plain} er det {in_100} {nutrient}."
+ ],
+ "qa_in_100_energy": [
+  "100 gram {plain} gir {in_100}."
+ ],
+ "qa_almost_none": [
+  "Det er nesten ikke {nutrient} i {plain}."
+ ],
+ "qa_what_in": [
+  "I 100 gram {plain} er det {kcal}, {protein} protein, {carbohydrate} karbohydrater, {fat} fett og {fibre} fiber."
+ ],
+ "qa_vitamin_c": [
+  "C-vitamin hjelper kroppen å holde seg frisk, lege sår og ta opp jern."
+ ],
+ "qa_vitamin_d": [
+  "D-vitamin hjelper kroppen å bruke kalsium, så bein og tenner blir sterke. Sola lager D-vitamin i huden om sommeren."
+ ],
+ "qa_vitamin_a": [
+  "A-vitamin er bra for øynene – særlig for å se i mørket – og for huden."
+ ],
+ "qa_vitamin_b12": [
+  "Kroppen trenger B12-vitamin til blodet og nervene. Det finnes nesten bare i mat fra dyr: kjøtt, fisk, egg og melk."
+ ],
+ "qa_folate": [
+  "Kroppen trenger folat for å lage nye celler og blod."
+ ],
+ "qa_calcium": [
+  "Kalsium bygger sterke bein og tenner."
+ ],
+ "qa_iron": [
+  "Jern hjelper blodet å frakte oksygen rundt i kroppen."
+ ],
+ "qa_salt": [
+  "Salt gir smak, og kroppen trenger litt av det. Mye salt er ikke bra for blodtrykket."
+ ],
+ "qa_sugar": [
+  "Sukker gir rask energi, men ingen vitaminer. Frukt har også sukker, men med fiber og vitaminer. Og bakteriene i munnen elsker sukker, så tennene kan få hull."
+ ],
+ "qa_e_numbers": [
+  "E-nummer er tilsetningsstoffer som er godkjent i EU – E står for Europa. Noen lages på en fabrikk, andre finnes i naturen: E300 er C-vitamin, og E330 er syren fra sitroner. Det er regler for hvor mye som kan brukes. Si et E-nummer, så forteller jeg hva det er."
+ ],
+ "qa_additives": [
+  "Tilsetningsstoffer puttes i maten for å gi den farge, holde den fersk, gjøre den tykk eller gi den smak. På pakken står de som et navn eller et E-nummer – og mange finnes også i naturen."
+ ],
+ "qa_sweeteners": [
+  "Søtstoffer smaker søtt uten å være sukker. Noen lages på en fabrikk, som aspartam og sukralose, andre kommer fra planter, som stevia. De gir nesten ingen energi."
+ ],
+ "qa_e_known": [
+  "{code} er {name}: {what}"
+ ],
+ "qa_e_kind": [
+  "{code} er {name} – {kind}."
+ ],
+ "qa_e_more": [
+  "Og {n} til."
+ ],
+ "e_kind_colour": [
+  "som regel et fargestoff som gir maten farge"
+ ],
+ "e_kind_preservative": [
+  "som regel et konserveringsmiddel som holder maten fersk lenger"
+ ],
+ "e_kind_antioxidant": [
+  "som regel en antioksidant eller en syre som holder maten fersk og gir syrlig smak"
+ ],
+ "e_kind_thickener": [
+  "som regel et fortykningsmiddel, en stabilisator eller en emulgator som gir maten riktig konsistens"
+ ],
+ "e_kind_acidity": [
+  "som regel en syre, en base eller noe mot klumper"
+ ],
+ "e_kind_flavour": [
+  "som regel en smaksforsterker"
+ ],
+ "e_kind_sweetener_glaze": [
+  "som regel et søtstoff, et overflatebehandlingsmiddel eller en gass i pakken"
+ ],
+ "e_kind_other": [
+  "som regel en endret stivelse eller en annen hjelper"
+ ],
+ "e_e100": [
+  "et gult fargestoff fra krydderet gurkemeie."
+ ],
+ "e_e120": [
+  "et rødt fargestoff laget av små insekter, kochenille."
+ ],
+ "e_e150a": [
+  "karamellfarge – brun farge fra oppvarmet sukker."
+ ],
+ "e_e160a": [
+  "et oransje fargestoff – det samme stoffet som gjør gulrøtter oransje."
+ ],
+ "e_e162": [
+  "et rødt fargestoff fra rødbeter."
+ ],
+ "e_e170": [
+  "kritt – et hvitt fargestoff som også gir kalsium."
+ ],
+ "e_e200": [
+  "et konserveringsmiddel som holder mugg borte."
+ ],
+ "e_e202": [
+  "et konserveringsmiddel som holder mugg borte."
+ ],
+ "e_e211": [
+  "et konserveringsmiddel som mest brukes i sure drikker og sauser."
+ ],
+ "e_e220": [
+  "et konserveringsmiddel som brukes i vin og tørket frukt."
+ ],
+ "e_e250": [
+  "brukes i spekemat og pølser – det holder farlige bakterier borte og holder kjøttet rødt."
+ ],
+ "e_e260": [
+  "syren i eddik."
+ ],
+ "e_e270": [
+  "en syre som også dannes når melk blir til yoghurt."
+ ],
+ "e_e290": [
+  "karbondioksid – boblene i brus."
+ ],
+ "e_e300": [
+  "det er C-vitamin. Det holder maten fersk."
+ ],
+ "e_e306": [
+  "det er E-vitamin. Det holder fett ferskt."
+ ],
+ "e_e322": [
+  "noe som får fett og vann til å blande seg – det finnes i eggeplommer og soya."
+ ],
+ "e_e330": [
+  "syren fra sitroner. Den gir syrlig smak og holder maten fersk."
+ ],
+ "e_e334": [
+  "en syre fra druer."
+ ],
+ "e_e401": [
+  "et fortykningsmiddel fra brunalger."
+ ],
+ "e_e406": [
+  "et geleringsmiddel fra rødalger."
+ ],
+ "e_e407": [
+  "et fortykningsmiddel fra rødalger."
+ ],
+ "e_e410": [
+  "et fortykningsmiddel fra frøene til johannesbrødtreet."
+ ],
+ "e_e412": [
+  "et fortykningsmiddel fra guarbønner."
+ ],
+ "e_e415": [
+  "et fortykningsmiddel som bakterier lager av sukker."
+ ],
+ "e_e422": [
+  "noe som holder maten myk og fuktig."
+ ],
+ "e_e440": [
+  "et geleringsmiddel fra epler og sitrusfrukter – det får syltetøy til å stivne."
+ ],
+ "e_e471": [
+  "en emulgator laget av fett – den får fett og vann til å blande seg."
+ ],
+ "e_e500": [
+  "blant annet natron, som får kaker til å heve."
+ ],
+ "e_e503": [
+  "hornsalt, som får småkaker til å heve."
+ ],
+ "e_e621": [
+  "en smaksforsterker som gir umami – glutamat finnes også i tomater og ost."
+ ],
+ "e_e901": [
+  "bivoks, som gjør godteri blankt."
+ ],
+ "e_e903": [
+  "voks fra palmeblader, som gjør godteri blankt."
+ ],
+ "e_e920": [
+  "noe som gjør deigen lettere å jobbe med."
+ ],
+ "e_e950": [
+  "et kunstig søtstoff – mye søtere enn sukker, med nesten ingen energi."
+ ],
+ "e_e951": [
+  "et kunstig søtstoff – mye søtere enn sukker, med nesten ingen energi. Det inneholder fenylalanin, og det må stå på pakken."
+ ],
+ "e_e954": [
+  "et kunstig søtstoff – mye søtere enn sukker, med nesten ingen energi."
+ ],
+ "e_e955": [
+  "et kunstig søtstoff – mye søtere enn sukker, med nesten ingen energi."
+ ],
+ "e_e960": [
+  "et søtstoff fra steviaplanten."
+ ],
+ "e_e965": [
+  "et søtstoff, en slags sukkeralkohol. Spiser man mye av det, kan magen bli urolig."
+ ],
+ "e_e967": [
+  "et søtstoff, en slags sukkeralkohol som er snill mot tennene. Spiser man mye av det, kan magen bli urolig."
+ ],
+ "goal_a_varied_meal": [
+  "et variert måltid"
+ ],
+ "goal_what_is_in_the_food": [
+  "hva som er i maten"
+ ],
+ "goal_vitamins_and_fibre": [
+  "vitaminer og fiber"
+ ],
+ "goal_all_that_is_in_the_food": [
+  "alt som er i maten"
+ ],
+ "write_q_food_group": [
+  "{food} → ?"
+ ],
+ "write_q_compare": [
+  "{nutrient}: {a} / {b}"
+ ],
+ "write_q_plate": [
+  "{on_plate} + ?"
+ ],
+ "write_q_convert": [
+  "{amount} = ? {unit}"
+ ],
+ "write_q_scale": [
+  "{have} {ingredient}: {base} → {people}"
+ ],
+ "write_q_scene": [
+  "Hva gjør du?"
+ ],
+ "qa_source": [
+  "Tallene er fra {source}."
+ ]
+}
