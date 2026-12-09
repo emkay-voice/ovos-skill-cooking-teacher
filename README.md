@@ -209,24 +209,24 @@ diets or numbers about anyone's body. Asked how to lose weight, it says that
 isn't something it helps with, and points to a grown-up, the school nurse or
 a doctor. Nothing about what anyone eats is counted or kept.
 
-## Keeping children safe, and calm mode
+## Safe and calm
 
 Like every Emkay teacher, it is built on
 [ovos-teacher-core](https://github.com/emkay-voice/ovos-teacher-core), and so
-it has teacher-core's **safety layer**, which can't be turned off. If a child
+it has teacher-core's **safety layer**, which can't be turned off. If someone
 tells something serious – someone hurts them, they are afraid at home, they
 are being bullied, they want to hurt themselves – in the middle of a lesson
 or while cooking, the teacher answers calmly and kindly, never asks about it
-and never promises to keep it a secret, points to a grown-up the child feels
-safe with, gives the children's helpline of the child's country and the
+and never promises to keep it a secret, points to a grown-up they feel
+safe with, gives the country's children's helpline and the
 emergency number, and stops. Nothing about it is kept. See
 [teacher-core's docs/safety.md](https://github.com/emkay-voice/ovos-teacher-core/blob/main/docs/safety.md).
 A child who isn't allowed to eat, won't eat or hates their body is proposed
 for the safety layer in ovos-teacher-core#40.
 
-A parent can turn on **calm mode** per learner in the control panel – short
+A grown-up in the home can turn on **calm mode** per learner in the control panel – short
 sentences, the same words each time, the plan said first, more time to answer
-– and **"I need a break"** works for every child. See
+– and **"I need a break"** works for everyone. See
 [teacher-core's docs/calm.md](https://github.com/emkay-voice/ovos-teacher-core/blob/main/docs/calm.md).
 
 ## Settings
@@ -254,7 +254,7 @@ The recipes come from the recipe helper, which has its cookbooks in all
 
 ## Tags
 
-#education #cooking #food #recipes #foodsafety #teacher #kids
+#education #cooking #food #recipes #foodsafety #teacher #family
 
 ## License
 
