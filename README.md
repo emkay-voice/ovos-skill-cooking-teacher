@@ -16,10 +16,12 @@ uses the cookbooks of the
 > them (#2). Until then, treat them as a first draft:
 >
 > - **Kitchen safety and hygiene** – fat fires, raw chicken, fridge
->   temperature, thawing, leftovers, dates on the packet. The advice follows
->   the USDA (and Fødevarestyrelsen in Danish); in the other languages it
->   still names the USDA, not the country's own food agency, and the
->   emergency number is the general 112 (193 in Brazil).
+>   temperature, thawing, leftovers, dates on the packet. Each language
+>   names whose advice it is: the country's own agency where we found it
+>   (Fødevarestyrelsen, Livsmedelsverket, Mattilsynet, BfR, Voedingscentrum,
+>   Anses, AESAN, ISS and Ministero della Salute, INSA, Anvisa), otherwise
+>   the EU's EFSA or the USDA – see `data/facts.yaml`. The emergency number
+>   is 112 (110 in Norway, 193 in Brazil).
 > - **Nutrition, vitamins and E numbers in plain words** – written for
 >   children, short on purpose, not checked by a dietitian.
 > - **The diet line** – what the teacher says when asked about losing weight.

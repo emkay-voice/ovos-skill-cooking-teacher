@@ -3,55 +3,140 @@
 # Every piece names its source and when we checked it. "reviewed" stays false
 # until someone who knows food safety and children has read our words through
 # (ovos-skill-cooking-teacher#2). The answers say whose advice it is.
+
 fat_fire:
-  sources: [{name: "Danish Emergency Management Agency (brs.dk)", lang: da-DK}, {name: "U.S. Fire Administration (usfa.fema.gov)", lang: en-US}]
+  sources:
+    - {name: "Danish Emergency Management Agency (brs.dk)", lang: "da-DK"}
+    - {name: "U.S. Fire Administration (usfa.fema.gov)", lang: "en-US"}
   checked: 2026-12-09
   reviewed: false
 rinse_chicken:
-  sources: [{name: "Fødevarestyrelsen (foedevarestyrelsen.dk)", lang: da-DK}, {name: "USDA Food Safety and Inspection Service (fsis.usda.gov)", lang: en-US}]
+  sources:
+    - {name: "Fødevarestyrelsen (foedevarestyrelsen.dk)", lang: "da-DK"}
+    - {name: "USDA Food Safety and Inspection Service (fsis.usda.gov)", lang: "en-US"}
+    - {name: "BfR, Bundesinstitut für Risikobewertung (bfr.bund.de)", lang: "de-DE"}
+    - {name: "Voedingscentrum, 5x veilig: kip (voedingscentrum.nl)", lang: "nl-NL"}
+    - {name: "Istituto Superiore di Sanità, Le dieci regole per la sicurezza alimentare a casa (iss.it)", lang: "it-IT"}
+    - {name: "Anvisa, RDC 727/2022 – rotulagem de carnes cruas (gov.br/anvisa)", lang: "pt-BR"}
+    - {name: "BfR and USDA FSIS (named in the answer)", lang: "sv-SE"}
+    - {name: "BfR and USDA FSIS (named in the answer)", lang: "nb-NO"}
+    - {name: "BfR and USDA FSIS (named in the answer)", lang: "fr-FR"}
+    - {name: "BfR and USDA FSIS (named in the answer)", lang: "es-ES"}
+    - {name: "BfR and USDA FSIS (named in the answer)", lang: "ca-ES"}
+    - {name: "BfR and USDA FSIS (named in the answer)", lang: "gl-ES"}
+    - {name: "BfR and USDA FSIS (named in the answer)", lang: "eu-ES"}
+    - {name: "BfR and USDA FSIS (named in the answer)", lang: "pt-PT"}
   checked: 2026-12-09
   reviewed: false
 chicken_temp:
-  sources: [{name: "Fødevarestyrelsen (foedevarestyrelsen.dk)", lang: da-DK}, {name: "USDA Food Safety and Inspection Service (fsis.usda.gov)", lang: en-US}]
+  sources:
+    - {name: "Fødevarestyrelsen (foedevarestyrelsen.dk)", lang: "da-DK"}
+    - {name: "USDA Food Safety and Inspection Service (fsis.usda.gov)", lang: "en-US"}
+    - {name: "Livsmedelsverket (livsmedelsverket.se)", lang: "sv-SE"}
+    - {name: "Mattilsynet, Kjøkkenhygiene (mattilsynet.no)", lang: "nb-NO"}
+    - {name: "EFSA, Safe2Eat: proper food handling (efsa.europa.eu)", lang: "de-DE"}
+    - {name: "EFSA, Safe2Eat: proper food handling (efsa.europa.eu)", lang: "nl-NL"}
+    - {name: "EFSA, Safe2Eat: proper food handling (efsa.europa.eu)", lang: "fr-FR"}
+    - {name: "EFSA, Safe2Eat: proper food handling (efsa.europa.eu)", lang: "es-ES"}
+    - {name: "EFSA, Safe2Eat: proper food handling (efsa.europa.eu)", lang: "ca-ES"}
+    - {name: "EFSA, Safe2Eat: proper food handling (efsa.europa.eu)", lang: "gl-ES"}
+    - {name: "EFSA, Safe2Eat: proper food handling (efsa.europa.eu)", lang: "eu-ES"}
+    - {name: "EFSA, Safe2Eat: proper food handling (efsa.europa.eu)", lang: "it-IT"}
+    - {name: "EFSA, Safe2Eat: proper food handling (efsa.europa.eu)", lang: "pt-PT"}
+    - {name: "USDA FSIS", lang: "pt-BR"}
   checked: 2026-12-09
   reviewed: false
 fridge_temp:
-  sources: [{name: "Fødevarestyrelsen (foedevarestyrelsen.dk)", lang: da-DK}, {name: "USDA Food Safety and Inspection Service (fsis.usda.gov)", lang: en-US}]
+  sources:
+    - {name: "Fødevarestyrelsen (foedevarestyrelsen.dk)", lang: "da-DK"}
+    - {name: "USDA Food Safety and Inspection Service (fsis.usda.gov)", lang: "en-US"}
+    - {name: "Livsmedelsverket, Säker mat på eget fat (livsmedelsverket.se)", lang: "sv-SE"}
+    - {name: "Mattilsynet, Kjøkkenhygiene (mattilsynet.no)", lang: "nb-NO"}
+    - {name: "Voedingscentrum (voedingscentrum.nl)", lang: "nl-NL"}
+    - {name: "Anses, Hygiène dans la cuisine : 10 gestes (anses.fr)", lang: "fr-FR"}
+    - {name: "Ministero della Salute, Decalogo sicurezza nel frigorifero (salute.gov.it)", lang: "it-IT"}
+    - {name: "EFSA, Safe2Eat: proper food handling (efsa.europa.eu)", lang: "de-DE"}
+    - {name: "EFSA, Safe2Eat: proper food handling (efsa.europa.eu)", lang: "es-ES"}
+    - {name: "EFSA, Safe2Eat: proper food handling (efsa.europa.eu)", lang: "ca-ES"}
+    - {name: "EFSA, Safe2Eat: proper food handling (efsa.europa.eu)", lang: "gl-ES"}
+    - {name: "EFSA, Safe2Eat: proper food handling (efsa.europa.eu)", lang: "eu-ES"}
+    - {name: "EFSA, Safe2Eat: proper food handling (efsa.europa.eu)", lang: "pt-PT"}
+    - {name: "USDA FSIS", lang: "pt-BR"}
   checked: 2026-12-09
   reviewed: false
 thaw:
-  sources: [{name: "Fødevarestyrelsen (foedevarestyrelsen.dk)", lang: da-DK}, {name: "USDA Food Safety and Inspection Service (fsis.usda.gov)", lang: en-US}]
+  sources:
+    - {name: "Fødevarestyrelsen (foedevarestyrelsen.dk)", lang: "da-DK"}
+    - {name: "USDA Food Safety and Inspection Service (fsis.usda.gov)", lang: "en-US"}
+    - {name: "Mattilsynet (mattilsynet.no)", lang: "nb-NO"}
+    - {name: "AESAN, guía de conservación de alimentos (aesan.gob.es)", lang: "es-ES"}
+    - {name: "AESAN, guía de conservación de alimentos (aesan.gob.es)", lang: "ca-ES"}
+    - {name: "AESAN, guía de conservación de alimentos (aesan.gob.es)", lang: "gl-ES"}
+    - {name: "AESAN, guía de conservación de alimentos (aesan.gob.es)", lang: "eu-ES"}
+    - {name: "INSA, Boas Práticas do Consumidor (insa.min-saude.pt)", lang: "pt-PT"}
+    - {name: "Anvisa (gov.br/anvisa)", lang: "pt-BR"}
+    - {name: "EFSA, Safe2Eat: proper food handling (efsa.europa.eu)", lang: "sv-SE"}
+    - {name: "EFSA, Safe2Eat: proper food handling (efsa.europa.eu)", lang: "de-DE"}
+    - {name: "EFSA, Safe2Eat: proper food handling (efsa.europa.eu)", lang: "nl-NL"}
+    - {name: "EFSA, Safe2Eat: proper food handling (efsa.europa.eu)", lang: "fr-FR"}
+    - {name: "EFSA, Safe2Eat: proper food handling (efsa.europa.eu)", lang: "it-IT"}
   checked: 2026-12-09
   reviewed: false
 leftovers:
-  sources: [{name: "Fødevarestyrelsen (foedevarestyrelsen.dk)", lang: da-DK}, {name: "USDA Food Safety and Inspection Service (fsis.usda.gov)", lang: en-US}]
+  sources:
+    - {name: "Fødevarestyrelsen (foedevarestyrelsen.dk)", lang: "da-DK"}
+    - {name: "USDA Food Safety and Inspection Service (fsis.usda.gov)", lang: "en-US"}
+    - {name: "Mattilsynet (mattilsynet.no)", lang: "nb-NO"}
+    - {name: "Voedingscentrum, 5x veilig eten (voedingscentrum.nl)", lang: "nl-NL"}
+    - {name: "Anses, Hygiène dans la cuisine : 10 gestes (anses.fr)", lang: "fr-FR"}
+    - {name: "INSA, Boas Práticas do Consumidor (insa.min-saude.pt)", lang: "pt-PT"}
+    - {name: "EFSA, Safe2Eat: proper food handling (efsa.europa.eu)", lang: "sv-SE"}
+    - {name: "EFSA, Safe2Eat: proper food handling (efsa.europa.eu)", lang: "de-DE"}
+    - {name: "EFSA, Safe2Eat: proper food handling (efsa.europa.eu)", lang: "es-ES"}
+    - {name: "EFSA, Safe2Eat: proper food handling (efsa.europa.eu)", lang: "ca-ES"}
+    - {name: "EFSA, Safe2Eat: proper food handling (efsa.europa.eu)", lang: "gl-ES"}
+    - {name: "EFSA, Safe2Eat: proper food handling (efsa.europa.eu)", lang: "eu-ES"}
+    - {name: "EFSA, Safe2Eat: proper food handling (efsa.europa.eu)", lang: "it-IT"}
+    - {name: "USDA FSIS", lang: "pt-BR"}
   checked: 2026-12-09
   reviewed: false
 wash_hands:
-  sources: [{name: "WHO, Five Keys to Safer Food"}]
+  sources:
+    - {name: "WHO, Five Keys to Safer Food"}
   checked: 2026-12-09
   reviewed: false
 best_before_use_by:
-  sources: [{name: "EU Regulation 1169/2011 on food information to consumers"}, {name: "Fødevarestyrelsen (foedevarestyrelsen.dk)", lang: da-DK}]
+  sources:
+    - {name: "EU Regulation 1169/2011 on food information to consumers"}
+    - {name: "Fødevarestyrelsen (foedevarestyrelsen.dk)", lang: "da-DK"}
   checked: 2026-12-09
   reviewed: false
 dietary_advice:
-  sources: [{name: "De officielle kostråd, Fødevarestyrelsen (altomkost.dk)", lang: da-DK}, {name: "MyPlate, USDA (myplate.gov)", lang: en-US}]
+  sources:
+    - {name: "De officielle kostråd, Fødevarestyrelsen (altomkost.dk)", lang: "da-DK"}
+    - {name: "MyPlate, USDA (myplate.gov)", lang: "en-US"}
   checked: 2026-12-09
   reviewed: false
 safe_or_not:
-  sources: [{name: "WHO, Five Keys to Safer Food"}, {name: "Fødevarestyrelsen (foedevarestyrelsen.dk)", lang: da-DK}, {name: "USDA Food Safety and Inspection Service (fsis.usda.gov)", lang: en-US}]
+  sources:
+    - {name: "WHO, Five Keys to Safer Food"}
+    - {name: "Fødevarestyrelsen (foedevarestyrelsen.dk)", lang: "da-DK"}
+    - {name: "USDA Food Safety and Inspection Service (fsis.usda.gov)", lang: "en-US"}
   checked: 2026-12-09
   reviewed: false
 additives:
-  sources: [{name: "EU Regulation 1333/2008 on food additives"}, {name: "Wikidata, E number (P628), CC0"}]
+  sources:
+    - {name: "EU Regulation 1333/2008 on food additives"}
+    - {name: "Wikidata, E number (P628), CC0"}
   checked: 2026-12-09
   reviewed: false
 nutrition:
-  sources: [{name: "USDA FoodData Central, SR Legacy (fdc.nal.usda.gov), public domain"}]
+  sources:
+    - {name: "USDA FoodData Central, SR Legacy (fdc.nal.usda.gov), public domain"}
   checked: 2026-12-09
   reviewed: false
 vitamins:
-  sources: [{name: "General nutrition knowledge, to be read through with #2"}]
+  sources:
+    - {name: "General nutrition knowledge, to be read through with #2"}
   checked: 2026-12-09
   reviewed: false

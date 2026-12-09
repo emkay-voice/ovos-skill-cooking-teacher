@@ -674,19 +674,19 @@
   "Stäng av värmen och lägg ett lock på stekpannan – utan luft slocknar elden. Aldrig vatten: det får brinnande olja att explodera. Bär inte stekpannan. Om elden sprider sig, få ut alla och ring 112."
  ],
  "qa_rinse_chicken": [
-  "Nej – när man sköljer rå kyckling stänker bakterierna runt diskhon. När den tillagas helt dör de. Det är råd från USA:s livsmedelsmyndighet USDA."
+  "Nej – när man sköljer rå kyckling stänker bakterierna runt diskhon. När den tillagas helt dör de. Det rådet ger livsmedelsmyndigheter i flera länder, till exempel Tysklands BfR och USA:s USDA."
  ],
  "qa_chicken_temp": [
-  "Kyckling ska vara genomstekt: 74 °C i den tjockaste delen, utan något rosa och med klar köttsaft. Det är råd från USA:s livsmedelsmyndighet USDA."
+  "Kyckling ska alltid genomstekas: inget rosa kvar och klar köttsaft, så dör bakterierna. Det är Livsmedelsverkets råd."
  ],
  "qa_fridge_temp": [
-  "Kylskåpet ska vara 4 °C eller kallare. Det är råd från USA:s livsmedelsmyndighet USDA."
+  "Kylskåpet ska helst hålla 4 grader. Det är Livsmedelsverkets råd."
  ],
  "qa_thaw": [
-  "Tina det i kylskåpet – då förblir det kallt, så bakterier inte växer. Det tar ungefär ett dygn, så planera i förväg. Det är råd från USA:s livsmedelsmyndighet USDA."
+  "Tina det i kylskåpet – då förblir det kallt, så bakterier inte växer. Det tar ofta ett dygn, så planera i förväg. Det är det säkraste sättet, enligt den europeiska livsmedelsmyndigheten EFSA."
  ],
  "qa_leftovers": [
-  "Kyl ner rester snabbt: in i kylskåpet inom två timmar. Det är råd från USA:s livsmedelsmyndighet USDA."
+  "Kyl ner rester snabbt: lagad mat ska inte stå framme mer än två timmar. Det är råd från den europeiska livsmedelsmyndigheten EFSA."
  ],
  "qa_diet": [
   "Det är inget jag hjälper till med – hur mycket någon ska äta beror på personen. Prata med en vuxen du litar på, eller en läkare eller skolsköterskan."
