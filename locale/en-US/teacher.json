@@ -1355,9 +1355,6 @@
  "qa_what_in": [
   "100 grams of {plain} has {kcal}, {protein} of protein, {carbohydrate} of carbohydrate, {fat} of fat and {fibre} of fibre."
  ],
- "qa_source_usda": [
-  "The numbers are from USDA's food database."
- ],
  "qa_vitamin_c": [
   "Vitamin C helps the body stay well, heal cuts and take up iron."
  ],
@@ -1579,5 +1576,8 @@
  ],
  "write_q_scene": [
   "What do you do?"
+ ],
+ "qa_source": [
+  "The numbers are from {source}."
  ]
 }

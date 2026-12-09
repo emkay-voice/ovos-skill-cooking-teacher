@@ -24,8 +24,38 @@ uses the cookbooks of the
 - "How many teaspoons are in a tablespoon?" · "How many millilitres is 2 decilitres?"
 - "How do you chop an onion?" · "How do you whisk cream?"
 - "What do I do if the oil catches fire?" · "Should you rinse raw chicken?"
-- "How much protein is in an egg?" · "How many calories are in a banana?" · "What's in broccoli?"
-- "Which has more sugar, a banana or an apple?" · "What does vitamin C do?" · "Where do you get vitamin D?"
+- "How much protein is in an egg?", "how many calories in a banana?", "what's
+in broccoli?" are answered per 100 g, and for one usual piece (an egg, a slice
+of rye bread, a can of cola), always saying where the numbers come from
+("The numbers are from Livsmedelsverket.").
+
+The numbers come from the **national food table nearest the language** when
+it is installed, and from USDA FoodData Central's SR Legacy (public domain,
+always there, `data/nutrition.json`) for anything it hasn't got. Each national
+table is its own data package with its own licence and licence notes, kept
+out of this Apache-2.0 code:
+
+| Package | Table | Licence | Used for |
+|---|---|---|---|
+| [ovos-teacher-data-food-se](https://github.com/emkay-voice/ovos-teacher-data-food-se) | Livsmedelsverket (Sweden) | CC BY 4.0 | sv, then da, nb |
+| [ovos-teacher-data-food-no](https://github.com/emkay-voice/ovos-teacher-data-food-no) | Matvaretabellen (Norway) | open data, credit required | nb/nn, then sv, da |
+| [ovos-teacher-data-food-gb](https://github.com/emkay-voice/ovos-teacher-data-food-gb) | CoFID, McCance and Widdowson's (UK) | Open Government Licence v3.0 | en-GB and other English |
+| [ovos-teacher-data-food-fr](https://github.com/emkay-voice/ovos-teacher-data-food-fr) | Ciqual 2025, Anses (France) | Licence Ouverte 2.0 | fr, es, ca, gl, eu, it, pt |
+| [ovos-teacher-data-food-dk](https://github.com/emkay-voice/ovos-teacher-data-food-dk) | Frida, DTU (Denmark) | *asked DTU – no data yet* | da |
+
+The order per language is `food.CHAINS`; American English and Brazilian
+Portuguese use USDA. Danish uses the Swedish numbers until DTU answers about
+Frida. The packages are found through the `ovos.teacher.data` entry point, so
+installing one is all it takes:
+
+    pip install ovos-teacher-data-food-se
+
+Every food is one chosen food in its table (its code is kept), so every
+number can be traced back. Tables differ, and that is real: USDA's milk and
+bread have vitamins and calcium added, Norwegian butter has vitamin D – so
+milk is never given as an example of vitamin D.
+
+"What does vitamin C do?" · "Where do you get vitamin D?"
 - "What is E330?" · "Ingredients: sugar, E300, E412 and E129" · "What are artificial sweeteners?"
 - "Go through the food pyramid" · "Show me the plate" · "What is a balanced meal?"
 - "What is the food pyramid?" · "What's the difference between best before and use by?"
@@ -39,7 +69,7 @@ uses the cookbooks of the
 | **The food groups** (`food_group`) | Vegetables, fruit, bread and potatoes, meat and fish, milk and cheese, fats and treats – and the foods that fool you: the tomato, the potato, beans, lentils and cheese | grade 1 |
 | **A varied meal** (`plate`) | Half vegetables, a quarter bread and potatoes, a quarter meat, fish, eggs or beans: what is missing on the plate? | grade 1 |
 | **Measuring** (`measure`) | Tablespoons, teaspoons, millilitres, decilitres and litres – and a recipe made for more or fewer people | grade 3 |
-| **What is in the food** (`compare`) | Which has more protein, sugar, fibre, vitamin C, calcium, iron …? With USDA's numbers per 100 g – only clear differences, and treats only for sugar and fat | grade 3 |
+| **What is in the food** (`compare`) | Which has more protein, sugar, fibre, vitamin C, calcium, iron …? With the numbers per 100 g from the nearest national food table (or USDA's) – only clear differences, and treats only for sugar and fat | grade 3 |
 
 Each topic is taught the teacher-core way: *I show you, we do one together,
 you practise*, with hints, levels and reviews. The curriculum

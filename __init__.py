@@ -100,12 +100,17 @@ class CookingTeacherSkill(TeacherSkill):
     def initialize(self):
         super().initialize()
         self.recipes = Recipes(self.bus)
+        food.set_lang(lambda: self.lang)
         self.register_intent_file("cook_together.intent", self.handle_cook_together)
         self.register_intent_file("cook_this.intent", self.handle_cook_this)
         self.register_intent_file("tour_pyramid.intent", lambda m: self.tour("pyramid"))
         self.register_intent_file("tour_plate.intent", lambda m: self.tour("plate"))
         self.add_event("ovos.recipe.companion.ping", self.handle_companion_ping)
         self.add_event("ovos.recipe.together", self.handle_together)
+
+    def shutdown(self):
+        food.set_lang(lambda: None)
+        super().shutdown()
 
     # ---- how values are said and written ------------------------------------------
     def _r(self, lang) -> Renderer:
@@ -219,7 +224,7 @@ class CookingTeacherSkill(TeacherSkill):
         r = self._r(lang)
         lines = [r.line("qa_" + kind)]
         if kind in RICH:
-            rich = [f for f in food.rich_in(kind, 6) if f not in NOT_RICH.get(kind, ())][:3]
+            rich = [f for f in food.rich_in(kind, 6, lang) if f not in NOT_RICH.get(kind, ())][:3]
             if rich:
                 lines.append(r.line("qa_rich_in", {"foods": r.join([r.line("plain_" + f) for f in rich])}))
         if kind == "varied_meal":
@@ -255,7 +260,7 @@ class CookingTeacherSkill(TeacherSkill):
     def nutrition_in(self, utterance, lang):
         """"Hvor meget protein er der i et æg?", "hvor mange kalorier er der i
         en banan?", "hvad er der i broccoli?", "hvad har mest sukker, en banan
-        eller et æble?" – from USDA's numbers."""
+        eller et æble?" – from the nearest national food table, or USDA's."""
         hits = [n for n, _, _ in found(utterance, words.phrases(lang, "foods")) if n in food.nutrition()["foods"]]
         if not hits:
             return None
@@ -266,35 +271,46 @@ class CookingTeacherSkill(TeacherSkill):
             if n in self.engines["compare"].params[0].choices:
                 p = self.engines["compare"].problem(n, hits[0], hits[1])
                 lines = [r.line("qa_compare", {**p.data, "more": p.answer}),
-                         r.line("step_per_100g", p.data)]
+                         r.line("step_per_100g", p.data), self.source_line(r, [hits[0], hits[1]], n, lang)]
                 return {"answer": " ".join(lines), "conf": CONF_NUTRITION, "engine": "compare"}
         f = hits[0]
         if nutrients and (words.says(utterance, lang, "how_much") or words.starts(utterance, lang, "is_there")):
             n = nutrients[0]
-            v = food.per_100g(f, n)
+            v = food.per_100g(f, n, lang)
             if v is None:
                 return None
             data = {"plain": f, "nutrient": n, "in_100": food.amount(v, n)}
             if food.rounded(v) == 0:
                 lines = [r.line("qa_almost_none", data)]
-            elif food.piece(f):
-                pc = food.piece(f)
+            elif food.piece(f, lang):
+                pc = food.piece(f, lang)
                 data.update({"piece": r.line(f"piece_{f}"), "grams": pc["grams"],
-                             "in_piece": food.amount(food.in_piece(f, n), n)})
+                             "in_piece": food.amount(food.in_piece(f, n, lang), n)})
                 lines = [r.line("qa_in_piece_energy" if n == "energy_kcal" else "qa_in_piece", data)]
             else:
                 lines = [r.line("qa_in_100_energy" if n == "energy_kcal" else "qa_in_100", data)]
-            lines.append(r.line("qa_source_usda"))
+            lines.append(self.source_line(r, [f], n, lang, with_piece="in_piece" in data))
             return {"answer": " ".join(lines), "conf": CONF_NUTRITION,
                     "engine": "compare" if n in self.engines["compare"].params[0].choices else None,
                     "lesson": n in self.engines["compare"].params[0].choices}
         if words.says(utterance, lang, "what_in"):
-            v = {n: food.amount(food.per_100g(f, n) or 0, n) for n in food.MAIN}
+            v = {n: food.amount(food.per_100g(f, n, lang) or 0, n) for n in food.MAIN}
             lines = [r.line("qa_what_in", {"plain": f, "kcal": v["energy_kcal"], "protein": v["protein"],
                                            "carbohydrate": v["carbohydrate"], "fat": v["fat"],
-                                           "fibre": v["fibre"]}), r.line("qa_source_usda")]
+                                           "fibre": v["fibre"]}), self.source_line(r, [f], "energy_kcal", lang)]
             return {"answer": " ".join(lines), "conf": CONF_NUTRITION, "engine": "compare"}
         return None
+
+    @staticmethod
+    def source_line(r, foods, nutrient, lang, with_piece=False) -> str:
+        """"Tallene er fra Livsmedelsverket." – or from two tables, when one of
+        them hadn't got the food (or the weight of a usual piece)."""
+        names = []
+        for f in foods:
+            for name in [food.source_name(f, nutrient, lang)] + ([food.piece_source(f, lang)] if with_piece else []):
+                if name not in names:
+                    names.append(name)
+        return r.line("qa_source", {"source": r.join(names)})
 
     def food_group_in(self, utterance, lang):
         """"Er tomat en frugt?", "which food group is rice in?"."""

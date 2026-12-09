@@ -185,6 +185,21 @@ def test_what_is_in_the_food(skill, monkeypatch):
     assert ask(skill, "how much protein is in an egg").startswith("An egg of 50 grams has 6.3 grams of protein")
 
 
+def test_the_numbers_from_the_nearest_table_and_said_so(skill, monkeypatch, food_tables):
+    from test_food_tables import NO, SE
+    food_tables.update({"food-se": SE, "food-no": NO})
+    speaking(monkeypatch, "da-DK")
+    a = ask(skill, "hvor meget protein er der i et æg")
+    assert a.startswith("Et æg på 55 gram har 6,7 gram protein – det er 12 gram i 100 gram."), a
+    assert a.endswith("Tallene er fra Livsmedelsverket og Matvaretabellen."), a   # the egg's weight is Norwegian
+    a = ask(skill, "hvad har mest protein, et æg eller et æble")
+    assert "Tallene er fra Livsmedelsverket." in a, a
+    a = ask(skill, "hvor meget protein er der i en banan")
+    assert a.endswith("Tallene er fra USDA."), a
+    speaking(monkeypatch, "en-US")
+    assert ask(skill, "how much protein is in an egg").endswith("The numbers are from USDA.")
+
+
 def test_vitamins_and_where_they_are(skill, monkeypatch):
     speaking(monkeypatch, "da-DK")
     a = ask(skill, "hvad gør c-vitamin")

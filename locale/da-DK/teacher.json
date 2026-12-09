@@ -1355,9 +1355,6 @@
  "qa_what_in": [
   "I 100 gram {plain} er der {kcal}, {protein} protein, {carbohydrate} kulhydrat, {fat} fedt og {fibre} kostfibre."
  ],
- "qa_source_usda": [
-  "Tallene er fra USDA's fødevaredatabase."
- ],
  "qa_vitamin_c": [
   "C-vitamin hjælper kroppen med at holde sig rask, hele sår og optage jern."
  ],
@@ -1579,5 +1576,8 @@
  ],
  "write_q_scene": [
   "Hvad gør du?"
+ ],
+ "qa_source": [
+  "Tallene er fra {source}."
  ]
 }

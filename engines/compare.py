@@ -1,5 +1,6 @@
 """Which has more? Two foods and one thing in food – protein, sugar, fibre,
-vitamin C, calcium … – with the numbers per 100 g from USDA's tables.
+vitamin C, calcium … – with the numbers per 100 g from the nearest national
+food table for the language, or USDA's.
 
 Only clear differences are asked (at least twice as much, and enough to
 matter), so the answer is never a coin toss.
@@ -26,13 +27,15 @@ def pairs(foods, nutrient):
     """Every pair (more, less) with a clear difference."""
     if nutrient not in ("sugar", "fat"):
         foods = [f for f in foods if f not in TREATS]
+    lang = food.current_lang()      # once: asking the skill for each food is slow
+    value = {f: food.per_100g(f, nutrient, lang) or 0 for f in foods}
     out = []
     for a in foods:
-        va = food.per_100g(a, nutrient) or 0
+        va = value[a]
         if va < ENOUGH[nutrient]:
             continue
         for b in foods:
-            vb = food.per_100g(b, nutrient) or 0
+            vb = value[b]
             if a != b and va >= 2 * vb:
                 out.append((a, b))
     return out
@@ -54,7 +57,8 @@ class Compare(Engine):
         return self.problem(nutrient, first, second)
 
     def problem(self, nutrient: str, a: str, b: str) -> Problem:
-        va, vb = food.per_100g(a, nutrient) or 0, food.per_100g(b, nutrient) or 0
+        lang = food.current_lang()
+        va, vb = food.per_100g(a, nutrient, lang) or 0, food.per_100g(b, nutrient, lang) or 0
         more = a if va >= vb else b
         data = {"nutrient": nutrient, "a": a, "b": b, "choices": [a, b], "more": more,
                 "amount_a": food.amount(va, nutrient), "amount_b": food.amount(vb, nutrient)}
