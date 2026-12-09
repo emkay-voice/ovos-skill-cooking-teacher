@@ -1,4 +1,4 @@
-# <img src='icon.png' card_color='#1E2735' width='50' height='50' style='vertical-align:bottom'/> Cooking Teacher
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-cooking-teacher/main/icon.png' card_color='#1E2735' width='50' height='50' style='vertical-align:bottom'/> Cooking Teacher
 
 A patient cooking teacher: safe in the kitchen, clean hands and raw meat, the
 food groups, measuring – and cooking a recipe together, step by step. Made for
