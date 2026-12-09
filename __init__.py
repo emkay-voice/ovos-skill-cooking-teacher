@@ -253,6 +253,9 @@ class CookingTeacherSkill(TeacherSkill):
         if recipe is None:
             self._say("need_recipe_helper")
             return
+        if not recipe:
+            self._say("cook_no_recipe", {"dish": found.get("title") or found.get("key") or ""})
+            return
         recipe = {**found, **recipe}
         self.run(CookTogether(self._teacher(), recipe, start=start, child=self._child(),
                               on_step=lambda i: self.recipes.position(recipe, i, self.skill_id)))

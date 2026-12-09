@@ -47,8 +47,12 @@ class Recipes:
         return None if got is None else list(got.get("results") or [])
 
     def get(self, source: str, key: str, lang: str) -> Optional[dict]:
+        """The recipe; ``{}`` when the recipe helper doesn't have it, None
+        when it doesn't answer."""
         got = self._ask("ovos.recipe.get", {"source": source, "key": key, "lang": lang})
-        return got if got and got.get("steps") else None
+        if got is None:
+            return None
+        return got if got.get("steps") else {}
 
     def current(self) -> Optional[dict]:
         return self._ask("ovos.recipe.current", {})
