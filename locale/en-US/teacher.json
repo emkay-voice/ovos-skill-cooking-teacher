@@ -804,5 +804,780 @@
  ],
  "answer_scene": [
   "The safe thing: {answer}."
+ ],
+ "plain_carrot": [
+  "carrot"
+ ],
+ "plain_broccoli": [
+  "broccoli"
+ ],
+ "plain_cucumber": [
+  "cucumber"
+ ],
+ "plain_lettuce": [
+  "lettuce"
+ ],
+ "plain_onion": [
+  "onion"
+ ],
+ "plain_tomato": [
+  "tomato"
+ ],
+ "plain_pepper": [
+  "bell pepper"
+ ],
+ "plain_apple": [
+  "apple"
+ ],
+ "plain_banana": [
+  "banana"
+ ],
+ "plain_orange": [
+  "orange"
+ ],
+ "plain_strawberry": [
+  "strawberries"
+ ],
+ "plain_pear": [
+  "pear"
+ ],
+ "plain_bread": [
+  "bread"
+ ],
+ "plain_rye_bread": [
+  "rye bread"
+ ],
+ "plain_rice": [
+  "rice"
+ ],
+ "plain_pasta": [
+  "pasta"
+ ],
+ "plain_oats": [
+  "oats"
+ ],
+ "plain_potato": [
+  "potatoes"
+ ],
+ "plain_chicken": [
+  "chicken"
+ ],
+ "plain_fish": [
+  "fish"
+ ],
+ "plain_egg": [
+  "egg"
+ ],
+ "plain_beans": [
+  "beans"
+ ],
+ "plain_lentils": [
+  "lentils"
+ ],
+ "plain_milk": [
+  "milk"
+ ],
+ "plain_cheese": [
+  "cheese"
+ ],
+ "plain_yoghurt": [
+  "yoghurt"
+ ],
+ "plain_butter": [
+  "butter"
+ ],
+ "plain_oil": [
+  "oil"
+ ],
+ "plain_sweets": [
+  "sweets"
+ ],
+ "plain_cake": [
+  "cake"
+ ],
+ "plain_fizzy_drink": [
+  "cola"
+ ],
+ "plain_salmon": [
+  "salmon"
+ ],
+ "plain_beef": [
+  "beef"
+ ],
+ "plain_nuts": [
+  "almonds"
+ ],
+ "plain_peas": [
+  "peas"
+ ],
+ "plain_spinach": [
+  "spinach"
+ ],
+ "plain_kiwi": [
+  "kiwi"
+ ],
+ "plain_blueberries": [
+  "blueberries"
+ ],
+ "plain_avocado": [
+  "avocado"
+ ],
+ "plain_chocolate": [
+  "dark chocolate"
+ ],
+ "plain_crisps": [
+  "crisps"
+ ],
+ "plain_orange_juice": [
+  "orange juice"
+ ],
+ "plain_honey": [
+  "honey"
+ ],
+ "plain_liver_paste": [
+  "liver pâté"
+ ],
+ "plain_peanut_butter": [
+  "peanut butter"
+ ],
+ "food_salmon": [
+  "salmon"
+ ],
+ "food_beef": [
+  "beef"
+ ],
+ "food_nuts": [
+  "almonds"
+ ],
+ "food_peas": [
+  "peas"
+ ],
+ "food_spinach": [
+  "spinach"
+ ],
+ "food_kiwi": [
+  "a kiwi"
+ ],
+ "food_blueberries": [
+  "blueberries"
+ ],
+ "food_avocado": [
+  "an avocado"
+ ],
+ "food_chocolate": [
+  "chocolate"
+ ],
+ "food_crisps": [
+  "crisps"
+ ],
+ "food_orange_juice": [
+  "orange juice"
+ ],
+ "food_honey": [
+  "honey"
+ ],
+ "food_liver_paste": [
+  "liver pâté"
+ ],
+ "food_peanut_butter": [
+  "peanut butter"
+ ],
+ "piece_carrot": [
+  "A carrot"
+ ],
+ "piece_cucumber": [
+  "A cucumber"
+ ],
+ "piece_onion": [
+  "An onion"
+ ],
+ "piece_tomato": [
+  "A tomato"
+ ],
+ "piece_pepper": [
+  "A bell pepper"
+ ],
+ "piece_apple": [
+  "An apple"
+ ],
+ "piece_banana": [
+  "A banana"
+ ],
+ "piece_orange": [
+  "An orange"
+ ],
+ "piece_strawberry": [
+  "A strawberry"
+ ],
+ "piece_pear": [
+  "A pear"
+ ],
+ "piece_bread": [
+  "A slice of bread"
+ ],
+ "piece_rye_bread": [
+  "A slice of rye bread"
+ ],
+ "piece_potato": [
+  "A potato"
+ ],
+ "piece_egg": [
+  "An egg"
+ ],
+ "piece_milk": [
+  "A glass of milk"
+ ],
+ "piece_cheese": [
+  "A slice of cheese"
+ ],
+ "piece_sweets": [
+  "A sweet"
+ ],
+ "piece_cake": [
+  "A piece of cake"
+ ],
+ "piece_fizzy_drink": [
+  "A can of cola"
+ ],
+ "piece_kiwi": [
+  "A kiwi"
+ ],
+ "piece_avocado": [
+  "An avocado"
+ ],
+ "piece_orange_juice": [
+  "A glass of orange juice"
+ ],
+ "nutrient_energy_kcal": [
+  "energy"
+ ],
+ "nutrient_energy_kj": [
+  "energy"
+ ],
+ "nutrient_protein": [
+  "protein"
+ ],
+ "nutrient_carbohydrate": [
+  "carbohydrate"
+ ],
+ "nutrient_fat": [
+  "fat"
+ ],
+ "nutrient_fibre": [
+  "fibre"
+ ],
+ "nutrient_sugar": [
+  "sugar"
+ ],
+ "nutrient_vitamin_c": [
+  "vitamin C"
+ ],
+ "nutrient_vitamin_a": [
+  "vitamin A"
+ ],
+ "nutrient_vitamin_d": [
+  "vitamin D"
+ ],
+ "nutrient_vitamin_b12": [
+  "vitamin B12"
+ ],
+ "nutrient_folate": [
+  "folate"
+ ],
+ "nutrient_calcium": [
+  "calcium"
+ ],
+ "nutrient_iron": [
+  "iron"
+ ],
+ "nutrient_potassium": [
+  "potassium"
+ ],
+ "nutrient_sodium": [
+  "sodium"
+ ],
+ "nutrient_magnesium": [
+  "magnesium"
+ ],
+ "nutrient_zinc": [
+  "zinc"
+ ],
+ "unit_one_mg": [
+  "milligram"
+ ],
+ "unit_many_mg": [
+  "milligrams"
+ ],
+ "unit_one_µg": [
+  "microgram"
+ ],
+ "unit_many_µg": [
+  "micrograms"
+ ],
+ "unit_one_kcal": [
+  "kilocalorie"
+ ],
+ "unit_many_kcal": [
+  "kilocalories"
+ ],
+ "unit_one_kJ": [
+  "kilojoule"
+ ],
+ "unit_many_kJ": [
+  "kilojoules"
+ ],
+ "unit_short_tbsp": [
+  "tbsp"
+ ],
+ "unit_short_tsp": [
+  "tsp"
+ ],
+ "unit_short_ml": [
+  "ml"
+ ],
+ "unit_short_dl": [
+  "dl"
+ ],
+ "unit_short_l": [
+  "l"
+ ],
+ "topic_compare": [
+  "what is in the food"
+ ],
+ "intro_compare": [
+  "Now let's look at what is in the food. The numbers are for 100 grams, from USDA's food database."
+ ],
+ "q_compare": [
+  "Which has more {nutrient}: {choices}?",
+  "Where is there more {nutrient}: {choices}?"
+ ],
+ "step_per_100g": [
+  "100 grams of {a} has {amount_a} of {nutrient}, and 100 grams of {b} has {amount_b}."
+ ],
+ "step_what_protein": [
+  "Protein builds the body – muscles, skin and hair."
+ ],
+ "step_what_sugar": [
+  "Sugar gives quick energy but nothing else – and the germs in your mouth love it."
+ ],
+ "step_what_fibre": [
+  "Fibre keeps the stomach working and keeps you full for long."
+ ],
+ "step_what_fat": [
+  "Fat gives lots of energy – a little is needed, best from oils, nuts and fish."
+ ],
+ "step_what_vitamin_c": [
+  "Vitamin C helps the body stay well and heal cuts."
+ ],
+ "step_what_calcium": [
+  "Calcium builds strong bones and teeth."
+ ],
+ "step_what_iron": [
+  "Iron helps the blood carry oxygen around the body."
+ ],
+ "step_what_vitamin_d": [
+  "Vitamin D helps the body use calcium for the bones."
+ ],
+ "hint_protein": [
+  "There's lots of protein in food from animals – and in beans and lentils."
+ ],
+ "hint_sugar": [
+  "Which tastes sweeter?"
+ ],
+ "hint_fibre": [
+  "Fibre is in plants – most in wholegrain, beans and vegetables."
+ ],
+ "hint_fat": [
+  "Which feels greasy?"
+ ],
+ "hint_vitamin_c": [
+  "There's lots of vitamin C in fruit and raw vegetables."
+ ],
+ "hint_calcium": [
+  "There's lots of calcium in milk and cheese."
+ ],
+ "hint_iron": [
+  "Iron is in meat, beans and green leaves."
+ ],
+ "hint_vitamin_d": [
+  "Vitamin D is in oily fish – and the sun makes it in your skin."
+ ],
+ "topic_plate": [
+  "a varied meal"
+ ],
+ "intro_plate": [
+  "A varied meal has a bit of everything. I'll say what's on the plate, and you say what's missing."
+ ],
+ "q_plate": [
+  "On the plate there's {on_plate}. What's missing for a varied meal: {choices}?"
+ ],
+ "step_plate_rule": [
+  "A varied plate is half vegetables, a quarter bread, potatoes, rice or pasta, and a quarter meat, fish, eggs or beans."
+ ],
+ "step_plate_add": [
+  "It's missing {missing} – for example {idea}."
+ ],
+ "hint_plate_vegetables": [
+  "Where's the green?"
+ ],
+ "hint_plate_starch": [
+  "What fills you up – bread, rice or potatoes?"
+ ],
+ "hint_plate_protein": [
+  "Where's the protein?"
+ ],
+ "plate_vegetables": [
+  "Veg"
+ ],
+ "plate_starch": [
+  "Bread & potatoes"
+ ],
+ "plate_protein": [
+  "Meat & fish"
+ ],
+ "plate_drink": [
+  "Water & milk"
+ ],
+ "plate_little": [
+  "A little"
+ ],
+ "pyramid_bottom": [
+  "Most"
+ ],
+ "pyramid_middle": [
+  "Some"
+ ],
+ "pyramid_top": [
+  "A little"
+ ],
+ "tour_title_pyramid": [
+  "The food pyramid"
+ ],
+ "tour_title_plate": [
+  "The plate"
+ ],
+ "tour_pyramid_intro": [
+  "A food pyramid shows what to eat a lot of, and what to eat a little of. Most at the bottom, least at the top."
+ ],
+ "tour_pyramid_bottom": [
+  "At the bottom: vegetables, fruit, wholegrain like rye bread and oats, potatoes, beans and lentils. We eat most of these."
+ ],
+ "tour_pyramid_middle": [
+  "In the middle: fish, meat, eggs, milk, yoghurt and cheese. We eat some of these."
+ ],
+ "tour_pyramid_top": [
+  "At the top: butter and oil – and sweets, cake, crisps and fizzy drinks. We eat only a little of these. Oil is better than butter, and sweets are for now and then."
+ ],
+ "tour_pyramid_water": [
+  "And water to drink when you're thirsty."
+ ],
+ "tour_pyramid_plate": [
+  "Many countries now draw a plate instead of a pyramid – the same advice, drawn another way."
+ ],
+ "tour_plate_intro": [
+  "A good plate has three parts."
+ ],
+ "tour_plate_vegetables": [
+  "Half is vegetables – and fruit too."
+ ],
+ "tour_plate_starch": [
+  "A quarter is bread, potatoes, rice or pasta – wholegrain if you can."
+ ],
+ "tour_plate_protein": [
+  "A quarter is meat, fish, eggs, beans or lentils."
+ ],
+ "tour_plate_drink": [
+  "To drink: water – or a glass of milk."
+ ],
+ "tour_plate_examples": [
+  "Here are some examples of a varied meal:"
+ ],
+ "meal_1": [
+  "Fish cakes with potatoes and carrot salad."
+ ],
+ "meal_2": [
+  "Pasta with meat sauce and a big salad."
+ ],
+ "meal_3": [
+  "Chicken curry with rice and broccoli."
+ ],
+ "meal_4": [
+  "Rye bread with egg, cucumber and bell pepper."
+ ],
+ "meal_5": [
+  "Lentil soup with bread."
+ ],
+ "meal_6": [
+  "Salmon with potatoes and green peas."
+ ],
+ "meal_7": [
+  "A stir-fry with vegetables, noodles and tofu."
+ ],
+ "meal_8": [
+  "Porridge with apple and a glass of milk."
+ ],
+ "tour_offer": [
+  "Shall we practise {topic}?"
+ ],
+ "tour_bye": [
+  "Good – now you know!"
+ ],
+ "qa_offer_tour": [
+  "Shall I go through it with a drawing?"
+ ],
+ "qa_varied_meal": [
+  "A varied meal has a bit of everything: half vegetables, a quarter bread, potatoes, rice or pasta, and a quarter meat, fish, eggs or beans. And water to drink."
+ ],
+ "qa_meal_example": [
+  "For example: {meal}"
+ ],
+ "qa_rich_in": [
+  "There's a lot of it in {foods}."
+ ],
+ "qa_compare": [
+  "It's {more} that has more {nutrient}."
+ ],
+ "qa_in_piece": [
+  "{piece} of {grams} grams has {in_piece} of {nutrient} – that's {in_100} in 100 grams."
+ ],
+ "qa_in_piece_energy": [
+  "{piece} of {grams} grams gives {in_piece} – that's {in_100} in 100 grams."
+ ],
+ "qa_in_100": [
+  "100 grams of {plain} has {in_100} of {nutrient}."
+ ],
+ "qa_in_100_energy": [
+  "100 grams of {plain} gives {in_100}."
+ ],
+ "qa_almost_none": [
+  "There's almost no {nutrient} in {plain}."
+ ],
+ "qa_what_in": [
+  "100 grams of {plain} has {kcal}, {protein} of protein, {carbohydrate} of carbohydrate, {fat} of fat and {fibre} of fibre."
+ ],
+ "qa_source_usda": [
+  "The numbers are from USDA's food database."
+ ],
+ "qa_vitamin_c": [
+  "Vitamin C helps the body stay well, heal cuts and take up iron."
+ ],
+ "qa_vitamin_d": [
+  "Vitamin D helps the body use calcium, so bones and teeth get strong. The sun makes vitamin D in your skin in summer."
+ ],
+ "qa_vitamin_a": [
+  "Vitamin A is good for the eyes – especially for seeing in the dark – and for the skin."
+ ],
+ "qa_vitamin_b12": [
+  "The body needs vitamin B12 for the blood and the nerves. It's found almost only in food from animals: meat, fish, eggs and milk."
+ ],
+ "qa_folate": [
+  "The body needs folate to make new cells and blood."
+ ],
+ "qa_calcium": [
+  "Calcium builds strong bones and teeth."
+ ],
+ "qa_iron": [
+  "Iron helps the blood carry oxygen around the body."
+ ],
+ "qa_salt": [
+  "Salt gives taste, and the body needs a little of it. A lot of salt isn't good for blood pressure."
+ ],
+ "qa_sugar": [
+  "Sugar gives quick energy but no vitamins. Fruit has sugar too, but with fibre and vitamins. And the germs in your mouth love sugar, so teeth can get holes."
+ ],
+ "qa_e_numbers": [
+  "E numbers are food additives approved in the EU – the E stands for Europe. Some are made in a factory, others are found in nature: E300 is vitamin C, and E330 is the acid from lemons. There are rules for how much may be used. Say an E number, and I'll tell you what it is."
+ ],
+ "qa_additives": [
+  "Additives are put in food to give it colour, keep it fresh, make it thick or give it taste. On the packet they're written as a name or an E number – and many are found in nature too."
+ ],
+ "qa_sweeteners": [
+  "Sweeteners taste sweet without being sugar. Some are made in a factory, like aspartame and sucralose, others come from plants, like stevia. They give almost no energy."
+ ],
+ "qa_e_known": [
+  "{code} is {name}: {what}"
+ ],
+ "qa_e_kind": [
+  "{code} is {name} – {kind}."
+ ],
+ "qa_e_more": [
+  "And {n} more."
+ ],
+ "e_kind_colour": [
+  "usually a colour that gives food its colour"
+ ],
+ "e_kind_preservative": [
+  "usually a preservative that keeps food fresh for longer"
+ ],
+ "e_kind_antioxidant": [
+  "usually an antioxidant or an acid that keeps food fresh and gives a sour taste"
+ ],
+ "e_kind_thickener": [
+  "usually a thickener, stabiliser or emulsifier that gives food the right texture"
+ ],
+ "e_kind_acidity": [
+  "usually an acid, a base or something against lumps"
+ ],
+ "e_kind_flavour": [
+  "usually a flavour enhancer"
+ ],
+ "e_kind_sweetener_glaze": [
+  "usually a sweetener, a glazing agent or a gas in the packet"
+ ],
+ "e_kind_other": [
+  "usually a changed starch or another helper"
+ ],
+ "e_e100": [
+  "a yellow colour from the spice turmeric."
+ ],
+ "e_e120": [
+  "a red colour made from small insects, cochineal."
+ ],
+ "e_e150a": [
+  "caramel colour – brown colour from heated sugar."
+ ],
+ "e_e160a": [
+  "an orange colour – the same thing that makes carrots orange."
+ ],
+ "e_e162": [
+  "a red colour from beetroot."
+ ],
+ "e_e170": [
+  "chalk – a white colour that also gives calcium."
+ ],
+ "e_e200": [
+  "a preservative that keeps mould away."
+ ],
+ "e_e202": [
+  "a preservative that keeps mould away."
+ ],
+ "e_e211": [
+  "a preservative used mostly in sour drinks and sauces."
+ ],
+ "e_e220": [
+  "a preservative used in wine and dried fruit."
+ ],
+ "e_e250": [
+  "used in cured meats and sausages – it keeps dangerous germs away and keeps the meat red."
+ ],
+ "e_e260": [
+  "the acid in vinegar."
+ ],
+ "e_e270": [
+  "an acid that is also made when milk turns into yoghurt."
+ ],
+ "e_e290": [
+  "carbon dioxide – the bubbles in fizzy drinks."
+ ],
+ "e_e300": [
+  "it's vitamin C. It keeps food fresh."
+ ],
+ "e_e306": [
+  "it's vitamin E. It keeps fats fresh."
+ ],
+ "e_e322": [
+  "something that makes fat and water mix – it's found in egg yolks and soya."
+ ],
+ "e_e330": [
+  "the acid from lemons. It gives a sour taste and keeps food fresh."
+ ],
+ "e_e334": [
+  "an acid from grapes."
+ ],
+ "e_e401": [
+  "a thickener from brown seaweed."
+ ],
+ "e_e406": [
+  "a jelly maker from red seaweed."
+ ],
+ "e_e407": [
+  "a thickener from red seaweed."
+ ],
+ "e_e410": [
+  "a thickener from the seeds of the carob tree."
+ ],
+ "e_e412": [
+  "a thickener from guar beans."
+ ],
+ "e_e415": [
+  "a thickener that bacteria make from sugar."
+ ],
+ "e_e422": [
+  "something that keeps food soft and moist."
+ ],
+ "e_e440": [
+  "a jelly maker from apples and citrus fruit – it makes jam set."
+ ],
+ "e_e471": [
+  "an emulsifier made from fat – it makes fat and water mix."
+ ],
+ "e_e500": [
+  "among them baking soda, which makes cakes rise."
+ ],
+ "e_e503": [
+  "baker's ammonia, which makes biscuits rise."
+ ],
+ "e_e621": [
+  "a flavour enhancer that gives umami – glutamate is found in tomatoes and cheese too."
+ ],
+ "e_e901": [
+  "beeswax, which makes sweets shiny."
+ ],
+ "e_e903": [
+  "wax from palm leaves, which makes sweets shiny."
+ ],
+ "e_e920": [
+  "something that makes dough easier to work with."
+ ],
+ "e_e950": [
+  "an artificial sweetener – much sweeter than sugar, with almost no energy."
+ ],
+ "e_e951": [
+  "an artificial sweetener – much sweeter than sugar, with almost no energy. It contains phenylalanine, and the packet must say so."
+ ],
+ "e_e954": [
+  "an artificial sweetener – much sweeter than sugar, with almost no energy."
+ ],
+ "e_e955": [
+  "an artificial sweetener – much sweeter than sugar, with almost no energy."
+ ],
+ "e_e960": [
+  "a sweetener from the stevia plant."
+ ],
+ "e_e965": [
+  "a sweetener, a kind of sugar alcohol. Eating a lot of it can upset the stomach."
+ ],
+ "e_e967": [
+  "a sweetener, a kind of sugar alcohol that is kind to teeth. Eating a lot of it can upset the stomach."
+ ],
+ "goal_a_varied_meal": [
+  "a varied meal"
+ ],
+ "goal_what_is_in_the_food": [
+  "what is in the food"
+ ],
+ "goal_vitamins_and_fibre": [
+  "vitamins and fibre"
+ ],
+ "goal_all_that_is_in_the_food": [
+  "all that is in the food"
+ ],
+ "write_q_food_group": [
+  "{food} → ?"
+ ],
+ "write_q_compare": [
+  "{nutrient}: {a} / {b}"
+ ],
+ "write_q_plate": [
+  "{on_plate} + ?"
+ ],
+ "write_q_convert": [
+  "{amount} = ? {unit}"
+ ],
+ "write_q_scale": [
+  "{have} {ingredient}: {base} → {people}"
+ ],
+ "write_q_scene": [
+  "What do you do?"
  ]
 }

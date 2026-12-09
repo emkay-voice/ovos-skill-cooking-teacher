@@ -1,0 +1,7770 @@
+{
+"source": "Wikidata (www.wikidata.org), property P628 (E number)",
+"license": "CC0 1.0",
+"additives": {
+"E100": {
+"wikidata": "Q312266",
+"kind": "colour",
+"names": {
+"en-us": "curcumin",
+"it-it": "curcumina",
+"ca-es": "curcumina",
+"de-de": "Curcumin",
+"es-es": "curcumina",
+"eu-es": "Kurkumina",
+"fr-fr": "curcumine",
+"nb-no": "kurkumin",
+"nl-nl": "curcumine",
+"pt-pt": "curcumina",
+"pt-br": "curcumina",
+"sv-se": "Kurkumin",
+"da-dk": "curcumin",
+"gl-es": "curcumina"
+}
+},
+"E101": {
+"wikidata": "Q130365",
+"kind": "colour",
+"names": {
+"en-us": "riboflavin",
+"it-it": "riboflavina",
+"de-de": "Riboflavin",
+"ca-es": "riboflavina",
+"es-es": "vitamina B2",
+"eu-es": "B2 bitamina",
+"fr-fr": "vitamine B2",
+"nl-nl": "riboflavine",
+"pt-pt": "riboflavina",
+"sv-se": "riboflavin",
+"nb-no": "riboflavin",
+"da-dk": "riboflavin",
+"gl-es": "vitamina B2",
+"pt-br": "riboflavina"
+}
+},
+"E101(iii)": {
+"wikidata": "Q130365",
+"kind": "colour",
+"names": {
+"en-us": "riboflavin",
+"it-it": "riboflavina",
+"de-de": "Riboflavin",
+"ca-es": "riboflavina",
+"es-es": "vitamina B2",
+"eu-es": "B2 bitamina",
+"fr-fr": "vitamine B2",
+"nl-nl": "riboflavine",
+"pt-pt": "riboflavina",
+"sv-se": "riboflavin",
+"nb-no": "riboflavin",
+"da-dk": "riboflavin",
+"gl-es": "vitamina B2",
+"pt-br": "riboflavina"
+}
+},
+"E101a": {
+"wikidata": "Q376061",
+"kind": "colour",
+"names": {
+"en-us": "flavin mononucleotide",
+"sv-se": "FMN",
+"ca-es": "mononucleòtid de flavina",
+"de-de": "Flavinmononukleotid",
+"es-es": "flavín mononucleótido",
+"fr-fr": "flavine mononucléotide",
+"gl-es": "Mononucleótido de flavina",
+"it-it": "flavina mononucleotide",
+"nl-nl": "riboflavine-5'-fosfaat",
+"pt-pt": "mononucleótido de flavina",
+"pt-br": "mononucletídio de flavina"
+}
+},
+"E102": {
+"wikidata": "Q407158",
+"kind": "colour",
+"names": {
+"ca-es": "Tartracina",
+"da-dk": "Tartrazin",
+"de-de": "Tartrazin",
+"en-us": "tartrazine",
+"es-es": "Tartracina",
+"eu-es": "Tartrazina",
+"fr-fr": "Tartrazine",
+"gl-es": "Tartrazina",
+"it-it": "Tartrazina",
+"nb-no": "Tartrazin",
+"nl-nl": "Tartrazine",
+"pt-pt": "tartrazina",
+"sv-se": "Tartrazin"
+}
+},
+"E103": {
+"wikidata": "Q418237",
+"kind": "colour",
+"names": {
+"en-us": "alkannin",
+"de-de": "Alkannin",
+"fr-fr": "Alkannine",
+"it-it": "alcannina",
+"nl-nl": "Alkannin",
+"sv-se": "Alkannin"
+}
+},
+"E104": {
+"wikidata": "Q420123",
+"kind": "colour",
+"names": {
+"en-us": "disodium 2-(1,3-dioxo-2,3-dihydro-1H-inden-2-yl)quinoline-6,8-disulfonate",
+"da-dk": "Quinolingult",
+"de-de": "Chinolingelb",
+"fr-fr": "jaune de quinoléine",
+"nl-nl": "chinolinegeel",
+"pt-pt": "amarelo de quinoleína",
+"sv-se": "Kinolingult",
+"es-es": "amarillo de quinoleína"
+}
+},
+"E105": {
+"wikidata": "Q996659",
+"kind": "colour",
+"names": {
+"de-de": "Acid Yellow 9",
+"en-us": "Fast Yellow AB",
+"es-es": "Amarillo rápido AB",
+"fr-fr": "jaune solide",
+"it-it": "Giallo rapido AB",
+"nl-nl": "Fast yellow AB",
+"pt-pt": "Amarelo sólido",
+"sv-se": "Syragult"
+}
+},
+"E106": {
+"wikidata": "Q1248985",
+"kind": "colour",
+"names": {
+"en-us": "riboflavin 5'-phosphate sodium",
+"fr-fr": "phosphate sodique de riboflavine"
+}
+},
+"E107": {
+"wikidata": "Q424528",
+"kind": "colour",
+"names": {
+"en-us": "Yellow 2G",
+"de-de": "Gelb 2G",
+"es-es": "Amarillo 2G",
+"fr-fr": "jaune 2G",
+"nl-nl": "Geel 2G",
+"sv-se": "Gul 2G"
+}
+},
+"E110": {
+"wikidata": "Q410095",
+"kind": "colour",
+"names": {
+"ca-es": "E110",
+"da-dk": "Sunset Yellow FCF",
+"de-de": "Gelborange S",
+"en-us": "sunset yellow FCF",
+"es-es": "Amarillo crepúsculo",
+"fr-fr": "jaune orangé S",
+"it-it": "Giallo arancio S",
+"nl-nl": "Zonnegeel FCF",
+"pt-pt": "Amarelo crepúsculo",
+"sv-se": "Para-orange"
+}
+},
+"E111": {
+"wikidata": "Q929052",
+"kind": "colour",
+"names": {
+"en-us": "food orange 2",
+"de-de": "Orange GGN",
+"es-es": "Naranja GGN",
+"fr-fr": "Orange GGN"
+}
+},
+"E120": {
+"wikidata": "Q320617",
+"kind": "colour",
+"names": {
+"da-dk": "karmin",
+"en-us": "carmine",
+"de-de": "Karmin",
+"it-it": "carminio",
+"fr-fr": "carmin",
+"es-es": "carmín",
+"nb-no": "karmin",
+"nl-nl": "karmijn",
+"pt-pt": "carmim",
+"sv-se": "Karmin",
+"ca-es": "Carmí",
+"eu-es": "Gorrimin",
+"pt-br": "Carmim",
+"gl-es": "carmín"
+}
+},
+"E121": {
+"wikidata": "Q2653981",
+"kind": "colour",
+"names": {
+"de-de": "Solvent Red 80",
+"en-us": "Citrus Red 2",
+"es-es": "Rojo cítrico 2",
+"fr-fr": "rouge citrus n°2"
+}
+},
+"E122": {
+"wikidata": "Q409676",
+"kind": "colour",
+"names": {
+"da-dk": "Azorubin",
+"de-de": "Azorubin",
+"en-us": "carmoisine",
+"es-es": "Azorrubina",
+"eu-es": "Azorrubina",
+"fr-fr": "Azorubine",
+"it-it": "azorubina",
+"nl-nl": "Azorubine",
+"pt-pt": "Azorrubina",
+"sv-se": "Azorubin"
+}
+},
+"E123": {
+"wikidata": "Q421074",
+"kind": "colour",
+"names": {
+"es-es": "amaranto",
+"en-us": "amaranth",
+"de-de": "Amaranth",
+"pt-pt": "Amaranto",
+"sv-se": "Amarant",
+"fr-fr": "amarante",
+"nl-nl": "amarant",
+"da-dk": "Amaranth",
+"it-it": "Amaranto (colorante)",
+"nb-no": "amarant"
+}
+},
+"E124": {
+"wikidata": "Q384709",
+"kind": "colour",
+"names": {
+"de-de": "Cochenillerot A",
+"en-us": "ponceau 4R",
+"fr-fr": "ponceau 4R",
+"es-es": "ponceau 4R",
+"da-dk": "ponceau 4R",
+"it-it": "ponceau 4R",
+"nl-nl": "ponceau 4R",
+"pt-pt": "ponceau 4R",
+"sv-se": "nykockin",
+"eu-es": "ponceau 4R"
+}
+},
+"E125": {
+"wikidata": "Q934310",
+"kind": "colour",
+"names": {
+"en-us": "Scarlet GN",
+"de-de": "Food Red 2",
+"es-es": "Ponceau SX",
+"fr-fr": "écarlate GN"
+}
+},
+"E126": {
+"wikidata": "Q596946",
+"kind": "colour",
+"names": {
+"de-de": "Ponceau 6R",
+"en-us": "Ponceau 6R",
+"es-es": "Ponceau 6R",
+"fr-fr": "Ponceau 6R",
+"nl-nl": "Ponceau 6R"
+}
+},
+"E127": {
+"wikidata": "Q420101",
+"kind": "colour",
+"names": {
+"ca-es": "eritrosina",
+"de-de": "Erythrosin (freie Säure)",
+"en-us": "erythrosine",
+"es-es": "Eritrosina",
+"fr-fr": "érythrosine",
+"it-it": "eritrosina",
+"nl-nl": "erythrosine",
+"pt-pt": "Eritrosina",
+"sv-se": "Erytrosin",
+"da-dk": "erythrosin"
+}
+},
+"E128": {
+"wikidata": "Q417819",
+"kind": "colour",
+"names": {
+"de-de": "Acid Red 1",
+"en-us": "Red 2G",
+"es-es": "Rojo 2G",
+"fr-fr": "rouge 2G",
+"nl-nl": "Rood 2G",
+"pt-pt": "Vermelho 2G",
+"sv-se": "Röd 2G"
+}
+},
+"E129": {
+"wikidata": "Q419895",
+"kind": "colour",
+"names": {
+"de-de": "Allurarot AC",
+"en-us": "Allura Red AC",
+"es-es": "rojo allura AC",
+"fr-fr": "rouge allura AC",
+"nl-nl": "allura rood AC",
+"pt-pt": "vermelho allura AC",
+"sv-se": "allurarött AC",
+"nb-no": "Allurarødt AC"
+}
+},
+"E130": {
+"wikidata": "Q185929",
+"kind": "colour",
+"names": {
+"en-us": "indanthrene",
+"de-de": "Indanthron",
+"eu-es": "indantreno",
+"fr-fr": "bleu d'indanthrène",
+"nb-no": "indantren",
+"nl-nl": "indantreen",
+"sv-se": "indantron"
+}
+},
+"E131": {
+"wikidata": "Q420087",
+"kind": "colour",
+"names": {
+"it-it": "Blu Patentato V",
+"nl-nl": "Patentblauw V",
+"pt-pt": "Azul patenteado v",
+"sv-se": "Patentblått V",
+"de-de": "Acid Blue 3",
+"da-dk": "Patent blue v",
+"en-us": "Patent Blue V",
+"es-es": "Azul patentado V",
+"fr-fr": "bleu patenté V"
+}
+},
+"E132": {
+"wikidata": "Q410120",
+"kind": "colour",
+"names": {
+"en-us": "indigotindisulfonate sodium",
+"de-de": "Indigokarmin",
+"es-es": "Carmín de índigo",
+"eu-es": "Indigo-karmin",
+"fr-fr": "carmin d'indigo",
+"it-it": "indigotina",
+"nb-no": "Indigokarmin",
+"nl-nl": "indigokarmijn",
+"pt-pt": "Índigo-carmim",
+"sv-se": "Indigokarmin"
+}
+},
+"E133": {
+"wikidata": "Q420093",
+"kind": "colour",
+"names": {
+"da-dk": "Brilliant blue FCF",
+"de-de": "Brillantblau FCF",
+"en-us": "brilliant blue FCF",
+"es-es": "Azul brillante FCP",
+"fr-fr": "bleu brillant FCF",
+"it-it": "Blu Brillante FCF",
+"nl-nl": "Briljantblauw FCF",
+"pt-pt": "Azul brilhante FCF",
+"sv-se": "Briljantblått FCF"
+}
+},
+"E140": {
+"wikidata": "Q43177",
+"kind": "colour",
+"names": {
+"en-us": "chlorophyll",
+"nb-no": "klorofyll",
+"it-it": "clorofilla",
+"es-es": "clorofila",
+"fr-fr": "chlorophylle",
+"de-de": "Chlorophylle",
+"ca-es": "clorofil·la",
+"da-dk": "Klorofyl",
+"eu-es": "Klorofila",
+"nl-nl": "bladgroen",
+"pt-pt": "Clorofila",
+"sv-se": "klorofyll",
+"gl-es": "clorofila"
+}
+},
+"E140(ii)": {
+"wikidata": "Q59543147",
+"kind": "colour",
+"names": {
+"en-us": "chlorophyllin copper complexes, potassium and sodium salts"
+}
+},
+"E141": {
+"wikidata": "Q1792828",
+"kind": "colour",
+"names": {
+"de-de": "Kupferhaltige Komplexe der Chlorophylle und Chlorophylline",
+"en-us": "copper-containing complexes of chlorophylls and chlorophyllins"
+}
+},
+"E141(i)": {
+"wikidata": "Q18967203",
+"kind": "colour",
+"names": {
+"da-dk": "Chlorophyll-kobber-kompleks",
+"de-de": "Kupferkomplexe der chlorophylle",
+"en-us": "copper complexes of chlorophylls",
+"es-es": "Complejos cúpricos de clorofilas",
+"fr-fr": "Complexes cuivriques de chlorophylles",
+"it-it": "Complessi rameici delle clorofille",
+"nl-nl": "Kopercomplexen van chlorophyllen",
+"pt-pt": "Complexos cúpricos de clorofilas",
+"sv-se": "Kopparkomplex av klorofyller"
+}
+},
+"E142": {
+"wikidata": "Q420143",
+"kind": "colour",
+"names": {
+"en-us": "Green S",
+"da-dk": "Green s",
+"de-de": "Grün S",
+"es-es": "Verde S",
+"fr-fr": "vert S",
+"it-it": "Verde S",
+"nl-nl": "Briljantzuurgroen BS",
+"pt-pt": "Verde S",
+"sv-se": "Grön S"
+}
+},
+"E143": {
+"wikidata": "Q898299",
+"kind": "colour",
+"names": {
+"en-us": "Fast Green FCF",
+"de-de": "Fast Green FCF",
+"es-es": "Verde rápido FCF",
+"fr-fr": "vert solide FCF",
+"pt-pt": "Verde rápido",
+"pt-br": "Verde rápido"
+}
+},
+"E150": {
+"wikidata": "Q227816",
+"kind": "colour",
+"names": {
+"ca-es": "colorant de caramel",
+"de-de": "Zuckercouleur",
+"en-us": "caramel color",
+"es-es": "color caramelo",
+"fr-fr": "colorant caramel",
+"nb-no": "sukkerkulør",
+"nl-nl": "karamelkleurstof",
+"pt-pt": "corante de caramelo",
+"sv-se": "Sockerkulör",
+"da-dk": "madkulør"
+}
+},
+"E150a": {
+"wikidata": "Q51893364",
+"kind": "colour",
+"names": {
+"en-us": "plain caramel"
+}
+},
+"E150b": {
+"wikidata": "Q11735908",
+"kind": "colour",
+"names": {
+"da-dk": "Kaustisk sulfiteret karamel",
+"de-de": "Ätzsulfitkaramel",
+"en-us": "caustic sulphite caramel",
+"es-es": "caramelo de sulfito cáustico",
+"fr-fr": "Caramel de sulfite caustique",
+"it-it": "caustica caramello solfito",
+"nl-nl": "Alkali-sulfietkaramel",
+"pt-pt": "Caramelo sulfítico cáustico"
+}
+},
+"E150c": {
+"wikidata": "Q11735907",
+"kind": "colour",
+"names": {
+"da-dk": "Ammonieret karamel",
+"de-de": "Ammoniak-zuckerkulör",
+"en-us": "ammonia caramel",
+"es-es": "caramelo amónico",
+"fr-fr": "caramel ammoniacal",
+"it-it": "caramello ammoniacale",
+"nl-nl": "ammoniakkaramel",
+"pt-pt": "Caramelo de amónia"
+}
+},
+"E150d": {
+"wikidata": "Q13081740",
+"kind": "colour",
+"names": {
+"da-dk": "Ammonieret sulfiteret karamel",
+"de-de": "Ammoniumsulfit-Zuckerkulör",
+"en-us": "sulfite ammonia caramel",
+"es-es": "Caramelo de sulfito amónico",
+"fr-fr": "caramel au sulfite d'ammonium",
+"it-it": "caramello solfito-ammoniacale",
+"nl-nl": "sulfiet-ammoniakkaramel",
+"pt-pt": "Caramelo sulfítico de amónia"
+}
+},
+"E151": {
+"wikidata": "Q420079",
+"kind": "colour",
+"names": {
+"en-us": "Brilliant Black BN",
+"de-de": "Brillantschwarz BN",
+"es-es": "Negro brillante BN",
+"fr-fr": "Noir brillant BN",
+"it-it": "Nero Brillante BN",
+"nl-nl": "Briljantzwart BN",
+"pt-pt": "Negro brilhante",
+"sv-se": "Briljantsvart BN"
+}
+},
+"E152": {
+"wikidata": "Q764245",
+"kind": "colour",
+"names": {
+"en-us": "carbon black",
+"de-de": "Industrieruß",
+"ca-es": "negre de carbó",
+"da-dk": "carbon black",
+"es-es": "negro de carbón",
+"fr-fr": "noir de carbone",
+"it-it": "nero di carbone",
+"nb-no": "kjønrøk",
+"nl-nl": "carbon black",
+"sv-se": "kimrök",
+"eu-es": "karbono-beltz",
+"pt-pt": "negro de carbono"
+}
+},
+"E153": {
+"wikidata": "Q59557415",
+"kind": "colour",
+"names": {
+"es-es": "Carbón vegetal",
+"it-it": "carbone vegetale",
+"pt-pt": "Carvão vegetal",
+"da-dk": "Vegetabilsk kul",
+"de-de": "Pflanzenkohle",
+"en-us": "vegetable carbon",
+"fr-fr": "charbon végétal",
+"nl-nl": "plantaardige koolstof",
+"sv-se": "Vegetabiliskt kol"
+}
+},
+"E154": {
+"wikidata": "Q425437",
+"kind": "colour",
+"names": {
+"de-de": "Braun FK",
+"en-us": "brown FK",
+"es-es": "Marrón FK",
+"fr-fr": "Brun FK",
+"sv-se": "Brun FK"
+}
+},
+"E155": {
+"wikidata": "Q424541",
+"kind": "colour",
+"names": {
+"de-de": "Braun HT",
+"en-us": "Brown HT",
+"es-es": "Marrón HT",
+"fr-fr": "Brun HT",
+"it-it": "Marrone HT",
+"nl-nl": "Brown HT",
+"sv-se": "Brun HT"
+}
+},
+"E160a": {
+"wikidata": "Q306135",
+"kind": "colour",
+"names": {
+"en-us": "β-carotene",
+"ca-es": "beta-carotè",
+"da-dk": "Betakaroten",
+"de-de": "β-Carotin",
+"es-es": "beta-caroteno",
+"eu-es": "Beta-karoteno",
+"fr-fr": "bêta-carotène",
+"gl-es": "Beta-caroteno",
+"it-it": "beta-carotene",
+"nl-nl": "bètacaroteen",
+"pt-pt": "Betacaroteno",
+"sv-se": "Betakaroten"
+}
+},
+"E160b": {
+"wikidata": "Q425902",
+"kind": "colour",
+"names": {
+"en-us": "annatto",
+"es-es": "achiote",
+"pt-pt": "anato",
+"de-de": "Annatto",
+"ca-es": "Annato",
+"fr-fr": "annatto",
+"it-it": "annatto",
+"nl-nl": "annatto",
+"pt-br": "colorau",
+"sv-se": "annatto"
+}
+},
+"E160c": {
+"wikidata": "Q425431",
+"kind": "colour",
+"names": {
+"en-us": "capsanthin",
+"de-de": "Capsanthin",
+"es-es": "Capsantina",
+"fr-fr": "capsanthine",
+"it-it": "capsantina",
+"nl-nl": "capsanthine",
+"sv-se": "Paprikaextrakt"
+}
+},
+"E160c(i)": {
+"wikidata": "Q425431",
+"kind": "colour",
+"names": {
+"en-us": "capsanthin",
+"de-de": "Capsanthin",
+"es-es": "Capsantina",
+"fr-fr": "capsanthine",
+"it-it": "capsantina",
+"nl-nl": "capsanthine",
+"sv-se": "Paprikaextrakt"
+}
+},
+"E160c(ii)": {
+"wikidata": "Q15633290",
+"kind": "colour",
+"names": {
+"en-us": "capsorubin",
+"de-de": "Capsorubin",
+"fr-fr": "Capsorubine",
+"it-it": "capsorubina",
+"nl-nl": "Capsorubine"
+}
+},
+"E160d": {
+"wikidata": "Q208130",
+"kind": "colour",
+"names": {
+"en-us": "lycopene",
+"it-it": "licopene",
+"ca-es": "licopè",
+"de-de": "Lycopin",
+"es-es": "Licopeno",
+"eu-es": "Likopeno",
+"fr-fr": "lycopène",
+"gl-es": "Licopeno",
+"nb-no": "lykopen",
+"nl-nl": "lycopeen",
+"pt-pt": "licopeno",
+"pt-br": "Licopeno",
+"sv-se": "lykopen"
+}
+},
+"E160e": {
+"wikidata": "Q274972",
+"kind": "colour",
+"names": {
+"sv-se": "Beta-apo-8'-karotenal",
+"pt-pt": "Apocarotenal",
+"en-us": "apocarotenal",
+"de-de": "8′-Apo-β-caroten-8′-al",
+"es-es": "Apocarotenal",
+"fr-fr": "Apocaroténal",
+"gl-es": "Apocarotenal",
+"nl-nl": "Apocarotenal"
+}
+},
+"E160f": {
+"wikidata": "Q423869",
+"kind": "colour",
+"names": {
+"en-us": "Food orange 7",
+"de-de": "β-Apo-8′-carotinsäureethylester",
+"sv-se": "Beta-apo-8'-karotensyraetylester"
+}
+},
+"E161a": {
+"wikidata": "Q605574",
+"kind": "colour",
+"names": {
+"en-us": "flavoxanthin",
+"de-de": "Flavoxanthin",
+"es-es": "Flavoxantina",
+"fr-fr": "flavoxanthin",
+"gl-es": "Flavoxantina",
+"nl-nl": "flavoxanthine"
+}
+},
+"E161b": {
+"wikidata": "Q422067",
+"kind": "colour",
+"names": {
+"en-us": "lutein",
+"de-de": "Lutein",
+"eu-es": "Luteina",
+"ca-es": "luteïna",
+"da-dk": "Lutein",
+"es-es": "luteína",
+"fr-fr": "lutéine",
+"gl-es": "Luteína",
+"it-it": "luteina",
+"nb-no": "Lutein",
+"nl-nl": "luteïne",
+"pt-pt": "luteína",
+"pt-br": "(±)-luteína",
+"sv-se": "Lutein"
+}
+},
+"E161c": {
+"wikidata": "Q392062",
+"kind": "colour",
+"names": {
+"en-us": "cryptoxanthin",
+"ca-es": "criptoxantina",
+"de-de": "β-Cryptoxanthin",
+"es-es": "criptoxantina",
+"eu-es": "Kriptoxantina",
+"fr-fr": "Cryptoxanthine",
+"gl-es": "Criptoxantina",
+"it-it": "criptoxantina",
+"nl-nl": "Kryptoxanthine",
+"pt-pt": "criptoxantina",
+"pt-br": "Criptoxantina",
+"sv-se": "kryptoxantin"
+}
+},
+"E161d": {
+"wikidata": "Q2063702",
+"kind": "colour",
+"names": {
+"en-us": "rubixanthin",
+"de-de": "Rubixanthin",
+"es-es": "Rubixantina",
+"fr-fr": "Rubixanthine",
+"it-it": "Rubixantina",
+"nl-nl": "Rubixanthine"
+}
+},
+"E161e": {
+"wikidata": "Q607883",
+"kind": "colour",
+"names": {
+"en-us": "violaxanthin",
+"ca-es": "violaxantina",
+"de-de": "Violaxanthin",
+"es-es": "Violaxantina",
+"eu-es": "Biolaxantina",
+"fr-fr": "Violaxanthine",
+"gl-es": "Violaxantina",
+"it-it": "Violaxantina",
+"nl-nl": "Violaxanthine",
+"sv-se": "Violaxantin"
+}
+},
+"E161f": {
+"wikidata": "Q2479965",
+"kind": "colour",
+"names": {
+"en-us": "rhodoxanthin",
+"de-de": "Rhodoxanthin",
+"es-es": "Rodoxantina",
+"eu-es": "Errodoxantina",
+"fr-fr": "Rhodoxanthine",
+"nl-nl": "Rhodoxanthine"
+}
+},
+"E161g": {
+"wikidata": "Q385657",
+"kind": "colour",
+"names": {
+"de-de": "Canthaxanthin",
+"en-us": "canthaxanthin",
+"es-es": "cantaxantina",
+"eu-es": "Kantaxantina",
+"fr-fr": "Canthaxanthine",
+"gl-es": "Cantaxantina",
+"nb-no": "kantaxantin",
+"nl-nl": "Canthaxantine",
+"pt-pt": "Cantaxantina",
+"sv-se": "kantaxantin"
+}
+},
+"E161h": {
+"wikidata": "Q169337",
+"kind": "colour",
+"names": {
+"en-us": "zeaxanthin",
+"de-de": "Zeaxanthin",
+"ca-es": "zeaxantina",
+"es-es": "zeaxantina",
+"eu-es": "Zeaxantina",
+"fr-fr": "Zéaxanthine",
+"gl-es": "Zeaxantina",
+"it-it": "Zeaxantina",
+"nb-no": "zeaxantin",
+"nl-nl": "Zeaxanthine",
+"pt-pt": "zeaxantina",
+"sv-se": "zeaxantin"
+}
+},
+"E161i": {
+"wikidata": "Q763802",
+"kind": "colour",
+"names": {
+"de-de": "Citranaxanthin",
+"en-us": "citranaxanthin",
+"fr-fr": "citranaxanthine",
+"gl-es": "Citranaxantina",
+"nl-nl": "citranaxanthine"
+}
+},
+"E161j": {
+"wikidata": "Q413740",
+"kind": "colour",
+"names": {
+"da-dk": "Astaxanthin",
+"de-de": "Astaxanthin",
+"es-es": "astaxantina",
+"eu-es": "Astaxantina",
+"fr-fr": "Astaxanthine",
+"it-it": "astaxantina",
+"nb-no": "astaxantin",
+"nl-nl": "astaxanthine",
+"pt-pt": "astaxantina",
+"sv-se": "astaxantin",
+"en-us": "astaxanthin"
+}
+},
+"E162": {
+"wikidata": "Q420138",
+"kind": "colour",
+"names": {
+"de-de": "Betanin",
+"eu-es": "Betanina",
+"fr-fr": "Bétanine",
+"gl-es": "Betanina",
+"it-it": "betanina",
+"nl-nl": "Betanine",
+"pt-pt": "Betanina",
+"es-es": "betanina",
+"en-us": "betanin",
+"nb-no": "betanin",
+"sv-se": "betanin"
+}
+},
+"E163": {
+"wikidata": "Q262547",
+"kind": "colour",
+"names": {
+"nb-no": "antocyanin",
+"nl-nl": "anthocyaan",
+"pt-pt": "antocianina",
+"sv-se": "Antocyanin",
+"ca-es": "Antocianina",
+"da-dk": "antocyanin",
+"de-de": "Anthocyane",
+"en-us": "anthocyanins",
+"es-es": "antocianina",
+"eu-es": "Antozianina",
+"fr-fr": "anthocyane",
+"gl-es": "Antocianina",
+"it-it": "Antociano"
+}
+},
+"E163a": {
+"wikidata": "Q417606",
+"kind": "colour",
+"names": {
+"en-us": "cyanidin cation",
+"de-de": "Cyanidin",
+"es-es": "Cianidina",
+"fr-fr": "cyanidine",
+"it-it": "cianidina",
+"nl-nl": "cyanidine",
+"pt-pt": "cianidina"
+}
+},
+"E163b": {
+"wikidata": "Q367258",
+"kind": "colour",
+"names": {
+"ca-es": "delfinidina",
+"de-de": "Delphinidin",
+"en-us": "delphinidin chloride",
+"es-es": "delfinidina",
+"fr-fr": "Delphinidine",
+"it-it": "delfinidina",
+"nb-no": "Delphinidin",
+"nl-nl": "Delphinidin",
+"pt-pt": "Delfinidina",
+"pt-br": "delfinidina"
+}
+},
+"E164": {
+"wikidata": "Q21693153",
+"kind": "colour",
+"names": {
+"en-us": "gardenia yellow",
+"fr-fr": "jaune de gardénia"
+}
+},
+"E165": {
+"wikidata": "Q29555359",
+"kind": "colour",
+"names": {
+"en-us": "gardenia blue",
+"fr-fr": "bleu de gardénia"
+}
+},
+"E170": {
+"wikidata": "Q23767",
+"kind": "colour",
+"names": {
+"en-us": "calcium carbonate",
+"nb-no": "kalsiumkarbonat",
+"ca-es": "carbonat de calci",
+"da-dk": "calciumcarbonat",
+"de-de": "Calciumcarbonat",
+"es-es": "carbonato de calcio",
+"eu-es": "kaltzio karbonato",
+"fr-fr": "carbonate de calcium",
+"it-it": "carbonato di calcio",
+"nl-nl": "calciumcarbonaat",
+"pt-pt": "carbonato de cálcio",
+"sv-se": "kalciumkarbonat",
+"gl-es": "carbonato de calcio",
+"pt-br": "carbonato de cálcio"
+}
+},
+"E171": {
+"wikidata": "Q193521",
+"kind": "colour",
+"names": {
+"en-us": "titanium dioxide",
+"nb-no": "titandioksid",
+"de-de": "Titan(IV)-oxid",
+"es-es": "óxido de titanio(IV)",
+"fr-fr": "dioxyde de titane",
+"it-it": "biossido di titanio",
+"nl-nl": "titanium(IV)oxide",
+"pt-pt": "dióxido de titânio",
+"sv-se": "titandioxid",
+"ca-es": "òxid de titani(IV)",
+"da-dk": "titandioxid",
+"eu-es": "titanio oxido"
+}
+},
+"E172": {
+"wikidata": "Q721849",
+"kind": "colour",
+"names": {
+"de-de": "Eisenoxid",
+"en-us": "iron oxide",
+"pt-pt": "óxido de ferro",
+"es-es": "óxido de hierro",
+"ca-es": "òxids de ferro",
+"da-dk": "Jernoxid",
+"eu-es": "Burdin oxido",
+"fr-fr": "oxyde de fer",
+"gl-es": "Óxido de ferro",
+"it-it": "ossido di ferro",
+"nb-no": "Jernoksider",
+"nl-nl": "ijzeroxide",
+"pt-br": "Óxido de ferro",
+"sv-se": "järnoxid"
+}
+},
+"E172(i)": {
+"wikidata": "Q59542888",
+"kind": "colour",
+"names": {
+"en-us": "iron oxide, black"
+}
+},
+"E172(ii)": {
+"wikidata": "Q419170",
+"kind": "colour",
+"names": {
+"ca-es": "òxid de ferro(III)",
+"de-de": "Eisen(III)-oxid",
+"en-us": "iron(III) oxide",
+"es-es": "óxido férrico",
+"fr-fr": "oxyde de fer(III)",
+"it-it": "ossido ferrico",
+"nb-no": "Jern(III)oksid",
+"nl-nl": "ijzer(III)oxide",
+"pt-pt": "Óxido de ferro",
+"sv-se": "Järn(III)oxid"
+}
+},
+"E172(iii)": {
+"wikidata": "Q27277405",
+"kind": "colour",
+"names": {
+"en-us": "ferric oxide yellow",
+"de-de": "Eisenoxidgelb",
+"sv-se": "Järngult"
+}
+},
+"E173": {
+"wikidata": "Q663",
+"kind": "colour",
+"names": {
+"pt-br": "alumínio",
+"it-it": "alluminio",
+"en-us": "aluminium",
+"es-es": "aluminio",
+"fr-fr": "aluminium",
+"ca-es": "alumini",
+"da-dk": "aluminium",
+"sv-se": "aluminium",
+"pt-pt": "alumínio",
+"nb-no": "aluminium",
+"de-de": "Aluminium",
+"eu-es": "aluminio",
+"nl-nl": "aluminium",
+"gl-es": "aluminio"
+}
+},
+"E174": {
+"wikidata": "Q1090",
+"kind": "colour",
+"names": {
+"ca-es": "argent",
+"gl-es": "prata",
+"en-us": "silver",
+"de-de": "Silber",
+"fr-fr": "argent",
+"it-it": "argento",
+"nl-nl": "zilver",
+"es-es": "plata",
+"da-dk": "sølv",
+"sv-se": "silver",
+"nb-no": "sølv",
+"pt-pt": "prata",
+"eu-es": "zilar",
+"pt-br": "prata"
+}
+},
+"E175": {
+"wikidata": "Q897",
+"kind": "colour",
+"names": {
+"en-us": "gold",
+"de-de": "Gold",
+"it-it": "oro",
+"fr-fr": "or",
+"nl-nl": "goud",
+"es-es": "oro",
+"sv-se": "guld",
+"da-dk": "guld",
+"nb-no": "gull",
+"pt-pt": "ouro",
+"eu-es": "urre",
+"ca-es": "or",
+"gl-es": "ouro",
+"pt-br": "ouro"
+}
+},
+"E180": {
+"wikidata": "Q427230",
+"kind": "colour",
+"names": {
+"de-de": "Litholrubin B",
+"en-us": "Lithol Rubine B",
+"es-es": "Litol-rubina B",
+"fr-fr": "Lithol rubine B",
+"nl-nl": "Litholrubine B",
+"sv-se": "Litolrubin B"
+}
+},
+"E182": {
+"wikidata": "Q425645",
+"kind": "colour",
+"names": {
+"ca-es": "orceïna",
+"de-de": "Orcein",
+"en-us": "orcein",
+"es-es": "Orceína",
+"fr-fr": "Orcéine",
+"it-it": "orceina",
+"nl-nl": "Orcein"
+}
+},
+"E200": {
+"wikidata": "Q407131",
+"kind": "preservative",
+"names": {
+"en-us": "sorbic acid",
+"de-de": "Sorbinsäure",
+"ca-es": "àcid sòrbic",
+"da-dk": "Sorbinsyre",
+"es-es": "Ácido sórbico",
+"eu-es": "Azido sorbiko",
+"fr-fr": "acide sorbique",
+"it-it": "acido sorbico",
+"nb-no": "sorbinsyre",
+"nl-nl": "sorbinezuur",
+"pt-pt": "ácido sórbico",
+"sv-se": "Sorbinsyra"
+}
+},
+"E201": {
+"wikidata": "Q420152",
+"kind": "preservative",
+"names": {
+"en-us": "sodium sorbate",
+"de-de": "Natriumsorbat",
+"es-es": "Sorbato de sodio",
+"fr-fr": "Sorbate de sodium",
+"it-it": "Sorbato di sodio",
+"nl-nl": "natriumsorbaat"
+}
+},
+"E202": {
+"wikidata": "Q410744",
+"kind": "preservative",
+"names": {
+"en-us": "potassium sorbate",
+"ca-es": "sorbat de potassi",
+"de-de": "Kaliumsorbat",
+"es-es": "Sorbato de potasio",
+"fr-fr": "sorbate de potassium",
+"it-it": "Sorbato di potassio",
+"nl-nl": "Kaliumsorbaat",
+"pt-pt": "sorbato de potássio",
+"pt-br": "Sorbato de potássio",
+"sv-se": "Kaliumsorbat"
+}
+},
+"E203": {
+"wikidata": "Q425183",
+"kind": "preservative",
+"names": {
+"en-us": "calcium sorbate",
+"de-de": "Calciumsorbat",
+"nl-nl": "calcium sorbate",
+"es-es": "sorbato de calcio",
+"it-it": "sorbato di calcio",
+"fr-fr": "sorbate de calcium",
+"sv-se": "kalciumsorbat",
+"da-dk": "calciumsorbat",
+"pt-pt": "sorbato de cálcio"
+}
+},
+"E210": {
+"wikidata": "Q191700",
+"kind": "preservative",
+"names": {
+"en-us": "benzoic acid",
+"es-es": "ácido benzoico",
+"de-de": "Benzoesäure",
+"ca-es": "Àcid benzoic",
+"da-dk": "Benzoesyre",
+"eu-es": "Azido bentzoiko",
+"fr-fr": "acide benzoïque",
+"it-it": "acido benzoico",
+"nb-no": "Benzosyre",
+"nl-nl": "benzoëzuur",
+"pt-pt": "ácido benzoico",
+"sv-se": "Bensoesyra"
+}
+},
+"E211": {
+"wikidata": "Q423971",
+"kind": "preservative",
+"names": {
+"en-us": "sodium benzoate",
+"ca-es": "benzoat de sodi",
+"da-dk": "Natriumbenzoat",
+"de-de": "Natriumbenzoat",
+"es-es": "benzoato de sodio",
+"eu-es": "Sodio bentzoato",
+"fr-fr": "Benzoate de sodium",
+"it-it": "Benzoato di sodio",
+"nb-no": "Natriumbenzoat",
+"nl-nl": "Natriumbenzoaat",
+"pt-pt": "benzoato de sódio",
+"pt-br": "Benzoato de sódio",
+"sv-se": "natriumbensoat"
+}
+},
+"E212": {
+"wikidata": "Q413611",
+"kind": "preservative",
+"names": {
+"en-us": "potassium benzoate",
+"de-de": "Kaliumbenzoat",
+"es-es": "benzoato de potasio",
+"fr-fr": "benzoate de potassium",
+"it-it": "benzoato di potassio",
+"nb-no": "Kaliumbenzoat",
+"nl-nl": "kaliumbenzoaat",
+"pt-pt": "benzoato de potássio",
+"sv-se": "Kaliumbensoat"
+}
+},
+"E213": {
+"wikidata": "Q414509",
+"kind": "preservative",
+"names": {
+"en-us": "calcium benzoate",
+"ca-es": "Benzoat de calci",
+"de-de": "Calciumbenzoat",
+"es-es": "Benzoato de calcio",
+"fr-fr": "Benzoate de calcium",
+"it-it": "Benzoato di calcio",
+"nl-nl": "calciumbenzoaat",
+"pt-pt": "benzoato de cálcio",
+"sv-se": "Kalciumbensoat"
+}
+},
+"E214": {
+"wikidata": "Q229976",
+"kind": "preservative",
+"names": {
+"pt-pt": "etilparabeno",
+"sv-se": "Etylparaben",
+"en-us": "ethylparaben",
+"de-de": "4-Hydroxybenzoesäureethylester",
+"es-es": "Para-hidroxibenzoato de etilo",
+"fr-fr": "4-hydroxybenzoate d'éthyle",
+"it-it": "Etilparaben",
+"nl-nl": "Ethyl-p-hydroxybenzoaat"
+}
+},
+"E215": {
+"wikidata": "Q3963917",
+"kind": "preservative",
+"names": {
+"en-us": "ethylparaben sodium",
+"de-de": "Natrium-4-ethoxycarbonylphenolat",
+"it-it": "Sodio etilparaben",
+"nl-nl": "Sodio etilparaben"
+}
+},
+"E216": {
+"wikidata": "Q511627",
+"kind": "preservative",
+"names": {
+"it-it": "Propilparaben",
+"nl-nl": "Propylparaben",
+"pt-pt": "propilparabeno",
+"sv-se": "Propylparaben",
+"en-us": "propylparaben",
+"de-de": "4-Hydroxybenzoesäurepropylester",
+"es-es": "Propil parahidroxibenzoato",
+"fr-fr": "4-hydroxybenzoate de propyle"
+}
+},
+"E217": {
+"wikidata": "Q18967279",
+"kind": "preservative",
+"names": {
+"en-us": "sodium propyl para-hydroxybenzoate"
+}
+},
+"E218": {
+"wikidata": "Q229987",
+"kind": "preservative",
+"names": {
+"en-us": "methylparaben",
+"de-de": "4-Hydroxybenzoesäuremethylester",
+"es-es": "Metil p-hidroxibenzoato",
+"fr-fr": "4-hydroxybenzoate de méthyle",
+"it-it": "Metilparaben",
+"nl-nl": "methylparabeen",
+"pt-pt": "metilparabeno"
+}
+},
+"E219": {
+"wikidata": "Q3963920",
+"kind": "preservative",
+"names": {
+"en-us": "methylparaben sodium",
+"de-de": "Natrium-4-(methoxycarbonyl)phenolat",
+"it-it": "Sodio metilparaben",
+"nl-nl": "sodium methylparaben"
+}
+},
+"E220": {
+"wikidata": "Q5282",
+"kind": "preservative",
+"names": {
+"en-us": "sulfur dioxide",
+"da-dk": "svovldioxid",
+"nb-no": "svoveldioksid",
+"de-de": "Schwefeldioxid",
+"ca-es": "diòxid de sofre",
+"es-es": "dióxido de azufre",
+"eu-es": "Sufre dioxido",
+"fr-fr": "dioxyde de soufre",
+"gl-es": "dióxido de xofre",
+"it-it": "anidride solforosa",
+"nl-nl": "zwaveldioxide",
+"pt-pt": "dióxido de enxofre",
+"pt-br": "Dióxido de enxofre",
+"sv-se": "svaveldioxid"
+}
+},
+"E221": {
+"wikidata": "Q407806",
+"kind": "preservative",
+"names": {
+"ca-es": "sulfit de sodi",
+"da-dk": "natriumsulfit",
+"de-de": "Natriumsulfit",
+"fr-fr": "sulfite de sodium",
+"it-it": "solfito di sodio",
+"nl-nl": "natriumsulfiet",
+"pt-pt": "sulfito de sódio",
+"es-es": "sulfito de sodio",
+"sv-se": "natriumsulfit",
+"en-us": "sodium sulfite"
+}
+},
+"E222": {
+"wikidata": "Q407891",
+"kind": "preservative",
+"names": {
+"sv-se": "Natriumvätesulfit",
+"ca-es": "hidrogensulfit de sodi",
+"da-dk": "natriumdisulfit",
+"de-de": "Natriumhydrogensulfit",
+"en-us": "Sodium hydrogen sulfite",
+"es-es": "Hidrogenosulfito de sodio",
+"fr-fr": "bisulfite de sodium",
+"it-it": "Bisolfito di sodio",
+"nl-nl": "natriumwaterstofsulfiet",
+"pt-pt": "bissulfito de sódio"
+}
+},
+"E223": {
+"wikidata": "Q284549",
+"kind": "preservative",
+"names": {
+"da-dk": "Natriumdisulfit",
+"de-de": "Natriumdisulfit",
+"en-us": "sodium metabisulfite",
+"es-es": "Disulfito de sodio",
+"fr-fr": "Métabisulfite de sodium",
+"it-it": "metabisolfito di sodio",
+"nl-nl": "Natriummetabisulfiet",
+"pt-pt": "metabissulfito de sódio",
+"sv-se": "Natriumdisulfit"
+}
+},
+"E224": {
+"wikidata": "Q417881",
+"kind": "preservative",
+"names": {
+"en-us": "potassium metabisulfite",
+"ca-es": "Disulfit potàssic",
+"da-dk": "Kaliumdisulfit",
+"de-de": "Kaliumdisulfit",
+"es-es": "Metabisulfito de potasio",
+"fr-fr": "Métabisulfite de potassium",
+"it-it": "Metabisolfito di potassio",
+"nl-nl": "Kaliummetabisulfiet",
+"pt-pt": "metabissulfito de potassio",
+"sv-se": "Kaliumdisulfit"
+}
+},
+"E226": {
+"wikidata": "Q899410",
+"kind": "preservative",
+"names": {
+"en-us": "calcium sulfite",
+"ca-es": "sulfit de calci",
+"de-de": "Calciumsulfit",
+"es-es": "Sulfito de calcio",
+"it-it": "Solfito di calcio",
+"nl-nl": "Calciumsulfiet",
+"sv-se": "Kalciumsulfit"
+}
+},
+"E227": {
+"wikidata": "Q419619",
+"kind": "preservative",
+"names": {
+"en-us": "calcium bisulfite",
+"ca-es": "Hidrogensulfit de calci",
+"de-de": "Calciumhydrogensulfit",
+"es-es": "Sulfito ácido de calcio",
+"fr-fr": "bisulfite de calcium",
+"it-it": "Bisolfito di calcio",
+"nl-nl": "calciumwaterstofsulfiet"
+}
+},
+"E228": {
+"wikidata": "Q412524",
+"kind": "preservative",
+"names": {
+"en-us": "Potassium hydrogen sulfite",
+"de-de": "Kaliumhydrogensulfit",
+"es-es": "Sulfito ácido de potasio",
+"fr-fr": "bisulfite de potassium",
+"it-it": "Bisolfito di potassio",
+"nl-nl": "kaliumwaterstofsulfiet",
+"pt-pt": "bissulfito de potássio"
+}
+},
+"E230": {
+"wikidata": "Q410915",
+"kind": "preservative",
+"names": {
+"it-it": "bifenile",
+"nb-no": "Bifenyl",
+"nl-nl": "bifenyl",
+"pt-pt": "bifenilo",
+"sv-se": "difenyl",
+"en-us": "biphenyl",
+"de-de": "Biphenyl",
+"ca-es": "Bifenil",
+"es-es": "bifenilo",
+"eu-es": "Bifenilo",
+"fr-fr": "biphényle"
+}
+},
+"E231": {
+"wikidata": "Q209467",
+"kind": "preservative",
+"names": {
+"en-us": "2-phenylphenol",
+"de-de": "2-Phenylphenol",
+"es-es": "Orto-fenilfenol",
+"fr-fr": "2-phénylphénol",
+"it-it": "ortofenilfenolo",
+"nl-nl": "Bifenyl-2-ol",
+"sv-se": "Ortofenylfenol",
+"pt-pt": "ortofenilfenol"
+}
+},
+"E232": {
+"wikidata": "Q6581446",
+"kind": "preservative",
+"names": {
+"de-de": "Natrium-2-phenylphenolat",
+"en-us": "sodium ortho-phenylphenate",
+"es-es": "Orto-fenilfenato de sodio",
+"fr-fr": "Orthophénylphénate de sodium"
+}
+},
+"E234": {
+"wikidata": "Q415798",
+"kind": "preservative",
+"names": {
+"en-us": "nisin",
+"ca-es": "Nisina",
+"de-de": "Nisin",
+"es-es": "Nisina",
+"fr-fr": "Nisine",
+"it-it": "Nisina",
+"nb-no": "nisin",
+"nl-nl": "Nisine",
+"sv-se": "Nisin"
+}
+},
+"E235": {
+"wikidata": "Q248466",
+"kind": "preservative",
+"names": {
+"en-us": "natamycin",
+"ca-es": "Natamicina",
+"da-dk": "natamycin",
+"de-de": "Natamycin",
+"es-es": "Natamicina",
+"fr-fr": "natamycine",
+"gl-es": "Natamicina",
+"it-it": "Natamicina",
+"nl-nl": "natamycine",
+"pt-pt": "natamicina",
+"pt-br": "Natamicina",
+"sv-se": "Natamycin"
+}
+},
+"E236": {
+"wikidata": "Q161233",
+"kind": "preservative",
+"names": {
+"eu-es": "azido formiko",
+"fr-fr": "acide méthanoïque",
+"gl-es": "ácido fórmico",
+"it-it": "acido formico",
+"nb-no": "maursyre",
+"nl-nl": "mierenzuur",
+"pt-pt": "ácido metanoico",
+"pt-br": "ácido metanoico",
+"en-us": "formic acid",
+"da-dk": "myresyre",
+"es-es": "ácido fórmico",
+"sv-se": "myrsyra",
+"de-de": "Ameisensäure",
+"ca-es": "àcid fòrmic"
+}
+},
+"E237": {
+"wikidata": "Q409209",
+"kind": "preservative",
+"names": {
+"en-us": "sodium formate",
+"de-de": "Natriumformiat",
+"es-es": "Formiato de sodio",
+"fr-fr": "formiate de sodium",
+"it-it": "Formiato di sodio",
+"nl-nl": "natriumformiaat",
+"pt-pt": "formato de sódio",
+"sv-se": "Natriumformiat"
+}
+},
+"E238": {
+"wikidata": "Q221123",
+"kind": "preservative",
+"names": {
+"en-us": "calcium formate",
+"de-de": "Calciumformiat",
+"es-es": "Formiato de calcio",
+"fr-fr": "Formiate de calcium",
+"it-it": "Formiato di calcio",
+"nl-nl": "calcium formate",
+"pt-pt": "Formato de cálcio"
+}
+},
+"E239": {
+"wikidata": "Q71969",
+"kind": "preservative",
+"names": {
+"en-us": "methenamine",
+"pt-br": "hexametilenotetramina",
+"ca-es": "hexametilenotetramina",
+"da-dk": "hexamethylentetramin",
+"de-de": "Urotropin",
+"es-es": "hexametilentetramina",
+"eu-es": "Hexametilentetramina",
+"fr-fr": "méthénamine",
+"it-it": "esametilentetrammina",
+"nb-no": "heksamin",
+"nl-nl": "hexamine",
+"pt-pt": "hexametilenotetramina",
+"sv-se": "hexametylentetramin"
+}
+},
+"E240": {
+"wikidata": "Q161210",
+"kind": "preservative",
+"names": {
+"en-us": "formaldehyde",
+"es-es": "formaldehído",
+"da-dk": "formaldehyd",
+"it-it": "formaldeide",
+"de-de": "Formaldehyd",
+"ca-es": "formaldehid",
+"eu-es": "formaldehido",
+"fr-fr": "méthanal",
+"gl-es": "Formaldehido",
+"nb-no": "formaldehyd",
+"nl-nl": "formaldehyde",
+"pt-pt": "metanal",
+"pt-br": "metanal",
+"sv-se": "Formaldehyd"
+}
+},
+"E242": {
+"wikidata": "Q416985",
+"kind": "preservative",
+"names": {
+"de-de": "Dimethyldicarbonat",
+"es-es": "Dicarbonato de dimetilo",
+"fr-fr": "Dicarbonate de diméthyle",
+"it-it": "Dimetildicarbonato",
+"nl-nl": "Dimethyldicarbonaat",
+"pt-pt": "dicarbonato de dimetila",
+"sv-se": "Dimetyldikarbonat",
+"eu-es": "Dimetil dikarbonato",
+"en-us": "dimethyl dicarbonate",
+"da-dk": "Dimethyldicarbonat"
+}
+},
+"E243": {
+"wikidata": "Q27276710",
+"kind": "preservative",
+"names": {
+"en-us": "ethyl lauroyl arginate",
+"de-de": "Ethyllaurylarginat"
+}
+},
+"E249": {
+"wikidata": "Q409179",
+"kind": "preservative",
+"names": {
+"en-us": "potassium nitrite",
+"ca-es": "nitrit de potassi",
+"de-de": "Kaliumnitrit",
+"pt-pt": "nitrito de potássio",
+"sv-se": "kaliumnitrit",
+"es-es": "nitrito de potasio",
+"fr-fr": "nitrite de potassium",
+"it-it": "nitrito di potassio",
+"nl-nl": "kaliumnitriet"
+}
+},
+"E250": {
+"wikidata": "Q339975",
+"kind": "preservative",
+"names": {
+"en-us": "sodium nitrite",
+"da-dk": "natriumnitrit",
+"ca-es": "nitrit de sodi",
+"de-de": "Natriumnitrit",
+"es-es": "nitrito de sodio",
+"fr-fr": "nitrite de sodium",
+"it-it": "nitrito di sodio",
+"nl-nl": "natriumnitriet",
+"eu-es": "sodio nitrito",
+"nb-no": "natriumnitritt",
+"pt-pt": "nitrito de sódio",
+"sv-se": "natriumnitrit"
+}
+},
+"E251": {
+"wikidata": "Q184373",
+"kind": "preservative",
+"names": {
+"en-us": "sodium nitrate",
+"de-de": "Natriumnitrat",
+"ca-es": "nitrat de sodi",
+"da-dk": "natriumnitrat",
+"es-es": "nitrato de sodio",
+"eu-es": "Txileko nitrato",
+"fr-fr": "nitrate de sodium",
+"it-it": "nitrato di sodio",
+"nb-no": "natriumnitrat",
+"nl-nl": "natriumnitraat",
+"pt-pt": "nitrato de sódio",
+"sv-se": "chilesalpeter",
+"gl-es": "nitrato de sodio"
+}
+},
+"E252": {
+"wikidata": "Q177836",
+"kind": "preservative",
+"names": {
+"en-us": "potassium nitrate",
+"da-dk": "kaliumnitrat",
+"nb-no": "kaliumnitrat",
+"de-de": "Kaliumnitrat",
+"ca-es": "nitrat de potassi",
+"es-es": "nitrato de potasio",
+"eu-es": "Potasio nitrato",
+"fr-fr": "nitrate de potassium",
+"it-it": "nitrato di potassio",
+"nl-nl": "kaliumnitraat",
+"pt-pt": "nitrato de potássio",
+"pt-br": "Nitrato de potássio",
+"sv-se": "kaliumnitrat",
+"gl-es": "nitrato de potasio"
+}
+},
+"E260": {
+"wikidata": "Q47512",
+"kind": "preservative",
+"names": {
+"en-us": "acetic acid",
+"da-dk": "eddikesyre",
+"es-es": "ácido acético",
+"de-de": "Essigsäure",
+"fr-fr": "acide acétique",
+"nb-no": "eddiksyre",
+"ca-es": "àcid acètic",
+"eu-es": "azido azetiko",
+"it-it": "acido acetico",
+"nl-nl": "azijnzuur",
+"pt-pt": "ácido etanoico",
+"sv-se": "ättiksyra",
+"gl-es": "ácido acético"
+}
+},
+"E261": {
+"wikidata": "Q409199",
+"kind": "preservative",
+"names": {
+"en-us": "potassium acetate",
+"ca-es": "acetat de potassi",
+"da-dk": "Kaliumacetat",
+"de-de": "Kaliumacetat",
+"es-es": "Acetato de potasio",
+"fr-fr": "acétate de potassium",
+"it-it": "acetato di potassio",
+"nb-no": "kaliumacetat",
+"nl-nl": "kaliumacetaat",
+"pt-pt": "acetato de potássio",
+"sv-se": "Kaliumacetat",
+"eu-es": "Potasio azetato"
+}
+},
+"E262": {
+"wikidata": "Q339940",
+"kind": "preservative",
+"names": {
+"en-us": "sodium acetate",
+"de-de": "Natriumacetat",
+"ca-es": "acetat de sodi",
+"da-dk": "natriumacetat",
+"es-es": "acetato de sodio",
+"eu-es": "sodio azetato",
+"fr-fr": "acétate de sodium",
+"it-it": "acetato di sodio",
+"nb-no": "Natriumacetat",
+"nl-nl": "natriumacetaat",
+"pt-pt": "acetato de sódio",
+"sv-se": "Natriumacetat"
+}
+},
+"E263": {
+"wikidata": "Q409251",
+"kind": "preservative",
+"names": {
+"en-us": "calcium acetate",
+"ca-es": "acetat de calci",
+"da-dk": "Calciumacetat",
+"de-de": "Calciumacetat",
+"es-es": "Acetato de calcio",
+"fr-fr": "acétate de calcium",
+"it-it": "acetato di calcio",
+"nb-no": "kalsiumacetat",
+"nl-nl": "calciumacetaat",
+"pt-pt": "acetato de cálcio",
+"sv-se": "Kalciumacetat",
+"eu-es": "Kaltzio azetato"
+}
+},
+"E265": {
+"wikidata": "Q920725",
+"kind": "preservative",
+"names": {
+"de-de": "Dehydracetsäure",
+"en-us": "dehydroacetic acid",
+"es-es": "Ácido dehidroacético",
+"fr-fr": "acide déhydroacétique"
+}
+},
+"E266": {
+"wikidata": "Q7553316",
+"kind": "preservative",
+"names": {
+"de-de": "Natrium-1-(3,4-dihydro-6-methyl-2,4-dioxo-2H-pyran-3-yliden)ethanolat",
+"en-us": "Sodium dehydroacetate",
+"fr-fr": "Déhydroacétate de sodium"
+}
+},
+"E267": {
+"wikidata": "Q130547560",
+"kind": "preservative",
+"names": {
+"en-us": "buffered vinegar",
+"nl-nl": "gebufferde azijn"
+}
+},
+"E270": {
+"wikidata": "Q161249",
+"kind": "preservative",
+"names": {
+"en-us": "DL-lactic acid",
+"da-dk": "mælkesyre",
+"es-es": "ácido láctico",
+"sv-se": "mjölksyra",
+"de-de": "Milchsäure",
+"nb-no": "melkesyre",
+"ca-es": "àcid làctic",
+"eu-es": "Azido laktiko",
+"fr-fr": "acide lactique",
+"gl-es": "Ácido láctico",
+"it-it": "acido lattico",
+"nl-nl": "Melkzuur",
+"pt-pt": "Ácido láctico",
+"pt-br": "ácido lático"
+}
+},
+"E280": {
+"wikidata": "Q422956",
+"kind": "preservative",
+"names": {
+"en-us": "propionic acid",
+"de-de": "Propionsäure",
+"ca-es": "àcid propanoic",
+"da-dk": "Propansyre",
+"es-es": "Ácido propanoico",
+"eu-es": "Azido propanoiko",
+"fr-fr": "acide propanoïque",
+"gl-es": "Ácido propiónico",
+"it-it": "acido propionico",
+"nb-no": "propansyre",
+"nl-nl": "propionzuur",
+"pt-pt": "ácido propanoico",
+"sv-se": "Propansyra"
+}
+},
+"E281": {
+"wikidata": "Q420130",
+"kind": "preservative",
+"names": {
+"en-us": "sodium propionate",
+"da-dk": "Natriumpropionat",
+"de-de": "Natriumpropionat",
+"es-es": "Propanoato de sodio",
+"fr-fr": "propionate de sodium",
+"it-it": "Propionato di sodio",
+"nb-no": "natriumpropionat",
+"nl-nl": "natriumpropionaat",
+"pt-pt": "propionato de sódio",
+"sv-se": "Natriumpropionat"
+}
+},
+"E282": {
+"wikidata": "Q417394",
+"kind": "preservative",
+"names": {
+"en-us": "calcium propionate",
+"ca-es": "Propanoat de calci",
+"da-dk": "Calciumpropionat",
+"de-de": "Calciumpropionat",
+"es-es": "Propanoato de calcio",
+"fr-fr": "Propanoate de calcium",
+"it-it": "propionato di calcio",
+"nl-nl": "Calciumpropionaat",
+"pt-pt": "propanoato de cálcio",
+"sv-se": "Kalciumpropionat"
+}
+},
+"E283": {
+"wikidata": "Q416435",
+"kind": "preservative",
+"names": {
+"en-us": "potassium propionate",
+"de-de": "Kaliumpropionat",
+"es-es": "Propanoato de potasio",
+"fr-fr": "Propanoate de potassium",
+"nl-nl": "Kaliumpropionaat",
+"pt-pt": "propionato de potássio"
+}
+},
+"E284": {
+"wikidata": "Q187045",
+"kind": "preservative",
+"names": {
+"en-us": "orthoboric acid",
+"nb-no": "borsyre",
+"es-es": "ácido bórico",
+"de-de": "Borsäure",
+"ca-es": "àcid bòric",
+"da-dk": "Borsyre",
+"eu-es": "Azido boriko",
+"fr-fr": "acide orthoborique",
+"it-it": "acido borico",
+"nl-nl": "boorzuur",
+"pt-pt": "ácido bórico",
+"sv-se": "borsyra"
+}
+},
+"E285": {
+"wikidata": "Q5319",
+"kind": "preservative",
+"names": {
+"en-us": "borax",
+"nb-no": "boraks",
+"da-dk": "boraks",
+"eu-es": "borax",
+"es-es": "bórax",
+"pt-br": "bórax",
+"ca-es": "bòrax",
+"fr-fr": "borax",
+"sv-se": "borax",
+"de-de": "Natriumtetraborat",
+"it-it": "borace",
+"nl-nl": "natriumtetraboraat",
+"pt-pt": "bórax",
+"gl-es": "bórax"
+}
+},
+"E290": {
+"wikidata": "Q1997",
+"kind": "preservative",
+"names": {
+"gl-es": "dióxido de carbono",
+"it-it": "anidride carbonica",
+"nl-nl": "koolstofdioxide",
+"pt-pt": "dióxido de carbono",
+"pt-br": "dióxido de carbono",
+"eu-es": "karbono dioxido",
+"en-us": "carbon dioxide",
+"da-dk": "kuldioxid",
+"sv-se": "koldioxid",
+"ca-es": "diòxid de carboni",
+"de-de": "Kohlenstoffdioxid",
+"fr-fr": "dioxyde de carbone",
+"es-es": "dióxido de carbono",
+"nb-no": "karbondioksid"
+}
+},
+"E296": {
+"wikidata": "Q190143",
+"kind": "preservative",
+"names": {
+"ca-es": "àcid màlic",
+"da-dk": "Æblesyre",
+"de-de": "DL-Äpfelsäure",
+"en-us": "DL-malic acid",
+"es-es": "ácido málico",
+"eu-es": "azido maliko",
+"fr-fr": "acide malique",
+"it-it": "acido malico",
+"nb-no": "Eplesyre",
+"nl-nl": "Appelzuur",
+"pt-pt": "ácido málico",
+"sv-se": "Äppelsyra"
+}
+},
+"E297": {
+"wikidata": "Q139857",
+"kind": "preservative",
+"names": {
+"en-us": "fumaric acid",
+"ca-es": "àcid fumàric",
+"da-dk": "Fumarsyre",
+"de-de": "Fumarsäure",
+"es-es": "Ácido fumárico",
+"eu-es": "azido fumariko",
+"fr-fr": "acide fumarique",
+"gl-es": "Ácido fumárico",
+"it-it": "acido fumarico",
+"nb-no": "fumarsyre",
+"nl-nl": "fumaarzuur",
+"pt-pt": "ácido fumárico",
+"sv-se": "Fumarsyra"
+}
+},
+"E300": {
+"wikidata": "Q193598",
+"kind": "antioxidant",
+"names": {
+"es-es": "ácido ascórbico",
+"sv-se": "askorbinsyra",
+"ca-es": "àcid ascòrbic",
+"da-dk": "ascorbinsyre",
+"de-de": "DL-Ascorbinsäure",
+"en-us": "DL-ascorbic acid",
+"fr-fr": "acide ascorbique",
+"it-it": "acido ascorbico",
+"nb-no": "DL-askorbinsyre",
+"nl-nl": "ascorbinezuur",
+"pt-pt": "ácido ascórbico",
+"pt-br": "ácido ascórbico"
+}
+},
+"E301": {
+"wikidata": "Q424551",
+"kind": "antioxidant",
+"names": {
+"en-us": "sodium ascorbate",
+"ca-es": "ascorbat sòdic",
+"da-dk": "Natriumascorbat",
+"de-de": "Natriumascorbat",
+"es-es": "ascorbato de sodio",
+"fr-fr": "ascorbate de sodium",
+"gl-es": "ascorbato de sodio",
+"it-it": "ascorbato di sodio",
+"nl-nl": "natriumascorbaat",
+"pt-pt": "ascorbato de sódio",
+"sv-se": "natriumaskorbat"
+}
+},
+"E302": {
+"wikidata": "Q283033",
+"kind": "antioxidant",
+"names": {
+"de-de": "Calciumascorbat",
+"en-us": "calcium ascorbate",
+"es-es": "Ascorbato de calcio",
+"fr-fr": "Ascorbate de calcium",
+"it-it": "ascorbato di calcio",
+"sv-se": "Kalciumaskorbat"
+}
+},
+"E303": {
+"wikidata": "Q2252299",
+"kind": "antioxidant",
+"names": {
+"de-de": "Kaliumascorbat",
+"en-us": "1-(5-isobutyl-1,2,4-oxadiazol-3-yl)-N-methyl-N-(quinolin-4-ylmethyl)methanamine",
+"es-es": "Ascorbato de potasio",
+"it-it": "Ascorbato di potassio",
+"nl-nl": "potassium ascorbate"
+}
+},
+"E304": {
+"wikidata": "Q424521",
+"kind": "antioxidant",
+"names": {
+"sv-se": "Askorbylpalmitat",
+"en-us": "ascorbyl palmitate",
+"ca-es": "Palmitat d'ascorbil",
+"da-dk": "Ascorbylpalmitat",
+"de-de": "Ascorbylpalmitat",
+"es-es": "Palmitato ascorbilo",
+"fr-fr": "Palmitate d'ascorbyle",
+"it-it": "Palmitato di ascorbile",
+"nl-nl": "Ascorbylpalmitaat",
+"pt-pt": "Palmitato de ascorbilo"
+}
+},
+"E305": {
+"wikidata": "Q286793",
+"kind": "antioxidant",
+"names": {
+"de-de": "Ascorbylstearat",
+"en-us": "ascorbyl stearate",
+"es-es": "Estearato ascorbilo",
+"fr-fr": "stéarate d'ascorbyle",
+"it-it": "Stearato di ascorbile",
+"nl-nl": "ascorbylstearaat"
+}
+},
+"E306": {
+"wikidata": "Q910277",
+"kind": "antioxidant",
+"names": {
+"it-it": "tocoferolo",
+"en-us": "tocopherol",
+"ca-es": "tocoferol",
+"de-de": "Tocopherol",
+"es-es": "tocoferol",
+"fr-fr": "tocophérol",
+"nl-nl": "tocopherol",
+"pt-pt": "tocoferol",
+"pt-br": "Tocoferol",
+"sv-se": "Alfatokoferol",
+"eu-es": "Tokoferol"
+}
+},
+"E307": {
+"wikidata": "Q158348",
+"kind": "antioxidant",
+"names": {
+"fr-fr": "D-alpha-tocophérol",
+"nl-nl": "D-alfa-tocoferol",
+"pt-pt": "D-alfa-tocoferol",
+"sv-se": "D-alfa-tokoferol",
+"es-es": "D-Alfa-Tocoferol",
+"pt-br": "D-α-tocoferol",
+"it-it": "d-Alfa-tocoferolo",
+"en-us": "RRR-alpha-tocopherol",
+"de-de": "D-α-Tocopherol"
+}
+},
+"E307a": {
+"wikidata": "Q158348",
+"kind": "antioxidant",
+"names": {
+"fr-fr": "D-alpha-tocophérol",
+"nl-nl": "D-alfa-tocoferol",
+"pt-pt": "D-alfa-tocoferol",
+"sv-se": "D-alfa-tokoferol",
+"es-es": "D-Alfa-Tocoferol",
+"pt-br": "D-α-tocoferol",
+"it-it": "d-Alfa-tocoferolo",
+"en-us": "RRR-alpha-tocopherol",
+"de-de": "D-α-Tocopherol"
+}
+},
+"E308": {
+"wikidata": "Q155753",
+"kind": "antioxidant",
+"names": {
+"de-de": "γ-Tocopherol",
+"fr-fr": "Gamma-tocophérol",
+"it-it": "gamma-tocoferolo",
+"en-us": "(+)-γ-tocopherol",
+"es-es": "gamma tocoferol",
+"nl-nl": "gamma-tocoferol",
+"pt-pt": "gamma-tocoferol",
+"sv-se": "gamma-tokoferol"
+}
+},
+"E309": {
+"wikidata": "Q155751",
+"kind": "antioxidant",
+"names": {
+"en-us": "δ-tocopherol",
+"de-de": "δ-Tocopherol",
+"fr-fr": "δ-tocophérol",
+"it-it": "delta-tocoferolo"
+}
+},
+"E310": {
+"wikidata": "Q608726",
+"kind": "antioxidant",
+"names": {
+"nb-no": "propylgallat",
+"nl-nl": "Propylgallaat",
+"en-us": "propyl gallate",
+"de-de": "Propylgallat",
+"es-es": "Galato de propilo",
+"fr-fr": "Gallate de propyle",
+"it-it": "Gallato di propile"
+}
+},
+"E311": {
+"wikidata": "Q2317929",
+"kind": "antioxidant",
+"names": {
+"en-us": "octyl gallate",
+"de-de": "Octylgallat",
+"es-es": "Galato de octilo",
+"fr-fr": "Gallate d'octyle",
+"nl-nl": "Octylgallaat"
+}
+},
+"E312": {
+"wikidata": "Q418209",
+"kind": "antioxidant",
+"names": {
+"en-us": "dodecyl gallate",
+"de-de": "Gallate",
+"es-es": "Galato de dodecilo",
+"fr-fr": "gallate de dodécyle",
+"nl-nl": "dodecylgallaat"
+}
+},
+"E313": {
+"wikidata": "Q4532976",
+"kind": "antioxidant",
+"names": {
+"en-us": "ethyl gallate",
+"de-de": "Ethylgallat",
+"es-es": "Galato de etilo",
+"fr-fr": "gallate d'éthyle"
+}
+},
+"E314": {
+"wikidata": "Q5618003",
+"kind": "antioxidant",
+"names": {
+"en-us": "gum guaicum",
+"fr-fr": "Résine de gaïac",
+"ca-es": "goma de guaiac"
+}
+},
+"E315": {
+"wikidata": "Q424531",
+"kind": "antioxidant",
+"names": {
+"en-us": "erythorbic acid",
+"ca-es": "àcid eritòrbic",
+"de-de": "Isoascorbinsäure",
+"es-es": "Ácido eritórbico",
+"fr-fr": "acide érythorbique",
+"it-it": "acido eritorbico",
+"nl-nl": "erythorbinezuur",
+"pt-pt": "ácido eritórbico",
+"sv-se": "Isoaskorbinsyra"
+}
+},
+"E316": {
+"wikidata": "Q417003",
+"kind": "antioxidant",
+"names": {
+"da-dk": "Natriumerythorbat",
+"de-de": "Natriumisoascorbat",
+"en-us": "sodium erythorbate",
+"es-es": "Eritorbato sódico",
+"fr-fr": "Érythorbate de sodium",
+"it-it": "eritorbato di sodio",
+"nl-nl": "Natriumerythorbaat",
+"pt-pt": "Eritorbato de sódio",
+"sv-se": "Natriumisoaskorbat"
+}
+},
+"E317": {
+"wikidata": "Q133968416",
+"kind": "antioxidant",
+"names": {
+"en-us": "Erythorbin acid"
+}
+},
+"E318": {
+"wikidata": "Q5018831",
+"kind": "antioxidant",
+"names": {
+"en-us": "calcium erythorbate",
+"fr-fr": "Erythorbate de calcium"
+}
+},
+"E319": {
+"wikidata": "Q662443",
+"kind": "antioxidant",
+"names": {
+"en-us": "tert-butylhydroquinone",
+"de-de": "2-tert-Butylhydrochinon",
+"es-es": "Terbutilhidroquinona",
+"fr-fr": "Tert-Butylhydroquinone",
+"it-it": "terz-butil-idrochinone",
+"nl-nl": "tert-butylhydrochinon"
+}
+},
+"E320": {
+"wikidata": "Q409401",
+"kind": "antioxidant",
+"names": {
+"nb-no": "BHA",
+"pt-pt": "BHA",
+"ca-es": "hidroxibutilanisol",
+"da-dk": "butylhydroxyanisol",
+"de-de": "Butylhydroxyanisol",
+"en-us": "butylated hydroxyanisole",
+"fr-fr": "hydroxyanisole butylé",
+"it-it": "butilidrossianisolo",
+"nl-nl": "butylhydroxyanisol",
+"es-es": "butilhidroxianisol",
+"sv-se": "butylhydroxianisol"
+}
+},
+"E321": {
+"wikidata": "Q221945",
+"kind": "antioxidant",
+"names": {
+"en-us": "butylated hydroxytoluene",
+"ca-es": "Butil-hidroxitoluè",
+"da-dk": "butylhydroxytoluen",
+"de-de": "Butylhydroxytoluol",
+"es-es": "Butilhidroxitolueno",
+"fr-fr": "hydroxytoluène butylé",
+"it-it": "butilidrossitoluene",
+"nb-no": "BHT",
+"nl-nl": "butylhydroxytolueen",
+"pt-pt": "BHT",
+"sv-se": "Butylhydroxitoluen"
+}
+},
+"E322": {
+"wikidata": "Q241595",
+"kind": "antioxidant",
+"names": {
+"da-dk": "lecitin",
+"it-it": "lecitina",
+"en-us": "lecithin",
+"ca-es": "lecitina",
+"de-de": "Lecithine",
+"es-es": "lecitina",
+"eu-es": "lezitina",
+"fr-fr": "lécithine",
+"gl-es": "lecitina",
+"nl-nl": "lecithine",
+"pt-pt": "lecitina",
+"sv-se": "lecitin"
+}
+},
+"E323": {
+"wikidata": "Q4770452",
+"kind": "antioxidant",
+"names": {
+"de-de": "Anoxomer",
+"en-us": "anoxomer",
+"es-es": "anoxómero",
+"fr-fr": "anoxomère",
+"it-it": "anossomero"
+}
+},
+"E324": {
+"wikidata": "Q1657816",
+"kind": "antioxidant",
+"names": {
+"en-us": "ethoxyquin",
+"de-de": "Ethoxyquin",
+"es-es": "Etoxiquina",
+"fr-fr": "éthoxyquine",
+"it-it": "etossichina",
+"nb-no": "etoksykin",
+"nl-nl": "Ethoxyquin",
+"pt-pt": "etoxiquina",
+"pt-br": "Etoxiquina",
+"sv-se": "Etoxikin"
+}
+},
+"E325": {
+"wikidata": "Q418235",
+"kind": "antioxidant",
+"names": {
+"en-us": "sodium lactate",
+"ca-es": "Lactat de sodi",
+"da-dk": "Natriumlactat",
+"de-de": "Natriumlactat",
+"es-es": "Lactato de sodio",
+"fr-fr": "lactate de sodium",
+"it-it": "lattato di sodio",
+"nl-nl": "natriumlactaat",
+"pt-pt": "lactato de sódio",
+"sv-se": "natriumlaktat"
+}
+},
+"E326": {
+"wikidata": "Q411342",
+"kind": "antioxidant",
+"names": {
+"da-dk": "kaliumlaktat",
+"de-de": "Kaliumlactat",
+"en-us": "potassium DL-lactate",
+"es-es": "Lactato de potasio",
+"fr-fr": "Lactate de potassium",
+"it-it": "lattato di potassio",
+"nl-nl": "kaliumlactaat",
+"pt-pt": "lactato de potássio",
+"sv-se": "kaliumlaktat"
+}
+},
+"E327": {
+"wikidata": "Q419693",
+"kind": "antioxidant",
+"names": {
+"ca-es": "lactat de calci",
+"da-dk": "kalciumlaktat",
+"de-de": "Calciumlactat",
+"en-us": "calcium DL-lactate",
+"es-es": "Lactato de calcio",
+"fr-fr": "lactate de calcium",
+"it-it": "Lattato di calcio",
+"nl-nl": "calciumlactaat",
+"pt-pt": "lactato de cálcio",
+"sv-se": "kalciumlaktat"
+}
+},
+"E328": {
+"wikidata": "Q663358",
+"kind": "antioxidant",
+"names": {
+"de-de": "Ammoniumlactat",
+"en-us": "ammonium DL-lactate",
+"it-it": "Ammonio lattato",
+"nl-nl": "Ammonium lactate",
+"pt-pt": "lactato de amônio"
+}
+},
+"E329": {
+"wikidata": "Q594836",
+"kind": "antioxidant",
+"names": {
+"de-de": "Magnesiumlactat",
+"en-us": "DL-magnesium lactate",
+"it-it": "lattato di magnesio"
+}
+},
+"E330": {
+"wikidata": "Q159683",
+"kind": "antioxidant",
+"names": {
+"gl-es": "ácido cítrico",
+"en-us": "citric acid",
+"sv-se": "citronsyra",
+"es-es": "ácido cítrico",
+"da-dk": "citronsyre",
+"ca-es": "àcid cítric",
+"de-de": "Citronensäure",
+"eu-es": "azido zitriko",
+"fr-fr": "acide citrique",
+"it-it": "acido citrico",
+"nb-no": "Sitronsyre",
+"nl-nl": "citroenzuur",
+"pt-pt": "ácido cítrico"
+}
+},
+"E331": {
+"wikidata": "Q102349762",
+"kind": "antioxidant",
+"names": {
+"en-us": "sodium citrate",
+"fr-fr": "citrate sodique",
+"nb-no": "Natriumsitrat",
+"nl-nl": "Natriumcitraat"
+}
+},
+"E331i": {
+"wikidata": "Q4179018",
+"kind": "antioxidant",
+"names": {
+"da-dk": "Mononatriumcitrat",
+"de-de": "Mononatriumcitrat",
+"en-us": "monosodium citrate",
+"es-es": "citrato monosódico",
+"fr-fr": "citrate monosodique",
+"it-it": "citrato monosodico",
+"nl-nl": "monosodium citrate",
+"pt-pt": "citrato monossódico",
+"sv-se": "Mononatriumcitrat"
+}
+},
+"E332": {
+"wikidata": "Q419921",
+"kind": "antioxidant",
+"names": {
+"ca-es": "citrat tripotàssic",
+"da-dk": "Trikaliumcitrat",
+"de-de": "Trikaliumcitrat",
+"en-us": "tripotassium citrate",
+"es-es": "Citrato tripotásico",
+"fr-fr": "Citrate tripotassique",
+"it-it": "Citrato di tripotassio",
+"nb-no": "Kaliumsitrat",
+"pt-pt": "Citrato tripotássico",
+"sv-se": "Trikaliumcitrat"
+}
+},
+"E332(i)": {
+"wikidata": "Q59543289",
+"kind": "antioxidant",
+"names": {
+"en-us": "potassium dihydrogen citrate"
+}
+},
+"E332(ii)": {
+"wikidata": "Q419921",
+"kind": "antioxidant",
+"names": {
+"ca-es": "citrat tripotàssic",
+"da-dk": "Trikaliumcitrat",
+"de-de": "Trikaliumcitrat",
+"en-us": "tripotassium citrate",
+"es-es": "Citrato tripotásico",
+"fr-fr": "Citrate tripotassique",
+"it-it": "Citrato di tripotassio",
+"nb-no": "Kaliumsitrat",
+"pt-pt": "Citrato tripotássico",
+"sv-se": "Trikaliumcitrat"
+}
+},
+"E333": {
+"wikidata": "Q420280",
+"kind": "antioxidant",
+"names": {
+"en-us": "calcium citrate",
+"da-dk": "Tricalciumcitrat",
+"de-de": "Calciumcitrat",
+"es-es": "citrato de calcio",
+"fr-fr": "citrate tricalcique",
+"it-it": "Citrato di calcio",
+"nl-nl": "tricalciumcitraat",
+"pt-pt": "citrato de cálcio",
+"sv-se": "Trikalciumcitrat"
+}
+},
+"E333i": {
+"wikidata": "Q482498",
+"kind": "antioxidant",
+"names": {
+"da-dk": "Monocalciumcitrat",
+"de-de": "Monocalciumcitrat",
+"en-us": "monocalcium citrate",
+"es-es": "Citrato monocálcico",
+"fr-fr": "Citrate monocalcique",
+"it-it": "Citrato monocalcico",
+"nl-nl": "Monocalciumcitraat",
+"pt-pt": "Citrato monocálcico",
+"sv-se": "Monokalciumcitrat"
+}
+},
+"E334": {
+"wikidata": "Q194322",
+"kind": "antioxidant",
+"names": {
+"en-us": "tartaric acid",
+"es-es": "ácido tartárico",
+"de-de": "Weinsäure",
+"ca-es": "àcid tàrtric",
+"da-dk": "Vinsyre",
+"eu-es": "Azido tartariko",
+"fr-fr": "acide tartrique",
+"gl-es": "Ácido tartárico",
+"it-it": "acido tartarico",
+"nl-nl": "wijnsteenzuur",
+"pt-pt": "ácido tartárico",
+"sv-se": "Vinsyra"
+}
+},
+"E335": {
+"wikidata": "Q58641683",
+"kind": "antioxidant",
+"names": {
+"en-us": "sodium tartrates"
+}
+},
+"E336": {
+"wikidata": "Q18745",
+"kind": "antioxidant",
+"names": {
+"da-dk": "Vinsten",
+"ca-es": "bitartrat de potassi",
+"de-de": "Kaliumhydrogentartrat",
+"en-us": "potassium hydrogen tartrate",
+"es-es": "hidrogenotartrato de potasio",
+"fr-fr": "Hydrogénotartrate de potassium",
+"it-it": "bitartrato di potassio",
+"nb-no": "Kaliumhydrogentartrat",
+"nl-nl": "kaliumwaterstoftartraat",
+"pt-pt": "bitartarato de potássio",
+"sv-se": "Kaliumvätetartrat"
+}
+},
+"E337": {
+"wikidata": "Q303489",
+"kind": "antioxidant",
+"names": {
+"de-de": "Kaliumnatrium-DL-tartrat (Anhydrat)",
+"en-us": "potassium sodium DL-tartrate",
+"it-it": "Tartrato di sodio e potassio",
+"nb-no": "kaliumnatriumtartrat",
+"nl-nl": "Kaliumnatriumtartraat",
+"pt-pt": "tartarato de sódio e potássio",
+"sv-se": "Kaliumnatriumtartrat"
+}
+},
+"E338": {
+"wikidata": "Q184782",
+"kind": "antioxidant",
+"names": {
+"en-us": "phosphoric acid",
+"da-dk": "fosforsyre",
+"es-es": "ácido fosfórico",
+"de-de": "Phosphorsäure",
+"ca-es": "àcid fosfòric",
+"eu-es": "azido fosforiko",
+"fr-fr": "acide phosphorique",
+"gl-es": "Ácido fosfórico",
+"it-it": "acido fosforico",
+"nb-no": "Fosforsyre",
+"nl-nl": "fosforzuur",
+"pt-pt": "ácido fosfórico",
+"sv-se": "fosforsyra"
+}
+},
+"E339": {
+"wikidata": "Q3249706",
+"kind": "antioxidant",
+"names": {
+"de-de": "Natriumphosphate",
+"ca-es": "sal de Maddrell",
+"en-us": "sodium phosphates",
+"es-es": "Fosfato sódico",
+"fr-fr": "phosphate de sodium",
+"nl-nl": "natriumfosfaat",
+"pt-pt": "fosfatos de sódio",
+"sv-se": "Natriumfosfat"
+}
+},
+"E339(i)": {
+"wikidata": "Q415877",
+"kind": "antioxidant",
+"names": {
+"ca-es": "Dihidrogenfosfat de sodi",
+"da-dk": "Mononatriumphosphat",
+"de-de": "Natriumdihydrogenphosphat",
+"en-us": "monosodium phosphate",
+"es-es": "fosfato monosódico",
+"fr-fr": "dihydrogénophosphate de sodium",
+"it-it": "Fosfato monosodico",
+"nl-nl": "natriumdiwaterstoffosfaat",
+"pt-pt": "fosfato monossódico",
+"sv-se": "Mononatriumfosfat"
+}
+},
+"E339(ii)": {
+"wikidata": "Q418448",
+"kind": "antioxidant",
+"names": {
+"fr-fr": "hydrogénophosphate de sodium",
+"it-it": "Idrogenofosfato di disodio",
+"nl-nl": "natriumwaterstoffosfaat",
+"pt-pt": "fosfato dissódico",
+"sv-se": "Dinatriumvätefosfat",
+"ca-es": "Hidrogenfosfat de sodi",
+"da-dk": "Dinatriumphosphat",
+"de-de": "Dinatriumhydrogenphosphat",
+"en-us": "dibasic sodium phosphate",
+"es-es": "fosfato disódico"
+}
+},
+"E339(iii)": {
+"wikidata": "Q409501",
+"kind": "antioxidant",
+"names": {
+"ca-es": "fosfat de trisodi",
+"da-dk": "Trinatriumphosphat",
+"de-de": "Trinatriumphosphat",
+"en-us": "trisodium phosphate",
+"es-es": "Fosfato trisódico",
+"fr-fr": "phosphate trisodique",
+"it-it": "Fosfato trisodico",
+"nl-nl": "trinatriumfosfaat",
+"pt-pt": "fosfato trissódico",
+"sv-se": "Trinatriumfosfat"
+}
+},
+"E340": {
+"wikidata": "Q3381491",
+"kind": "antioxidant",
+"names": {
+"en-us": "potassium phosphate",
+"fr-fr": "phosphate de potassium"
+}
+},
+"E340(i)": {
+"wikidata": "Q415049",
+"kind": "antioxidant",
+"names": {
+"ca-es": "fosfat de monopotassi",
+"da-dk": "Monokaliumphosphat",
+"de-de": "Kaliumdihydrogenphosphat",
+"en-us": "monobasic potassium phosphate",
+"es-es": "Fosfato monopotásico",
+"fr-fr": "phosphate de monopotassium",
+"it-it": "Diidrogenofosfato di potassio",
+"nl-nl": "kaliumdiwaterstoffosfaat",
+"pt-pt": "fosfato monopotássico",
+"sv-se": "Kaliumdivätefosfat"
+}
+},
+"E340(ii)": {
+"wikidata": "Q403721",
+"kind": "antioxidant",
+"names": {
+"en-us": "dibasic potassium phosphate",
+"de-de": "Dikaliumhydrogenphosphat",
+"es-es": "Fosfato dipotásico",
+"fr-fr": "hydrogénophosphate de potassium",
+"it-it": "Idrogenofosfato di potassio",
+"nl-nl": "kaliumwaterstoffosfaat",
+"sv-se": "Kaliumvätefosfat"
+}
+},
+"E340(iii)": {
+"wikidata": "Q423852",
+"kind": "antioxidant",
+"names": {
+"sv-se": "Kaliumfosfat",
+"da-dk": "Kaliumfosfat",
+"de-de": "Kaliumphosphat",
+"en-us": "tribasic potassium phosphate",
+"es-es": "fosfato tripotasico",
+"fr-fr": "Phosphate tripotassique",
+"it-it": "Fosfato di potassio",
+"nl-nl": "Kaliumfosfaat",
+"pt-pt": "Fosfato tripotássico"
+}
+},
+"E341": {
+"wikidata": "Q426664",
+"kind": "antioxidant",
+"names": {
+"en-us": "calcium phosphate",
+"ca-es": "fosfat càlcic",
+"de-de": "Calciumphosphate",
+"es-es": "fosfato de calcio",
+"eu-es": "Kaltzio fosfato",
+"fr-fr": "phosphate de calcium",
+"it-it": "fosfato di calcio",
+"pt-pt": "fosfato de cálcio"
+}
+},
+"E341(i)": {
+"wikidata": "Q414673",
+"kind": "antioxidant",
+"names": {
+"ca-es": "fosfat de monocalci",
+"da-dk": "Monocalciumphosphat",
+"de-de": "Calciumdihydrogenphosphat",
+"en-us": "monocalcium phosphate",
+"es-es": "fosfato monocalcico",
+"fr-fr": "phosphate monocalcique",
+"it-it": "Diidrogenofosfato di calcio",
+"nl-nl": "monocalciumfosfaat",
+"pt-pt": "fosfato monocálcio",
+"sv-se": "Kalciumdivätefosfat"
+}
+},
+"E341(ii)": {
+"wikidata": "Q414619",
+"kind": "antioxidant",
+"names": {
+"ca-es": "hidrogenfosfat de calci",
+"da-dk": "Dicalciumphosphat",
+"de-de": "Calciumhydrogenphosphat",
+"en-us": "dicalcium phosphate",
+"es-es": "fosfato dicálcico",
+"fr-fr": "phosphate bicalcique",
+"it-it": "Idrogenofosfato di calcio",
+"nl-nl": "dicalciumfosfaat",
+"pt-pt": "fosfato dicálcico",
+"pt-br": "fosfato dicálcico",
+"sv-se": "Kalciumvätefosfat"
+}
+},
+"E342": {
+"wikidata": "Q59557624",
+"kind": "antioxidant",
+"names": {
+"en-us": "ammonium phosphates"
+}
+},
+"E342(i)": {
+"wikidata": "Q419087",
+"kind": "antioxidant",
+"names": {
+"ca-es": "fosfat monoamònic",
+"de-de": "Ammoniumdihydrogenphosphat",
+"en-us": "monobasic ammonium phosphate",
+"es-es": "Fosfato monoamónico",
+"fr-fr": "phosphate monoammonique",
+"it-it": "Fosfato di monoammonio",
+"nl-nl": "ammoniumdiwaterstoffosfaat",
+"pt-pt": "di-hidrogenofosfato de amônio"
+}
+},
+"E342(ii)": {
+"wikidata": "Q418889",
+"kind": "antioxidant",
+"names": {
+"ca-es": "fosfat diamònic",
+"de-de": "Diammoniumhydrogenphosphat",
+"en-us": "dibasic ammonium phosphate",
+"es-es": "fosfato diamónico",
+"fr-fr": "phosphate de diammonium",
+"it-it": "fosfato di diammonio",
+"nl-nl": "ammoniumwaterstoffosfaat"
+}
+},
+"E343": {
+"wikidata": "Q6731399",
+"kind": "antioxidant",
+"names": {
+"en-us": "magnesium phosphate",
+"de-de": "Trimagnesiumbis(orthophosphat)",
+"fr-fr": "phosphate de magnésium"
+}
+},
+"E343(i)": {
+"wikidata": "Q4161317",
+"kind": "antioxidant",
+"names": {
+"da-dk": "Monomagnesiumphosphat",
+"de-de": "Magnesiumdihydrogenphosphat",
+"en-us": "monobasic magnesium phosphate",
+"es-es": "Fosfato de monomagnesio",
+"fr-fr": "Phosphate monomagnésique",
+"it-it": "fosfato di magnesio monobasico",
+"nl-nl": "Monomagnesiumfosfaat",
+"pt-pt": "Fosfato de monomagnésio",
+"sv-se": "Monomagnesiumfosfat"
+}
+},
+"E343(ii)": {
+"wikidata": "Q14325507",
+"kind": "antioxidant",
+"names": {
+"da-dk": "Dimagnesiumphosphat",
+"de-de": "Magnesiumhydrogenphosphat",
+"en-us": "dibasic magnesium phosphate",
+"es-es": "Fosfato de dimagnesio",
+"fr-fr": "dimagnésium phosphate",
+"it-it": "Idrogenofosfato di magnesio",
+"nl-nl": "dimagnesiumfosfaat",
+"pt-pt": "Fosfato de dimagnésio",
+"sv-se": "Dimagnesiumfosfat"
+}
+},
+"E344": {
+"wikidata": "Q13081794",
+"kind": "antioxidant",
+"names": {
+"en-us": "lecitin citrate"
+}
+},
+"E345": {
+"wikidata": "Q45044",
+"kind": "antioxidant",
+"names": {
+"da-dk": "magnesiumcitrat",
+"es-es": "citrato de magnesio",
+"fr-fr": "citrate de magnésium",
+"it-it": "Citrato di magnesio",
+"nl-nl": "magnesiumcitraat",
+"pt-pt": "citrato de magnésio",
+"sv-se": "magnesiumcitrat",
+"en-us": "magnesium citrate",
+"de-de": "Magnesiumcitrat"
+}
+},
+"E349": {
+"wikidata": "Q4747303",
+"kind": "antioxidant",
+"names": {
+"en-us": "ammonium malate",
+"de-de": "Ammoniummalat",
+"es-es": "Malato de amonio",
+"fr-fr": "malate d'ammonium"
+}
+},
+"E350": {
+"wikidata": "Q836788",
+"kind": "antioxidant",
+"names": {
+"en-us": "sodium malate",
+"da-dk": "Natriummalat",
+"de-de": "Natriummalat",
+"es-es": "Malato de sodio",
+"fr-fr": "malate de sodium",
+"it-it": "Malato di sodio",
+"nl-nl": "sodium malate",
+"pt-pt": "Malato de sódio",
+"sv-se": "Natriummalat"
+}
+},
+"E350i": {
+"wikidata": "Q836788",
+"kind": "antioxidant",
+"names": {
+"en-us": "sodium malate",
+"da-dk": "Natriummalat",
+"de-de": "Natriummalat",
+"es-es": "Malato de sodio",
+"fr-fr": "malate de sodium",
+"it-it": "Malato di sodio",
+"nl-nl": "sodium malate",
+"pt-pt": "Malato de sódio",
+"sv-se": "Natriummalat"
+}
+},
+"E351": {
+"wikidata": "Q408755",
+"kind": "antioxidant",
+"names": {
+"en-us": "dipotassium malate",
+"de-de": "Kaliummalat",
+"es-es": "Malato de potasio",
+"fr-fr": "malate de potassium"
+}
+},
+"E352": {
+"wikidata": "Q1356722",
+"kind": "antioxidant",
+"names": {
+"en-us": "calcium malate",
+"de-de": "Calciummalat",
+"es-es": "malato de calcio",
+"fr-fr": "malate de calcium",
+"it-it": "Malato di calcio",
+"nl-nl": "calcium malate"
+}
+},
+"E353": {
+"wikidata": "Q17997708",
+"kind": "antioxidant",
+"names": {
+"en-us": "metatartaric acid",
+"de-de": "Metaweinsäure",
+"fr-fr": "acide métatartrique"
+}
+},
+"E354": {
+"wikidata": "Q416767",
+"kind": "antioxidant",
+"names": {
+"ca-es": "Tartrat de calci",
+"de-de": "Calcium-L-(+)-tartrat-Anhydrat",
+"en-us": "calcium L-tartrate",
+"es-es": "Tartrato de calcio",
+"fr-fr": "L-tartrate de calcium"
+}
+},
+"E355": {
+"wikidata": "Q357415",
+"kind": "antioxidant",
+"names": {
+"en-us": "adipic acid",
+"ca-es": "Àcid adípic",
+"da-dk": "Adipinsyre",
+"de-de": "Adipinsäure",
+"es-es": "Ácido adípico",
+"eu-es": "azido adipiko",
+"fr-fr": "acide adipique",
+"gl-es": "Ácido adípico",
+"it-it": "acido adipico",
+"nb-no": "adipinsyre",
+"nl-nl": "adipinezuur",
+"pt-pt": "ácido adípico",
+"pt-br": "Ácido adípico",
+"sv-se": "Adipinsyra"
+}
+},
+"E356": {
+"wikidata": "Q423296",
+"kind": "antioxidant",
+"names": {
+"en-us": "sodium adipate",
+"de-de": "Natriumadipat",
+"es-es": "Adipato de sodio",
+"fr-fr": "Adipate de sodium",
+"nl-nl": "Sodium adipate",
+"pt-pt": "adipato de sódio",
+"sv-se": "Natriumadipat"
+}
+},
+"E357": {
+"wikidata": "Q931445",
+"kind": "antioxidant",
+"names": {
+"en-us": "potassium adipate",
+"de-de": "Kaliumadipat",
+"es-es": "Adipato de potasio",
+"fr-fr": "Adipate de potassium",
+"pt-pt": "adipato de potássio",
+"sv-se": "Kaliumadipat"
+}
+},
+"E359": {
+"wikidata": "Q473446",
+"kind": "antioxidant",
+"names": {
+"en-us": "diammonium adipate",
+"de-de": "Ammoniumadipat",
+"fr-fr": "adipate d'ammonium"
+}
+},
+"E363": {
+"wikidata": "Q213050",
+"kind": "antioxidant",
+"names": {
+"en-us": "succinic acid",
+"ca-es": "àcid succínic",
+"da-dk": "Ravsyre",
+"de-de": "Bernsteinsäure",
+"es-es": "Ácido succínico",
+"eu-es": "azido sukziniko",
+"fr-fr": "acide succinique",
+"gl-es": "Ácido succínico",
+"it-it": "acido succinico",
+"nl-nl": "barnsteenzuur",
+"pt-pt": "ácido succínico",
+"sv-se": "Bärnstenssyra"
+}
+},
+"E365": {
+"wikidata": "Q27196930",
+"kind": "antioxidant",
+"names": {
+"en-us": "monosodium fumarate"
+}
+},
+"E366": {
+"wikidata": "Q723321",
+"kind": "antioxidant",
+"names": {
+"en-us": "potassium fumarate",
+"es-es": "Fumarato de potasio",
+"fr-fr": "fumarate de potassium"
+}
+},
+"E367": {
+"wikidata": "Q836445",
+"kind": "antioxidant",
+"names": {
+"de-de": "Calciumfumarat",
+"en-us": "calcium fumarate",
+"es-es": "fumarato de calcio",
+"fr-fr": "fumarate de calcium"
+}
+},
+"E368": {
+"wikidata": "Q2882202",
+"kind": "antioxidant",
+"names": {
+"en-us": "ammonium fumarate",
+"de-de": "Ammoniumfumarat",
+"es-es": "Fumarato de amonio",
+"fr-fr": "fumarate d'ammonium",
+"nl-nl": "ammonium fumarate"
+}
+},
+"E370": {
+"wikidata": "Q27282913",
+"kind": "antioxidant",
+"names": {
+"en-us": "D-glycero-D-gulo-heptono-1,4-lactone",
+"de-de": "D-Glycero-D-gulo-heptono-1,4-lacton"
+}
+},
+"E380": {
+"wikidata": "Q473480",
+"kind": "antioxidant",
+"names": {
+"de-de": "Ammoniumcitrat",
+"en-us": "tribasic ammonium citrate",
+"fr-fr": "citrate de triammonium"
+}
+},
+"E381": {
+"wikidata": "Q473522",
+"kind": "antioxidant",
+"names": {
+"ca-es": "Citrat d'amoni fèrric",
+"de-de": "Ammoniumeisen(III)-citrat",
+"en-us": "ammonium ferric citrate",
+"es-es": "Citrato de amonio férrico",
+"fr-fr": "citrate d'ammonium ferrique",
+"nl-nl": "ammonium ferric citrate",
+"pt-pt": "citrato férrico amoniacal"
+}
+},
+"E383": {
+"wikidata": "Q4119838",
+"kind": "antioxidant",
+"names": {
+"en-us": "calcium 2-glycerophosphate",
+"de-de": "Calcium(II)-glycerophosphat",
+"es-es": "glicerofosfato de calcio",
+"fr-fr": "glycérophosphate de calcium",
+"nl-nl": "calciumglycerofosfaat"
+}
+},
+"E384": {
+"wikidata": "Q27236756",
+"kind": "antioxidant",
+"names": {
+"en-us": "1-isopropyl citrate"
+}
+},
+"E385": {
+"wikidata": "Q9189390",
+"kind": "antioxidant",
+"names": {
+"ca-es": "edetat de sodi i calci",
+"da-dk": "Calciumdinatriumethylendiamintetraacetat",
+"de-de": "Calcium-dinatrium-ethylendiamintetraacetat",
+"en-us": "sodium calcium edetate",
+"es-es": "Edetato cálcico sódico",
+"fr-fr": "Éthylène diamine tétra-acétate de calcium disodium",
+"it-it": "Etilendiamminotetraacetato di calcio disodico",
+"nl-nl": "Calciumdinatrium-ethyleendiaminetetraäcetaat",
+"pt-pt": "etilenodiaminotetracetato de cálcio dissódico",
+"sv-se": "Kalciumdinatriumetylendiamintetraacetat"
+}
+},
+"E386": {
+"wikidata": "Q4532977",
+"kind": "antioxidant",
+"names": {
+"en-us": "edetate disodium",
+"de-de": "EDTA-Dinatriumsalz"
+}
+},
+"E387": {
+"wikidata": "Q13081802",
+"kind": "antioxidant",
+"names": {
+"en-us": "oxystearin",
+"fr-fr": "Oxystéarine"
+}
+},
+"E388": {
+"wikidata": "Q2823309",
+"kind": "antioxidant",
+"names": {
+"en-us": "thiodipropionic acid",
+"fr-fr": "acide thiodipropanoïque",
+"de-de": "Thiodipropionsäure"
+}
+},
+"E389": {
+"wikidata": "Q26840985",
+"kind": "antioxidant",
+"names": {
+"en-us": "dilauryl thiodipropionate"
+}
+},
+"E390": {
+"wikidata": "Q13081806",
+"kind": "antioxidant",
+"names": {
+"en-us": "distearyl thiodipropionate"
+}
+},
+"E391": {
+"wikidata": "Q409679",
+"kind": "antioxidant",
+"names": {
+"en-us": "phytic acid",
+"ca-es": "àcid fític",
+"da-dk": "Fytin",
+"de-de": "Phytinsäure",
+"es-es": "Ácido fítico",
+"eu-es": "Azido fitiko",
+"fr-fr": "acide phytique",
+"it-it": "acido fitico",
+"nb-no": "Fytinsyre",
+"nl-nl": "fytinezuur",
+"pt-pt": "ácido fítico",
+"sv-se": "Fytinsyra",
+"gl-es": "ácido fítico"
+}
+},
+"E392": {
+"wikidata": "Q122679",
+"kind": "antioxidant",
+"names": {
+"sv-se": "rosmarin",
+"nb-no": "rosmarin",
+"ca-es": "Rosmarinus officinalis",
+"da-dk": "Rosmarin",
+"de-de": "Rosmarinus officinalis",
+"en-us": "Rosmarinus officinalis",
+"es-es": "Rosmarinus officinalis",
+"eu-es": "Rosmarinus officinalis",
+"fr-fr": "Rosmarinus officinalis",
+"gl-es": "Rosmarinus officinalis",
+"it-it": "Rosmarinus officinalis",
+"nl-nl": "Rosmarinus officinalis",
+"pt-pt": "Rosmarinus officinalis",
+"pt-br": "Rosmarinus officinalis"
+}
+},
+"E399": {
+"wikidata": "Q6138969",
+"kind": "antioxidant",
+"names": {
+"de-de": "Lactbionsäure",
+"en-us": "lactobionic acid",
+"es-es": "Ácido lactobiónico",
+"fr-fr": "acide lactobionique",
+"gl-es": "Ácido lactobiónico",
+"pt-pt": "ácido lactobiónico"
+}
+},
+"E400": {
+"wikidata": "Q422092",
+"kind": "thickener",
+"names": {
+"en-us": "alginic acid",
+"es-es": "ácido algínico",
+"fr-fr": "acide alginique",
+"gl-es": "Ácido alxínico",
+"it-it": "acido alginico",
+"pt-pt": "algina",
+"de-de": "Alginsäure",
+"nb-no": "Alginat",
+"nl-nl": "alginaat",
+"sv-se": "Alginat",
+"ca-es": "alginat",
+"da-dk": "Alginsyre"
+}
+},
+"E401": {
+"wikidata": "Q1187513",
+"kind": "thickener",
+"names": {
+"nl-nl": "natriumalginaat",
+"pt-pt": "alginato de sódio",
+"sv-se": "natriumalginat",
+"da-dk": "natriumalginat",
+"en-us": "sodium alginate",
+"nb-no": "alginsyre",
+"de-de": "Natriumalginat",
+"es-es": "alginato sódico",
+"fr-fr": "alginate de sodium",
+"it-it": "alginato di sodio"
+}
+},
+"E402": {
+"wikidata": "Q1122863",
+"kind": "thickener",
+"names": {
+"de-de": "Kaliumalginat",
+"en-us": "potassium alginate",
+"fr-fr": "alginate de potassium",
+"pt-pt": "Alginato de potássio"
+}
+},
+"E403": {
+"wikidata": "Q9147958",
+"kind": "thickener",
+"names": {
+"de-de": "Ammoniumalginat",
+"en-us": "ammonium alginate",
+"fr-fr": "alginate d'ammonium",
+"sv-se": "Ammoniumalginat"
+}
+},
+"E404": {
+"wikidata": "Q2034064",
+"kind": "thickener",
+"names": {
+"ca-es": "Alginat de calci",
+"de-de": "Calciumalginat",
+"en-us": "calcium alginate",
+"es-es": "Alginato de calcio",
+"fr-fr": "alginate de calcium"
+}
+},
+"E405": {
+"wikidata": "Q2474785",
+"kind": "thickener",
+"names": {
+"ca-es": "Alginat de propilenglicol",
+"en-us": "propylene glycol alginate",
+"es-es": "Alginato de propilenglicol",
+"fr-fr": "alginate de propane-1,2-diol"
+}
+},
+"E406": {
+"wikidata": "Q177998",
+"kind": "thickener",
+"names": {
+"da-dk": "Agar",
+"sv-se": "Agar",
+"ca-es": "Agar-agar",
+"es-es": "agar-agar",
+"eu-es": "Agar-agar",
+"fr-fr": "agar-agar",
+"gl-es": "Ágar-ágar",
+"it-it": "agar agar",
+"nb-no": "agar",
+"nl-nl": "agar",
+"pt-pt": "ágar-ágar",
+"en-us": "agar",
+"de-de": "Agar"
+}
+},
+"E407": {
+"wikidata": "Q421991",
+"kind": "thickener",
+"names": {
+"it-it": "carragenina",
+"ca-es": "carragenina",
+"de-de": "Carrageen",
+"en-us": "carrageenan",
+"es-es": "Carragenano",
+"fr-fr": "Carraghénane",
+"gl-es": "Carraxenano",
+"nb-no": "karragenan",
+"nl-nl": "Carrageen",
+"pt-pt": "carragenina",
+"pt-br": "Carragenina",
+"sv-se": "Karragenan"
+}
+},
+"E408": {
+"wikidata": "Q59559749",
+"kind": "thickener",
+"names": {
+"en-us": "bakers yeast glycan"
+}
+},
+"E409": {
+"wikidata": "Q4783458",
+"kind": "thickener",
+"names": {
+"pt-pt": "Arabinogalactana",
+"de-de": "Arabinogalactan",
+"en-us": "arabinogalactan",
+"fr-fr": "arabinogalactane",
+"gl-es": "Arabinogalactano",
+"it-it": "Arabinogalattani"
+}
+},
+"E410": {
+"wikidata": "Q221391",
+"kind": "thickener",
+"names": {
+"ca-es": "goma de garrofí",
+"da-dk": "Locust bean gum",
+"de-de": "Johannisbrotgummi",
+"en-us": "locust bean gum",
+"es-es": "Goma garrofín",
+"eu-es": "algarrobo-goma",
+"fr-fr": "Gomme de caroube",
+"it-it": "farina di semi di carrube",
+"nb-no": "Johannesbrødkjernemel",
+"nl-nl": "carobbegom",
+"sv-se": "Fruktkärnmjöl"
+}
+},
+"E411": {
+"wikidata": "Q14851340",
+"kind": "thickener",
+"names": {
+"en-us": "oat gum",
+"fr-fr": "Gomme d'avoine",
+"nl-nl": "havergom"
+}
+},
+"E412": {
+"wikidata": "Q422071",
+"kind": "thickener",
+"names": {
+"ca-es": "goma guar",
+"da-dk": "Guargummi",
+"de-de": "Guaran",
+"en-us": "guar gum",
+"es-es": "Goma guar",
+"fr-fr": "gomme de guar",
+"it-it": "gomma di guar",
+"nl-nl": "guargom",
+"pt-pt": "Goma guar",
+"sv-se": "Guarkärnmjöl"
+}
+},
+"E413": {
+"wikidata": "Q423901",
+"kind": "thickener",
+"names": {
+"ca-es": "tragacant",
+"da-dk": "Tragant",
+"de-de": "Traganth",
+"es-es": "goma tragacanto",
+"fr-fr": "gomme adragante",
+"nb-no": "Tragant",
+"nl-nl": "Tragacanth",
+"pt-pt": "Tragacanto",
+"sv-se": "Dragant",
+"it-it": "gomma adragante",
+"en-us": "tragacanth"
+}
+},
+"E414": {
+"wikidata": "Q535814",
+"kind": "thickener",
+"names": {
+"en-us": "gum arabic",
+"fr-fr": "gomme arabique",
+"it-it": "gomma arabica",
+"nl-nl": "arabische gom",
+"ca-es": "goma aràbiga",
+"da-dk": "Gummi arabikum",
+"de-de": "Gummi arabicum",
+"es-es": "goma arábiga",
+"eu-es": "Arabiako goma",
+"gl-es": "Goma arábiga",
+"nb-no": "gummi arabikum",
+"pt-pt": "goma-arábica",
+"pt-br": "Goma-arábica",
+"sv-se": "Gummi arabicum"
+}
+},
+"E415": {
+"wikidata": "Q410768",
+"kind": "thickener",
+"names": {
+"de-de": "Xanthan",
+"ca-es": "goma xantana",
+"da-dk": "Xanthangummi",
+"en-us": "xanthan gum",
+"es-es": "Xantano",
+"eu-es": "Xantano",
+"fr-fr": "Gomme xanthane",
+"gl-es": "Xantano",
+"it-it": "gomma di xantano",
+"nl-nl": "Xanthaangom",
+"pt-pt": "Goma xantana",
+"sv-se": "Xantangummi",
+"nb-no": "xantan"
+}
+},
+"E416": {
+"wikidata": "Q421167",
+"kind": "thickener",
+"names": {
+"de-de": "Karaya",
+"en-us": "gum karaya",
+"es-es": "goma karaya",
+"fr-fr": "gomme karaya",
+"it-it": "gomma Sterculia",
+"nl-nl": "karayagom",
+"sv-se": "Karayagummi"
+}
+},
+"E417": {
+"wikidata": "Q15089452",
+"kind": "thickener",
+"names": {
+"da-dk": "Taragummi",
+"de-de": "Tarakernmehl",
+"en-us": "tara gum",
+"es-es": "goma tara",
+"fr-fr": "Gomme tara",
+"it-it": "gomma di tara",
+"nl-nl": "taragom",
+"pt-pt": "Goma de tara",
+"sv-se": "tarakärnmjöl"
+}
+},
+"E418": {
+"wikidata": "Q416694",
+"kind": "thickener",
+"names": {
+"da-dk": "Gellangummi",
+"de-de": "Gellan",
+"en-us": "gellan gum",
+"es-es": "Goma gellan",
+"fr-fr": "Gomme gellane",
+"it-it": "gomma gellano",
+"nb-no": "gellan-gummi",
+"nl-nl": "Gellangom",
+"pt-pt": "Goma gelana",
+"sv-se": "Gellangummi"
+}
+},
+"E419": {
+"wikidata": "Q18967232",
+"kind": "thickener",
+"names": {
+"en-us": "gum ghatti",
+"fr-fr": "gomme ghatti"
+}
+},
+"E420": {
+"wikidata": "Q245280",
+"kind": "thickener",
+"names": {
+"de-de": "Sorbit",
+"ca-es": "sorbitol",
+"da-dk": "Sorbitol",
+"en-us": "D-sorbitol",
+"es-es": "Sorbitol",
+"eu-es": "Sorbitol",
+"fr-fr": "sorbitol",
+"gl-es": "Sorbitol",
+"it-it": "sorbitolo",
+"nb-no": "Sorbitol",
+"nl-nl": "Sorbitol",
+"pt-pt": "sorbitol",
+"sv-se": "Sorbitol"
+}
+},
+"E421": {
+"wikidata": "Q407646",
+"kind": "thickener",
+"names": {
+"it-it": "mannitolo",
+"de-de": "Mannit",
+"ca-es": "Manitol",
+"da-dk": "Mannitol",
+"en-us": "D-(-)-mannitol",
+"es-es": "manitol",
+"eu-es": "manitol",
+"fr-fr": "D-(-)-mannitol",
+"gl-es": "Manitol",
+"nb-no": "Mannitol",
+"nl-nl": "Mannitol",
+"pt-pt": "manitol",
+"sv-se": "Mannitol"
+}
+},
+"E422": {
+"wikidata": "Q132501",
+"kind": "thickener",
+"names": {
+"en-us": "glycerol",
+"it-it": "glicerolo",
+"da-dk": "glycerin",
+"eu-es": "glizerina",
+"de-de": "Glycerin",
+"nb-no": "glyserol",
+"ca-es": "glicerol",
+"es-es": "glicerol",
+"fr-fr": "glycérol",
+"gl-es": "glicerol",
+"nl-nl": "glycerol",
+"pt-pt": "glicerol",
+"sv-se": "propantriol"
+}
+},
+"E423": {
+"wikidata": "Q18967257",
+"kind": "thickener",
+"names": {
+"en-us": "Octenyl succinic acid modified gum Arabic",
+"fr-fr": "Gomme arabique modifiée à l'acide octénylsuccinique"
+}
+},
+"E424": {
+"wikidata": "Q616242",
+"kind": "thickener",
+"names": {
+"ca-es": "Curdlan",
+"de-de": "Curdlan",
+"en-us": "curdlan",
+"fr-fr": "Curdlan",
+"it-it": "Curdlano",
+"nl-nl": "Curdlan",
+"pt-pt": "Curdlana"
+}
+},
+"E425": {
+"wikidata": "Q59543463",
+"kind": "thickener",
+"names": {
+"ca-es": "farina de konjac",
+"en-us": "konjac flour"
+}
+},
+"E425(i)": {
+"wikidata": "Q29555507",
+"kind": "thickener",
+"names": {
+"en-us": "konjac gum",
+"fr-fr": "Gomme de konjac"
+}
+},
+"E425(ii)": {
+"wikidata": "Q29555500",
+"kind": "thickener",
+"names": {
+"en-us": "konjac glucomannan",
+"fr-fr": "Glucomannane de konjac"
+}
+},
+"E426": {
+"wikidata": "Q18967285",
+"kind": "thickener",
+"names": {
+"de-de": "Sojabohnen-Polyose",
+"en-us": "soybean hemicellulose"
+}
+},
+"E427": {
+"wikidata": "Q3110379",
+"kind": "thickener",
+"names": {
+"de-de": "Cassia-Gummi",
+"en-us": "cassia gum",
+"es-es": "Goma cassia",
+"fr-fr": "Gomme de casse"
+}
+},
+"E428": {
+"wikidata": "Q179254",
+"kind": "thickener",
+"names": {
+"de-de": "Gelatine",
+"sv-se": "gelatin",
+"nb-no": "gelatin",
+"ca-es": "gelatina",
+"eu-es": "gelatina-hauts",
+"gl-es": "xelatina",
+"it-it": "gelatina animale",
+"nl-nl": "gelatine",
+"pt-pt": "gelatina",
+"da-dk": "gelatine",
+"fr-fr": "gélatine",
+"es-es": "gelatina",
+"en-us": "gelatin"
+}
+},
+"E429": {
+"wikidata": "Q424323",
+"kind": "thickener",
+"names": {
+"pt-pt": "peptona",
+"sv-se": "Pepton",
+"ca-es": "Peptona",
+"de-de": "Pepton",
+"en-us": "peptone",
+"es-es": "Peptona",
+"eu-es": "Peptona",
+"fr-fr": "Peptone",
+"it-it": "Peptone",
+"nl-nl": "pepton"
+}
+},
+"E430": {
+"wikidata": "Q59560004",
+"kind": "thickener",
+"names": {
+"en-us": "polyoxyethylene (8) stearate"
+}
+},
+"E431": {
+"wikidata": "Q41874783",
+"kind": "thickener",
+"names": {
+"de-de": "Polyoxyethylen(40)stearat",
+"en-us": "polyoxyethylene (40) stearate",
+"fr-fr": "stéarate de polyoxyéthylène (40)",
+"sv-se": "Polyoxietylen(40)stearat"
+}
+},
+"E432": {
+"wikidata": "Q413616",
+"kind": "thickener",
+"names": {
+"en-us": "Polysorbate 20",
+"de-de": "Polysorbat 20",
+"es-es": "Polisorbato 20",
+"fr-fr": "Monolaurate de sorbitane polyoxyéthylène",
+"it-it": "polisorbato 20",
+"nl-nl": "Polysorbaat 20"
+}
+},
+"E433": {
+"wikidata": "Q420358",
+"kind": "thickener",
+"names": {
+"en-us": "Polysorbate 80",
+"de-de": "Polysorbat 80",
+"es-es": "Polisorbato 80",
+"fr-fr": "Polysorbate 80",
+"nl-nl": "Polysorbaat 80",
+"pt-pt": "Polisorbato 80",
+"nb-no": "Polysorbat 80"
+}
+},
+"E434": {
+"wikidata": "Q1413823",
+"kind": "thickener",
+"names": {
+"de-de": "Polysorbat 40",
+"en-us": "polyoxyethylene sorbitan monopalmitate",
+"es-es": "Polisorbato 40",
+"fr-fr": "monopalmitate de polyoxyéthylène sorbitane"
+}
+},
+"E435": {
+"wikidata": "Q2103104",
+"kind": "thickener",
+"names": {
+"de-de": "Polysorbat 60",
+"en-us": "polysorbate 60",
+"es-es": "Polisorbato 60",
+"fr-fr": "polysorbate 60"
+}
+},
+"E436": {
+"wikidata": "Q2103107",
+"kind": "thickener",
+"names": {
+"de-de": "Polysorbat 65",
+"en-us": "polysorbate 65",
+"es-es": "Polisorbato 65",
+"fr-fr": "Polysorbate 65"
+}
+},
+"E440": {
+"wikidata": "Q188154",
+"kind": "thickener",
+"names": {
+"en-us": "pectin",
+"it-it": "pectina",
+"da-dk": "pektin",
+"sv-se": "pektin",
+"ca-es": "pectina",
+"de-de": "Pektine",
+"es-es": "pectina",
+"eu-es": "pektina",
+"fr-fr": "pectine",
+"gl-es": "pectina",
+"nb-no": "pektin",
+"nl-nl": "pectine",
+"pt-pt": "pectina"
+}
+},
+"E442": {
+"wikidata": "Q695975",
+"kind": "thickener",
+"names": {
+"de-de": "Ammoniumphosphatide",
+"da-dk": "Ammoniumphosphatider",
+"en-us": "ammonium phosphatide",
+"es-es": "Fosfátidos de amonio",
+"fr-fr": "Phosphatides d'ammonium",
+"it-it": "fosfatidi d'ammonio",
+"nl-nl": "ammoniumfosfatide",
+"pt-pt": "Fosfatidos de amónio",
+"sv-se": "Ammoniumfosfatider"
+}
+},
+"E443": {
+"wikidata": "Q4164502",
+"kind": "thickener",
+"names": {
+"ca-es": "oli vegetal bromurat",
+"de-de": "bromiertes Pflanzenöl",
+"en-us": "brominated vegetable oil",
+"fr-fr": "huile végétale bromée",
+"it-it": "Olio vegetale bromurato",
+"nl-nl": "gebromeerde plantaardige olie",
+"pt-pt": "Óleo vegetal bromado"
+}
+},
+"E444": {
+"wikidata": "Q410537",
+"kind": "thickener",
+"names": {
+"de-de": "Saccharoseacetatisobutyrat",
+"fr-fr": "acétate isobutyrate de saccharose",
+"en-us": "sucrose acetate isobutyrate"
+}
+},
+"E445": {
+"wikidata": "Q836765",
+"kind": "thickener",
+"names": {
+"da-dk": "Glycerolestere af fyrreharpiks",
+"de-de": "Glycerinester",
+"en-us": "glycerol ester of wood rosin",
+"es-es": "Ésteres glicéridos de resina de madera",
+"fr-fr": "ester glycérique de résine de bois",
+"it-it": "Esteri della glicerina della resina del legno",
+"nb-no": "Glyserolestere av trekolofonium",
+"nl-nl": "glycerolesters van houthars",
+"pt-pt": "Ésteres de glicerol da colofónia",
+"sv-se": "Glycerolestrar av trähartser"
+}
+},
+"E446": {
+"wikidata": "Q18601547",
+"kind": "thickener",
+"names": {
+"en-us": "succistearin",
+"es-es": "Succistearina",
+"fr-fr": "Succistéarine",
+"it-it": "Succistearina"
+}
+},
+"E450": {
+"wikidata": "Q55506489",
+"kind": "thickener",
+"names": {
+"en-us": "diphosphate",
+"es-es": "pirofosfato",
+"de-de": "Diphosphate",
+"fr-fr": "pyrophosphate",
+"it-it": "pirofosfato",
+"nl-nl": "pyrofosfaat",
+"pt-pt": "pirofosfato",
+"ca-es": "difosfat",
+"gl-es": "pirofosfato",
+"sv-se": "pyrofosfat"
+}
+},
+"E450(i)": {
+"wikidata": "Q418498",
+"kind": "thickener",
+"names": {
+"de-de": "Dinatriumdihydrogendiphosphat",
+"en-us": "disodium pyrophosphate",
+"nl-nl": "Disodium pyrophosphate",
+"sv-se": "Dinatriumdifosfat",
+"es-es": "Pirofosfato disódico"
+}
+},
+"E450(ii)": {
+"wikidata": "Q17333553",
+"kind": "thickener",
+"names": {
+"en-us": "trisodium diphosphate",
+"de-de": "Trinatriumhydrogendiphosphat"
+}
+},
+"E450(iii)": {
+"wikidata": "Q418504",
+"kind": "thickener",
+"names": {
+"en-us": "sodium pyrophosphate",
+"de-de": "Natriumdiphosphat",
+"fr-fr": "pyrophosphate de sodium",
+"it-it": "Pirofosfato di sodio",
+"nl-nl": "tetrasodium pyrophosphate",
+"pt-pt": "pirofosfato de sódio",
+"es-es": "Pirofosfato tetrasódico"
+}
+},
+"E450(iv)": {
+"wikidata": "Q42807552",
+"kind": "thickener",
+"names": {
+"en-us": "dipotassium dihydrogen pyrophosphate"
+}
+},
+"E450(v)": {
+"wikidata": "Q2575439",
+"kind": "thickener",
+"names": {
+"en-us": "potassium pyrophosphate",
+"de-de": "Kaliumdiphosphat",
+"nl-nl": "Tetrakaliumpyrofosfaat"
+}
+},
+"E450(vi)": {
+"wikidata": "Q4363460",
+"kind": "thickener",
+"names": {
+"en-us": "calcium pyrophosphate"
+}
+},
+"E450(vii)": {
+"wikidata": "Q27273740",
+"kind": "thickener",
+"names": {
+"en-us": "calcium acid pyrophosphate",
+"de-de": "Calciumdihydrogendiphosphat"
+}
+},
+"E451": {
+"wikidata": "Q29145",
+"kind": "thickener",
+"names": {
+"ca-es": "trifosfat sòdic",
+"da-dk": "Pentanatriumtriphosphat",
+"de-de": "Pentanatriumtriphosphat",
+"en-us": "sodium tripolyphosphate",
+"es-es": "Tripolifosfato de sodio",
+"eu-es": "Sodio tripolifosfato",
+"fr-fr": "triphosphate de sodium",
+"it-it": "trifosfato pentasodico",
+"nl-nl": "pentanatriumtrifosfaat",
+"pt-pt": "tripolifosfato de sódio",
+"sv-se": "Natriumtrifosfat"
+}
+},
+"E452": {
+"wikidata": "Q11867365",
+"kind": "thickener",
+"names": {
+"en-us": "polyphosphate"
+}
+},
+"E452(i)": {
+"wikidata": "Q42807515",
+"kind": "thickener",
+"names": {
+"en-us": "sodium polyphosphates",
+"es-es": "polifosfato de sodio",
+"fr-fr": "polyphosphates de sodium",
+"nl-nl": "natriumpolyfosfaat",
+"sv-se": "Natriumpolyfosfat",
+"it-it": "Polifosfato di sodio",
+"da-dk": "Natriumpolyphosphater",
+"de-de": "Natriumpolyphosphat"
+}
+},
+"E452(ii)": {
+"wikidata": "Q42807555",
+"kind": "thickener",
+"names": {
+"de-de": "Kaliumpolyphosphat",
+"da-dk": "Kaliumpolyphosphater",
+"en-us": "potassium polyphosphates",
+"es-es": "Polifosfato de potasio",
+"fr-fr": "Polyphosphate potassique",
+"it-it": "Kalio polifosfatas",
+"nl-nl": "Kaliumpolyfosfaat",
+"pt-pt": "polifosfato de potássio",
+"sv-se": "Kaliumpolyfosfat"
+}
+},
+"E452(iii)": {
+"wikidata": "Q18967200",
+"kind": "thickener",
+"names": {
+"en-us": "calcium sodium polyphosphate"
+}
+},
+"E452(iv)": {
+"wikidata": "Q18967198",
+"kind": "thickener",
+"names": {
+"da-dk": "Calciumpolyphosphater",
+"de-de": "Calciumpolyphosphat",
+"en-us": "calcium polyphosphate",
+"es-es": "polifosfato de calcio",
+"fr-fr": "polyphosphate de calcium",
+"it-it": "polifosfato di calcio",
+"nl-nl": "calciumpolyfosfaat",
+"pt-pt": "Polifosfato de cálcio",
+"sv-se": "Kalciumpolyfosfat"
+}
+},
+"E452(v)": {
+"wikidata": "Q2770473",
+"kind": "thickener",
+"names": {
+"en-us": "ammonium polyphosphate",
+"es-es": "polifosfato de amonio",
+"nl-nl": "Polyammoniumfosfaat"
+}
+},
+"E458": {
+"wikidata": "Q27225754",
+"kind": "thickener",
+"names": {
+"en-us": "gamma cyclodextrin"
+}
+},
+"E459": {
+"wikidata": "Q27077120",
+"kind": "thickener",
+"names": {
+"ca-es": "betadex",
+"en-us": "Betadex"
+}
+},
+"E460": {
+"wikidata": "Q80294",
+"kind": "thickener",
+"names": {
+"en-us": "cellulose",
+"it-it": "cellulosa",
+"es-es": "celulosa",
+"da-dk": "cellulose",
+"sv-se": "cellulosa",
+"nb-no": "cellulose",
+"eu-es": "zelulosa",
+"nl-nl": "cellulose",
+"ca-es": "cel·lulosa",
+"de-de": "Cellulose",
+"fr-fr": "cellulose",
+"pt-pt": "celulose",
+"gl-es": "celulosa"
+}
+},
+"E460(i)": {
+"wikidata": "Q417374",
+"kind": "thickener",
+"names": {
+"da-dk": "Mikrokrystallinsk cellulose",
+"de-de": "Mikrokristalline Cellulose",
+"en-us": "microcrystalline cellulose",
+"es-es": "celulosa microcristalina",
+"fr-fr": "cellulose microcristalline",
+"it-it": "cellulosa microcristallina",
+"nl-nl": "microkristalline cellulose",
+"pt-pt": "celulose microcristalina",
+"sv-se": "Mikrokristallin cellulosa",
+"eu-es": "Zelulosa mikrokristalino"
+}
+},
+"E460(ii)": {
+"wikidata": "Q42807558",
+"kind": "thickener",
+"names": {
+"en-us": "powdered cellulose",
+"de-de": "Cellulosepulver"
+}
+},
+"E461": {
+"wikidata": "Q416312",
+"kind": "thickener",
+"names": {
+"ca-es": "metilcel·lulosa",
+"da-dk": "methylcellulose",
+"de-de": "Methylcellulose",
+"en-us": "methyl cellulose",
+"es-es": "metilcelulosa",
+"fr-fr": "méthylcellulose",
+"it-it": "Metilcellulosa",
+"pt-pt": "Metilcelulose",
+"sv-se": "Metylcellulosa",
+"eu-es": "Metilzelulosa"
+}
+},
+"E462": {
+"wikidata": "Q420113",
+"kind": "thickener",
+"names": {
+"de-de": "Ethylcellulose",
+"en-us": "ethyl cellulose",
+"fr-fr": "Éthylcellulose"
+}
+},
+"E463": {
+"wikidata": "Q724426",
+"kind": "thickener",
+"names": {
+"de-de": "Hydroxypropylcellulose",
+"fr-fr": "hydroxypropylcellulose",
+"en-us": "hydroxypropyl cellulose",
+"it-it": "idrossipropilcellulosa"
+}
+},
+"E464": {
+"wikidata": "Q423846",
+"kind": "thickener",
+"names": {
+"da-dk": "Hydroxypropylmethylcellulose",
+"de-de": "Hydroxypropylmethylcellulose",
+"en-us": "hypromellose",
+"es-es": "hidroxipropilmetilcelulosa",
+"fr-fr": "hydroxypropylméthylcellulose",
+"it-it": "idrossipropilmetilcellulosa",
+"nb-no": "hydroksypropylmetylcellulose",
+"nl-nl": "hydroxypropylmethylcellulose",
+"pt-pt": "Hidroxipropilmetilcelulose",
+"sv-se": "hydroxipropylmetylcellulosa"
+}
+},
+"E465": {
+"wikidata": "Q18579463",
+"kind": "thickener",
+"names": {
+"de-de": "Methylethylcellulose",
+"en-us": "Ethyl methyl cellulose",
+"fr-fr": "Méthyl-éthyl-cellulose"
+}
+},
+"E466": {
+"wikidata": "Q411030",
+"kind": "thickener",
+"names": {
+"da-dk": "carboxymethylcellulose",
+"de-de": "Carboxymethylcellulose",
+"en-us": "carboxymethyl cellulose",
+"es-es": "carboximetil celulosa",
+"fr-fr": "carboxymethylcellulose",
+"it-it": "carbossimetilcellulosa",
+"nl-nl": "carboxymethylcellulose",
+"pt-pt": "carboximetilcelulose",
+"pt-br": "carboximetilcelulose",
+"sv-se": "Karboximetylcellulosa",
+"nb-no": "karboksymetylcellulose"
+}
+},
+"E467": {
+"wikidata": "Q5404436",
+"kind": "thickener",
+"names": {
+"en-us": "Ethulose",
+"de-de": "Ethylhydroxyethylcellulose"
+}
+},
+"E468": {
+"wikidata": "Q5188058",
+"kind": "thickener",
+"names": {
+"de-de": "Vernetzte Natriumcarboxymethylcellulose",
+"en-us": "croscarmellose sodium",
+"es-es": "Croscarmelosa de sodio"
+}
+},
+"E469": {
+"wikidata": "Q10485123",
+"kind": "thickener",
+"names": {
+"en-us": "enzymatically hydrolysed carboxymethylcellulose",
+"sv-se": "Enzymatiskt hydrolyserad karboximetylcellulosa",
+"de-de": "Enzymatisch hydrolysierte Natriumcarboxymethylcellulose"
+}
+},
+"E470a": {
+"wikidata": "Q43303959",
+"kind": "thickener",
+"names": {
+"en-us": "potassium and calcium salts of fatty acids"
+}
+},
+"E470b": {
+"wikidata": "Q18967241",
+"kind": "thickener",
+"names": {
+"de-de": "Magnesiumsalze von Speisefettsäuren",
+"en-us": "magnesium salts of fatty acids"
+}
+},
+"E471": {
+"wikidata": "Q416711",
+"kind": "thickener",
+"names": {
+"da-dk": "mono- og diglycerider af fedtsyrer",
+"de-de": "Mono- und Diglyceride von Speisefettsäuren",
+"en-us": "mono- and diglycerides of fatty acids",
+"es-es": "Mono– y diglicéridos de ácidos grasos",
+"fr-fr": "mono- et diglycérides d'acides gras",
+"it-it": "mono e digliceridi degli acidi grassi",
+"nl-nl": "mono- en diglyceriden van vetzuren",
+"pt-pt": "mono e diglicéridos de ácidos gordos",
+"sv-se": "mono- och diglycerider av fettsyror"
+}
+},
+"E472a": {
+"wikidata": "Q26806065",
+"kind": "thickener",
+"names": {
+"da-dk": "eddikesyreestere af mono- og diglycerider af fedtsyrer",
+"de-de": "Essigsäureester von Mono- und Diglyceriden von Speisefettsäuren",
+"en-us": "acetic acid esters of mono- and diglycerides of fatty acids",
+"es-es": "ésteres acéticos de monoglicéridos y diglicéridos de ácidos grasos",
+"fr-fr": "esters acétiques des mono- et diglycérides d’acides gras",
+"it-it": "esteri acetici di mono- e digliceridi degli acidi grassi",
+"nl-nl": "mono- en diglyceriden van vetzuren veresterd met azijnzuur",
+"pt-pt": "ésteres acéticos de mono e diglicéridos gordos",
+"sv-se": "mono- och diglyceriders ättiksyraestrar"
+}
+},
+"E472b": {
+"wikidata": "Q18967238",
+"kind": "thickener",
+"names": {
+"fr-fr": "esters lactiques des mono- et diglycérides d'acides gras",
+"it-it": "esteri lattici di mono- e di-gliceridi degli acidi grassi",
+"nl-nl": "mono- en diglyceriden van vetzuren veresterd met melkzuur",
+"pt-pt": "ésteres láticos de mono e diglicéridos de ácidos gordos",
+"sv-se": "mono- och diglyceriders mjölksyraestrar",
+"da-dk": "mælkesyreestere af mono- og diglycerider af fedtsyrer",
+"de-de": "Milchsäureester von mono- und diglyceriden von speisefettsäuren",
+"en-us": "Lactic acid esters of mono- and diglycerides of fatty acids",
+"es-es": "Ésteres lácticos de monoglicéridos y diglicéridos de ácidos grasos"
+}
+},
+"E472c": {
+"wikidata": "Q18967202",
+"kind": "thickener",
+"names": {
+"da-dk": "Citronsyreestere af mono- og diglycerider af fedtsyrer",
+"de-de": "Citronensäureester von mono- und diglyceriden von speisefettsäuren",
+"en-us": "Citric acid esters of mono- and diglycerides of fatty acids",
+"es-es": "Rasvhapete mono- ja diglütseriidide estrid sidrunhappega",
+"fr-fr": "esters citriques des mono- et diglycérides d'acides gras",
+"it-it": "Esteri citrici di mono- e digliceridi degli acidi grassi",
+"nl-nl": "Mono- en diglyceriden van vetzuren veresterd met citroenzuur",
+"pt-pt": "Ésteres cítricos de mono e diglicéridos de ácidos gordos",
+"sv-se": "Mono- och diglyceriders citronsyraestrar"
+}
+},
+"E472d": {
+"wikidata": "Q133968225",
+"kind": "thickener",
+"names": {
+"en-us": "Tartaric acid esters of mono- and diglycerides of fatty acids"
+}
+},
+"E472e": {
+"wikidata": "Q409406",
+"kind": "thickener",
+"names": {
+"da-dk": "Mono- og diacetylvinsyreestere af mono- og diglycerider af fedtsyrer",
+"de-de": "Mono- und diacetylweinsäureester von mono- und diglyceriden von speisefettsäuren",
+"en-us": "Mono- and diacetyl tartaric acid esters of mono- and diglycerides of fatty acids",
+"es-es": "Ésteres monoacetiltartárico y diacetiltartárico de monoglicéridos y diglicéridos de ácidos grasos",
+"fr-fr": "esters mono- et diacétyltartriques des mono- et diglycérides d'acides gras",
+"it-it": "esteri mono- e diacetiltartarici di mono- e digliceridi degli acidi grassi",
+"nl-nl": "Mono- en diglyceriden van vetzuren veresterd met mono- en diacetylwijnsteenzuur",
+"pt-pt": "Ésteres mono e diacetiltartáricos de mono e diglicéridos de ácidos gordos",
+"sv-se": "Mono- och diglyceriders mono- och diacetylvinsyraestrar"
+}
+},
+"E472f": {
+"wikidata": "Q18967248",
+"kind": "thickener",
+"names": {
+"da-dk": "Blandede eddikesyre- og vinsyreestere af mono- og diglycerider af fedtsyrer",
+"de-de": "Gemischte essig- und weinsäureester von mono- und diglyceriden von speisefettsäuren",
+"en-us": "Mixed acetic and tartaric acid esters of mono- and diglycerides of fatty acids",
+"es-es": "Mixed acetic and tartaric acid esters of mono- and diglycerides of fatty acids",
+"fr-fr": "Esters mixtes acétiques et tartriques des mono- et diglycérides d'acides gras",
+"it-it": "Esteri misti acetico-tartarici di mono- e digliceridi degli acidi grassi",
+"nl-nl": "Mono- en diglyceriden van vetzuren veresterd met een mengsel van azijnzuur en wijnsteenzuur",
+"pt-pt": "Ésteres mistos acéticos e tartáricos de mono e diglicéridos de ácidos gordos",
+"sv-se": "Blandade ättik- och vinsyraestrar av mono- och diglycerider"
+}
+},
+"E472g": {
+"wikidata": "Q133968459",
+"kind": "thickener",
+"names": {
+"de-de": "Succinylierte Mono- und Diglyceride",
+"en-us": "Succinylated monoglycerides"
+}
+},
+"E473": {
+"wikidata": "Q32418",
+"kind": "thickener",
+"names": {
+"de-de": "Zuckerester",
+"en-us": "sugar ester",
+"fr-fr": "sucroester"
+}
+},
+"E474": {
+"wikidata": "Q10659930",
+"kind": "thickener",
+"names": {
+"de-de": "Zuckerglyceride",
+"en-us": "sucroglyceride",
+"sv-se": "Sackarosestrar i blandning med mono- och diglycerider av fettsyror"
+}
+},
+"E475": {
+"wikidata": "Q4037764",
+"kind": "thickener",
+"names": {
+"da-dk": "Polyglycerolestere af fedtsyrer",
+"de-de": "Polyglycerinester von Speisefettsäuren",
+"en-us": "Polyglycerol esters of fatty acids",
+"es-es": "ésteres poliglicéridos de ácidos grasos",
+"fr-fr": "esters polyglycériques d'acides gras",
+"it-it": "esteri poligliceridi degli acidi grassi",
+"nl-nl": "polyglycerolesters van vetzuren",
+"pt-pt": "Esteres de poliglicerol de ácidos gordos",
+"sv-se": "Polyglycerolestrar av fettsyror"
+}
+},
+"E476": {
+"wikidata": "Q168686",
+"kind": "thickener",
+"names": {
+"ca-es": "Poliricinoleat de poliglicerol",
+"da-dk": "Polyglycerolpolyricinoleat",
+"de-de": "Polyglycerin-Polyricinoleat",
+"en-us": "polyglycerol polyricinoleate",
+"es-es": "Polyglycerol polyricinoleate",
+"fr-fr": "Polyricinoléate de polyglycérol",
+"it-it": "Poliricinoleato di poliglicerolo",
+"nl-nl": "polyglycerolpolyricinoleaat",
+"pt-pt": "Polirricinoleato de poliglicerol",
+"sv-se": "Polyglycerolpolyricinoleat"
+}
+},
+"E477": {
+"wikidata": "Q18944660",
+"kind": "thickener",
+"names": {
+"en-us": "Propane-1,2-diol esters of fatty acids"
+}
+},
+"E478": {
+"wikidata": "Q59560157",
+"kind": "thickener",
+"names": {
+"en-us": "lactylated fatty acid esters of glycerol and propylene glycol"
+}
+},
+"E479b": {
+"wikidata": "Q18967295",
+"kind": "thickener",
+"names": {
+"en-us": "Thermally oxidised soya bean oil interacted with mono and diglycerides of fatty acids",
+"it-it": "Olio di soia ossidato"
+}
+},
+"E480": {
+"wikidata": "Q2815334",
+"kind": "thickener",
+"names": {
+"it-it": "Docusato",
+"en-us": "docusate sodium",
+"ca-es": "docusat sòdic",
+"de-de": "Docusat",
+"es-es": "Dioctilsulfosuccinato de sodio",
+"fr-fr": "Docusate de sodium",
+"nl-nl": "natriumdioctylsulfosuccinaat",
+"pt-pt": "dioctilsulfossuccinato de sódio"
+}
+},
+"E481": {
+"wikidata": "Q416058",
+"kind": "thickener",
+"names": {
+"da-dk": "Natriumstearoyl-2-lactylat",
+"de-de": "Natriumstearoyl-2-lactylat",
+"en-us": "sodium stearoyl-2-lactylate",
+"es-es": "estearoil-2-lactilato sódico",
+"fr-fr": "stéaroyl-2-lactylate de sodium",
+"it-it": "stearoil-2-lattilato di sodio",
+"nl-nl": "natriumstearoyl-2-lactylaat",
+"pt-pt": "Estearoíl-2-lactilato de sódio",
+"sv-se": "natriumstearoyl-2-laktylat"
+}
+},
+"E482": {
+"wikidata": "Q788535",
+"kind": "thickener",
+"names": {
+"en-us": "calcium stearoyl lactylate",
+"de-de": "Calciumstearoyl-2-lactylat",
+"nl-nl": "Calciumstearoyllactaat"
+}
+},
+"E483": {
+"wikidata": "Q673260",
+"kind": "thickener",
+"names": {
+"de-de": "Stearyltartrat",
+"en-us": "Stearyl palmityl tartrate"
+}
+},
+"E484": {
+"wikidata": "Q59560189",
+"kind": "thickener",
+"names": {
+"en-us": "stearyl citrate"
+}
+},
+"E485": {
+"wikidata": "Q18967283",
+"kind": "thickener",
+"names": {
+"en-us": "Sodium stearoyl fumarate"
+}
+},
+"E486": {
+"wikidata": "Q59560207",
+"kind": "thickener",
+"names": {
+"en-us": "calcium stearoyl fumarate"
+}
+},
+"E487": {
+"wikidata": "Q422241",
+"kind": "thickener",
+"names": {
+"en-us": "sodium lauryl sulfate",
+"ca-es": "dodecilsulfat sòdic",
+"da-dk": "Natriumlaurylsulfat",
+"de-de": "Natriumlaurylsulfat",
+"es-es": "Dodecilsulfato sódico",
+"fr-fr": "laurylsulfate de sodium",
+"gl-es": "Dodecil sulfato de sodio",
+"it-it": "Laurilsolfato di sodio",
+"nl-nl": "natriumdodecylsulfaat",
+"pt-pt": "dodecil sulfato de sódio",
+"pt-br": "Dodecil sulfato de sódio",
+"sv-se": "Natriumdodecylsulfat"
+}
+},
+"E488": {
+"wikidata": "Q18967225",
+"kind": "thickener",
+"names": {
+"en-us": "Ethoxylated Mono- and Di-Glycerides"
+}
+},
+"E489": {
+"wikidata": "Q18967245",
+"kind": "thickener",
+"names": {
+"en-us": "Methyl glucoside-coconut oil ester"
+}
+},
+"E491": {
+"wikidata": "Q907898",
+"kind": "thickener",
+"names": {
+"en-us": "sorbitan monostearate",
+"da-dk": "Sorbitanmonostearat",
+"de-de": "Sorbitanmonostearat",
+"es-es": "Monoestearato de sorbitano",
+"fr-fr": "monostéarate de sorbitane",
+"it-it": "Monostearato di sorbitano",
+"nl-nl": "sorbitanmonostearaat",
+"pt-pt": "Monoestearato de sorbitano",
+"sv-se": "Sorbitanmonostearat"
+}
+},
+"E492": {
+"wikidata": "Q1416224",
+"kind": "thickener",
+"names": {
+"en-us": "Sorbitan tristearate",
+"de-de": "Sorbitantristearat",
+"es-es": "Triestearato de sorbitano",
+"fr-fr": "tristéarate de sorbitane",
+"nl-nl": "Sorbitaantristearaat"
+}
+},
+"E493": {
+"wikidata": "Q12642435",
+"kind": "thickener",
+"names": {
+"de-de": "Sorbitanmonolaurat",
+"en-us": "sorbitan monolaurate",
+"es-es": "Monolaurato de sorbitano",
+"fr-fr": "monolaurate de sorbitane"
+}
+},
+"E494": {
+"wikidata": "Q2303156",
+"kind": "thickener",
+"names": {
+"en-us": "sorbitan monooleate",
+"de-de": "Sorbitanmonooleat",
+"es-es": "Monooleato de sorbitano",
+"fr-fr": "monooléate de sorbitane",
+"nl-nl": "sorbitaanmonooleaat",
+"pt-pt": "Monooleato de sorbitano"
+}
+},
+"E495": {
+"wikidata": "Q1300070",
+"kind": "thickener",
+"names": {
+"de-de": "Sorbitanmonopalmitat",
+"en-us": "sorbitan monopalmitate",
+"es-es": "Monopalmitato de sorbitano",
+"fr-fr": "monopalmitate de sorbitane",
+"nl-nl": "sorbitaanmonopalmitaat",
+"ca-es": "Monopalmitat de sorbità"
+}
+},
+"E496": {
+"wikidata": "Q27287216",
+"kind": "thickener",
+"names": {
+"en-us": "sorbitan trioleate",
+"de-de": "Sorbitantrioleat",
+"es-es": "Trioleato de sorbitano"
+}
+},
+"E497": {
+"wikidata": "Q18967266",
+"kind": "thickener",
+"names": {
+"en-us": "Polyoxypropylene-polyoxyethylene polymers"
+}
+},
+"E498": {
+"wikidata": "Q59560231",
+"kind": "thickener",
+"names": {
+"en-us": "partial polyglycerol esters of polycondensed fatty acids of castor oil"
+}
+},
+"E499": {
+"wikidata": "Q59504902",
+"kind": "thickener",
+"names": {
+"en-us": "stigmasterol-rich plant sterols"
+}
+},
+"E500": {
+"wikidata": "Q43303956",
+"kind": "acidity",
+"names": {
+"en-us": "sodium carbonates"
+}
+},
+"E500(i)": {
+"wikidata": "Q190227",
+"kind": "acidity",
+"names": {
+"fr-fr": "carbonate de sodium",
+"it-it": "carbonato di sodio",
+"nl-nl": "natriumcarbonaat",
+"pt-pt": "carbonato de sódio",
+"sv-se": "natriumkarbonat",
+"en-us": "sodium carbonate",
+"da-dk": "soda",
+"nb-no": "natriumkarbonat",
+"ca-es": "carbonat de sodi",
+"de-de": "Natriumcarbonat",
+"es-es": "carbonato de sodio",
+"eu-es": "sodio karbonato"
+}
+},
+"E500(ii)": {
+"wikidata": "Q179731",
+"kind": "acidity",
+"names": {
+"en-us": "sodium bicarbonate",
+"nb-no": "natron",
+"ca-es": "hidrogencarbonat de sodi",
+"da-dk": "Natron",
+"de-de": "Natriumhydrogencarbonat",
+"es-es": "bicarbonato de sodio",
+"eu-es": "sodio bikarbonato",
+"fr-fr": "bicarbonate de sodium",
+"it-it": "bicarbonato di sodio",
+"nl-nl": "natriumwaterstofcarbonaat",
+"pt-pt": "bicarbonato de sódio",
+"sv-se": "natriumvätekarbonat",
+"gl-es": "bicarbonato de sodio"
+}
+},
+"E501": {
+"wikidata": "Q379885",
+"kind": "acidity",
+"names": {
+"en-us": "potassium carbonate",
+"nb-no": "pottaske",
+"de-de": "Kaliumcarbonat",
+"ca-es": "Carbonat de potassi",
+"da-dk": "Kaliumcarbonat",
+"es-es": "carbonato de potasio",
+"eu-es": "Potasio karbonato",
+"fr-fr": "carbonate de potassium",
+"it-it": "carbonato di potassio",
+"nl-nl": "kaliumcarbonaat",
+"pt-pt": "carbonato de potássio",
+"sv-se": "kaliumkarbonat"
+}
+},
+"E501(i)": {
+"wikidata": "Q379885",
+"kind": "acidity",
+"names": {
+"ca-es": "Carbonat de potassi",
+"da-dk": "Kaliumcarbonat",
+"es-es": "carbonato de potasio",
+"eu-es": "Potasio karbonato",
+"fr-fr": "carbonate de potassium",
+"it-it": "carbonato di potassio",
+"nl-nl": "kaliumcarbonaat",
+"pt-pt": "carbonato de potássio",
+"sv-se": "kaliumkarbonat",
+"en-us": "potassium carbonate",
+"nb-no": "pottaske",
+"de-de": "Kaliumcarbonat"
+}
+},
+"E501(ii)": {
+"wikidata": "Q410529",
+"kind": "acidity",
+"names": {
+"da-dk": "Kaliumhydrogencarbonat",
+"de-de": "Kaliumhydrogencarbonat",
+"en-us": "potassium hydrogen carbonate",
+"es-es": "carbonato ácido de potasio",
+"fr-fr": "carbonate acide de potassium",
+"it-it": "Carbonato acido di potassio",
+"nl-nl": "kaliumwaterstofcarbonaat",
+"pt-pt": "Hidrogenocarbonato de potássio",
+"sv-se": "Kaliumvätekarbonat"
+}
+},
+"E503(i)": {
+"wikidata": "Q204873",
+"kind": "acidity",
+"names": {
+"en-us": "ammonium carbonate",
+"da-dk": "ammoniumcarbonat",
+"de-de": "Ammoniumcarbonat",
+"es-es": "carbonato de amonio",
+"fr-fr": "carbonate d'ammonium",
+"it-it": "carbonato d'ammonio",
+"nl-nl": "ammoniumcarbonaat",
+"pt-pt": "carbonato de amônio",
+"sv-se": "ammoniumkarbonat",
+"eu-es": "amonio karbonato",
+"pt-br": "carbonato de amônio"
+}
+},
+"E503(ii)": {
+"wikidata": "Q421123",
+"kind": "acidity",
+"names": {
+"de-de": "Ammoniumhydrogencarbonat",
+"en-us": "ammonium hydrogen carbonate",
+"es-es": "carbonato ácido de amonio",
+"fr-fr": "carbonate acide d'ammonium",
+"it-it": "bicarbonato d'ammonio",
+"nl-nl": "ammoniumwaterstofcarbonaat",
+"nb-no": "hjortetakksalt",
+"ca-es": "bicarbonat d'amoni",
+"da-dk": "ammoniumhydrogencarbonat",
+"eu-es": "amonio bikarbonato",
+"gl-es": "bicarbonato amónico",
+"pt-pt": "hidrogenocarbonato de amónio",
+"sv-se": "ammoniumvätekarbonat"
+}
+},
+"E504": {
+"wikidata": "Q407931",
+"kind": "acidity",
+"names": {
+"en-us": "magnesium carbonate",
+"da-dk": "Magnesiumcarbonat",
+"de-de": "Magnesiumcarbonat",
+"es-es": "carbonato de magnesio",
+"fr-fr": "carbonate de magnésium",
+"it-it": "carbonato di magnesio",
+"nb-no": "Magnesiumkarbonat",
+"nl-nl": "magnesium carbonate",
+"pt-pt": "carbonato de magnésio",
+"sv-se": "magnesiumkarbonat"
+}
+},
+"E504(i)": {
+"wikidata": "Q407931",
+"kind": "acidity",
+"names": {
+"en-us": "magnesium carbonate",
+"da-dk": "Magnesiumcarbonat",
+"de-de": "Magnesiumcarbonat",
+"es-es": "carbonato de magnesio",
+"fr-fr": "carbonate de magnésium",
+"it-it": "carbonato di magnesio",
+"nb-no": "Magnesiumkarbonat",
+"nl-nl": "magnesium carbonate",
+"pt-pt": "carbonato de magnésio",
+"sv-se": "magnesiumkarbonat"
+}
+},
+"E504(ii)": {
+"wikidata": "Q6731380",
+"kind": "acidity",
+"names": {
+"en-us": "magnesium bicarbonate",
+"de-de": "Magnesiumhydrogencarbonat",
+"es-es": "Bicarbonato de magnesio"
+}
+},
+"E505": {
+"wikidata": "Q4214595",
+"kind": "acidity",
+"names": {
+"de-de": "Eisen(II)-carbonat",
+"ca-es": "Carbonat de ferro(II)",
+"en-us": "iron(II) carbonate",
+"es-es": "Carbonato de hierro (II)",
+"eu-es": "burdin karbonato",
+"fr-fr": "carbonate ferreux",
+"nl-nl": "IJzer(II)carbonaat",
+"pt-pt": "Carbonato de ferro"
+}
+},
+"E507": {
+"wikidata": "Q2409",
+"kind": "acidity",
+"names": {
+"da-dk": "saltsyre",
+"es-es": "ácido clorhídrico",
+"de-de": "Salzsäure",
+"sv-se": "saltsyra",
+"ca-es": "àcid clorhídric",
+"en-us": "hydrochloric acid",
+"eu-es": "azido klorhidriko",
+"fr-fr": "acide chlorhydrique",
+"gl-es": "Ácido clorhídrico",
+"it-it": "acido cloridrico",
+"nb-no": "Saltsyre",
+"nl-nl": "zoutzuur",
+"pt-pt": "ácido clorídrico",
+"pt-br": "ácido clorídrico"
+}
+},
+"E508": {
+"wikidata": "Q184630",
+"kind": "acidity",
+"names": {
+"nl-nl": "kaliumchloride",
+"pt-pt": "cloreto de potássio",
+"sv-se": "kaliumklorid",
+"es-es": "cloruro de potasio",
+"gl-es": "cloruro de potasio",
+"it-it": "cloruro di potassio",
+"en-us": "potassium chloride",
+"da-dk": "kaliumklorid",
+"nb-no": "kaliumklorid",
+"de-de": "Kaliumchlorid",
+"ca-es": "clorur de potassi",
+"fr-fr": "chlorure de potassium"
+}
+},
+"E509": {
+"wikidata": "Q208451",
+"kind": "acidity",
+"names": {
+"en-us": "calcium chloride",
+"nb-no": "kalsiumklorid",
+"es-es": "cloruro de calcio",
+"ca-es": "clorur de calci",
+"da-dk": "kalciumklorid",
+"de-de": "Calciumchlorid",
+"eu-es": "kaltzio kloruro",
+"fr-fr": "chlorure de calcium",
+"gl-es": "cloruro de calcio",
+"it-it": "cloruro di calcio",
+"nl-nl": "calciumchloride",
+"pt-pt": "cloreto de cálcio",
+"sv-se": "kalciumklorid"
+}
+},
+"E510": {
+"wikidata": "Q188543",
+"kind": "acidity",
+"names": {
+"en-us": "ammonium chloride",
+"da-dk": "ammoniumklorid",
+"ca-es": "clorur d'amoni",
+"de-de": "Ammoniumchlorid",
+"es-es": "cloruro de amonio",
+"fr-fr": "chlorure d'ammonium",
+"it-it": "cloruro d'ammonio",
+"nl-nl": "ammoniumchloride",
+"pt-pt": "cloreto de amónio",
+"pt-br": "cloreto de amônio",
+"sv-se": "ammoniumklorid",
+"eu-es": "amonio kloruro",
+"nb-no": "ammoniumklorid"
+}
+},
+"E511": {
+"wikidata": "Q265414",
+"kind": "acidity",
+"names": {
+"en-us": "magnesium chloride",
+"de-de": "Magnesiumchlorid",
+"ca-es": "clorur de magnesi",
+"da-dk": "magnesiumchlorid",
+"es-es": "cloruro de magnesio",
+"fr-fr": "chlorure de magnésium",
+"gl-es": "cloruro de magnesio",
+"it-it": "cloruro di magnesio",
+"nb-no": "magnesiumklorid",
+"nl-nl": "magnesiumchloride",
+"pt-pt": "cloreto de magnésio",
+"pt-br": "cloreto de magnésio",
+"sv-se": "magnesiumklorid"
+}
+},
+"E512": {
+"wikidata": "Q204964",
+"kind": "acidity",
+"names": {
+"en-us": "stannous chloride",
+"ca-es": "clorur d'estany",
+"de-de": "Zinn(II)-chlorid",
+"es-es": "cloruro de estaño(II)",
+"fr-fr": "chlorure d'étain(II)",
+"it-it": "cloruro stannoso",
+"nl-nl": "tin(II)chloride",
+"pt-pt": "cloreto de estanho (II)",
+"sv-se": "tenn(II)klorid"
+}
+},
+"E513": {
+"wikidata": "Q4118",
+"kind": "acidity",
+"names": {
+"en-us": "sulfuric acid",
+"da-dk": "svovlsyre",
+"es-es": "ácido sulfúrico",
+"nb-no": "svovelsyre",
+"de-de": "Schwefelsäure",
+"ca-es": "àcid sulfúric",
+"eu-es": "azido sulfuriko",
+"fr-fr": "acide sulfurique",
+"it-it": "acido solforico",
+"nl-nl": "zwavelzuur",
+"pt-pt": "ácido sulfúrico",
+"sv-se": "svavelsyra",
+"gl-es": "ácido sulfúrico",
+"pt-br": "ácido sulfúrico"
+}
+},
+"E514": {
+"wikidata": "Q211737",
+"kind": "acidity",
+"names": {
+"en-us": "sodium sulfate",
+"de-de": "Natriumsulfat",
+"ca-es": "sulfat de sodi",
+"da-dk": "natriumsulfat",
+"es-es": "sulfato de sodio",
+"eu-es": "sodio sulfato",
+"fr-fr": "sulfate de sodium",
+"it-it": "solfato di sodio",
+"nb-no": "natriumsulfat",
+"nl-nl": "natriumsulfaat",
+"pt-pt": "sulfato de sódio",
+"pt-br": "sulfato de sódio",
+"sv-se": "natriumsulfat"
+}
+},
+"E514(i)": {
+"wikidata": "Q211737",
+"kind": "acidity",
+"names": {
+"en-us": "sodium sulfate",
+"de-de": "Natriumsulfat",
+"ca-es": "sulfat de sodi",
+"da-dk": "natriumsulfat",
+"es-es": "sulfato de sodio",
+"eu-es": "sodio sulfato",
+"fr-fr": "sulfate de sodium",
+"it-it": "solfato di sodio",
+"nb-no": "natriumsulfat",
+"nl-nl": "natriumsulfaat",
+"pt-pt": "sulfato de sódio",
+"pt-br": "sulfato de sódio",
+"sv-se": "natriumsulfat"
+}
+},
+"E514(ii)": {
+"wikidata": "Q411103",
+"kind": "acidity",
+"names": {
+"en-us": "sodium bisulfate",
+"ca-es": "bisulfat sòdic",
+"da-dk": "Natriumbisulfat",
+"de-de": "Natriumhydrogensulfat",
+"es-es": "bisulfato de sodio",
+"fr-fr": "hydrogénosulfate de sodium",
+"it-it": "Idrogenosolfato di sodio",
+"nl-nl": "natriumwaterstofsulfaat",
+"pt-pt": "bissulfato de sódio",
+"sv-se": "Natriumvätesulfat"
+}
+},
+"E515": {
+"wikidata": "Q193054",
+"kind": "acidity",
+"names": {
+"en-us": "potassium sulfate",
+"de-de": "Kaliumsulfat",
+"ca-es": "sulfat de potassi",
+"es-es": "sulfato de potasio",
+"fr-fr": "sulfate de potassium",
+"it-it": "solfato di potassio",
+"nl-nl": "kaliumsulfaat",
+"pt-pt": "sulfato de potássio",
+"sv-se": "kaliumsulfat"
+}
+},
+"E515(i)": {
+"wikidata": "Q193054",
+"kind": "acidity",
+"names": {
+"en-us": "potassium sulfate",
+"de-de": "Kaliumsulfat",
+"ca-es": "sulfat de potassi",
+"es-es": "sulfato de potasio",
+"fr-fr": "sulfate de potassium",
+"it-it": "solfato di potassio",
+"nl-nl": "kaliumsulfaat",
+"pt-pt": "sulfato de potássio",
+"sv-se": "kaliumsulfat"
+}
+},
+"E515(ii)": {
+"wikidata": "Q411108",
+"kind": "acidity",
+"names": {
+"en-us": "potassium bisulfate",
+"de-de": "Kaliumhydrogensulfat",
+"es-es": "Bisulfato de potasio",
+"fr-fr": "hydrogénosulfate de potassium",
+"it-it": "Bisolfato di potassio",
+"nl-nl": "kaliumwaterstofsulfaat",
+"pt-pt": "bissulfato de potássio",
+"pt-br": "Bissulfato de potássio",
+"sv-se": "Kaliumbisulfat"
+}
+},
+"E516": {
+"wikidata": "Q407258",
+"kind": "acidity",
+"names": {
+"nb-no": "kalsiumsulfat",
+"de-de": "Calciumsulfat",
+"ca-es": "sulfat de calci",
+"da-dk": "calciumsulfat",
+"en-us": "calcium sulfate",
+"es-es": "sulfato de calcio",
+"fr-fr": "sulfate de calcium",
+"it-it": "solfato di calcio",
+"nl-nl": "Calciumsulfaat",
+"pt-pt": "sulfato de cálcio",
+"sv-se": "kalciumsulfat",
+"eu-es": "Kaltzio sulfato"
+}
+},
+"E517": {
+"wikidata": "Q191831",
+"kind": "acidity",
+"names": {
+"ca-es": "Sulfat d'amoni",
+"da-dk": "Svovlsur ammoniak",
+"es-es": "Sulfato de amonio",
+"eu-es": "Amonio sulfato",
+"fr-fr": "sulfate d'ammonium",
+"it-it": "Solfato d'ammonio",
+"nb-no": "ammoniumsulfat",
+"nl-nl": "ammoniumsulfaat",
+"pt-pt": "sulfato de amónio",
+"sv-se": "Ammoniumsulfat",
+"en-us": "ammonium sulfate",
+"de-de": "Ammoniumsulfat"
+}
+},
+"E520": {
+"wikidata": "Q421857",
+"kind": "acidity",
+"names": {
+"da-dk": "aluminiumsulfat",
+"es-es": "sulfato de aluminio",
+"it-it": "solfato di alluminio",
+"sv-se": "aluminiumsulfat",
+"de-de": "Aluminiumsulfat",
+"en-us": "aluminium sulfate",
+"ca-es": "sulfat d'alumini",
+"fr-fr": "sulfate d'aluminium",
+"nb-no": "aluminiumsulfat",
+"nl-nl": "aluminiumsulfaat",
+"pt-pt": "sulfato de alumínio"
+}
+},
+"E521": {
+"wikidata": "Q413559",
+"kind": "acidity",
+"names": {
+"de-de": "Aluminiumnatriumsulfat",
+"en-us": "sodium aluminium sulfate",
+"fr-fr": "disulfate de sodium et d'aluminium"
+}
+},
+"E522": {
+"wikidata": "Q26840944",
+"kind": "acidity",
+"names": {
+"en-us": "potassium aluminium sulfate dodecahydrate",
+"de-de": "Aluminiumkaliumsulfat-Dodecahydrat",
+"es-es": "sulfato de aluminio y potasio",
+"fr-fr": "aluminium potassium sulfate dodécahydraté",
+"it-it": "solfato doppio di alluminio e potassio dodecaidrato"
+}
+},
+"E523": {
+"wikidata": "Q419370",
+"kind": "acidity",
+"names": {
+"de-de": "Aluminiumammoniumsulfat-Anhydrat",
+"en-us": "ammonium aluminium sulfate",
+"it-it": "Solfato di alluminio e ammonio dodecaidrato",
+"nl-nl": "Aluminiumammoniumsulfaat",
+"pt-pt": "alúmen de amônio",
+"sv-se": "Ammoniakalun"
+}
+},
+"E524": {
+"wikidata": "Q102769",
+"kind": "acidity",
+"names": {
+"en-us": "sodium hydroxide",
+"da-dk": "natriumhydroxid",
+"nb-no": "natriumhydroksid",
+"de-de": "Natriumhydroxid",
+"ca-es": "hidròxid de sodi",
+"es-es": "hidróxido de sodio",
+"eu-es": "sodio hidroxido",
+"fr-fr": "hydroxyde de sodium",
+"gl-es": "Hidróxido de sodio",
+"it-it": "Idrossido di sodio",
+"nl-nl": "natriumhydroxide",
+"pt-pt": "hidróxido de sódio",
+"pt-br": "hidróxido de sódio",
+"sv-se": "natriumhydroxid"
+}
+},
+"E525": {
+"wikidata": "Q132298",
+"kind": "acidity",
+"names": {
+"en-us": "potassium hydroxide",
+"nb-no": "kaliumhydroksid",
+"de-de": "Kaliumhydroxid",
+"ca-es": "hidròxid de potassi",
+"da-dk": "kaliumhydroxid",
+"es-es": "hidróxido de potasio",
+"eu-es": "potasio hidroxido",
+"fr-fr": "hydroxyde de potassium",
+"gl-es": "Hidróxido de potasio",
+"it-it": "idrossido di potassio",
+"nl-nl": "kaliumhydroxide",
+"pt-pt": "hidróxido de potássio",
+"sv-se": "kaliumhydroxid"
+}
+},
+"E526": {
+"wikidata": "Q182849",
+"kind": "acidity",
+"names": {
+"en-us": "calcium hydroxide",
+"nb-no": "kalsiumhydroksid",
+"sv-se": "kalciumhydroxid",
+"ca-es": "hidròxid de calci",
+"da-dk": "calciumhydroxid",
+"de-de": "Calciumhydroxid",
+"es-es": "hidróxido de calcio",
+"fr-fr": "hydroxyde de calcium",
+"nl-nl": "calciumhydroxide",
+"pt-pt": "hidróxido de cálcio",
+"pt-br": "hidróxido de cálcio",
+"it-it": "idrossido di calcio",
+"eu-es": "kaltzio hidroxido",
+"gl-es": "hidróxido de calcio"
+}
+},
+"E527": {
+"wikidata": "Q421888",
+"kind": "acidity",
+"names": {
+"es-es": "hidróxido de amonio",
+"eu-es": "amonio hidroxido",
+"fr-fr": "ammoniaque",
+"it-it": "idrossido d'ammonio",
+"nb-no": "ammoniumhydroxid",
+"nl-nl": "ammonia",
+"pt-pt": "hidróxido de amônio",
+"sv-se": "ammoniumhydroxid",
+"ca-es": "hidròxid d'amoni",
+"da-dk": "ammoniumhydroxid",
+"de-de": "Ammoniumhydroxid",
+"en-us": "ammonia solution"
+}
+},
+"E528": {
+"wikidata": "Q407548",
+"kind": "acidity",
+"names": {
+"en-us": "magnesium hydroxide",
+"ca-es": "hidròxid de magnesi",
+"da-dk": "magnesiumhydroxid",
+"de-de": "Magnesiumhydroxid",
+"es-es": "hidróxido de magnesio",
+"eu-es": "magnesio hidroxido",
+"fr-fr": "hydroxyde de magnésium",
+"it-it": "idrossido di magnesio",
+"nb-no": "magnesiumhydroksid",
+"nl-nl": "magnesiumhydroxide",
+"pt-pt": "hidróxido de magnésio",
+"pt-br": "hidróxido de magnésio",
+"sv-se": "magnesiumhydroxid"
+}
+},
+"E529": {
+"wikidata": "Q185006",
+"kind": "acidity",
+"names": {
+"en-us": "calcium oxide",
+"fr-fr": "oxyde de calcium",
+"nb-no": "kalsiumoksid",
+"ca-es": "òxid de calci",
+"da-dk": "kalciumoxid",
+"de-de": "Calciumoxid",
+"es-es": "óxido de calcio",
+"eu-es": "kaltzio oxido",
+"it-it": "ossido di calcio",
+"nl-nl": "calciumoxide",
+"pt-pt": "óxido de cálcio",
+"pt-br": "óxido de cálcio",
+"sv-se": "kalciumoxid",
+"gl-es": "cal"
+}
+},
+"E530": {
+"wikidata": "Q214769",
+"kind": "acidity",
+"names": {
+"en-us": "magnesium oxide",
+"nb-no": "magnesiumoksid",
+"de-de": "Magnesiumoxid",
+"ca-es": "òxid de magnesi",
+"es-es": "óxido de magnesio",
+"fr-fr": "oxyde de magnésium",
+"it-it": "ossido di magnesio",
+"nl-nl": "magnesiumoxide",
+"pt-pt": "óxido de magnésio",
+"sv-se": "magnesiumoxid",
+"da-dk": "magnesiumoxid",
+"pt-br": "óxido de magnésio"
+}
+},
+"E535": {
+"wikidata": "Q418474",
+"kind": "acidity",
+"names": {
+"nl-nl": "natriumhexacyanoferraat(II)",
+"pt-pt": "ferrocianeto de sódio",
+"sv-se": "Natriumferrocyanid",
+"en-us": "sodium ferrocyanide",
+"de-de": "Natriumhexacyanidoferrat(II)",
+"fr-fr": "Ferrocyanure de sodium"
+}
+},
+"E536": {
+"wikidata": "Q422017",
+"kind": "acidity",
+"names": {
+"ca-es": "ferrocianur de potassi",
+"de-de": "Kaliumhexacyanidoferrat(II)",
+"en-us": "potassium hexacyanidoferrate(II)",
+"es-es": "Ferrocianuro de potasio",
+"fr-fr": "Ferrocyanure de potassium",
+"it-it": "Ferrocianuro di potassio",
+"nl-nl": "Kaliumhexacyanoferraat(II)",
+"pt-pt": "ferrocianeto de potássio",
+"pt-br": "Ferrocianeto de potássio",
+"sv-se": "Kaliumferrocyanid"
+}
+},
+"E537": {
+"wikidata": "Q18602070",
+"kind": "acidity",
+"names": {
+"en-us": "ferrous hexacyanomanganate",
+"fr-fr": "hexacyanomanganate de fer"
+}
+},
+"E538": {
+"wikidata": "Q1026348",
+"kind": "acidity",
+"names": {
+"en-us": "calcium ferrocyanide",
+"de-de": "Calciumhexacyanidoferrat(II)",
+"fr-fr": "ferrocyanure de calcium",
+"nl-nl": "calciumhexacyanoferraat(II)",
+"pt-br": "hexacianoferrato(II) de cálcio"
+}
+},
+"E539": {
+"wikidata": "Q339866",
+"kind": "acidity",
+"names": {
+"en-us": "sodium thiosulfate",
+"ca-es": "Tiosulfat de sodi",
+"da-dk": "Natriumthiosulfat",
+"de-de": "Natriumthiosulfat",
+"es-es": "Tiosulfato de sodio",
+"fr-fr": "thiosulfate de sodium",
+"it-it": "tiosolfato di sodio",
+"nb-no": "natriumtiosulfat",
+"nl-nl": "natriumthiosulfaat",
+"pt-pt": "tiossulfato de sódio",
+"sv-se": "Natriumtiosulfat"
+}
+},
+"E540": {
+"wikidata": "Q4363460",
+"kind": "acidity",
+"names": {
+"en-us": "calcium pyrophosphate"
+}
+},
+"E541": {
+"wikidata": "Q72507680",
+"kind": "acidity",
+"names": {
+"de-de": "Saures Natriumaluminiumphosphat",
+"en-us": "sodium aluminum phosphate"
+}
+},
+"E541(i)": {
+"wikidata": "Q42807537",
+"kind": "acidity",
+"names": {
+"en-us": "sodium aluminium phosphate, acidic"
+}
+},
+"E542": {
+"wikidata": "Q59562657",
+"kind": "acidity",
+"names": {
+"en-us": "bone phosphate"
+}
+},
+"E543": {
+"wikidata": "Q18967200",
+"kind": "acidity",
+"names": {
+"en-us": "calcium sodium polyphosphate"
+}
+},
+"E544": {
+"wikidata": "Q18967198",
+"kind": "acidity",
+"names": {
+"sv-se": "Kalciumpolyfosfat",
+"da-dk": "Calciumpolyphosphater",
+"de-de": "Calciumpolyphosphat",
+"en-us": "calcium polyphosphate",
+"es-es": "polifosfato de calcio",
+"fr-fr": "polyphosphate de calcium",
+"it-it": "polifosfato di calcio",
+"nl-nl": "calciumpolyfosfaat",
+"pt-pt": "Polifosfato de cálcio"
+}
+},
+"E545": {
+"wikidata": "Q2770473",
+"kind": "acidity",
+"names": {
+"en-us": "ammonium polyphosphate",
+"es-es": "polifosfato de amonio",
+"nl-nl": "Polyammoniumfosfaat"
+}
+},
+"E550": {
+"wikidata": "Q54910469",
+"kind": "acidity",
+"names": {
+"nb-no": "natriumsilikat",
+"nl-nl": "natriumsilicaat",
+"de-de": "Natriumsilikate",
+"en-us": "sodium silicates"
+}
+},
+"E551": {
+"wikidata": "Q116269",
+"kind": "acidity",
+"names": {
+"nb-no": "silisiumdioksid",
+"nl-nl": "siliciumdioxide",
+"pt-pt": "dióxido de silício",
+"pt-br": "dióxido de silício",
+"sv-se": "kiseldioxid",
+"gl-es": "dióxido de silicio",
+"en-us": "silicon dioxide",
+"it-it": "silice",
+"de-de": "Siliciumdioxid",
+"ca-es": "diòxid de silici",
+"da-dk": "Siliciumdioxid",
+"es-es": "óxido de silicio(IV)",
+"eu-es": "Silizio dioxido",
+"fr-fr": "dioxyde de silicium"
+}
+},
+"E552": {
+"wikidata": "Q416365",
+"kind": "acidity",
+"names": {
+"en-us": "calcium silicate",
+"de-de": "Calciumsilicat",
+"fr-fr": "silicate de calcium",
+"nl-nl": "Calciumsilicaat",
+"pt-pt": "silicato de cálcio"
+}
+},
+"E553a": {
+"wikidata": "Q906088",
+"kind": "acidity",
+"names": {
+"de-de": "Magnesiumsilikat",
+"en-us": "synthetic magnesium silicate",
+"fr-fr": "silicate de magnésium synthétique",
+"sv-se": "Magnesiumsilikat"
+}
+},
+"E553b": {
+"wikidata": "Q108584660",
+"kind": "acidity",
+"names": {
+"en-us": "talc",
+"ca-es": "talc",
+"de-de": "Talk",
+"nb-no": "talkum"
+}
+},
+"E554": {
+"wikidata": "Q724424",
+"kind": "acidity",
+"names": {
+"en-us": "Sodium aluminosilicate",
+"de-de": "Aluminiumnatriumsilicat",
+"fr-fr": "sulfosilicoaluminate de sodium",
+"nl-nl": "Natriumaluminiumsilicaat"
+}
+},
+"E555": {
+"wikidata": "Q1722299",
+"kind": "acidity",
+"names": {
+"de-de": "Kaliumaluminiumsilikate",
+"en-us": "potassium aluminium silicate",
+"nb-no": "kaliumaluminiumsilikat"
+}
+},
+"E556": {
+"wikidata": "Q1103434",
+"kind": "acidity",
+"names": {
+"de-de": "Calciumaluminiumsilicat",
+"en-us": "calcium aluminosilicate"
+}
+},
+"E557": {
+"wikidata": "Q408008",
+"kind": "acidity",
+"names": {
+"ca-es": "hemimorfita",
+"de-de": "Hemimorphit",
+"en-us": "hemimorphite",
+"es-es": "hemimorfita",
+"eu-es": "hemimorfita",
+"fr-fr": "hémimorphite",
+"gl-es": "Hemimorfita",
+"it-it": "emimorfite",
+"nb-no": "hemimorfitt",
+"nl-nl": "hemimorfiet",
+"pt-pt": "hemimorfita",
+"sv-se": "hemimorfit"
+}
+},
+"E558": {
+"wikidata": "Q27273576",
+"kind": "acidity",
+"names": {
+"en-us": "bentonite"
+}
+},
+"E559": {
+"wikidata": "Q1284687",
+"kind": "acidity",
+"names": {
+"de-de": "Aluminiumsilikat",
+"en-us": "aluminium silicate",
+"fr-fr": "silicate d'aluminium",
+"it-it": "silicato di alluminio",
+"sv-se": "aluminiumsilikat"
+}
+},
+"E560": {
+"wikidata": "Q419390",
+"kind": "acidity",
+"names": {
+"en-us": "potassium silicate",
+"de-de": "Kaliumsilicat",
+"fr-fr": "silicate de potassium",
+"nb-no": "kaliumsilikat",
+"nl-nl": "kaliumsilicaat",
+"sv-se": "Kaliumsilikat"
+}
+},
+"E561": {
+"wikidata": "Q194358",
+"kind": "acidity",
+"names": {
+"en-us": "vermiculite",
+"ca-es": "vermiculita",
+"de-de": "Vermiculit",
+"es-es": "vermiculita",
+"fr-fr": "vermiculite",
+"it-it": "vermiculite",
+"nb-no": "vermikulitt",
+"nl-nl": "vermiculiet",
+"pt-pt": "vermiculita",
+"eu-es": "vermiculita",
+"gl-es": "vermiculita",
+"sv-se": "vermikulit"
+}
+},
+"E562": {
+"wikidata": "Q414096",
+"kind": "acidity",
+"names": {
+"ca-es": "sepiolita",
+"de-de": "Sepiolith",
+"en-us": "sepiolite",
+"es-es": "sepiolita",
+"eu-es": "sepiolita",
+"fr-fr": "sépiolite",
+"it-it": "sepiolite",
+"nb-no": "sepiolitt",
+"nl-nl": "sepioliet",
+"pt-pt": "sepiolite",
+"pt-br": "sepiolita",
+"sv-se": "sepiolit",
+"da-dk": "sepiolit"
+}
+},
+"E563": {
+"wikidata": "Q59556547",
+"kind": "acidity",
+"names": {
+"en-us": "sepiolitic clay"
+}
+},
+"E565": {
+"wikidata": "Q417184",
+"kind": "acidity",
+"names": {
+"de-de": "Ligninsulfonat",
+"en-us": "lignosulfonates",
+"es-es": "Lignosulfonatos",
+"fr-fr": "sulfonate de lignine",
+"it-it": "Ligninsolfonati",
+"nb-no": "Lignosulfonat",
+"sv-se": "Lignosulfonat"
+}
+},
+"E566": {
+"wikidata": "Q133968518",
+"kind": "acidity",
+"names": {
+"de-de": "Natrolith-Phonolith",
+"en-us": "natrolite-phonolite"
+}
+},
+"E570": {
+"wikidata": "Q61476",
+"kind": "acidity",
+"names": {
+"gl-es": "ácido graxo",
+"es-es": "ácido graso",
+"sv-se": "fettsyra",
+"da-dk": "fedtsyre",
+"en-us": "fatty acid",
+"de-de": "Fettsäuren",
+"nb-no": "fettsyre",
+"fr-fr": "acide gras",
+"ca-es": "àcid gras",
+"eu-es": "gantz-azido",
+"it-it": "acidi grassi",
+"nl-nl": "vetzuur",
+"pt-pt": "ácido gordo",
+"pt-br": "ácido graxo"
+}
+},
+"E572": {
+"wikidata": "Q416713",
+"kind": "acidity",
+"names": {
+"en-us": "magnesium stearate",
+"ca-es": "estearat de magnesi",
+"de-de": "Magnesiumstearat",
+"fr-fr": "stéarate de magnésium",
+"nl-nl": "magnesiumstearaat",
+"pt-pt": "estearato de magnésio",
+"it-it": "stearato di magnesio"
+}
+},
+"E574": {
+"wikidata": "Q407569",
+"kind": "acidity",
+"names": {
+"es-es": "Ácido glucónico",
+"eu-es": "Azido glukoniko",
+"fr-fr": "acide gluconique",
+"gl-es": "Ácido glicónico",
+"it-it": "acido gluconico",
+"nb-no": "Glukonsyre",
+"nl-nl": "Gluconzuur",
+"pt-pt": "Gluconato",
+"sv-se": "Glukonsyra",
+"en-us": "D-gluconic acid",
+"ca-es": "àcid glucònic",
+"de-de": "Gluconsäure"
+}
+},
+"E575": {
+"wikidata": "Q114174",
+"kind": "acidity",
+"names": {
+"en-us": "gluconolactone",
+"da-dk": "Glucono-delta-lacton",
+"de-de": "Glucono-1,5-lacton",
+"es-es": "Glucono-delta-lactona",
+"fr-fr": "glucono-delta-lactone",
+"it-it": "glucono-delta-lattone",
+"nb-no": "glukonolakton - E575",
+"nl-nl": "glucono-delta-lacton",
+"pt-pt": "Glucono-delta-lactona",
+"sv-se": "glukonsyrans deltalakton"
+}
+},
+"E576": {
+"wikidata": "Q264552",
+"kind": "acidity",
+"names": {
+"de-de": "Natriumgluconat",
+"en-us": "sodium D-gluconate",
+"es-es": "Gluconato de sodio",
+"fr-fr": "D-gluconate de sodium",
+"nl-nl": "natriumgluconaat",
+"pt-pt": "Gluconato de sódio"
+}
+},
+"E577": {
+"wikidata": "Q1122870",
+"kind": "acidity",
+"names": {
+"en-us": "potassium gluconate",
+"de-de": "Kaliumgluconat",
+"fr-fr": "gluconate de potassium",
+"pt-pt": "gliconato de potássio"
+}
+},
+"E578": {
+"wikidata": "Q413739",
+"kind": "acidity",
+"names": {
+"en-us": "calcium gluconate",
+"ca-es": "Gluconat de calci",
+"da-dk": "Calciumgluconat",
+"de-de": "Calciumgluconat",
+"es-es": "gluconato cálcico",
+"fr-fr": "pentahydroxyéthanoate de calcium",
+"it-it": "Gluconato di calcio",
+"nl-nl": "calciumgluconaat",
+"pt-pt": "gluconato de cálcio",
+"sv-se": "Kalciumglukonat"
+}
+},
+"E579": {
+"wikidata": "Q421291",
+"kind": "acidity",
+"names": {
+"it-it": "gluconato ferroso",
+"da-dk": "Ferrogluconat",
+"de-de": "Eisengluconat",
+"en-us": "iron(II) gluconate",
+"es-es": "Gluconato ferroso",
+"fr-fr": "gluconate de fer(II)",
+"nl-nl": "Ijzergluconaat",
+"pt-pt": "Gluconato ferroso",
+"sv-se": "Järnglukonat"
+}
+},
+"E580": {
+"wikidata": "Q6731392",
+"kind": "acidity",
+"names": {
+"en-us": "magnesium gluconate",
+"de-de": "Magnesiumgluconat",
+"fr-fr": "gluconate de magnésium",
+"pt-pt": "gliconato de magnésio"
+}
+},
+"E585": {
+"wikidata": "Q836793",
+"kind": "acidity",
+"names": {
+"sv-se": "Järnlaktat",
+"da-dk": "Ferrolactat",
+"de-de": "Eisenlactat",
+"en-us": "iron(II) lactate",
+"es-es": "Lactato ferroso",
+"fr-fr": "lactate de fer",
+"it-it": "lattato di ferro",
+"nl-nl": "ijzerlactaat",
+"pt-pt": "Lactato ferroso"
+}
+},
+"E586": {
+"wikidata": "Q18608850",
+"kind": "acidity",
+"names": {
+"en-us": "2-quinazolinone",
+"fr-fr": "2-quinazolinone",
+"it-it": "2-quinazolinone"
+}
+},
+"E598": {
+"wikidata": "Q907143",
+"kind": "acidity",
+"names": {
+"de-de": "Calciumaluminate",
+"en-us": "calcium aluminates",
+"fr-fr": "aluminate de calcium"
+}
+},
+"E599": {
+"wikidata": "Q655819",
+"kind": "acidity",
+"names": {
+"de-de": "Perlit",
+"en-us": "perlite",
+"es-es": "Perlita",
+"fr-fr": "perlite",
+"it-it": "perlite",
+"nl-nl": "perliet",
+"sv-se": "Perlit",
+"ca-es": "Perlita volcànica",
+"pt-pt": "perlite"
+}
+},
+"E620": {
+"wikidata": "Q181136",
+"kind": "flavour",
+"names": {
+"en-us": "DL-glutamic acid",
+"da-dk": "glutaminsyre",
+"es-es": "ácido glutámico",
+"ca-es": "àcid glutàmic",
+"de-de": "DL-Glutaminsäure",
+"eu-es": "Azido glutamiko",
+"fr-fr": "acide glutamique",
+"gl-es": "Ácido glutámico",
+"it-it": "acido glutammico",
+"nb-no": "glutaminsyre",
+"nl-nl": "glutaminezuur",
+"pt-pt": "ácido glutâmico",
+"sv-se": "Glutaminsyra"
+}
+},
+"E621": {
+"wikidata": "Q179678",
+"kind": "flavour",
+"names": {
+"fr-fr": "L-glutamate monosodique",
+"it-it": "L-glutammato monosodico",
+"pt-pt": "L-glutamato monossódico",
+"pt-br": "L-glutamato monossódico",
+"da-dk": "mononatriumglutamat",
+"gl-es": "glutamato monosódico",
+"nb-no": "natriumglutamat",
+"nl-nl": "mononatriumglutamaat",
+"sv-se": "natriumglutamat",
+"en-us": "monosodium L-glutamate",
+"ca-es": "glutamat monosòdic",
+"de-de": "Mononatriumglutamat",
+"es-es": "L-glutamato monosódico",
+"eu-es": "monosodio L-glutamato"
+}
+},
+"E622": {
+"wikidata": "Q3029787",
+"kind": "flavour",
+"names": {
+"de-de": "Monokaliumglutamat",
+"es-es": "Glutamato monopotásico",
+"fr-fr": "Glutamate monopotassique",
+"en-us": "monopotassium L-glutamate"
+}
+},
+"E623": {
+"wikidata": "Q591440",
+"kind": "flavour",
+"names": {
+"de-de": "Calciumdiglutamat",
+"en-us": "calcium diglutamate",
+"es-es": "Diglutamato de calcio",
+"fr-fr": "Diglutamate de calcium",
+"nb-no": "Kalsiumdiglutamat"
+}
+},
+"E624": {
+"wikidata": "Q8213959",
+"kind": "flavour",
+"names": {
+"de-de": "Monoammoniumglutamat",
+"en-us": "monoammonium glutamate",
+"es-es": "Glutamato de amonio",
+"fr-fr": "Glutamate d'ammonium"
+}
+},
+"E625": {
+"wikidata": "Q1821120",
+"kind": "flavour",
+"names": {
+"de-de": "Magnesiumdiglutamat",
+"en-us": "magnesium diglutamate",
+"es-es": "Diglutamato de magnesio",
+"fr-fr": "diglutamate de magnésium",
+"nl-nl": "Magnesiumdiglutamaat"
+}
+},
+"E626": {
+"wikidata": "Q422473",
+"kind": "flavour",
+"names": {
+"de-de": "Guanosinmonophosphat",
+"en-us": "guanosine monophosphate",
+"fr-fr": "guanosine monophosphate",
+"nl-nl": "guanosinemonofosfaat",
+"ca-es": "monofosfat de guanosina",
+"da-dk": "guanosinmonofosfat",
+"es-es": "ácido guanílico",
+"gl-es": "guanosín monofosfato",
+"it-it": "guanosina monofosfato",
+"pt-pt": "guanosina monofosfato",
+"sv-se": "guanylsyra"
+}
+},
+"E627": {
+"wikidata": "Q905776",
+"kind": "flavour",
+"names": {
+"en-us": "disodium 5'-guanylate",
+"it-it": "disodico guanilato",
+"pt-pt": "guanilato dissódico",
+"da-dk": "dinatriumguanylat",
+"de-de": "dinatriumguanylat",
+"es-es": "guanilato disódico",
+"fr-fr": "guanylate disodique",
+"nl-nl": "disodium guanylate",
+"sv-se": "dinatriumguanylat"
+}
+},
+"E628": {
+"wikidata": "Q5280047",
+"kind": "flavour",
+"names": {
+"en-us": "dipotassium 5'-guanylate",
+"es-es": "Guanilato dipotásico",
+"fr-fr": "Guanylate dipotassique"
+}
+},
+"E629": {
+"wikidata": "Q5018832",
+"kind": "flavour",
+"names": {
+"en-us": "Calcium guanylate",
+"es-es": "Guanilato de calcio",
+"fr-fr": "Guanylate de calcium"
+}
+},
+"E630": {
+"wikidata": "Q255933",
+"kind": "flavour",
+"names": {
+"ca-es": "àcid inosínic",
+"de-de": "Inosinmonophosphat",
+"en-us": "inosinic acid",
+"es-es": "Ácido inosínico",
+"fr-fr": "acide inosinique",
+"it-it": "Inosinmonofosfato",
+"pt-pt": "Ácido inosínico"
+}
+},
+"E631": {
+"wikidata": "Q905782",
+"kind": "flavour",
+"names": {
+"en-us": "disodium 5'-inosinate",
+"da-dk": "dinatriuminosinat",
+"de-de": "Dinatriuminosinat",
+"es-es": "Inosinato disódico",
+"fr-fr": "Inosinate disodique",
+"it-it": "disodio inosinato",
+"nl-nl": "Natriuminosinaat",
+"pt-pt": "inosinato dissódico",
+"sv-se": "dinatriuminosinat"
+}
+},
+"E632": {
+"wikidata": "Q18608832",
+"kind": "flavour",
+"names": {
+"en-us": "dipotassium inosinate",
+"fr-fr": "Inosinate de potassium"
+}
+},
+"E633": {
+"wikidata": "Q725037",
+"kind": "flavour",
+"names": {
+"en-us": "calcium 5'-inosinate",
+"es-es": "Inosinato de calcio",
+"fr-fr": "inosinate de calcium"
+}
+},
+"E634": {
+"wikidata": "Q1026332",
+"kind": "flavour",
+"names": {
+"de-de": "Calcium-5′-ribonucleotid",
+"en-us": "calcium 5'-ribonucleotides",
+"fr-fr": "5'-Ribonucléotide calcique"
+}
+},
+"E635": {
+"wikidata": "Q18967210",
+"kind": "flavour",
+"names": {
+"en-us": "disodium 5'-ribonucleotides"
+}
+},
+"E640": {
+"wikidata": "Q620730",
+"kind": "flavour",
+"names": {
+"es-es": "glicina",
+"eu-es": "glizina",
+"nl-nl": "glycine",
+"pt-pt": "glicina",
+"da-dk": "glycin",
+"gl-es": "glicina",
+"nb-no": "glycin",
+"sv-se": "glycin",
+"en-us": "glycine",
+"it-it": "glicina",
+"de-de": "Glycin",
+"fr-fr": "glycine",
+"ca-es": "glicina"
+}
+},
+"E650": {
+"wikidata": "Q204639",
+"kind": "flavour",
+"names": {
+"en-us": "zinc acetate",
+"ca-es": "acetat de zinc",
+"de-de": "Zinkacetat",
+"es-es": "Acetato de cinc",
+"fr-fr": "acétate de zinc",
+"it-it": "acetato di zinco",
+"nl-nl": "zinkacetaat",
+"pt-pt": "acetato de zinco"
+}
+},
+"E702": {
+"wikidata": "Q417948",
+"kind": "other",
+"names": {
+"en-us": "chlortetracycline",
+"ca-es": "clortetraciclina",
+"de-de": "Chlortetracyclin",
+"fr-fr": "chlortétracycline",
+"it-it": "clorotetraciclina",
+"nl-nl": "chlortetracycline",
+"es-es": "clortetraciclina",
+"eu-es": "klortetraziklina",
+"pt-pt": "clortetraciclina",
+"sv-se": "klortetracyklin"
+}
+},
+"E703": {
+"wikidata": "Q411646",
+"kind": "other",
+"names": {
+"en-us": "oxytetracycline",
+"ca-es": "oxitetraciclina",
+"de-de": "Oxytetracyclin",
+"es-es": "Oxitetraciclina",
+"eu-es": "Oxitetraziklina",
+"fr-fr": "oxytétracycline",
+"it-it": "Ossitetraciclina",
+"nl-nl": "oxytetracycline",
+"pt-pt": "oxitetraciclina"
+}
+},
+"E704": {
+"wikidata": "Q1076248",
+"kind": "other",
+"names": {
+"en-us": "oleandomycin",
+"de-de": "Oleandomycin",
+"fr-fr": "oleandomycine base",
+"it-it": "oleandomicina",
+"nl-nl": "Oleandomycin"
+}
+},
+"E705": {
+"wikidata": "Q258450",
+"kind": "other",
+"names": {
+"pt-pt": "benzilpenicilina",
+"sv-se": "Bensylpenicillin",
+"gl-es": "Bencilpenicilina",
+"en-us": "benzylpenicillin",
+"ca-es": "benzilpenicil·lina",
+"da-dk": "Benzylpenicillin",
+"de-de": "Benzylpenicillin",
+"es-es": "Bencilpenicilina",
+"eu-es": "Bentzilpenizilina",
+"fr-fr": "benzylpénicilline",
+"it-it": "benzilpenicillina",
+"nl-nl": "benzylpenicilline"
+}
+},
+"E706": {
+"wikidata": "Q18967264",
+"kind": "other",
+"names": {
+"en-us": "Penicillin G sodium"
+}
+},
+"E707": {
+"wikidata": "Q3435660",
+"kind": "other",
+"names": {
+"de-de": "Penicillin G-Procain",
+"en-us": "penicillin G procaine",
+"es-es": "Procaína bencilpenicilina",
+"fr-fr": "Procaïne benzylpénicilline",
+"pt-pt": "Benzilpenicilina procaína",
+"gl-es": "Bencilpenicilina procaína"
+}
+},
+"E708": {
+"wikidata": "Q868435",
+"kind": "other",
+"names": {
+"ca-es": "benzilpenicil·lina benzatina",
+"de-de": "Benzylpenicillin-Benzathin",
+"en-us": "benzathine benzylpenicillin",
+"es-es": "Penicilina benzatina",
+"eu-es": "bentzilpenizilina bentzatina",
+"fr-fr": "Benzathine benzylpénicilline",
+"it-it": "Benzathine benzilpenicillina",
+"pt-pt": "Benzilpenicilina benzatina"
+}
+},
+"E710": {
+"wikidata": "Q422265",
+"kind": "other",
+"names": {
+"en-us": "spiramycin",
+"ca-es": "espiramicina",
+"de-de": "Spiramycin",
+"es-es": "espiramicina",
+"fr-fr": "spiramycine",
+"it-it": "Spiramicina",
+"nl-nl": "Spiramycine",
+"sv-se": "spiramycin",
+"pt-pt": "espiramicina"
+}
+},
+"E711": {
+"wikidata": "Q3560696",
+"kind": "other",
+"names": {
+"de-de": "Virginiamycin",
+"en-us": "virginiamycin group",
+"fr-fr": "Virginiamycine",
+"it-it": "virginiamicina",
+"nl-nl": "Virginiamycin"
+}
+},
+"E712": {
+"wikidata": "Q16837500",
+"kind": "other",
+"names": {
+"en-us": "Bambermycin"
+}
+},
+"E713": {
+"wikidata": "Q411462",
+"kind": "other",
+"names": {
+"en-us": "tylosin",
+"ca-es": "tilosina",
+"de-de": "Tylosin",
+"es-es": "Tilosina",
+"fr-fr": "Tylosine",
+"it-it": "Tilosina",
+"nl-nl": "Tylosin",
+"sv-se": "tylosin"
+}
+},
+"E714": {
+"wikidata": "Q3493048",
+"kind": "other",
+"names": {
+"en-us": "monensin",
+"de-de": "Monensin",
+"es-es": "Monensina",
+"fr-fr": "monensine",
+"pt-pt": "monensina"
+}
+},
+"E715": {
+"wikidata": "Q2783854",
+"kind": "other",
+"names": {
+"ca-es": "avoparcines",
+"en-us": "avoparcins",
+"pt-pt": "Avoparcina",
+"de-de": "Avoparcin"
+}
+},
+"E716": {
+"wikidata": "Q411909",
+"kind": "other",
+"names": {
+"de-de": "Salinomycin",
+"en-us": "salinomycin",
+"es-es": "Salinomicina",
+"fr-fr": "salinomycin",
+"nl-nl": "Salinomycin"
+}
+},
+"E717": {
+"wikidata": "Q29463703",
+"kind": "other",
+"names": {
+"en-us": "avilamycin"
+}
+},
+"E900": {
+"wikidata": "Q411955",
+"kind": "sweetener_glaze",
+"names": {
+"de-de": "Polydimethylsiloxan",
+"ca-es": "dimeticona",
+"en-us": "polydimethylsiloxane",
+"fr-fr": "polydiméthylsiloxane",
+"pt-pt": "dimetil polissiloxano",
+"pt-br": "polidimetilsiloxano",
+"nb-no": "polydimetylsiloksan",
+"es-es": "polidimetilsiloxano",
+"it-it": "polidimetilsilossano",
+"nl-nl": "polydimethylsiloxaan",
+"sv-se": "dimetylpolysiloxan"
+}
+},
+"E901": {
+"wikidata": "Q143739",
+"kind": "sweetener_glaze",
+"names": {
+"en-us": "beeswax",
+"sv-se": "bivax",
+"de-de": "Bienenwachs",
+"nb-no": "bivoks",
+"da-dk": "bivoks",
+"ca-es": "Cera d'abella",
+"es-es": "cera de abeja",
+"eu-es": "erle-argizari",
+"fr-fr": "cire d'abeille",
+"gl-es": "Cera estampada",
+"it-it": "cera d'api",
+"nl-nl": "bijenwas",
+"pt-pt": "cera de abelhas"
+}
+},
+"E902": {
+"wikidata": "Q898937",
+"kind": "sweetener_glaze",
+"names": {
+"en-us": "Candelilla wax",
+"de-de": "Candelillawachs",
+"es-es": "Cera de Candelilla",
+"fr-fr": "cire de Candelilla"
+}
+},
+"E903": {
+"wikidata": "Q839494",
+"kind": "sweetener_glaze",
+"names": {
+"ca-es": "Cera de carnauba",
+"da-dk": "Carnaubavoks",
+"de-de": "Carnaubawachs",
+"en-us": "carnauba wax",
+"es-es": "cera de carnaúba",
+"eu-es": "Karnauba-argizari",
+"fr-fr": "cire de carnauba",
+"it-it": "cera di carnauba",
+"nl-nl": "carnaubawas",
+"pt-pt": "Cera de carnaúba",
+"pt-br": "cera de carnaúba",
+"sv-se": "Karnaubavax"
+}
+},
+"E904": {
+"wikidata": "Q429659",
+"kind": "sweetener_glaze",
+"names": {
+"en-us": "shellac",
+"it-it": "gommalacca",
+"de-de": "Schellack",
+"eu-es": "Laka",
+"es-es": "goma laca",
+"sv-se": "Schellack",
+"ca-es": "goma laca",
+"da-dk": "Shellak",
+"fr-fr": "gomme-laque",
+"nb-no": "skjellakk",
+"nl-nl": "schellak",
+"pt-pt": "goma-laca"
+}
+},
+"E905": {
+"wikidata": "Q177540",
+"kind": "sweetener_glaze",
+"names": {
+"es-es": "parafina",
+"it-it": "paraffina",
+"de-de": "Paraffin",
+"fr-fr": "paraffine",
+"en-us": "paraffin wax",
+"ca-es": "Parafina",
+"da-dk": "Paraffin",
+"eu-es": "Parafina",
+"gl-es": "Parafina",
+"nb-no": "parafin",
+"nl-nl": "paraffine",
+"pt-pt": "parafina",
+"pt-br": "parafina",
+"sv-se": "paraffin"
+}
+},
+"E905a": {
+"wikidata": "Q583582",
+"kind": "sweetener_glaze",
+"names": {
+"gl-es": "aceite mineral",
+"sv-se": "mineralolja",
+"de-de": "Mineralöl",
+"en-us": "mineral oil",
+"nb-no": "mineralolje",
+"es-es": "aceite mineral",
+"ca-es": "oli mineral",
+"fr-fr": "huile minérale",
+"it-it": "olio minerale",
+"nl-nl": "minerale olie",
+"pt-pt": "óleo mineral"
+}
+},
+"E905b": {
+"wikidata": "Q457239",
+"kind": "sweetener_glaze",
+"names": {
+"gl-es": "vaselina",
+"nl-nl": "vaseline",
+"sv-se": "vaselin",
+"it-it": "petrolato",
+"da-dk": "vaseline",
+"de-de": "Vaseline",
+"ca-es": "vaselina",
+"es-es": "vaselina",
+"en-us": "petroleum jelly",
+"fr-fr": "gelée de pétrole",
+"nb-no": "hvit myk parafin",
+"pt-pt": "vaselina"
+}
+},
+"E905c(i)": {
+"wikidata": "Q579764",
+"kind": "sweetener_glaze",
+"names": {
+"ca-es": "Cera microcristallina",
+"da-dk": "Mikrokrystallinsk voks",
+"de-de": "Mikrowachs",
+"en-us": "microcrystalline wax",
+"es-es": "cera microcristalina",
+"fr-fr": "cire microcrystaline",
+"it-it": "Cera microcristallina",
+"nl-nl": "microkristallijne was",
+"pt-pt": "Cera microcristalina",
+"sv-se": "Mikrokristallint vax"
+}
+},
+"E906": {
+"wikidata": "Q793163",
+"kind": "sweetener_glaze",
+"names": {
+"en-us": "benzoin resin",
+"nb-no": "benzo",
+"es-es": "benjuí",
+"de-de": "Benzoe",
+"nl-nl": "Benzoë",
+"ca-es": "benjuí",
+"fr-fr": "Benjoin",
+"it-it": "Resina di benzoino",
+"pt-pt": "Beijoim",
+"sv-se": "Bensoeharts"
+}
+},
+"E907": {
+"wikidata": "Q18967207",
+"kind": "sweetener_glaze",
+"names": {
+"de-de": "Hydriertes Poly-1-decen",
+"en-us": "crystalline wax"
+}
+},
+"E908": {
+"wikidata": "Q725234",
+"kind": "sweetener_glaze",
+"names": {
+"de-de": "Reiskleiewachs",
+"en-us": "Rice bran wax",
+"fr-fr": "cire de son de riz"
+}
+},
+"E909": {
+"wikidata": "Q369682",
+"kind": "sweetener_glaze",
+"names": {
+"en-us": "spermaceti",
+"ca-es": "espermaceti",
+"da-dk": "Spermacetolie",
+"de-de": "Walrat",
+"es-es": "espermaceti",
+"eu-es": "balea muin",
+"fr-fr": "spermaceti",
+"it-it": "Spermaceti",
+"nl-nl": "walschot",
+"pt-pt": "Espermacete",
+"sv-se": "valrav",
+"gl-es": "espermacete"
+}
+},
+"E910": {
+"wikidata": "Q3010324",
+"kind": "sweetener_glaze",
+"names": {
+"de-de": "Wachsester",
+"en-us": "wax ester",
+"es-es": "éster ceroso",
+"fr-fr": "сéride",
+"nb-no": "Voksestere"
+}
+},
+"E911": {
+"wikidata": "Q425125",
+"kind": "sweetener_glaze",
+"names": {
+"fr-fr": "Ester méthylique d'huile végétale",
+"de-de": "Fettsäuremethylester",
+"en-us": "fatty acid methyl ester",
+"es-es": "Éster metílico de ácido graso",
+"pt-pt": "Éster metílico de ácido graxo",
+"sv-se": "Fettsyrametylestrar"
+}
+},
+"E912": {
+"wikidata": "Q133968391",
+"kind": "sweetener_glaze",
+"names": {
+"de-de": "Montansäureester",
+"en-us": "montan acid esters"
+}
+},
+"E913": {
+"wikidata": "Q911098",
+"kind": "sweetener_glaze",
+"names": {
+"it-it": "lanolina",
+"de-de": "Wollwachs",
+"en-us": "lanolin",
+"da-dk": "Lanolin",
+"nb-no": "Lanolin",
+"sv-se": "Lanolin",
+"ca-es": "Lanolina",
+"es-es": "lanolina",
+"eu-es": "Lanolina",
+"fr-fr": "lanoline",
+"nl-nl": "wolvet",
+"pt-pt": "Lanolina"
+}
+},
+"E914": {
+"wikidata": "Q18608846",
+"kind": "sweetener_glaze",
+"names": {
+"en-us": "oxidised polyethylene wax",
+"fr-fr": "Cire de polyéthylène oxydée"
+}
+},
+"E915": {
+"wikidata": "Q133972613",
+"kind": "sweetener_glaze",
+"names": {
+"de-de": "Colophanester",
+"en-us": "esters of colophony"
+}
+},
+"E916": {
+"wikidata": "Q2185998",
+"kind": "sweetener_glaze",
+"names": {
+"en-us": "calcium iodate",
+"ca-es": "iodat de calci",
+"de-de": "Calciumiodat",
+"fr-fr": "iodate de calcium",
+"it-it": "Iodato di calcio",
+"nl-nl": "calciumjodaat"
+}
+},
+"E917": {
+"wikidata": "Q414599",
+"kind": "sweetener_glaze",
+"names": {
+"de-de": "Kaliumiodat",
+"en-us": "potassium iodate",
+"ca-es": "iodat de potassi",
+"es-es": "Yodato potásico",
+"fr-fr": "iodate de potassium",
+"it-it": "Iodato di potassio",
+"nl-nl": "kaliumjodaat",
+"pt-pt": "iodato de potássio"
+}
+},
+"E918": {
+"wikidata": "Q424418",
+"kind": "sweetener_glaze",
+"names": {
+"en-us": "nitrogen oxide",
+"nb-no": "nitrogenoksid",
+"fr-fr": "oxyde d'azote",
+"it-it": "NOx",
+"ca-es": "òxid de nitrogen",
+"da-dk": "nitrogenoxider",
+"de-de": "Stickoxide",
+"es-es": "óxido de nitrógeno",
+"eu-es": "nitrogeno-oxidoak",
+"nl-nl": "stikstofoxide",
+"pt-pt": "óxido de nitrogênio",
+"sv-se": "kväveoxider",
+"gl-es": "óxido de nitróxeno"
+}
+},
+"E919": {
+"wikidata": "Q419266",
+"kind": "sweetener_glaze",
+"names": {
+"en-us": "nitrosyl chloride",
+"ca-es": "clorur de nitrosil",
+"de-de": "Nitrosylchlorid",
+"es-es": "cloruro de nitrosilo",
+"fr-fr": "oxychlorure d'azote",
+"it-it": "cloruro di nitrosile",
+"nl-nl": "nitrosylchloride",
+"pt-pt": "cloreto de nitrosilo",
+"sv-se": "Nitrosylklorid"
+}
+},
+"E920": {
+"wikidata": "Q186474",
+"kind": "sweetener_glaze",
+"names": {
+"en-us": "L-Cysteine",
+"ca-es": "cisteïna",
+"da-dk": "L-cystein",
+"de-de": "L-Cystein",
+"es-es": "L-cysteina",
+"eu-es": "L-Zisteina",
+"fr-fr": "l-cystéine",
+"gl-es": "L-Cisteína",
+"it-it": "l-cisteina",
+"nb-no": "Cystein",
+"nl-nl": "L-cysteïne",
+"pt-pt": "L-Cysteina",
+"sv-se": "L-cystein"
+}
+},
+"E921": {
+"wikidata": "Q27102343",
+"kind": "sweetener_glaze",
+"names": {
+"en-us": "DL-cystine",
+"de-de": "DL-Cystin"
+}
+},
+"E922": {
+"wikidata": "Q415226",
+"kind": "sweetener_glaze",
+"names": {
+"en-us": "potassium persulfate",
+"da-dk": "Kaliumperoxodisulfat",
+"de-de": "Kaliumperoxodisulfat",
+"es-es": "Persulfato de potasio",
+"fr-fr": "persulfate de potassium",
+"it-it": "Perossidisolfato di potassio",
+"nl-nl": "kaliumperoxodisulfaat",
+"sv-se": "Kaliumpersulfat"
+}
+},
+"E923": {
+"wikidata": "Q412085",
+"kind": "sweetener_glaze",
+"names": {
+"en-us": "ammonium persulfate",
+"de-de": "Ammoniumperoxodisulfat",
+"es-es": "peroksodisulfato amoniaco",
+"fr-fr": "persulfate d'ammonium",
+"it-it": "Perossidisolfato d'ammonio",
+"nl-nl": "diammoniumperoxodisulfaat",
+"pt-pt": "persulfato de amônia",
+"sv-se": "Ammoniumpersulfat"
+}
+},
+"E924b": {
+"wikidata": "Q416861",
+"kind": "sweetener_glaze",
+"names": {
+"en-us": "calcium bromate",
+"ca-es": "Bromat de calci",
+"de-de": "Calciumbromat",
+"es-es": "Bromato de calcio",
+"fr-fr": "bromate de calcium",
+"pt-pt": "bromato de cálcio"
+}
+},
+"E925": {
+"wikidata": "Q1904422",
+"kind": "sweetener_glaze",
+"names": {
+"en-us": "dichlorine",
+"es-es": "dicloro",
+"ca-es": "diclor",
+"de-de": "Dichlor",
+"eu-es": "dikloro",
+"fr-fr": "dichlore",
+"nb-no": "diklor",
+"nl-nl": "dichloor",
+"pt-br": "dicloro"
+}
+},
+"E927a": {
+"wikidata": "Q415646",
+"kind": "sweetener_glaze",
+"names": {
+"de-de": "(E/Z)-Azodicarboxamid",
+"en-us": "(E/Z)-azodicarbonamide",
+"fr-fr": "(E/Z)-azodicarbonamide",
+"it-it": "Azodicarbonammide",
+"nl-nl": "azodicarbonamide",
+"pt-pt": "Azodicarbonamida",
+"pt-br": "Azodicarbonamida"
+}
+},
+"E927b": {
+"wikidata": "Q48318",
+"kind": "sweetener_glaze",
+"names": {
+"en-us": "urea",
+"da-dk": "urinstof",
+"it-it": "urea",
+"es-es": "urea",
+"de-de": "Harnstoff",
+"ca-es": "urea",
+"fr-fr": "urée",
+"nb-no": "urea",
+"nl-nl": "ureum",
+"pt-pt": "ureia",
+"pt-br": "ureia",
+"sv-se": "urea",
+"eu-es": "urea",
+"gl-es": "urea"
+}
+},
+"E929": {
+"wikidata": "Q329022",
+"kind": "sweetener_glaze",
+"names": {
+"en-us": "acetone peroxide",
+"ca-es": "Peròxid d'acetona",
+"da-dk": "Acetoneperoxid",
+"de-de": "Acetonperoxid",
+"es-es": "peróxido de acetona",
+"eu-es": "Azetona peroxido",
+"fr-fr": "peroxyde d'acétone",
+"it-it": "perossido di acetone",
+"nb-no": "acetonperoksid",
+"nl-nl": "acetonperoxide",
+"pt-pt": "triperóxido de triacetona",
+"sv-se": "Acetonperoxid"
+}
+},
+"E930": {
+"wikidata": "Q94770",
+"kind": "sweetener_glaze",
+"names": {
+"en-us": "calcium peroxide",
+"ca-es": "peròxid de calci",
+"de-de": "Calciumperoxid",
+"fr-fr": "peroxyde de calcium",
+"it-it": "Perossido di calcio",
+"nl-nl": "calciumperoxide"
+}
+},
+"E938": {
+"wikidata": "Q696",
+"kind": "sweetener_glaze",
+"names": {
+"en-us": "argon",
+"it-it": "argon",
+"da-dk": "argon",
+"eu-es": "argon",
+"es-es": "argón",
+"sv-se": "argon",
+"nb-no": "argon",
+"de-de": "Argon",
+"fr-fr": "argon",
+"nl-nl": "argon",
+"ca-es": "argó",
+"gl-es": "argon",
+"pt-pt": "árgon",
+"pt-br": "argônio"
+}
+},
+"E939": {
+"wikidata": "Q560",
+"kind": "sweetener_glaze",
+"names": {
+"pt-pt": "hélio",
+"pt-br": "hélio",
+"en-us": "helium",
+"da-dk": "helium",
+"it-it": "elio",
+"fr-fr": "hélium",
+"nl-nl": "helium",
+"eu-es": "helio",
+"es-es": "helio",
+"sv-se": "helium",
+"nb-no": "helium",
+"de-de": "Helium",
+"ca-es": "heli",
+"gl-es": "helio"
+}
+},
+"E940": {
+"wikidata": "Q423021",
+"kind": "sweetener_glaze",
+"names": {
+"en-us": "dichlorodifluoromethane",
+"ca-es": "Diclorodifluorometà",
+"de-de": "Dichlordifluormethan",
+"fr-fr": "dichlorodifluorométhane",
+"it-it": "diclorodifluorometano",
+"nl-nl": "dichloordifluormethaan",
+"pt-pt": "diclorodifluorometano",
+"pt-br": "Diclorodifluorometano",
+"sv-se": "Difluordiklormetan"
+}
+},
+"E941": {
+"wikidata": "Q627",
+"kind": "sweetener_glaze",
+"names": {
+"ca-es": "nitrogen",
+"eu-es": "Nitrogeno",
+"gl-es": "nitróxeno",
+"en-us": "nitrogen",
+"it-it": "azoto",
+"es-es": "nitrógeno",
+"de-de": "Stickstoff",
+"sv-se": "kväve",
+"da-dk": "kvælstof",
+"nb-no": "nitrogen",
+"fr-fr": "azote",
+"nl-nl": "stikstof",
+"pt-pt": "azoto",
+"pt-br": "nitrogênio"
+}
+},
+"E942": {
+"wikidata": "Q905750",
+"kind": "sweetener_glaze",
+"names": {
+"eu-es": "oxido nitroso",
+"gl-es": "Óxido nitroso",
+"it-it": "ossido di diazoto",
+"nl-nl": "distikstofmonoxide",
+"pt-pt": "óxido nitroso",
+"nb-no": "dinitrogenoksid",
+"en-us": "nitrous oxide",
+"fr-fr": "protoxyde d'azote",
+"sv-se": "lustgas",
+"da-dk": "lattergas",
+"es-es": "óxido nitroso",
+"ca-es": "òxid de dinitrogen",
+"de-de": "Distickstoffmonoxid"
+}
+},
+"E943a": {
+"wikidata": "Q134192",
+"kind": "sweetener_glaze",
+"names": {
+"en-us": "butane",
+"es-es": "butano",
+"nb-no": "butan",
+"it-it": "butano",
+"de-de": "Butan",
+"da-dk": "Butan",
+"ca-es": "butà",
+"eu-es": "Butano",
+"fr-fr": "butane",
+"nl-nl": "butaan",
+"pt-pt": "butano",
+"sv-se": "butan",
+"gl-es": "butano"
+}
+},
+"E943b": {
+"wikidata": "Q407225",
+"kind": "sweetener_glaze",
+"names": {
+"en-us": "isobutane",
+"de-de": "Isobutan",
+"ca-es": "metilpropà",
+"fr-fr": "isobutane",
+"it-it": "isobutano",
+"nb-no": "isobutan",
+"nl-nl": "methylpropaan",
+"pt-pt": "isobutano",
+"da-dk": "isobutan",
+"es-es": "metilpropano",
+"eu-es": "isobutano",
+"sv-se": "isobutan"
+}
+},
+"E944": {
+"wikidata": "Q131189",
+"kind": "sweetener_glaze",
+"names": {
+"en-us": "propane",
+"it-it": "propano",
+"de-de": "Propan",
+"es-es": "propano",
+"nb-no": "propan",
+"da-dk": "Propan",
+"ca-es": "propà",
+"eu-es": "Propano",
+"fr-fr": "propane",
+"gl-es": "Propano",
+"nl-nl": "propaan",
+"pt-pt": "propano",
+"sv-se": "propan"
+}
+},
+"E945": {
+"wikidata": "Q419702",
+"kind": "sweetener_glaze",
+"names": {
+"en-us": "chloropentafluoroethane",
+"ca-es": "Cloropentafluoroetà",
+"de-de": "Chlorpentafluorethan",
+"fr-fr": "Chloropentafluoroéthane",
+"nl-nl": "Chloorpentafluorethaan",
+"pt-pt": "Cloropentafluoroetano"
+}
+},
+"E946": {
+"wikidata": "Q413079",
+"kind": "sweetener_glaze",
+"names": {
+"en-us": "octafluorocyclobutane",
+"de-de": "Octafluorcyclobutan",
+"fr-fr": "Octafluorocyclobutane",
+"nl-nl": "Octafluorcyclobutaan"
+}
+},
+"E948": {
+"wikidata": "Q629",
+"kind": "sweetener_glaze",
+"names": {
+"nl-nl": "zuurstof",
+"en-us": "oxygen",
+"it-it": "ossigeno",
+"da-dk": "ilt",
+"es-es": "oxígeno",
+"de-de": "Sauerstoff",
+"sv-se": "syre",
+"nb-no": "oksygen",
+"eu-es": "oxigeno",
+"fr-fr": "oxygène",
+"pt-pt": "oxigénio",
+"pt-br": "oxigênio",
+"ca-es": "oxigen",
+"gl-es": "osíxeno"
+}
+},
+"E949": {
+"wikidata": "Q556",
+"kind": "sweetener_glaze",
+"names": {
+"en-us": "hydrogen",
+"da-dk": "brint",
+"it-it": "idrogeno",
+"es-es": "hidrógeno",
+"sv-se": "väte",
+"nb-no": "hydrogen",
+"de-de": "Wasserstoff",
+"fr-fr": "hydrogène",
+"eu-es": "hidrogeno",
+"nl-nl": "waterstof",
+"ca-es": "hidrogen",
+"gl-es": "hidróxeno",
+"pt-pt": "hidrogénio",
+"pt-br": "hidrogênio"
+}
+},
+"E950": {
+"wikidata": "Q132037",
+"kind": "sweetener_glaze",
+"names": {
+"it-it": "Acesulfame K",
+"nb-no": "Acesulfam K",
+"nl-nl": "acesulfaam-K",
+"pt-pt": "acessulfame-k",
+"sv-se": "Acesulfamkalium",
+"eu-es": "K azesulfamo",
+"gl-es": "acesulfamo-k",
+"ca-es": "acesulfam K",
+"da-dk": "Acesulfam K",
+"de-de": "Acesulfam",
+"en-us": "acesulfame potassium",
+"es-es": "Acesulfamo-k",
+"fr-fr": "acésulfame potassium"
+}
+},
+"E951": {
+"wikidata": "Q182040",
+"kind": "sweetener_glaze",
+"names": {
+"eu-es": "Aspartamo",
+"fr-fr": "aspartame",
+"gl-es": "Aspartamo",
+"nl-nl": "aspartaam",
+"pt-pt": "aspartame",
+"sv-se": "aspartam",
+"en-us": "aspartame",
+"it-it": "aspartame",
+"da-dk": "aspartam",
+"de-de": "Aspartam",
+"es-es": "aspartamo",
+"nb-no": "aspartam",
+"ca-es": "aspartam"
+}
+},
+"E952": {
+"wikidata": "Q2130929",
+"kind": "sweetener_glaze",
+"names": {
+"en-us": "cyclamic acid",
+"de-de": "Cyclaminsäure",
+"fr-fr": "acide cyclamique",
+"it-it": "acido ciclamico",
+"nl-nl": "cyclaamzuur",
+"pt-pt": "ciclamato",
+"pt-br": "Ciclamato",
+"sv-se": "Cyklaminsyra"
+}
+},
+"E952(i)": {
+"wikidata": "Q2130929",
+"kind": "sweetener_glaze",
+"names": {
+"en-us": "cyclamic acid",
+"de-de": "Cyclaminsäure",
+"fr-fr": "acide cyclamique",
+"it-it": "acido ciclamico",
+"nl-nl": "cyclaamzuur",
+"pt-pt": "ciclamato",
+"pt-br": "Ciclamato",
+"sv-se": "Cyklaminsyra"
+}
+},
+"E952(iii)": {
+"wikidata": "Q27236650",
+"kind": "sweetener_glaze",
+"names": {
+"en-us": "potassium cyclamate",
+"fr-fr": "Cyclamate de potassium"
+}
+},
+"E952(iv)": {
+"wikidata": "Q407786",
+"kind": "sweetener_glaze",
+"names": {
+"ca-es": "ciclamat de sodi",
+"da-dk": "Cyklamat",
+"de-de": "Natriumcyclamat",
+"es-es": "Ciclamato de sodio",
+"eu-es": "Ziklamato",
+"fr-fr": "cyclamate de sodium",
+"gl-es": "Ciclamato",
+"it-it": "ciclamato di sodio",
+"nb-no": "Syklamat",
+"nl-nl": "natriumcyclamaat",
+"pt-pt": "Cyclamate de sodium",
+"sv-se": "Natriumcyklamat",
+"en-us": "sodium cyclamate"
+}
+},
+"E953": {
+"wikidata": "Q412068",
+"kind": "sweetener_glaze",
+"names": {
+"ca-es": "isomalt",
+"da-dk": "Isomalt",
+"de-de": "Isomalt",
+"en-us": "isomalt",
+"es-es": "Isomalt",
+"fr-fr": "Isomalt",
+"gl-es": "Isomalt",
+"it-it": "isomalto",
+"nb-no": "Isomalt",
+"nl-nl": "Isomalt",
+"pt-pt": "Isomalte",
+"sv-se": "Isomalt"
+}
+},
+"E954": {
+"wikidata": "Q191381",
+"kind": "sweetener_glaze",
+"names": {
+"en-us": "saccharin",
+"it-it": "saccarina",
+"da-dk": "sakkarin",
+"fr-fr": "saccharine",
+"es-es": "sacarina",
+"eu-es": "sakarina",
+"de-de": "Saccharin",
+"ca-es": "sacarina",
+"nl-nl": "sacharine",
+"pt-pt": "sacarina",
+"gl-es": "sacarina",
+"nb-no": "sakkarin",
+"sv-se": "sackarin"
+}
+},
+"E954(iii)": {
+"wikidata": "Q27281856",
+"kind": "sweetener_glaze",
+"names": {
+"en-us": "saccharin potassium",
+"fr-fr": "Saccharine de potassium"
+}
+},
+"E954(iv)": {
+"wikidata": "Q27094367",
+"kind": "sweetener_glaze",
+"names": {
+"en-us": "saccharin sodium",
+"de-de": "Natriumsaccharin",
+"fr-fr": "Saccharine de sodium"
+}
+},
+"E955": {
+"wikidata": "Q410209",
+"kind": "sweetener_glaze",
+"names": {
+"en-us": "sucralose",
+"ca-es": "Sucralosa",
+"da-dk": "Sukralose",
+"de-de": "Sucralose",
+"es-es": "sucralosa",
+"fr-fr": "sucralose",
+"gl-es": "Sucralosa",
+"it-it": "Sucralosio",
+"nb-no": "Sukralose",
+"nl-nl": "sucralose",
+"pt-pt": "sucralose",
+"sv-se": "Sukralos",
+"eu-es": "Sukralosa"
+}
+},
+"E956": {
+"wikidata": "Q424676",
+"kind": "sweetener_glaze",
+"names": {
+"en-us": "alitame",
+"de-de": "Alitam",
+"fr-fr": "Alitame",
+"gl-es": "Alitamo",
+"it-it": "Alitame",
+"nl-nl": "Alitame",
+"sv-se": "Alitam"
+}
+},
+"E957": {
+"wikidata": "Q24775038",
+"kind": "sweetener_glaze",
+"names": {
+"de-de": "Thaumatin",
+"ca-es": "taumatina",
+"en-us": "Thaumatin family",
+"es-es": "Taumatina",
+"eu-es": "Taumatina",
+"fr-fr": "Thaumatine",
+"gl-es": "Taumatina",
+"it-it": "Taumatina",
+"nb-no": "taumatin",
+"nl-nl": "Thaumatine",
+"pt-pt": "Taumatina",
+"sv-se": "Taumatin"
+}
+},
+"E958": {
+"wikidata": "Q418705",
+"kind": "sweetener_glaze",
+"names": {
+"en-us": "glycyrrhizin",
+"it-it": "glicirrizina",
+"da-dk": "Glycyrrhizin",
+"de-de": "Glycyrrhizin",
+"es-es": "glicirricina",
+"fr-fr": "acide glycyrrhizique",
+"gl-es": "Glizirrizina",
+"nb-no": "glykyrrhizinsyre",
+"nl-nl": "glycyrrhizinezuur",
+"pt-pt": "Glicirrizina"
+}
+},
+"E959": {
+"wikidata": "Q424595",
+"kind": "sweetener_glaze",
+"names": {
+"en-us": "neohesperidin dihydrochalone",
+"sv-se": "Neohesperidindihydrochalkon",
+"da-dk": "Neohesperidindihydrochalcon",
+"de-de": "Neohesperidin-Dihydrochalkon",
+"es-es": "Neohesperidina dihidrocalcona",
+"fr-fr": "Néohespéridine dihydrochalcone",
+"gl-es": "Neohesperidina dihidrocalcona",
+"it-it": "neoesperidina diidrocalcone",
+"nl-nl": "Neohesperidine dihydrochalcon",
+"pt-pt": "Neo-hesperidina dc"
+}
+},
+"E960": {
+"wikidata": "Q2805600",
+"kind": "sweetener_glaze",
+"names": {
+"da-dk": "Steviolglycosider",
+"de-de": "Steviol Glycoside",
+"en-us": "steviol glycoside",
+"es-es": "Glucósido de esteviol",
+"fr-fr": "glycosides de stéviol",
+"it-it": "glucosidi steviolici",
+"nl-nl": "Steviolglycoside",
+"pt-pt": "glicosídeos de esteviol",
+"sv-se": "steviolglykosider"
+}
+},
+"E961": {
+"wikidata": "Q415698",
+"kind": "sweetener_glaze",
+"names": {
+"en-us": "neotame",
+"de-de": "Neotam",
+"es-es": "Neotame",
+"fr-fr": "Néotame",
+"it-it": "Neotamo",
+"nl-nl": "Neotaam",
+"pt-pt": "neotame",
+"pt-br": "Neotame",
+"sv-se": "Neotam"
+}
+},
+"E962": {
+"wikidata": "Q409847",
+"kind": "sweetener_glaze",
+"names": {
+"da-dk": "Aspartam-acesulfamsalt",
+"de-de": "Aspartam-Acesulfam-Salz",
+"en-us": "aspartame-acesulfame salt",
+"es-es": "Sal de aspartamo-acesulfamo",
+"fr-fr": "sel d'aspartame-acésulfame",
+"it-it": "Sale di aspartame-acesulfame",
+"nl-nl": "aspartaam-acesulfaamzout",
+"pt-pt": "Sal de aspartame-acessulfame",
+"sv-se": "Salt av aspartam och acesulfam"
+}
+},
+"E963": {
+"wikidata": "Q414089",
+"kind": "sweetener_glaze",
+"names": {
+"en-us": "keto-D-tagatose",
+"ca-es": "tagatosa",
+"de-de": "Tagatose",
+"es-es": "tagatosa",
+"eu-es": "tagatosa",
+"fr-fr": "tagatose",
+"gl-es": "tagatosa",
+"it-it": "tagatosio",
+"nl-nl": "tagatose",
+"pt-pt": "tagatose",
+"sv-se": "tagatos"
+}
+},
+"E964": {
+"wikidata": "Q2188368",
+"kind": "sweetener_glaze",
+"names": {
+"de-de": "Polyglycitolsirup",
+"en-us": "polyglycitol syrup",
+"fr-fr": "Sirop de polyglycitol",
+"nl-nl": "polyglycitolstroop"
+}
+},
+"E965": {
+"wikidata": "Q423882",
+"kind": "sweetener_glaze",
+"names": {
+"en-us": "maltitol",
+"ca-es": "Maltitol",
+"da-dk": "Maltitol",
+"de-de": "Maltit",
+"es-es": "Maltitol",
+"fr-fr": "Maltitol",
+"it-it": "maltitolo",
+"nb-no": "Maltitol",
+"nl-nl": "Maltitol",
+"pt-pt": "maltitol",
+"sv-se": "Maltitol"
+}
+},
+"E966": {
+"wikidata": "Q415020",
+"kind": "sweetener_glaze",
+"names": {
+"en-us": "lactitol",
+"ca-es": "Lactitol",
+"de-de": "Lactitol",
+"es-es": "Lactitol",
+"fr-fr": "Lactitol",
+"it-it": "lattitolo",
+"nb-no": "Laktitol",
+"nl-nl": "Lactitol",
+"pt-pt": "lactitol",
+"sv-se": "Laktitol"
+}
+},
+"E967": {
+"wikidata": "Q212093",
+"kind": "sweetener_glaze",
+"names": {
+"en-us": "xylitol",
+"it-it": "xilitolo",
+"da-dk": "xylitol",
+"de-de": "Xylit",
+"ca-es": "Xilitol",
+"es-es": "xilitol",
+"eu-es": "xilitol",
+"fr-fr": "xylitol",
+"gl-es": "Xilitol",
+"nb-no": "xylitol",
+"nl-nl": "xylitol",
+"pt-pt": "xilitol",
+"sv-se": "xylitol"
+}
+},
+"E968": {
+"wikidata": "Q421873",
+"kind": "sweetener_glaze",
+"names": {
+"en-us": "erythritol",
+"ca-es": "eritritol",
+"da-dk": "Erythritol",
+"de-de": "Erythrit",
+"es-es": "Eritritol",
+"fr-fr": "Érythritol",
+"gl-es": "Eritritol",
+"it-it": "eritritolo",
+"nb-no": "erytritol",
+"nl-nl": "erythritol",
+"pt-pt": "eritritol",
+"sv-se": "Erytritol",
+"eu-es": "Eritritol"
+}
+},
+"E969": {
+"wikidata": "Q16886625",
+"kind": "sweetener_glaze",
+"names": {
+"en-us": "advantame",
+"de-de": "Advantam",
+"nl-nl": "Advantaam"
+}
+},
+"E999": {
+"wikidata": "Q118843",
+"kind": "sweetener_glaze",
+"names": {
+"da-dk": "Kvillajabark",
+"de-de": "Quillajaextrakt",
+"en-us": "Quillaia",
+"es-es": "Quillajaceae",
+"fr-fr": "Quillajaceae",
+"nl-nl": "Quillajaceae",
+"pt-pt": "Quillajaceae"
+}
+},
+"E1000": {
+"wikidata": "Q287415",
+"kind": "other",
+"names": {
+"en-us": "cholic acid",
+"de-de": "Cholsäure",
+"ca-es": "àcid còlic",
+"es-es": "Ácido cólico",
+"fr-fr": "acide cholique",
+"gl-es": "Ácido cólico",
+"it-it": "acido colico",
+"nl-nl": "choliczuur",
+"pt-pt": "Ácido cólico",
+"sv-se": "Cholsyra"
+}
+},
+"E1001": {
+"wikidata": "Q193166",
+"kind": "other",
+"names": {
+"en-us": "choline",
+"it-it": "colina",
+"es-es": "colina",
+"pt-pt": "colina",
+"de-de": "Cholin",
+"ca-es": "colina",
+"fr-fr": "choline",
+"nl-nl": "choline",
+"pt-br": "colina",
+"da-dk": "cholin",
+"eu-es": "kolina",
+"gl-es": "colina",
+"sv-se": "kolin"
+}
+},
+"E1001(i)": {
+"wikidata": "Q180623",
+"kind": "other",
+"names": {
+"en-us": "acetylcholine",
+"es-es": "acetilcolina",
+"de-de": "Acetylcholin",
+"ca-es": "acetilcolina",
+"fr-fr": "acétylcholine",
+"it-it": "acetilcolina",
+"nb-no": "acetylkolin",
+"pt-pt": "acetilcolina",
+"sv-se": "acetylkolin",
+"da-dk": "acetylkolin",
+"eu-es": "azetilkolina",
+"gl-es": "acetilcolina",
+"nl-nl": "acetylcholine"
+}
+},
+"E1001(iii)": {
+"wikidata": "Q2964153",
+"kind": "other",
+"names": {
+"de-de": "Cholinchlorid",
+"ca-es": "clorur de colina",
+"da-dk": "cholinchlorid",
+"en-us": "choline chloride",
+"es-es": "cloruro de colina",
+"fr-fr": "chlorure de choline",
+"it-it": "cloruro di colina",
+"nl-nl": "cholinechloride",
+"pt-pt": "cloreto de colina",
+"sv-se": "kolinklorid"
+}
+},
+"E1100": {
+"wikidata": "Q106951023",
+"kind": "other",
+"names": {
+"ca-es": "α-Amilasa",
+"de-de": "alpha-Amylase",
+"en-us": "alpha-amylase",
+"es-es": "α-Amilasa",
+"eu-es": "α-amilasa",
+"fr-fr": "α-amylase",
+"gl-es": "Alfa-amilase",
+"it-it": "α-amilasi",
+"pt-pt": "Alfa-amilase",
+"pt-br": "Alfa-amilase"
+}
+},
+"E1101": {
+"wikidata": "Q212410",
+"kind": "other",
+"names": {
+"it-it": "proteasi",
+"de-de": "Peptidase",
+"en-us": "peptidase",
+"ca-es": "peptidasa",
+"da-dk": "protease",
+"es-es": "peptidasa",
+"fr-fr": "peptidase",
+"nb-no": "protease",
+"nl-nl": "protease",
+"pt-pt": "protease",
+"pt-br": "peptidase",
+"eu-es": "peptidasa",
+"gl-es": "protease",
+"sv-se": "proteas"
+}
+},
+"E1101(ii)": {
+"wikidata": "Q98496200",
+"kind": "other",
+"names": {
+"en-us": "industrial papain",
+"fr-fr": "papaine"
+}
+},
+"E1101(iii)": {
+"wikidata": "Q415756",
+"kind": "other",
+"names": {
+"en-us": "bromelain",
+"es-es": "Bromelina",
+"ca-es": "bromelaïna",
+"de-de": "Bromelain",
+"fr-fr": "Broméline",
+"it-it": "bromelina",
+"nl-nl": "Bromelain",
+"pt-pt": "Bromelaína",
+"sv-se": "Bromelin"
+}
+},
+"E1101(iv)": {
+"wikidata": "Q3071401",
+"kind": "other",
+"names": {
+"de-de": "Ficain",
+"en-us": "ficain",
+"fr-fr": "Ficine",
+"it-it": "Ficina"
+}
+},
+"E1102": {
+"wikidata": "Q419321",
+"kind": "other",
+"names": {
+"en-us": "glucose oxidase",
+"de-de": "Glucose-Oxidase",
+"es-es": "glucosa oxidasa",
+"fr-fr": "Glucose oxydase",
+"it-it": "Glucosio ossidasi",
+"nl-nl": "Glucose oxidase",
+"pt-pt": "glicose oxidase",
+"pt-br": "Glicose oxidase"
+}
+},
+"E1103": {
+"wikidata": "Q419189",
+"kind": "other",
+"names": {
+"it-it": "invertasi",
+"en-us": "beta-fructofuranosidase",
+"ca-es": "invertasa",
+"da-dk": "Invertase",
+"de-de": "Invertase",
+"es-es": "invertasa",
+"fr-fr": "invertase",
+"nl-nl": "invertase",
+"pt-pt": "invertase",
+"sv-se": "Invertas"
+}
+},
+"E1104": {
+"wikidata": "Q380967",
+"kind": "other",
+"names": {
+"it-it": "lipasi",
+"en-us": "lipases",
+"es-es": "lipasa",
+"nl-nl": "lipase",
+"sv-se": "Lipas",
+"ca-es": "lipasa",
+"da-dk": "Lipase",
+"de-de": "Lipasen",
+"eu-es": "Lipasa",
+"fr-fr": "lipase",
+"gl-es": "Lipase",
+"nb-no": "lipase",
+"pt-pt": "lipase"
+}
+},
+"E1105": {
+"wikidata": "Q21114915",
+"kind": "other",
+"names": {
+"eu-es": "Lisozima",
+"gl-es": "Lisocima",
+"it-it": "Lisozima",
+"nb-no": "Lysozym",
+"ca-es": "Lisozim",
+"da-dk": "Lysozym",
+"de-de": "Lysozym",
+"en-us": "Lysozyme",
+"es-es": "Lisozima",
+"fr-fr": "Lysozyme",
+"nl-nl": "lysozym",
+"pt-pt": "Lisozima",
+"sv-se": "Lysozym"
+}
+},
+"E1200": {
+"wikidata": "Q424616",
+"kind": "other",
+"names": {
+"sv-se": "polydextros",
+"en-us": "polydextrose",
+"da-dk": "Polydextrose",
+"de-de": "Polydextrose",
+"es-es": "polidextrosa",
+"fr-fr": "Polydextrose",
+"gl-es": "Polidextrosa",
+"nb-no": "polydekstrose",
+"nl-nl": "Polydextrose",
+"pt-pt": "Polidextrose"
+}
+},
+"E1201": {
+"wikidata": "Q413433",
+"kind": "other",
+"names": {
+"ca-es": "povidona",
+"da-dk": "Polyvinylpyrrolidon",
+"de-de": "Polyvinylpyrrolidon",
+"en-us": "polyvinylpyrrolidone",
+"es-es": "povidona",
+"fr-fr": "polyvinylpyrrolidone",
+"it-it": "Polivinilpirrolidone",
+"nb-no": "polyvinylpyrrolidon",
+"nl-nl": "polyvinylpyrrolidon",
+"pt-pt": "polivinilpirrolidona",
+"eu-es": "Polibinilpirrolidona"
+}
+},
+"E1202": {
+"wikidata": "Q3003746",
+"kind": "other",
+"names": {
+"ca-es": "crospovidona",
+"de-de": "Polyvinylpolypyrrolidon",
+"en-us": "polyvinylpolypyrrolidone",
+"fr-fr": "Crospovidone"
+}
+},
+"E1203": {
+"wikidata": "Q146339",
+"kind": "other",
+"names": {
+"ca-es": "alcohol de polivinil",
+"de-de": "Polyvinylalkohol",
+"en-us": "polyvinyl alcohol",
+"es-es": "alcohol de polivinilo",
+"fr-fr": "alcool polyvinylique",
+"it-it": "Alcol polivinilico",
+"nb-no": "polyvinylalkohol",
+"nl-nl": "polyvinylalcohol",
+"pt-pt": "álcool polivinílico",
+"pt-br": "álcool polivinílico",
+"sv-se": "polyvinylalkohol"
+}
+},
+"E1204": {
+"wikidata": "Q419779",
+"kind": "other",
+"names": {
+"de-de": "Pullulan",
+"en-us": "pullulan",
+"es-es": "Pululano",
+"fr-fr": "pullulane",
+"gl-es": "Pululano",
+"it-it": "Pullulano",
+"nl-nl": "pullulan",
+"pt-br": "pululano",
+"pt-pt": "pululano"
+}
+},
+"E1205": {
+"wikidata": "Q60921771",
+"kind": "other",
+"names": {
+"en-us": "basic methacrylate copolymer"
+}
+},
+"E1206": {
+"wikidata": "Q18967252",
+"kind": "other",
+"names": {
+"en-us": "neutral methacrylate copolymer"
+}
+},
+"E1207": {
+"wikidata": "Q60921832",
+"kind": "other",
+"names": {
+"en-us": "anionic methacrylate copolymer"
+}
+},
+"E1208": {
+"wikidata": "Q133968393",
+"kind": "other",
+"names": {
+"de-de": "Polyvinylpyrrolidon-Vinylacetat-Copolymer",
+"en-us": "polyvinylpyrrolidone-vinyl acetate copolymer"
+}
+},
+"E1400": {
+"wikidata": "Q191978",
+"kind": "other",
+"names": {
+"it-it": "destrina",
+"de-de": "Dextrine",
+"ca-es": "Dextrina",
+"da-dk": "Dekstrin",
+"en-us": "dextrin",
+"es-es": "dextrina",
+"eu-es": "Destrina",
+"fr-fr": "dextrine",
+"gl-es": "Dextrina",
+"nb-no": "dekstrin",
+"nl-nl": "dextrine",
+"pt-pt": "Dextrina",
+"sv-se": "Dextrin"
+}
+},
+"E1401": {
+"wikidata": "Q18967250",
+"kind": "other",
+"names": {
+"en-us": "acid-treated starch"
+}
+},
+"E1402": {
+"wikidata": "Q133968470",
+"kind": "other",
+"names": {
+"en-us": "alkaline modified starch"
+}
+},
+"E1403": {
+"wikidata": "Q133971121",
+"kind": "other",
+"names": {
+"de-de": "Stärklis",
+"en-us": "bleached starch"
+}
+},
+"E1404": {
+"wikidata": "Q42807559",
+"kind": "other",
+"names": {
+"de-de": "Oxidierte Stärke",
+"en-us": "Oxidised starch"
+}
+},
+"E1405": {
+"wikidata": "Q18967222",
+"kind": "other",
+"names": {
+"en-us": "Enzyme treated starch",
+"fr-fr": "amidon traité aux enzymes"
+}
+},
+"E1410": {
+"wikidata": "Q59555990",
+"kind": "other",
+"names": {
+"en-us": "monostarch phosphate"
+}
+},
+"E1411": {
+"wikidata": "Q18967214",
+"kind": "other",
+"names": {
+"en-us": "distarch glycerol",
+"fr-fr": "Glycérol de diamidon"
+}
+},
+"E1412": {
+"wikidata": "Q10474540",
+"kind": "other",
+"names": {
+"en-us": "distarch phosphate",
+"sv-se": "distärkelsefosfat"
+}
+},
+"E1413": {
+"wikidata": "Q7187438",
+"kind": "other",
+"names": {
+"en-us": "Phosphated distarch phosphate",
+"fr-fr": "Phosphate de diamidon phosphaté"
+}
+},
+"E1414": {
+"wikidata": "Q11684206",
+"kind": "other",
+"names": {
+"en-us": "acetylated distarch phosphate",
+"fr-fr": "phosphate de diamidon acétylé"
+}
+},
+"E1420": {
+"wikidata": "Q9338177",
+"kind": "other",
+"names": {
+"de-de": "Acetylierte Stärke",
+"en-us": "acetylated starch"
+}
+},
+"E1421": {
+"wikidata": "Q133972560",
+"kind": "other",
+"names": {
+"en-us": "starch acetate esterified with vinyl acetate"
+}
+},
+"E1422": {
+"wikidata": "Q2824457",
+"kind": "other",
+"names": {
+"de-de": "Acetyliertes Distärkeadipat",
+"en-us": "acetylated distarch adipate",
+"fr-fr": "adipate de diamidon acétylé"
+}
+},
+"E1423": {
+"wikidata": "Q133972416",
+"kind": "other",
+"names": {
+"en-us": "acetylated distarch glycerol"
+}
+},
+"E1430": {
+"wikidata": "Q133972377",
+"kind": "other",
+"names": {
+"en-us": "distarch glycerine"
+}
+},
+"E1440": {
+"wikidata": "Q1640437",
+"kind": "other",
+"names": {
+"de-de": "Hydroxypropylstärke",
+"en-us": "hydroxypropyl starch",
+"fr-fr": "Amidon hydroxypropylique",
+"nb-no": "hydroksypropylstivelse"
+}
+},
+"E1441": {
+"wikidata": "Q18967235",
+"kind": "other",
+"names": {
+"en-us": "Hydroxy propyl distarch glycerine"
+}
+},
+"E1442": {
+"wikidata": "Q10528966",
+"kind": "other",
+"names": {
+"de-de": "Hydroxypropyldistärkephosphat",
+"en-us": "hydroxypropyl distarch phosphate",
+"sv-se": "Hydroxipropyldistärkelsefosfat"
+}
+},
+"E1443": {
+"wikidata": "Q18967237",
+"kind": "other",
+"names": {
+"en-us": "Hydroxy propyl distarch glycerol"
+}
+},
+"E1450": {
+"wikidata": "Q16608956",
+"kind": "other",
+"names": {
+"en-us": "Starch sodium octenyl succinate",
+"fr-fr": "octényle succinate d’amidon sodique",
+"de-de": "Stärkenatriumoctenylsuccinate"
+}
+},
+"E1451": {
+"wikidata": "Q2633813",
+"kind": "other",
+"names": {
+"de-de": "Acetylierte oxidierte Stärke",
+"en-us": "acetylated oxidised starch",
+"fr-fr": "Amidon oxydé acétylé"
+}
+},
+"E1452": {
+"wikidata": "Q18967287",
+"kind": "other",
+"names": {
+"en-us": "starch aluminium octenyl succinate"
+}
+},
+"E1501": {
+"wikidata": "Q133972259",
+"kind": "other",
+"names": {
+"en-us": "benzylated hydrocarbons"
+}
+},
+"E1502": {
+"wikidata": "Q161496",
+"kind": "other",
+"names": {
+"en-us": "butylene glycol",
+"de-de": "1,3-Butandiol",
+"es-es": "1,3-butanodiol",
+"fr-fr": "butane-1,3-diol",
+"nl-nl": "butaan-1,3-diol"
+}
+},
+"E1503": {
+"wikidata": "Q337492",
+"kind": "other",
+"names": {
+"de-de": "Rizinusöl",
+"ca-es": "oli de ricí",
+"da-dk": "Ricinusolie",
+"en-us": "castor oil",
+"es-es": "aceite de ricino",
+"eu-es": "errizino-olio",
+"fr-fr": "huile de ricin",
+"it-it": "olio di ricino",
+"nb-no": "Lakserolje",
+"nl-nl": "wonderolie",
+"pt-pt": "óleo de rícino",
+"sv-se": "ricinolja"
+}
+},
+"E1504": {
+"wikidata": "Q407153",
+"kind": "other",
+"names": {
+"en-us": "ethyl acetate",
+"de-de": "Essigsäureethylester",
+"es-es": "etanoato de etilo",
+"fr-fr": "acétate d'éthyle",
+"it-it": "acetato di etile",
+"nb-no": "etylacetat",
+"nl-nl": "ethylacetaat",
+"pt-pt": "acetato de etila",
+"pt-br": "acetato de etila",
+"sv-se": "etylacetat",
+"da-dk": "ethylacetat",
+"ca-es": "etanoat d'etil",
+"eu-es": "etil azetato"
+}
+},
+"E1505": {
+"wikidata": "Q418057",
+"kind": "other",
+"names": {
+"en-us": "triethyl citrate",
+"ca-es": "Citrat de trietil",
+"da-dk": "Triethylcitrat",
+"de-de": "Citronensäuretriethylester",
+"es-es": "Citrato de trietilo",
+"fr-fr": "citrate de triéthyle",
+"it-it": "Citrato di trietile",
+"nl-nl": "tri-ethylcitraat",
+"pt-pt": "Citrato trietílico",
+"sv-se": "Trietylcitrat"
+}
+},
+"E1516": {
+"wikidata": "Q72492615",
+"kind": "other",
+"names": {
+"en-us": "Monoacetin"
+}
+},
+"E1517": {
+"wikidata": "Q904648",
+"kind": "other",
+"names": {
+"de-de": "Diacetin",
+"en-us": "glyceryl diacetate",
+"fr-fr": "Diacétate de glycéryle",
+"sv-se": "Diacetin"
+}
+},
+"E1518": {
+"wikidata": "Q83253",
+"kind": "other",
+"names": {
+"en-us": "triacetin",
+"ca-es": "triacetina",
+"de-de": "Triacetin",
+"es-es": "Triacetín",
+"fr-fr": "Triacétine",
+"it-it": "triacetato di glicerile",
+"nl-nl": "glyceroltriacetaat",
+"pt-pt": "triacetina",
+"pt-br": "Triacetina"
+}
+},
+"E1519": {
+"wikidata": "Q52353",
+"kind": "other",
+"names": {
+"en-us": "benzyl alcohol",
+"nb-no": "benzylalkohol",
+"de-de": "Benzylalkohol",
+"ca-es": "alcohol benzílic",
+"es-es": "alcohol bencílico",
+"fr-fr": "alcool benzylique",
+"it-it": "alcool benzilico",
+"nl-nl": "benzylalcohol",
+"pt-pt": "álcool benzílico",
+"da-dk": "benzylalkohol",
+"eu-es": "alkohol bentziliko",
+"sv-se": "bensylalkohol"
+}
+},
+"E1520": {
+"wikidata": "Q161495",
+"kind": "other",
+"names": {
+"ca-es": "propilenglicol",
+"da-dk": "propylenglycol",
+"de-de": "(RS)-1,2-Propandiol",
+"en-us": "(RS)-propylene glycol",
+"es-es": "Propilenglicol",
+"eu-es": "Propilen glikol",
+"fr-fr": "propylène glycol",
+"it-it": "Glicole propilenico",
+"nb-no": "propylenglykol",
+"nl-nl": "Propyleenglycol",
+"pt-pt": "propilenoglicol",
+"sv-se": "1,2-Propandiol"
+}
+},
+"E1521": {
+"wikidata": "Q410083",
+"kind": "other",
+"names": {
+"de-de": "Polyethylenglycol",
+"en-us": "polyethylene glycol",
+"pt-br": "polietilenoglicol",
+"ca-es": "polietilenglicol",
+"es-es": "polietilenglicol",
+"fr-fr": "polyéthylène glycol",
+"it-it": "glicole polietilenico",
+"nl-nl": "polyethyleenglycol",
+"pt-pt": "polietilenoglicol",
+"sv-se": "polyetylenglykol",
+"eu-es": "poli(etilen glikol)",
+"gl-es": "polietilenglicol"
+}
+},
+"E1522": {
+"wikidata": "Q29550807",
+"kind": "other",
+"names": {
+"en-us": "calcium lignosulfonate",
+"fr-fr": "Lignosulfonate de calcium"
+}
+},
+"E1525": {
+"wikidata": "Q1053114",
+"kind": "other",
+"names": {
+"de-de": "Celluloseether",
+"en-us": "hydroxyethyl cellulose",
+"fr-fr": "hydroxyéthylcellulose",
+"it-it": "Idrossietilcellulosa",
+"nl-nl": "Hydroxyethyl cellulose"
+}
+}
+}
+}

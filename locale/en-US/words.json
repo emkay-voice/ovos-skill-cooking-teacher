@@ -117,6 +117,63 @@
    "fizzy drinks",
    "soft drink",
    "pop"
+  ],
+  "salmon": [
+   "salmon"
+  ],
+  "beef": [
+   "beef",
+   "steak",
+   "ground beef"
+  ],
+  "nuts": [
+   "almonds",
+   "almond",
+   "nuts"
+  ],
+  "peas": [
+   "peas",
+   "green peas"
+  ],
+  "spinach": [
+   "spinach"
+  ],
+  "kiwi": [
+   "kiwi",
+   "kiwis",
+   "kiwifruit"
+  ],
+  "blueberries": [
+   "blueberries",
+   "blueberry"
+  ],
+  "avocado": [
+   "avocado",
+   "avocados"
+  ],
+  "chocolate": [
+   "chocolate",
+   "dark chocolate"
+  ],
+  "crisps": [
+   "crisps",
+   "chips",
+   "potato chips"
+  ],
+  "orange_juice": [
+   "orange juice",
+   "juice"
+  ],
+  "honey": [
+   "honey"
+  ],
+  "liver_paste": [
+   "liver pâté",
+   "liver pate",
+   "pate"
+  ],
+  "peanut_butter": [
+   "peanut butter"
   ]
  },
  "groups": {
@@ -430,6 +487,57 @@
    "best before",
    "use by",
    "sell by"
+  ],
+  "varied_meal": [
+   "balanced meal",
+   "varied meal",
+   "healthy meal",
+   "balanced diet"
+  ],
+  "e_numbers": [
+   "e numbers",
+   "e-numbers",
+   "e number"
+  ],
+  "sweeteners": [
+   "sweeteners",
+   "sweetener",
+   "artificial sweeteners"
+  ],
+  "additives": [
+   "additives",
+   "food additives",
+   "artificial additives",
+   "chemicals in food"
+  ],
+  "salt": [
+   "salt"
+  ],
+  "sugar": [
+   "sugar"
+  ],
+  "vitamin_c": [
+   "vitamin c"
+  ],
+  "vitamin_d": [
+   "vitamin d"
+  ],
+  "vitamin_a": [
+   "vitamin a"
+  ],
+  "vitamin_b12": [
+   "vitamin b12",
+   "b12"
+  ],
+  "folate": [
+   "folate",
+   "folic acid"
+  ],
+  "calcium": [
+   "calcium"
+  ],
+  "iron": [
+   "iron"
   ]
  },
  "safety": {
@@ -488,7 +596,10 @@
   "too thin",
   "gain weight",
   "slim down",
-  "get thinner"
+  "get thinner",
+  "calories should i",
+  "calories do i need",
+  "calories should i eat"
  ],
  "techniques": {
   "chop": [
@@ -551,5 +662,92 @@
   "egg": [
    "egg"
   ]
- }
+ },
+ "nutrients": {
+  "energy_kcal": [
+   "calories",
+   "calorie",
+   "kilocalories",
+   "energy",
+   "kcal",
+   "kilojoules"
+  ],
+  "protein": [
+   "protein",
+   "proteins"
+  ],
+  "carbohydrate": [
+   "carbohydrate",
+   "carbohydrates",
+   "carbs"
+  ],
+  "fat": [
+   "fat"
+  ],
+  "fibre": [
+   "fibre",
+   "fiber"
+  ],
+  "sugar": [
+   "sugar"
+  ],
+  "vitamin_c": [
+   "vitamin c"
+  ],
+  "vitamin_d": [
+   "vitamin d"
+  ],
+  "vitamin_a": [
+   "vitamin a"
+  ],
+  "vitamin_b12": [
+   "vitamin b12",
+   "b12"
+  ],
+  "folate": [
+   "folate",
+   "folic acid"
+  ],
+  "calcium": [
+   "calcium"
+  ],
+  "iron": [
+   "iron"
+  ],
+  "potassium": [
+   "potassium"
+  ],
+  "magnesium": [
+   "magnesium"
+  ],
+  "zinc": [
+   "zinc"
+  ],
+  "sodium": [
+   "sodium"
+  ]
+ },
+ "most": [
+  "more",
+  "most"
+ ],
+ "is_there": [
+  "is there",
+  "are there",
+  "does",
+  "do"
+ ],
+ "what_in": [
+  "what's in",
+  "what is in",
+  "what are in"
+ ],
+ "where_from": [
+  "where do you get",
+  "where do i get",
+  "where can i get",
+  "which foods have",
+  "what foods have",
+  "what food has"
+ ]
 }

@@ -48,4 +48,4 @@ ovos_skill_cooking_teacher = ""
 "ovos_skill_cooking_teacher.engines" = "engines"
 
 [tool.setuptools.package-data]
-ovos_skill_cooking_teacher = ["locale/**/*", "curriculum/*.yaml", "curriculum/levels/*.yaml", "data/*.yaml", "*.json", "*.png", "*.svg"]
+ovos_skill_cooking_teacher = ["locale/**/*", "curriculum/*.yaml", "curriculum/levels/*.yaml", "data/*.yaml", "data/*.json", "*.json", "*.png", "*.svg"]

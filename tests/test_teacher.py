@@ -78,6 +78,33 @@ def test_every_name_is_there(lang):
         assert set(w[table]) == set(en[table]), table
 
 
+@pytest.mark.parametrize("lang", LANGS)
+def test_every_food_and_e_number_is_named(lang):
+    from ovos_skill_cooking_teacher import food
+    t = json.loads((ROOT / "locale" / lang / "teacher.json").read_text(encoding="utf-8"))
+    for f in food.foods():
+        assert "plain_" + f in t and f in words.words(lang)["foods"], f
+        if food.piece(f):
+            assert "piece_" + f in t, f
+    for n in food.nutrition()["units"]:
+        assert "nutrient_" + n in t, n
+    for key in t:
+        if key.startswith("e_e"):
+            code = "E" + key[3:]
+            assert code in food.additives() or code + "(i)" in food.additives(), key
+    for kind in {v["kind"] for v in food.additives().values()}:
+        assert "e_kind_" + kind in t, kind
+
+
+def test_nutrition_and_additives_say_where_they_come_from():
+    from ovos_skill_cooking_teacher import food
+    assert "USDA" in food.nutrition()["source"] and "CC0" in food.nutrition()["license"]
+    assert len(food.foods()) >= 45
+    assert food.per_100g("egg", "protein") == 12.56 and food.piece("egg") == {"kind": "piece", "grams": 50}
+    assert food.e_numbers_in("E330, e 202 og E-412") == ["E330", "E202", "E412"]
+    assert food.e_name("E330", "da-DK") == ("citronsyre", True)
+
+
 def test_every_fact_has_a_source_a_date_and_is_not_reviewed_yet():
     for name, fact in words.facts().items():
         assert fact.get("sources"), name

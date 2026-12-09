@@ -21,6 +21,8 @@ FOODS = {
     "milk": "dairy", "cheese": "dairy", "yoghurt": "dairy",
     "butter": "fat", "oil": "fat",
     "sweets": "treats", "cake": "treats", "fizzy_drink": "treats",
+    "salmon": "protein", "beef": "protein", "peas": "vegetables", "spinach": "vegetables", "kiwi": "fruit",
+    "blueberries": "fruit", "chocolate": "treats", "crisps": "treats",
 }
 
 #: foods worth a word of their own, and the group a child often picks for them
@@ -56,7 +58,7 @@ class FoodGroup(Engine):
             steps.append(Step("why_" + food, data))
         steps.append(Step("about_group_" + group, data))
         p = Problem(question="food_group", data=data, answer=group, kind=CHOICE, choices=groups,
-                    display="?", drawing={"food": food, "groups": groups},
+                    display="?", drawing={"food": food, "group": group, "groups": groups},
                     steps=steps, hints=[Step("hint_group_" + group, data), Step("hint_not_it", data)])
         wrong = TRICKY.get(food)
         if wrong and wrong in groups:

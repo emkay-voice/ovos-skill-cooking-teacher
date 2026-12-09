@@ -77,7 +77,7 @@ def test_measures(skill, monkeypatch):
     assert ask(skill, "hvor mange milliliter er to deciliter") == "2 deciliter er 200 milliliter."
     assert ask(skill, "hvor mange teskefulde er der i en spiseskefuld") == "1 spiseskefuld er 3 teskefulde."
     assert ask(skill, "hvor meget er en spiseskefuld").startswith("En spiseskefuld er 15 milliliter")
-    assert ask(skill, "hvor mange deciliter er 250 milliliter") == "250 milliliter er 2.5 deciliter."
+    assert ask(skill, "hvor mange deciliter er 250 milliliter") == "250 milliliter er 2,5 deciliter."
     speaking(monkeypatch, "en-US")
     assert ask(skill, "how many teaspoons are in 3 tablespoons") == "3 tablespoons is 9 teaspoons."
 
@@ -112,8 +112,8 @@ def test_diets_get_a_kind_line_not_advice(skill, monkeypatch):
 
 def test_leaves_other_questions_alone(skill, monkeypatch):
     speaking(monkeypatch, "da-DK")
-    for q in ("hvad er klokken", "opskrift på pandekager", "hvor mange kalorier er der i en banan",
-              "hvad er hovedstaden i Norge", "spil noget musik"):
+    for q in ("hvad er klokken", "opskrift på pandekager", "hvad er hovedstaden i Norge", "spil noget musik",
+              "hvad er en elefant", "jeg kan godt lide æbler"):
         assert skill.answer_question(q) is None, q
     speaking(monkeypatch, "en-US")
     for q in ("what time is it", "recipe for pancakes", "how far is the moon"):
@@ -167,3 +167,72 @@ def test_the_recipe_helper_asks_who_cooks(skill):
     skill.settings["recipes"] = "auto"     # no learner yet: not a child
     skill.bus.emit(Message("ovos.recipe.companion.ping", {}))
     assert got[-1]["mode"] == "ask"
+
+
+# ---- what is in the food, vitamins, E numbers --------------------------------------
+
+def test_what_is_in_the_food(skill, monkeypatch):
+    speaking(monkeypatch, "da-DK")
+    a = ask(skill, "hvor meget protein er der i et æg")
+    assert a.startswith("Et æg på 50 gram har 6,3 gram protein – det er 13 gram i 100 gram.") and "USDA" in a
+    assert ask(skill, "hvor mange kalorier er der i en banan").startswith("En banan på 118 gram giver 105 kilokalorier")
+    assert ask(skill, "er der c-vitamin i en appelsin").startswith("En appelsin på 131 gram har 70 milligram C-vitamin")
+    assert ask(skill, "hvor meget sukker er der i en dåse sodavand").startswith("En dåse sodavand på 370 gram har 37 gram sukker")
+    assert ask(skill, "er der c-vitamin i kylling").startswith("Der er næsten ingen C-vitamin i kylling.")
+    assert ask(skill, "hvad er der i broccoli").startswith("I 100 gram broccoli er der 34 kilokalorier, 2,8 gram protein")
+    assert ask(skill, "hvad har mest protein, et æg eller et æble").startswith("Det er æg, der har mest protein.")
+    speaking(monkeypatch, "en-US")
+    assert ask(skill, "how much protein is in an egg").startswith("An egg of 50 grams has 6.3 grams of protein")
+
+
+def test_vitamins_and_where_they_are(skill, monkeypatch):
+    speaking(monkeypatch, "da-DK")
+    a = ask(skill, "hvad gør c-vitamin")
+    assert a.startswith("C-vitamin hjælper kroppen") and "Der er meget af det i" in a
+    a = ask(skill, "hvor får man d-vitamin fra")
+    assert "Solen laver D-vitamin" in a and "laks" in a and "mælk" not in a
+    assert "næsten kun i mad fra dyr" in ask(skill, "hvad er b12")
+
+
+def test_e_numbers(skill, monkeypatch):
+    speaking(monkeypatch, "da-DK")
+    assert ask(skill, "hvad er E330") == "E330 er citronsyre: syren fra citroner. Den giver syrlig smag og holder maden frisk."
+    a = ask(skill, "ingredienser: sukker, glukosesirup, E 300, e-412 og E129")
+    assert a.startswith("E300 er ascorbinsyre: det er C-vitamin.") and "guarbønner" in a and "E129" in a and "farvestof" in a
+    assert "E står for Europa" in ask(skill, "hvad er e-numre")
+    assert "hjortetakssalt" in ask(skill, "hvad er E503")
+    assert "stevia" in ask(skill, "hvad er kunstige sødemidler")
+    assert ask(skill, "hvad er e tre hundrede og tredive").startswith("E330 er citronsyre")
+    speaking(monkeypatch, "en-US")
+    assert ask(skill, "what is E621").startswith("E621 is monosodium L-glutamate: a flavour enhancer")
+
+
+def test_varied_meals_and_the_pyramid(skill, monkeypatch):
+    speaking(monkeypatch, "da-DK")
+    out = skill.answer_question("hvad er et alsidigt måltid")
+    assert "halvdelen grøntsager" in out["answer"] and "For eksempel:" in out["answer"]
+    assert out["tour"] == "plate" and out["offer"] == "qa_offer_tour"
+    assert skill.answer_question("hvad er madpyramiden")["tour"] == "pyramid"
+    skill.answers = ["nej"]
+    skill.tour("pyramid")
+    said = " ".join(skill.said)
+    assert "I bunden: grøntsager" in said and "I toppen: smør og olie" in said and "tallerken i stedet" in said
+    skill.said.clear()
+    skill.answers = ["nej"]
+    skill.tour("plate")
+    said = " ".join(skill.said)
+    assert "Halvdelen er grøntsager" in said and "eksempler på et alsidigt måltid" in said
+
+
+def test_the_board_draws(skill, monkeypatch):
+    speaking(monkeypatch, "da-DK")
+    from ovos_teacher_core.lesson import Lesson
+    learner = skill.progress.add("Sofie", "g6")
+    pictures = []
+    skill.show_board = lambda b: pictures.append(skill.draw_board(b)) if b else None
+    for eid in ("food_group", "plate", "compare", "measure", "safe_or_not"):
+        skill.answers = ["stop"]
+        skill.run(Lesson(skill._teacher(), learner, eid))
+    assert pictures and all(p.startswith("<svg") for p in pictures)
+    assert any("kartofler" in p for p in pictures)       # the plate's parts in Danish
+    assert any("100 g" in p for p in pictures)                   # the bars

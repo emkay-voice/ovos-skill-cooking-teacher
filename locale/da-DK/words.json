@@ -111,6 +111,55 @@
   "fizzy_drink": [
    "sodavand",
    "cola"
+  ],
+  "salmon": [
+   "laks"
+  ],
+  "beef": [
+   "oksekød",
+   "bøf"
+  ],
+  "nuts": [
+   "mandler",
+   "mandel",
+   "nødder"
+  ],
+  "peas": [
+   "ærter",
+   "grønne ærter"
+  ],
+  "spinach": [
+   "spinat"
+  ],
+  "kiwi": [
+   "kiwi"
+  ],
+  "blueberries": [
+   "blåbær"
+  ],
+  "avocado": [
+   "avocado"
+  ],
+  "chocolate": [
+   "chokolade",
+   "mørk chokolade"
+  ],
+  "crisps": [
+   "chips"
+  ],
+  "orange_juice": [
+   "appelsinjuice",
+   "juice"
+  ],
+  "honey": [
+   "honning"
+  ],
+  "liver_paste": [
+   "leverpostej"
+  ],
+  "peanut_butter": [
+   "peanutbutter",
+   "jordnøddesmør"
   ]
  },
  "groups": {
@@ -399,6 +448,68 @@
    "bedst før",
    "sidste anvendelsesdato",
    "holdbarhedsdato"
+  ],
+  "varied_meal": [
+   "alsidigt måltid",
+   "alsidig mad",
+   "sundt måltid",
+   "alsidig kost"
+  ],
+  "e_numbers": [
+   "e-numre",
+   "e numre",
+   "enumre",
+   "e-nummer"
+  ],
+  "sweeteners": [
+   "sødemidler",
+   "sødemiddel",
+   "kunstige sødemidler",
+   "sødestoffer"
+  ],
+  "additives": [
+   "tilsætningsstoffer",
+   "tilsætningsstof",
+   "kunstige stoffer",
+   "kemikalier i maden"
+  ],
+  "salt": [
+   "salt"
+  ],
+  "sugar": [
+   "sukker"
+  ],
+  "vitamin_c": [
+   "c-vitamin",
+   "c vitamin",
+   "vitamin c"
+  ],
+  "vitamin_d": [
+   "d-vitamin",
+   "d vitamin",
+   "vitamin d"
+  ],
+  "vitamin_a": [
+   "a-vitamin",
+   "a vitamin",
+   "vitamin a"
+  ],
+  "vitamin_b12": [
+   "b12",
+   "b12-vitamin",
+   "vitamin b12"
+  ],
+  "folate": [
+   "folat",
+   "folsyre"
+  ],
+  "calcium": [
+   "calcium",
+   "kalk",
+   "kalcium"
+  ],
+  "iron": [
+   "jern"
   ]
  },
  "safety": {
@@ -459,7 +570,9 @@
   "for tynd",
   "tage på",
   "gå ned i vægt",
-  "blive tyndere"
+  "blive tyndere",
+  "kalorier skal jeg",
+  "kalorier skal man spise"
  ],
  "techniques": {
   "chop": [
@@ -523,5 +636,102 @@
   "egg": [
    "æg"
   ]
- }
+ },
+ "nutrients": {
+  "energy_kcal": [
+   "kalorier",
+   "kalorie",
+   "kilokalorier",
+   "energi",
+   "kcal",
+   "kilojoule"
+  ],
+  "protein": [
+   "protein",
+   "proteiner"
+  ],
+  "carbohydrate": [
+   "kulhydrat",
+   "kulhydrater"
+  ],
+  "fat": [
+   "fedt"
+  ],
+  "fibre": [
+   "kostfibre",
+   "fibre",
+   "fibrer"
+  ],
+  "sugar": [
+   "sukker"
+  ],
+  "vitamin_c": [
+   "c-vitamin",
+   "c vitamin",
+   "vitamin c"
+  ],
+  "vitamin_d": [
+   "d-vitamin",
+   "d vitamin",
+   "vitamin d"
+  ],
+  "vitamin_a": [
+   "a-vitamin",
+   "a vitamin",
+   "vitamin a"
+  ],
+  "vitamin_b12": [
+   "b12",
+   "b12-vitamin",
+   "b12 vitamin",
+   "vitamin b12"
+  ],
+  "folate": [
+   "folat",
+   "folsyre"
+  ],
+  "calcium": [
+   "calcium",
+   "kalk",
+   "kalcium"
+  ],
+  "iron": [
+   "jern"
+  ],
+  "potassium": [
+   "kalium"
+  ],
+  "magnesium": [
+   "magnesium"
+  ],
+  "zinc": [
+   "zink"
+  ],
+  "sodium": [
+   "natrium"
+  ]
+ },
+ "most": [
+  "mest",
+  "flest",
+  "mere"
+ ],
+ "is_there": [
+  "er der",
+  "indeholder",
+  "har"
+ ],
+ "what_in": [
+  "hvad er der i",
+  "hvad indeholder",
+  "hvad er i"
+ ],
+ "where_from": [
+  "hvor får man",
+  "hvor får jeg",
+  "hvor finder man",
+  "hvilken mad har",
+  "hvad indeholder meget",
+  "hvor er der"
+ ]
 }

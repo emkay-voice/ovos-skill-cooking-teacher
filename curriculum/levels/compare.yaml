@@ -1,0 +1,11 @@
+# compare: protein and sugar first, then fibre, vitamin C and calcium, then
+# fat, iron and vitamin D too.
+- id: first
+  grade: g3
+  params: {nutrients: [protein, sugar]}
+- id: more
+  grade: g5
+  params: {nutrients: [protein, sugar, fibre, vitamin_c, calcium]}
+- id: all
+  grade: g6
+  params: {nutrients: [protein, sugar, fibre, fat, vitamin_c, calcium, iron, vitamin_d]}

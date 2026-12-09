@@ -18,9 +18,9 @@ technique, and what we learned at the end.
 from typing import Callable, List, Optional
 
 from ovos_bus_client.message import Message
-from ovos_teacher_core.lesson import Session, _Pause, _Safe, _Stop
 
 from . import words
+from .tours import Waiting
 
 #: how long to wait for the recipe helper to answer (seconds)
 TIMEOUT = 3
@@ -71,7 +71,7 @@ def raw_in(text: str, lang: str) -> List[str]:
     return words.stems_in(text, lang, "raw")
 
 
-class CookTogether(Session):
+class CookTogether(Waiting):
     """A recipe, cooked together. ``recipe`` is what ``ovos.recipe.get``
     gave; ``start`` the step to begin at (0: from the beginning, with hands
     and finding the things first). ``child``: a child cooks – knives and the
@@ -88,40 +88,11 @@ class CookTogether(Session):
         self.used: List[str] = []        # techniques the recipe used
         self.finished = False
 
-    def wait(self, line):
-        """Say ``line`` and wait for the cook: anything said goes on – "ready",
-        "next", "done" – and the command said, if any, comes back ("yes",
-        "hint" …). "Stop", "I need a break", "again" and the safety layer work
-        as in every lesson; a long quiet pauses (the cake is in the oven), and
-        "next step" later finds its way back through the recipe helper."""
-        silent = 0
-        while True:
-            self._emit(line)
-            heard = yield
-            kind = self.safety.heard(heard or "", in_lesson=True)
-            if kind:
-                raise _Safe(kind, self.safety.danger(heard))
-            if heard is None or not heard.strip():
-                silent += 1
-                if silent >= 3:
-                    raise _Pause()
-                self.say("take_your_time" if silent == 1 else "still_there")
-                continue
-            cmd = self.t.reader.command(heard)
-            if cmd == "stop":
-                raise _Stop()
-            if cmd == "pause":
-                yield from self.take_break()
-                silent = 0
-                continue
-            if cmd == "repeat":
-                continue
-            return cmd
-
     def _run(self):
         r, lang = self.r, self.r.lang
         steps = list(self.recipe.get("steps") or [])
         title = self.recipe.get("title") or ""
+        self.board.clear(title, {"cook": [], "step": 0, "of": len(steps)})
         if self.start_at == 0:
             self.say("cook_intro", {"title": title})
             self.say("cook_hands")
@@ -141,6 +112,8 @@ class CookTogether(Session):
             text = steps[i]
             self.on_step(i)
             techs = techniques_in(text, lang)
+            # the board: the recipe at the top, the step's technique drawn
+            self.board.clear(title, {"cook": techs[:1], "step": i + 1, "of": len(steps)})
             for t in techs:
                 if t not in self.used:
                     self.used.append(t)
@@ -173,7 +146,8 @@ class CookTogether(Session):
         self.say("cook_clean")
 
     def show(self, technique: str):
-        """The technique, a line at a time (``tech_<t>_1``, ``_2`` …)."""
+        """The technique, a line at a time (``tech_<t>_1``, ``_2`` …), drawn."""
+        self.board.drawing = {**(self.board.drawing or {}), "cook": [technique]}
         n = 1
         while self.r.has(f"tech_{technique}_{n}"):
             self.say(f"tech_{technique}_{n}")

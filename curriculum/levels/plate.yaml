@@ -1,0 +1,4 @@
+# plate: what is missing for a varied meal – always the same three parts.
+- id: all
+  grade: g1
+  params: {missing: [vegetables, starch, protein]}

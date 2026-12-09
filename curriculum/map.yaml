@@ -9,6 +9,8 @@ g1:
   practise: [food_group/five]
 - {goal: wash_hands_properly, kind: practical, activity: activity_wash_hands}
 g2:
+- goal: a_varied_meal
+  practise: [plate/all]
 - {goal: cook_with_a_grown_up, kind: practical, activity: activity_cook_together}
 g3:
 - goal: clean_and_raw
@@ -17,6 +19,8 @@ g3:
   practise: [food_group/all_groups]
 - goal: spoons
   practise: [measure/spoons]
+- goal: what_is_in_the_food
+  practise: [compare/first]
 g4:
 - goal: litres_and_decilitres
   practise: [measure/litres]
@@ -28,6 +32,10 @@ g5:
   practise: [food_group/tricky]
 - goal: double_and_half
   practise: [measure/double_half]
+- goal: vitamins_and_fibre
+  practise: [compare/more]
 g6:
 - goal: recipe_for_more
   practise: [measure/any_people]
+- goal: all_that_is_in_the_food
+  practise: [compare/all]

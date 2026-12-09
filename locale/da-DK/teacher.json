@@ -804,5 +804,780 @@
  ],
  "answer_scene": [
   "Det sikre er: {answer}."
+ ],
+ "plain_carrot": [
+  "gulerod"
+ ],
+ "plain_broccoli": [
+  "broccoli"
+ ],
+ "plain_cucumber": [
+  "agurk"
+ ],
+ "plain_lettuce": [
+  "salat"
+ ],
+ "plain_onion": [
+  "løg"
+ ],
+ "plain_tomato": [
+  "tomat"
+ ],
+ "plain_pepper": [
+  "peberfrugt"
+ ],
+ "plain_apple": [
+  "æble"
+ ],
+ "plain_banana": [
+  "banan"
+ ],
+ "plain_orange": [
+  "appelsin"
+ ],
+ "plain_strawberry": [
+  "jordbær"
+ ],
+ "plain_pear": [
+  "pære"
+ ],
+ "plain_bread": [
+  "brød"
+ ],
+ "plain_rye_bread": [
+  "rugbrød"
+ ],
+ "plain_rice": [
+  "ris"
+ ],
+ "plain_pasta": [
+  "pasta"
+ ],
+ "plain_oats": [
+  "havregryn"
+ ],
+ "plain_potato": [
+  "kartofler"
+ ],
+ "plain_chicken": [
+  "kylling"
+ ],
+ "plain_fish": [
+  "fisk"
+ ],
+ "plain_egg": [
+  "æg"
+ ],
+ "plain_beans": [
+  "bønner"
+ ],
+ "plain_lentils": [
+  "linser"
+ ],
+ "plain_milk": [
+  "mælk"
+ ],
+ "plain_cheese": [
+  "ost"
+ ],
+ "plain_yoghurt": [
+  "yoghurt"
+ ],
+ "plain_butter": [
+  "smør"
+ ],
+ "plain_oil": [
+  "olie"
+ ],
+ "plain_sweets": [
+  "slik"
+ ],
+ "plain_cake": [
+  "kage"
+ ],
+ "plain_fizzy_drink": [
+  "sodavand"
+ ],
+ "plain_salmon": [
+  "laks"
+ ],
+ "plain_beef": [
+  "oksekød"
+ ],
+ "plain_nuts": [
+  "mandler"
+ ],
+ "plain_peas": [
+  "ærter"
+ ],
+ "plain_spinach": [
+  "spinat"
+ ],
+ "plain_kiwi": [
+  "kiwi"
+ ],
+ "plain_blueberries": [
+  "blåbær"
+ ],
+ "plain_avocado": [
+  "avocado"
+ ],
+ "plain_chocolate": [
+  "mørk chokolade"
+ ],
+ "plain_crisps": [
+  "chips"
+ ],
+ "plain_orange_juice": [
+  "appelsinjuice"
+ ],
+ "plain_honey": [
+  "honning"
+ ],
+ "plain_liver_paste": [
+  "leverpostej"
+ ],
+ "plain_peanut_butter": [
+  "peanutbutter"
+ ],
+ "food_salmon": [
+  "laks"
+ ],
+ "food_beef": [
+  "oksekød"
+ ],
+ "food_nuts": [
+  "mandler"
+ ],
+ "food_peas": [
+  "ærter"
+ ],
+ "food_spinach": [
+  "spinat"
+ ],
+ "food_kiwi": [
+  "en kiwi"
+ ],
+ "food_blueberries": [
+  "blåbær"
+ ],
+ "food_avocado": [
+  "en avocado"
+ ],
+ "food_chocolate": [
+  "chokolade"
+ ],
+ "food_crisps": [
+  "chips"
+ ],
+ "food_orange_juice": [
+  "appelsinjuice"
+ ],
+ "food_honey": [
+  "honning"
+ ],
+ "food_liver_paste": [
+  "leverpostej"
+ ],
+ "food_peanut_butter": [
+  "peanutbutter"
+ ],
+ "piece_carrot": [
+  "En gulerod"
+ ],
+ "piece_cucumber": [
+  "En agurk"
+ ],
+ "piece_onion": [
+  "Et løg"
+ ],
+ "piece_tomato": [
+  "En tomat"
+ ],
+ "piece_pepper": [
+  "En peberfrugt"
+ ],
+ "piece_apple": [
+  "Et æble"
+ ],
+ "piece_banana": [
+  "En banan"
+ ],
+ "piece_orange": [
+  "En appelsin"
+ ],
+ "piece_strawberry": [
+  "Et jordbær"
+ ],
+ "piece_pear": [
+  "En pære"
+ ],
+ "piece_bread": [
+  "En skive brød"
+ ],
+ "piece_rye_bread": [
+  "En skive rugbrød"
+ ],
+ "piece_potato": [
+  "En kartoffel"
+ ],
+ "piece_egg": [
+  "Et æg"
+ ],
+ "piece_milk": [
+  "Et glas mælk"
+ ],
+ "piece_cheese": [
+  "En skive ost"
+ ],
+ "piece_sweets": [
+  "Et stykke slik"
+ ],
+ "piece_cake": [
+  "Et stykke kage"
+ ],
+ "piece_fizzy_drink": [
+  "En dåse sodavand"
+ ],
+ "piece_kiwi": [
+  "En kiwi"
+ ],
+ "piece_avocado": [
+  "En avocado"
+ ],
+ "piece_orange_juice": [
+  "Et glas appelsinjuice"
+ ],
+ "nutrient_energy_kcal": [
+  "energi"
+ ],
+ "nutrient_energy_kj": [
+  "energi"
+ ],
+ "nutrient_protein": [
+  "protein"
+ ],
+ "nutrient_carbohydrate": [
+  "kulhydrat"
+ ],
+ "nutrient_fat": [
+  "fedt"
+ ],
+ "nutrient_fibre": [
+  "kostfibre"
+ ],
+ "nutrient_sugar": [
+  "sukker"
+ ],
+ "nutrient_vitamin_c": [
+  "C-vitamin"
+ ],
+ "nutrient_vitamin_a": [
+  "A-vitamin"
+ ],
+ "nutrient_vitamin_d": [
+  "D-vitamin"
+ ],
+ "nutrient_vitamin_b12": [
+  "B12-vitamin"
+ ],
+ "nutrient_folate": [
+  "folat"
+ ],
+ "nutrient_calcium": [
+  "calcium"
+ ],
+ "nutrient_iron": [
+  "jern"
+ ],
+ "nutrient_potassium": [
+  "kalium"
+ ],
+ "nutrient_sodium": [
+  "natrium"
+ ],
+ "nutrient_magnesium": [
+  "magnesium"
+ ],
+ "nutrient_zinc": [
+  "zink"
+ ],
+ "unit_one_mg": [
+  "milligram"
+ ],
+ "unit_many_mg": [
+  "milligram"
+ ],
+ "unit_one_µg": [
+  "mikrogram"
+ ],
+ "unit_many_µg": [
+  "mikrogram"
+ ],
+ "unit_one_kcal": [
+  "kilokalorie"
+ ],
+ "unit_many_kcal": [
+  "kilokalorier"
+ ],
+ "unit_one_kJ": [
+  "kilojoule"
+ ],
+ "unit_many_kJ": [
+  "kilojoule"
+ ],
+ "unit_short_tbsp": [
+  "spsk"
+ ],
+ "unit_short_tsp": [
+  "tsk"
+ ],
+ "unit_short_ml": [
+  "ml"
+ ],
+ "unit_short_dl": [
+  "dl"
+ ],
+ "unit_short_l": [
+  "l"
+ ],
+ "topic_compare": [
+  "hvad der er i maden"
+ ],
+ "intro_compare": [
+  "Nu ser vi på, hvad der er i maden. Tallene er for 100 gram og kommer fra USDA's fødevaredatabase."
+ ],
+ "q_compare": [
+  "Hvad har mest {nutrient}: {choices}?",
+  "Hvor er der mest {nutrient}: {choices}?"
+ ],
+ "step_per_100g": [
+  "I 100 gram {a} er der {amount_a} {nutrient}, og i 100 gram {b} er der {amount_b}."
+ ],
+ "step_what_protein": [
+  "Protein bygger kroppen – muskler, hud og hår."
+ ],
+ "step_what_sugar": [
+  "Sukker giver hurtig energi, men ikke andet – og det er godt for bakterierne i munden."
+ ],
+ "step_what_fibre": [
+  "Kostfibre får maven til at arbejde og mætter længe."
+ ],
+ "step_what_fat": [
+  "Fedt giver meget energi – lidt skal vi have, helst fra olie, nødder og fisk."
+ ],
+ "step_what_vitamin_c": [
+  "C-vitamin hjælper kroppen med at holde sig rask og hele sår."
+ ],
+ "step_what_calcium": [
+  "Calcium bygger stærke knogler og tænder."
+ ],
+ "step_what_iron": [
+  "Jern hjælper blodet med at bringe ilt rundt i kroppen."
+ ],
+ "step_what_vitamin_d": [
+  "D-vitamin hjælper kroppen med at bruge calcium til knoglerne."
+ ],
+ "hint_protein": [
+  "Der er meget protein i mad fra dyr – og i bønner og linser."
+ ],
+ "hint_sugar": [
+  "Hvad smager sødest?"
+ ],
+ "hint_fibre": [
+  "Kostfibre er der i planter – mest i fuldkorn, bønner og grøntsager."
+ ],
+ "hint_fat": [
+  "Hvad føles fedtet?"
+ ],
+ "hint_vitamin_c": [
+  "C-vitamin er der meget af i frugt og rå grøntsager."
+ ],
+ "hint_calcium": [
+  "Calcium er der meget af i mælk og ost."
+ ],
+ "hint_iron": [
+  "Jern er der i kød, bønner og grønne blade."
+ ],
+ "hint_vitamin_d": [
+  "D-vitamin er der i fed fisk – og solen laver det i huden."
+ ],
+ "topic_plate": [
+  "et alsidigt måltid"
+ ],
+ "intro_plate": [
+  "Et alsidigt måltid har lidt af det hele. Jeg siger, hvad der er på tallerkenen, og du siger, hvad der mangler."
+ ],
+ "q_plate": [
+  "På tallerkenen er der {on_plate}. Hvad mangler der for et alsidigt måltid: {choices}?"
+ ],
+ "step_plate_rule": [
+  "En alsidig tallerken er halvt grøntsager, en fjerdedel brød, kartofler, ris eller pasta, og en fjerdedel kød, fisk, æg eller bønner."
+ ],
+ "step_plate_add": [
+  "Der mangler {missing} – for eksempel {idea}."
+ ],
+ "hint_plate_vegetables": [
+  "Hvor er det grønne?"
+ ],
+ "hint_plate_starch": [
+  "Hvad mætter – brød, ris eller kartofler?"
+ ],
+ "hint_plate_protein": [
+  "Hvor er proteinet?"
+ ],
+ "plate_vegetables": [
+  "Grønt"
+ ],
+ "plate_starch": [
+  "Brød og kartofler"
+ ],
+ "plate_protein": [
+  "Kød og fisk"
+ ],
+ "plate_drink": [
+  "Vand og mælk"
+ ],
+ "plate_little": [
+  "Lidt"
+ ],
+ "pyramid_bottom": [
+  "Mest"
+ ],
+ "pyramid_middle": [
+  "Noget"
+ ],
+ "pyramid_top": [
+  "Lidt"
+ ],
+ "tour_title_pyramid": [
+  "Madpyramiden"
+ ],
+ "tour_title_plate": [
+  "Tallerkenen"
+ ],
+ "tour_pyramid_intro": [
+  "En madpyramide viser, hvad man skal spise meget af, og hvad man skal spise lidt af. Det meste i bunden, det mindste i toppen."
+ ],
+ "tour_pyramid_bottom": [
+  "I bunden: grøntsager, frugt, fuldkorn som rugbrød og havregryn, kartofler, bønner og linser. Dem skal vi spise mest af."
+ ],
+ "tour_pyramid_middle": [
+  "I midten: fisk, kød, æg, mælk, yoghurt og ost. Dem skal vi spise noget af."
+ ],
+ "tour_pyramid_top": [
+  "I toppen: smør og olie – og slik, kage, chips og sodavand. Dem skal vi kun spise lidt af. Olie er bedre end smør, og slik er til en gang imellem."
+ ],
+ "tour_pyramid_water": [
+  "Og så vand at drikke, når man er tørstig."
+ ],
+ "tour_pyramid_plate": [
+  "Mange lande tegner i dag en tallerken i stedet for en pyramide – det er de samme råd på en anden måde."
+ ],
+ "tour_plate_intro": [
+  "En god tallerken har tre dele."
+ ],
+ "tour_plate_vegetables": [
+  "Halvdelen er grøntsager – og gerne frugt til."
+ ],
+ "tour_plate_starch": [
+  "En fjerdedel er brød, kartofler, ris eller pasta – gerne fuldkorn."
+ ],
+ "tour_plate_protein": [
+  "En fjerdedel er kød, fisk, æg, bønner eller linser."
+ ],
+ "tour_plate_drink": [
+  "Til at drikke: vand – eller et glas mælk."
+ ],
+ "tour_plate_examples": [
+  "Her er nogle eksempler på et alsidigt måltid:"
+ ],
+ "meal_1": [
+  "Fiskefrikadeller med kartofler og gulerodssalat."
+ ],
+ "meal_2": [
+  "Pasta med kødsauce og en stor salat."
+ ],
+ "meal_3": [
+  "Kylling i karry med ris og broccoli."
+ ],
+ "meal_4": [
+  "Rugbrød med æg, agurk og peberfrugt."
+ ],
+ "meal_5": [
+  "Linsesuppe med brød."
+ ],
+ "meal_6": [
+  "Laks med kartofler og grønne ærter."
+ ],
+ "meal_7": [
+  "Wok med grøntsager, nudler og tofu."
+ ],
+ "meal_8": [
+  "Havregrød med æble og et glas mælk."
+ ],
+ "tour_offer": [
+  "Skal vi øve {topic}?"
+ ],
+ "tour_bye": [
+  "Godt – så ved du det!"
+ ],
+ "qa_offer_tour": [
+  "Skal jeg gennemgå det med en tegning?"
+ ],
+ "qa_varied_meal": [
+  "Et alsidigt måltid har lidt af det hele: halvdelen grøntsager, en fjerdedel brød, kartofler, ris eller pasta, og en fjerdedel kød, fisk, æg eller bønner. Og vand at drikke."
+ ],
+ "qa_meal_example": [
+  "For eksempel: {meal}"
+ ],
+ "qa_rich_in": [
+  "Der er meget af det i {foods}."
+ ],
+ "qa_compare": [
+  "Det er {more}, der har mest {nutrient}."
+ ],
+ "qa_in_piece": [
+  "{piece} på {grams} gram har {in_piece} {nutrient} – det er {in_100} i 100 gram."
+ ],
+ "qa_in_piece_energy": [
+  "{piece} på {grams} gram giver {in_piece} – det er {in_100} i 100 gram."
+ ],
+ "qa_in_100": [
+  "I 100 gram {plain} er der {in_100} {nutrient}."
+ ],
+ "qa_in_100_energy": [
+  "100 gram {plain} giver {in_100}."
+ ],
+ "qa_almost_none": [
+  "Der er næsten ingen {nutrient} i {plain}."
+ ],
+ "qa_what_in": [
+  "I 100 gram {plain} er der {kcal}, {protein} protein, {carbohydrate} kulhydrat, {fat} fedt og {fibre} kostfibre."
+ ],
+ "qa_source_usda": [
+  "Tallene er fra USDA's fødevaredatabase."
+ ],
+ "qa_vitamin_c": [
+  "C-vitamin hjælper kroppen med at holde sig rask, hele sår og optage jern."
+ ],
+ "qa_vitamin_d": [
+  "D-vitamin hjælper kroppen med at bruge calcium, så knogler og tænder bliver stærke. Solen laver D-vitamin i huden om sommeren."
+ ],
+ "qa_vitamin_a": [
+  "A-vitamin er godt for øjnene – især til at se i mørke – og for huden."
+ ],
+ "qa_vitamin_b12": [
+  "B12-vitamin skal kroppen bruge til blodet og nerverne. Det findes næsten kun i mad fra dyr: kød, fisk, æg og mælk."
+ ],
+ "qa_folate": [
+  "Folat skal kroppen bruge til at lave nye celler og blod."
+ ],
+ "qa_calcium": [
+  "Calcium bygger stærke knogler og tænder."
+ ],
+ "qa_iron": [
+  "Jern hjælper blodet med at bringe ilt rundt i kroppen."
+ ],
+ "qa_salt": [
+  "Salt giver smag, og kroppen skal bruge lidt af det. Meget salt er ikke godt for blodtrykket."
+ ],
+ "qa_sugar": [
+  "Sukker giver hurtig energi, men ingen vitaminer. Frugt har også sukker, men med kostfibre og vitaminer. Og sukker er godt for bakterierne i munden, så tænderne kan få huller."
+ ],
+ "qa_e_numbers": [
+  "E-numre er tilsætningsstoffer, der er godkendt i EU – E står for Europa. Nogle laves kemisk, andre findes i naturen: E300 er C-vitamin, og E330 er syren fra citroner. Der er regler for, hvor meget der må bruges. Sig et E-nummer, så fortæller jeg, hvad det er."
+ ],
+ "qa_additives": [
+  "Tilsætningsstoffer kommes i maden for at give farve, holde den frisk, gøre den tyk eller give smag. På pakken står de som et navn eller et E-nummer – og mange findes også i naturen."
+ ],
+ "qa_sweeteners": [
+  "Sødemidler smager sødt uden at være sukker. Nogle er lavet kemisk, som aspartam og sukralose, andre kommer fra planter, som stevia. De giver næsten ingen energi."
+ ],
+ "qa_e_known": [
+  "{code} er {name}: {what}"
+ ],
+ "qa_e_kind": [
+  "{code} er {name} – {kind}."
+ ],
+ "qa_e_more": [
+  "Og {n} mere."
+ ],
+ "e_kind_colour": [
+  "som regel et farvestof, der giver maden farve"
+ ],
+ "e_kind_preservative": [
+  "som regel et konserveringsmiddel, der holder maden frisk længere"
+ ],
+ "e_kind_antioxidant": [
+  "som regel en antioxidant eller en syre, der holder maden frisk og giver syrlig smag"
+ ],
+ "e_kind_thickener": [
+  "som regel et fortykningsmiddel, en stabilisator eller en emulgator, der giver maden den rigtige konsistens"
+ ],
+ "e_kind_acidity": [
+  "som regel en syre, en base eller et middel mod klumper"
+ ],
+ "e_kind_flavour": [
+  "som regel en smagsforstærker"
+ ],
+ "e_kind_sweetener_glaze": [
+  "som regel et sødemiddel, et overfladebehandlingsmiddel eller en gas i pakken"
+ ],
+ "e_kind_other": [
+  "som regel en ændret stivelse eller et andet hjælpestof"
+ ],
+ "e_e100": [
+  "en gul farve fra krydderiet gurkemeje."
+ ],
+ "e_e120": [
+  "en rød farve, der laves af små insekter, cochenillelus."
+ ],
+ "e_e150a": [
+  "karamelfarve – brun farve af opvarmet sukker."
+ ],
+ "e_e160a": [
+  "en orange farve – det samme stof, som gør gulerødder orange."
+ ],
+ "e_e162": [
+  "en rød farve fra rødbeder."
+ ],
+ "e_e170": [
+  "kridt – en hvid farve, der også giver calcium."
+ ],
+ "e_e200": [
+  "et konserveringsmiddel, der holder skimmel væk."
+ ],
+ "e_e202": [
+  "et konserveringsmiddel, der holder skimmel væk."
+ ],
+ "e_e211": [
+  "et konserveringsmiddel, der især bruges i sure drikke og saucer."
+ ],
+ "e_e220": [
+  "et konserveringsmiddel, der bruges i vin og tørret frugt."
+ ],
+ "e_e250": [
+  "bruges i pålæg og pølser – det holder farlige bakterier væk og gør kødet rødt."
+ ],
+ "e_e260": [
+  "syren i eddike."
+ ],
+ "e_e270": [
+  "en syre, der også dannes, når mælk bliver til yoghurt."
+ ],
+ "e_e290": [
+  "kuldioxid – boblerne i sodavand."
+ ],
+ "e_e300": [
+  "det er C-vitamin. Det holder maden frisk."
+ ],
+ "e_e306": [
+  "det er E-vitamin. Det holder fedt frisk."
+ ],
+ "e_e322": [
+  "et stof, der får fedt og vand til at blande sig – det findes i æggeblommer og soja."
+ ],
+ "e_e330": [
+  "syren fra citroner. Den giver syrlig smag og holder maden frisk."
+ ],
+ "e_e334": [
+  "en syre fra vindruer."
+ ],
+ "e_e401": [
+  "et fortykningsmiddel fra brun tang."
+ ],
+ "e_e406": [
+  "et geléstof fra rød tang."
+ ],
+ "e_e407": [
+  "et fortykningsmiddel fra rød tang."
+ ],
+ "e_e410": [
+  "et fortykningsmiddel fra kernerne i johannesbrød."
+ ],
+ "e_e412": [
+  "et fortykningsmiddel fra guarbønner."
+ ],
+ "e_e415": [
+  "et fortykningsmiddel, som bakterier laver af sukker."
+ ],
+ "e_e422": [
+  "et stof, der holder maden blød og fugtig."
+ ],
+ "e_e440": [
+  "et geléstof fra æbler og citrusfrugter – det får marmelade til at stivne."
+ ],
+ "e_e471": [
+  "en emulgator, der laves af fedt – den får fedt og vand til at blande sig."
+ ],
+ "e_e500": [
+  "det er blandt andet natron, som får kager til at hæve."
+ ],
+ "e_e503": [
+  "det er hjortetakssalt, som får småkager til at hæve."
+ ],
+ "e_e621": [
+  "en smagsforstærker, der giver umami – stoffet glutamat findes også i tomater og ost."
+ ],
+ "e_e901": [
+  "bivoks, som gør slik blankt."
+ ],
+ "e_e903": [
+  "voks fra palmeblade, som gør slik blankt."
+ ],
+ "e_e920": [
+  "et stof, der gør dej lettere at arbejde med."
+ ],
+ "e_e950": [
+  "et kunstigt sødemiddel – meget sødere end sukker og næsten uden energi."
+ ],
+ "e_e951": [
+  "et kunstigt sødemiddel – meget sødere end sukker og næsten uden energi. Det indeholder phenylalanin, og det skal stå på pakken."
+ ],
+ "e_e954": [
+  "et kunstigt sødemiddel – meget sødere end sukker og næsten uden energi."
+ ],
+ "e_e955": [
+  "et kunstigt sødemiddel – meget sødere end sukker og næsten uden energi."
+ ],
+ "e_e960": [
+  "et sødemiddel fra planten stevia."
+ ],
+ "e_e965": [
+  "et sødemiddel af en slags sukkeralkohol. Spiser man meget af det, kan det give tynd mave."
+ ],
+ "e_e967": [
+  "et sødemiddel af en slags sukkeralkohol, som er godt for tænderne. Spiser man meget af det, kan det give tynd mave."
+ ],
+ "goal_a_varied_meal": [
+  "et alsidigt måltid"
+ ],
+ "goal_what_is_in_the_food": [
+  "hvad der er i maden"
+ ],
+ "goal_vitamins_and_fibre": [
+  "vitaminer og kostfibre"
+ ],
+ "goal_all_that_is_in_the_food": [
+  "alt det, der er i maden"
+ ],
+ "write_q_food_group": [
+  "{food} → ?"
+ ],
+ "write_q_compare": [
+  "{nutrient}: {a} / {b}"
+ ],
+ "write_q_plate": [
+  "{on_plate} + ?"
+ ],
+ "write_q_convert": [
+  "{amount} = ? {unit}"
+ ],
+ "write_q_scale": [
+  "{have} {ingredient}: {base} → {people}"
+ ],
+ "write_q_scene": [
+  "Hvad gør du?"
  ]
 }

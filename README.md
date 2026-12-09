@@ -24,6 +24,10 @@ uses the cookbooks of the
 - "How many teaspoons are in a tablespoon?" · "How many millilitres is 2 decilitres?"
 - "How do you chop an onion?" · "How do you whisk cream?"
 - "What do I do if the oil catches fire?" · "Should you rinse raw chicken?"
+- "How much protein is in an egg?" · "How many calories are in a banana?" · "What's in broccoli?"
+- "Which has more sugar, a banana or an apple?" · "What does vitamin C do?" · "Where do you get vitamin D?"
+- "What is E330?" · "Ingredients: sugar, E300, E412 and E129" · "What are artificial sweeteners?"
+- "Go through the food pyramid" · "Show me the plate" · "What is a balanced meal?"
 - "What is the food pyramid?" · "What's the difference between best before and use by?"
 - "Lad os lave pandekager sammen" · "Er tomat en frugt?" · "Hvordan hakker man et løg?"
 
@@ -33,7 +37,9 @@ uses the cookbooks of the
 |---|---|---|
 | **Kitchen safety and hygiene** (`safe_or_not`) | Small situations – wash your hands first, oven gloves, the claw grip, the pan handle turned in, raw chicken, oil on fire, leftovers, thawing, "best before" and "use by" – and why | grade 1 |
 | **The food groups** (`food_group`) | Vegetables, fruit, bread and potatoes, meat and fish, milk and cheese, fats and treats – and the foods that fool you: the tomato, the potato, beans, lentils and cheese | grade 1 |
+| **A varied meal** (`plate`) | Half vegetables, a quarter bread and potatoes, a quarter meat, fish, eggs or beans: what is missing on the plate? | grade 1 |
 | **Measuring** (`measure`) | Tablespoons, teaspoons, millilitres, decilitres and litres – and a recipe made for more or fewer people | grade 3 |
+| **What is in the food** (`compare`) | Which has more protein, sugar, fibre, vitamin C, calcium, iron …? With USDA's numbers per 100 g – only clear differences, and treats only for sugar and fat | grade 3 |
 
 Each topic is taught the teacher-core way: *I show you, we do one together,
 you practise*, with hints, levels and reviews. The curriculum
@@ -44,6 +50,42 @@ grown-up.
 
 The measures are metric, as in the Nordic kitchen: a tablespoon is 15 ml and
 a teaspoon 5 ml.
+
+## The food pyramid and the plate
+
+"Go through the food pyramid" and "show me the plate" are walks through a
+drawing, a line at a time: what to eat most of, some of and a little of; half
+the plate vegetables, a quarter bread and potatoes, a quarter meat, fish, eggs
+or beans – and examples of varied meals. Then "shall we practise it?". The
+pyramid and the plate are our own drawings of the general shapes dietary
+advice uses, not any one organisation's design.
+
+## What is in the food
+
+"How much protein is in an egg?", "how many calories in a banana?", "what's
+in broccoli?" are answered from USDA FoodData Central's SR Legacy (public
+domain) – per 100 g, and for one usual piece (an egg of 50 g, a slice of rye
+bread, a can of cola), always saying where the numbers come from.
+`tools/build_nutrition.py` builds `data/nutrition.json`; each food is one
+chosen USDA food, so every number can be traced back. USDA's foods are
+American: its rye bread isn't Danish rugbrød, and its milk has vitamin D
+added – so milk is never given as an example of vitamin D. Nordic numbers
+(Livsmedelsverket, maybe Frida) are #1.
+
+"What does vitamin C do?" and "where do you get iron?" explain the vitamin or
+mineral and name the everyday foods with most of it.
+
+## E numbers
+
+Say or type an E number – or a whole ingredient list – and the teacher says
+what each one is, in plain words: "E330 is citric acid: the acid from lemons.
+It gives a sour taste and keeps food fresh." The names come from Wikidata
+(CC0) in every Emkay language (`tools/build_additives.py`, 577 E numbers);
+the kind of additive follows the usual grouping by hundreds and is said as
+"usually"; about 45 common ones have our own explanation – where they come
+from, and that many are found in nature (E300 is vitamin C). The teacher
+says that E numbers are approved in the EU and that there are rules for how
+much may be used – it doesn't judge them.
 
 ## Cooking together
 
@@ -98,8 +140,18 @@ query, beside Wikipedia – and followed by "shall we practise it?":
   use by.
 - **Techniques** – "how do you chop an onion?"
 
-A recipe ("how do I make carbonara?") is the recipe helper's. What is *in*
-the food – protein, calories – comes with nutrition data (#1).
+- **What is in the food, vitamins and E numbers** – see above.
+
+A recipe ("how do I make carbonara?") is the recipe helper's.
+
+## The board
+
+While the teacher talks, the screen shows a drawing on the left and what is
+said on the right: the plate with the food's group lit up once the answer is
+known, two bars to compare (the numbers come once you've answered), spoons
+and jugs, people for a recipe made for more, a small picture of each kitchen
+situation, the pyramid, and – while cooking together – the step's technique
+and how far through the recipe you are.
 
 ## Food as knowledge, never as a diet
 

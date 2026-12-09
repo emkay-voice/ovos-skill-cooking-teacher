@@ -1,0 +1,6 @@
+SELECT ?item ?e ?lang ?label WHERE {
+  ?item wdt:P628 ?e .
+  ?item rdfs:label ?label .
+  BIND(LANG(?label) AS ?lang)
+  FILTER(?lang IN ("en", "da", "sv", "nb", "de", "nl", "fr", "es", "ca", "gl", "eu", "it", "pt", "pt-br"))
+}

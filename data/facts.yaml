@@ -43,3 +43,15 @@ safe_or_not:
   sources: [{name: "WHO, Five Keys to Safer Food"}, {name: "Fødevarestyrelsen (foedevarestyrelsen.dk)", lang: da-DK}, {name: "USDA Food Safety and Inspection Service (fsis.usda.gov)", lang: en-US}]
   checked: 2026-12-09
   reviewed: false
+additives:
+  sources: [{name: "EU Regulation 1333/2008 on food additives"}, {name: "Wikidata, E number (P628), CC0"}]
+  checked: 2026-12-09
+  reviewed: false
+nutrition:
+  sources: [{name: "USDA FoodData Central, SR Legacy (fdc.nal.usda.gov), public domain"}]
+  checked: 2026-12-09
+  reviewed: false
+vitamins:
+  sources: [{name: "General nutrition knowledge, to be read through with #2"}]
+  checked: 2026-12-09
+  reviewed: false

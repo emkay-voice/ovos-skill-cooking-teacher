@@ -20,40 +20,59 @@ and learners. This skill brings the subject:
 Food is taught as knowledge – never as diets or goals, and nothing about
 what anyone eats is kept.
 """
+import re
 from os.path import dirname, join
 
 from ovos_bus_client.message import Message
+from ovos_teacher_core.lesson import Lesson
 from ovos_teacher_core.skill import TeacherSkill
 from ovos_teacher_core.speech import Renderer, found
 from ovos_utils import classproperty, create_daemon
 from ovos_utils.process_utils import RuntimeRequirements
 
-from . import words
+from . import board, food, words
 from .engines import all_engines
 from .engines.food_group import FOODS, TRICKY
 from .engines.measure import FACTORS
 from .recipes import CookTogether, Recipes
+from .tours import Tour
 
 #: values said by a dialog of their own: <field> -> <prefix><value>
 NAMED = {"food": "food_", "group": "group_", "asked": "group_", "scene": "scene_", "ingredient": "ing_",
-         "technique": "tech_name_"}
+         "technique": "tech_name_", "a": "plain_", "b": "plain_", "more": "plain_", "plain": "plain_",
+         "idea": "food_", "missing": "group_", "nutrient": "nutrient_", "kind": "e_kind_"}
 #: amounts said with their unit: "3/tbsp" -> "3 spiseskefulde"
 AMOUNTS = {"amount": "unit", "one": "unit", "one_is": "unit", "result": "unit", "per": "unit",
-           "total": "unit", "have": "unit_food"}
-WRITTEN = {"tbsp": "tbsp", "tsp": "tsp", "ml": "ml", "dl": "dl", "l": "l", "g": "g", "pcs": ""}
+           "total": "unit", "have": "unit_food", "amount_a": "unit", "amount_b": "unit", "in_100": "unit",
+           "in_piece": "unit", "kcal": "unit", "kj": "unit", "protein": "unit", "carbohydrate": "unit",
+           "fat": "unit", "fibre": "unit"}
+WRITTEN = {"tbsp": "tbsp", "tsp": "tsp", "ml": "ml", "dl": "dl", "l": "l", "g": "g", "pcs": "", "mg": "mg",
+           "µg": "µg", "kcal": "kcal", "kJ": "kJ"}
+#: languages that write a decimal comma
+COMMA = ("da", "de", "sv", "nb", "nl", "fr", "es", "ca", "gl", "eu", "it", "pt")
 #: the recipe setting: who cooks a recipe when the recipe helper starts one
 MODES = ("ask", "plain", "together", "auto")
 #: questions about a concept, and the topic to practise afterwards
 ABOUT = {"food_groups": "food_group", "food_pyramid": "food_group", "dietary_advice": "food_group",
          "protein": "food_group", "carbohydrate": "food_group", "fat": "food_group", "fibre": "food_group",
-         "vitamins": "food_group", "energy": None, "wash_hands": "safe_or_not",
-         "best_before_use_by": "safe_or_not"}
+         "vitamins": "compare", "energy": None, "wash_hands": "safe_or_not",
+         "best_before_use_by": "safe_or_not", "varied_meal": "plate", "e_numbers": None, "sweeteners": None,
+         "additives": None, "salt": "compare", "sugar": "compare",
+         "vitamin_c": "compare", "vitamin_d": "compare", "vitamin_a": "compare", "vitamin_b12": None,
+         "folate": None, "calcium": "compare", "iron": "compare"}
+#: the nutrients whose answer names foods rich in them, and foods left out of
+#: that (USDA's milk and juice have vitamins added in the USA)
+RICH = {"vitamin_c", "vitamin_d", "vitamin_a", "vitamin_b12", "folate", "calcium", "iron", "fibre", "protein"}
+NOT_RICH = {"vitamin_d": {"milk", "orange_juice"}, "vitamin_a": {"milk"}}
+#: tours, and what a question about them offers
+TOUR_OF = {"food_pyramid": "pyramid", "food_groups": "plate", "varied_meal": "plate"}
 #: questions about kitchen safety and hygiene, answered without "what is": the
 #: confidence, and the topic to practise afterwards
 SAFETY = {"fat_fire": (1.0, "safe_or_not"), "rinse_chicken": (0.9, "safe_or_not"),
           "chicken_temp": (0.9, "safe_or_not"), "fridge_temp": (0.9, "safe_or_not"),
           "thaw": (0.9, "safe_or_not"), "leftovers": (0.9, "safe_or_not")}
 CONF_ABOUT, CONF_GROUP, CONF_MEASURE, CONF_HOW, CONF_DIET = 0.85, 0.9, 0.9, 0.85, 0.85
+CONF_NUTRITION, CONF_E = 0.85, 0.9
 
 
 def _num(x) -> str:
@@ -83,6 +102,8 @@ class CookingTeacherSkill(TeacherSkill):
         self.recipes = Recipes(self.bus)
         self.register_intent_file("cook_together.intent", self.handle_cook_together)
         self.register_intent_file("cook_this.intent", self.handle_cook_this)
+        self.register_intent_file("tour_pyramid.intent", lambda m: self.tour("pyramid"))
+        self.register_intent_file("tour_plate.intent", lambda m: self.tour("plate"))
         self.add_event("ovos.recipe.companion.ping", self.handle_companion_ping)
         self.add_event("ovos.recipe.together", self.handle_together)
 
@@ -101,11 +122,15 @@ class CookingTeacherSkill(TeacherSkill):
             return r.line(NAMED[field] + value)
         if field in AMOUNTS and isinstance(value, str) and "/" in value:
             n, unit = value.split("/", 1)
+            if lang.lower().startswith(COMMA):
+                n = n.replace(".", ",")
             if unit == "pcs":
                 return n
             many = "one" if n == "1" else "many"
             key = f"{AMOUNTS[field]}_{many}_{unit}"
             return f"{n} {r.line(key)}" if r.has(key) else value
+        if field == "on_plate" and isinstance(value, list):
+            return r.join([r.line("food_" + f) for f in value])
         if field == "unit" and isinstance(value, str) and r.has("unit_many_" + value):
             return r.line("unit_many_" + value)
         if field in ("base", "people") and isinstance(value, int):
@@ -118,16 +143,27 @@ class CookingTeacherSkill(TeacherSkill):
         return None
 
     def _choice_name(self, r, value):
-        for key in ("group_", "choice_"):
+        for key in ("group_", "choice_", "plain_"):
             if r.has(key + value):
                 return r.line(key + value)
         return None
 
     def write_value(self, value, field, lang):
+        """Written as on the board: "3 spsk", and names in the language."""
+        r = self._r(lang)
         if field in AMOUNTS and isinstance(value, str) and "/" in value:
             n, unit = value.split("/", 1)
-            return f"{n} {WRITTEN.get(unit, unit)}".strip()
-        return None
+            if lang.lower().startswith(COMMA):
+                n = n.replace(".", ",")
+            short = r.line("unit_short_" + unit) if r.has("unit_short_" + unit) else WRITTEN.get(unit, unit)
+            return f"{n} {short}".strip()
+        if field == "unit" and isinstance(value, str) and r.has("unit_short_" + value):
+            return r.line("unit_short_" + value)
+        return self.say_value(value, field, lang)
+
+    def draw_board(self, b):
+        r = self._r(self.lang)
+        return board.svg(b, lambda key: r.line(key) if r.has(key) else None)
 
     # ---- answers in a lesson ----------------------------------------------------------
     def parse_answer(self, utterance, problem, lang):
@@ -135,7 +171,7 @@ class CookingTeacherSkill(TeacherSkill):
         are teacher-core's."""
         if problem is None or not problem.choices or set(problem.choices) <= {"yes", "no"}:
             return super().parse_answer(utterance, problem, lang)
-        table = "groups" if problem.question == "food_group" else "choices"
+        table = {"food_group": "groups", "plate": "groups", "compare": "foods"}.get(problem.question, "choices")
         named = [n for n in words.said(utterance, lang, table) if n in problem.choices]
         return named[-1] if named else None
 
@@ -149,17 +185,19 @@ class CookingTeacherSkill(TeacherSkill):
                 return {"answer": r.line("qa_" + kind), "conf": conf, "engine": eid}
         if words.said(utterance, lang, "diet"):
             return {"answer": r.line("qa_diet"), "conf": CONF_DIET, "lesson": False}
+        codes = food.e_numbers_in(utterance, lang)
+        if codes:
+            return {"answer": " ".join(self.e_lines(codes, lang)), "conf": CONF_E, "lesson": False}
+        found = self.nutrition_in(utterance, lang)
+        if found:
+            return found
         asks_what = words.says(utterance, lang, "what_is")
         asks_how = words.says(utterance, lang, "how")
-        if asks_what or asks_how:
+        asks_where = words.says(utterance, lang, "where_from")
+        if asks_what or asks_how or asks_where:
             for kind in words.said(utterance, lang, "about"):
                 if kind in ABOUT:
-                    out = {"answer": r.line("qa_" + kind), "conf": CONF_ABOUT}
-                    if ABOUT[kind]:
-                        out["engine"] = ABOUT[kind]
-                    else:
-                        out["lesson"] = False
-                    return out
+                    return self.about(kind, lang)
         measure = self.measure_in(utterance, lang)
         if measure:
             return measure
@@ -174,6 +212,89 @@ class CookingTeacherSkill(TeacherSkill):
                     n += 1
                 return {"answer": " ".join(lines), "conf": CONF_HOW, "lesson": False}
         return self.food_group_in(utterance, lang)
+
+    def about(self, kind: str, lang: str) -> dict:
+        """A word explained – with the foods rich in it, a meal or two as
+        examples, and a walk through the pyramid or the plate offered."""
+        r = self._r(lang)
+        lines = [r.line("qa_" + kind)]
+        if kind in RICH:
+            rich = [f for f in food.rich_in(kind, 6) if f not in NOT_RICH.get(kind, ())][:3]
+            if rich:
+                lines.append(r.line("qa_rich_in", {"foods": r.join([r.line("plain_" + f) for f in rich])}))
+        if kind == "varied_meal":
+            lines.append(r.line("qa_meal_example", {"meal": r.line("meal_%d" % (self._rng().randint(1, 8)))}))
+        out = {"answer": " ".join(lines), "conf": CONF_ABOUT}
+        if kind in TOUR_OF:
+            out.update({"offer": "qa_offer_tour", "offer_data": {}, "tour": TOUR_OF[kind]})
+        elif ABOUT.get(kind):
+            out["engine"] = ABOUT[kind]
+        else:
+            out["lesson"] = False
+        return out
+
+    def _rng(self):
+        import random
+        return random.Random()
+
+    def e_lines(self, codes, lang) -> list:
+        """"E330 er citronsyre: syren fra citroner …" for each E number."""
+        r = self._r(lang)
+        lines = []
+        for code in codes[:8]:
+            name, _ = food.e_name(code, lang)
+            key = "e_" + re.sub(r"\(.*\)", "", code).lower()
+            if r.has(key):
+                lines.append(r.line("qa_e_known", {"code": code, "name": name, "what": r.line(key)}))
+            else:
+                lines.append(r.line("qa_e_kind", {"code": code, "name": name, "kind": food.e_kind(code)}))
+        if len(codes) > 8:
+            lines.append(r.line("qa_e_more", {"n": len(codes) - 8}))
+        return lines
+
+    def nutrition_in(self, utterance, lang):
+        """"Hvor meget protein er der i et æg?", "hvor mange kalorier er der i
+        en banan?", "hvad er der i broccoli?", "hvad har mest sukker, en banan
+        eller et æble?" – from USDA's numbers."""
+        hits = [n for n, _, _ in found(utterance, words.phrases(lang, "foods")) if n in food.nutrition()["foods"]]
+        if not hits:
+            return None
+        nutrients = words.said(utterance, lang, "nutrients")
+        r = self._r(lang)
+        if len(hits) >= 2 and nutrients and words.says(utterance, lang, "most"):
+            n = nutrients[0]
+            if n in self.engines["compare"].params[0].choices:
+                p = self.engines["compare"].problem(n, hits[0], hits[1])
+                lines = [r.line("qa_compare", {**p.data, "more": p.answer}),
+                         r.line("step_per_100g", p.data)]
+                return {"answer": " ".join(lines), "conf": CONF_NUTRITION, "engine": "compare"}
+        f = hits[0]
+        if nutrients and (words.says(utterance, lang, "how_much") or words.starts(utterance, lang, "is_there")):
+            n = nutrients[0]
+            v = food.per_100g(f, n)
+            if v is None:
+                return None
+            data = {"plain": f, "nutrient": n, "in_100": food.amount(v, n)}
+            if food.rounded(v) == 0:
+                lines = [r.line("qa_almost_none", data)]
+            elif food.piece(f):
+                pc = food.piece(f)
+                data.update({"piece": r.line(f"piece_{f}"), "grams": pc["grams"],
+                             "in_piece": food.amount(food.in_piece(f, n), n)})
+                lines = [r.line("qa_in_piece_energy" if n == "energy_kcal" else "qa_in_piece", data)]
+            else:
+                lines = [r.line("qa_in_100_energy" if n == "energy_kcal" else "qa_in_100", data)]
+            lines.append(r.line("qa_source_usda"))
+            return {"answer": " ".join(lines), "conf": CONF_NUTRITION,
+                    "engine": "compare" if n in self.engines["compare"].params[0].choices else None,
+                    "lesson": n in self.engines["compare"].params[0].choices}
+        if words.says(utterance, lang, "what_in"):
+            v = {n: food.amount(food.per_100g(f, n) or 0, n) for n in food.MAIN}
+            lines = [r.line("qa_what_in", {"plain": f, "kcal": v["energy_kcal"], "protein": v["protein"],
+                                           "carbohydrate": v["carbohydrate"], "fat": v["fat"],
+                                           "fibre": v["fibre"]}), r.line("qa_source_usda")]
+            return {"answer": " ".join(lines), "conf": CONF_NUTRITION, "engine": "compare"}
+        return None
 
     def food_group_in(self, utterance, lang):
         """"Er tomat en frugt?", "which food group is rice in?"."""
@@ -227,6 +348,22 @@ class CookingTeacherSkill(TeacherSkill):
         n, result = (int(x) if float(x).is_integer() else round(x, 2) for x in (n, result))
         data = {"amount": f"{_num(n)}/{frm}", "result": f"{_num(result)}/{to}"}
         return {"answer": r.line("qa_measure", data), "conf": CONF_MEASURE, "engine": "measure"}
+
+    def after_answer(self, data):
+        """Yes to "shall we go through it?": the walk through the pyramid or the plate."""
+        if data.get("tour"):
+            self.tour(data["tour"])
+            return
+        super().after_answer(data)
+
+    # ---- walks through the pyramid and the plate ----------------------------------------
+    def tour(self, which: str):
+        session = Tour(self._teacher(), which)
+        self.run(session)
+        if session.practise:
+            learner = self._learner()
+            if learner:
+                self.run(Lesson(self._teacher(), learner, session.practise))
 
     # ---- cooking together -------------------------------------------------------------
     def mode(self) -> str:
