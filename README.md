@@ -66,6 +66,7 @@ Frida. The packages are found through the `ovos.teacher.data` entry point, so
 installing one is all it takes:
 
     pip install ovos-teacher-data-food-se
+    pip install ovos-skill-cooking-teacher[food-data]   # all that are released
 
 Every food is one chosen food in its table (its code is kept), so every
 number can be traced back. Tables differ, and that is real: USDA's milk and

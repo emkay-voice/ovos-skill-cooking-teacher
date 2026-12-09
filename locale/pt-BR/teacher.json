@@ -806,139 +806,139 @@
   "O mais seguro: {answer}."
  ],
  "plain_carrot": [
-  "a cenoura"
+  "cenoura"
  ],
  "plain_broccoli": [
-  "o brócolis"
+  "brócolis"
  ],
  "plain_cucumber": [
-  "o pepino"
+  "pepino"
  ],
  "plain_lettuce": [
-  "a alface"
+  "alface"
  ],
  "plain_onion": [
-  "a cebola"
+  "cebola"
  ],
  "plain_tomato": [
-  "o tomate"
+  "tomate"
  ],
  "plain_pepper": [
-  "o pimentão"
+  "pimentão"
  ],
  "plain_apple": [
-  "a maçã"
+  "maçã"
  ],
  "plain_banana": [
-  "a banana"
+  "banana"
  ],
  "plain_orange": [
-  "a laranja"
+  "laranja"
  ],
  "plain_strawberry": [
-  "os morangos"
+  "morangos"
  ],
  "plain_pear": [
-  "a pera"
+  "pera"
  ],
  "plain_bread": [
-  "o pão"
+  "pão"
  ],
  "plain_rye_bread": [
-  "o pão de centeio"
+  "pão de centeio"
  ],
  "plain_rice": [
-  "o arroz"
+  "arroz"
  ],
  "plain_pasta": [
-  "o macarrão"
+  "macarrão"
  ],
  "plain_oats": [
-  "os flocos de aveia"
+  "flocos de aveia"
  ],
  "plain_potato": [
-  "as batatas"
+  "batatas"
  ],
  "plain_chicken": [
-  "o frango"
+  "frango"
  ],
  "plain_fish": [
-  "o peixe"
+  "peixe"
  ],
  "plain_egg": [
-  "o ovo"
+  "ovo"
  ],
  "plain_beans": [
-  "o feijão"
+  "feijão"
  ],
  "plain_lentils": [
-  "as lentilhas"
+  "lentilhas"
  ],
  "plain_milk": [
-  "o leite"
+  "leite"
  ],
  "plain_cheese": [
-  "o queijo"
+  "queijo"
  ],
  "plain_yoghurt": [
-  "o iogurte"
+  "iogurte"
  ],
  "plain_butter": [
-  "a manteiga"
+  "manteiga"
  ],
  "plain_oil": [
-  "o óleo"
+  "óleo"
  ],
  "plain_sweets": [
-  "as balas"
+  "balas"
  ],
  "plain_cake": [
-  "o bolo"
+  "bolo"
  ],
  "plain_fizzy_drink": [
-  "a cola"
+  "cola"
  ],
  "plain_salmon": [
-  "o salmão"
+  "salmão"
  ],
  "plain_beef": [
-  "a carne bovina"
+  "carne bovina"
  ],
  "plain_nuts": [
-  "as amêndoas"
+  "amêndoas"
  ],
  "plain_peas": [
-  "as ervilhas"
+  "ervilhas"
  ],
  "plain_spinach": [
-  "os espinafres"
+  "espinafres"
  ],
  "plain_kiwi": [
-  "o kiwi"
+  "kiwi"
  ],
  "plain_blueberries": [
-  "os mirtilos"
+  "mirtilos"
  ],
  "plain_avocado": [
-  "o abacate"
+  "abacate"
  ],
  "plain_chocolate": [
-  "o chocolate amargo"
+  "chocolate amargo"
  ],
  "plain_crisps": [
-  "as batata chips"
+  "batata chips"
  ],
  "plain_orange_juice": [
-  "o suco de laranja"
+  "suco de laranja"
  ],
  "plain_honey": [
-  "o mel"
+  "mel"
  ],
  "plain_liver_paste": [
-  "o patê de fígado"
+  "patê de fígado"
  ],
  "plain_peanut_butter": [
-  "a manteiga de amendoim"
+  "manteiga de amendoim"
  ],
  "food_salmon": [
   "o salmão"
@@ -1152,7 +1152,7 @@
   "Onde há mais {nutrient}: {choices}?"
  ],
  "step_per_100g": [
-  "Por cada 100 gramas, {a} tem {amount_a} de {nutrient}, e {b} tem {amount_b}."
+  "Em 100 gramas de {a} há {amount_a} de {nutrient}, e em 100 gramas de {b} há {amount_b}."
  ],
  "step_what_protein": [
   "A proteína constrói o corpo – músculos, pele e cabelo."
@@ -1335,7 +1335,7 @@
   "Muitos alimentos têm, sobretudo {foods}."
  ],
  "qa_compare": [
-  "Tem mais {nutrient} {more}."
+  "A resposta é {more}, com mais {nutrient}."
  ],
  "qa_in_piece": [
   "{piece} de {grams} gramas tem {in_piece} de {nutrient} – isso são {in_100} por cada 100 gramas."
@@ -1344,16 +1344,16 @@
   "{piece} de {grams} gramas dá {in_piece} – isso são {in_100} por cada 100 gramas."
  ],
  "qa_in_100": [
-  "Por cada 100 gramas, {plain} tem {in_100} de {nutrient}."
+  "Em 100 gramas de {plain} há {in_100} de {nutrient}."
  ],
  "qa_in_100_energy": [
-  "Por cada 100 gramas, {plain} dá {in_100}."
+  "100 gramas de {plain} dão {in_100}."
  ],
  "qa_almost_none": [
-  "Quase nada: {plain} quase não tem {nutrient}."
+  "Quase não há {nutrient} em {plain}."
  ],
  "qa_what_in": [
-  "Por cada 100 gramas, {plain} tem {kcal}, {protein} de proteína, {carbohydrate} de carboidratos, {fat} de gordura e {fibre} de fibra."
+  "Em 100 gramas de {plain} há {kcal}, {protein} de proteína, {carbohydrate} de carboidratos, {fat} de gordura e {fibre} de fibra."
  ],
  "qa_vitamin_c": [
   "A vitamina C ajuda o corpo a estar saudável, a curar feridas e a absorver o ferro."

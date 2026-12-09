@@ -21,11 +21,11 @@
   "Les recettes mesurent avec des cuillères, des décilitres et des grammes. Une cuillère à soupe, c'est 15 millilitres, une cuillère à café 5, et un décilitre 100."
  ],
  "q_food_group": [
-  "Dans quel groupe d'aliments va {food} : {choices} ?",
-  "Et {food}, ça va dans quel groupe : {choices} ?"
+  "Dans quel groupe d'aliments range-t-on {food} : {choices} ?",
+  "Et {food}, on les range dans quel groupe : {choices} ?"
  ],
  "step_food_is_in": [
-  "Dans l'assiette, {food} va avec {group}."
+  "Dans l'assiette, on range {food} avec {group}."
  ],
  "step_about_group_vegetables": [
   "Les légumes donnent des vitamines et des fibres – remplis la moitié de l'assiette de légumes et de fruits."
@@ -725,13 +725,13 @@
   "« À consommer de préférence avant », c'est pour la qualité : souvent encore bon après – regarde, sens et goûte d'abord. « À consommer jusqu'au », c'est pour la sécurité : après cette date, on jette."
  ],
  "qa_group_yes": [
-  "Oui – {food} va avec {group}."
+  "Oui – on range {food} avec {group}."
  ],
  "qa_group_no": [
-  "Dans l'assiette, {food} compte parmi {group}, pas parmi {asked}."
+  "Dans l'assiette, on compte {food} parmi {group}, pas parmi {asked}."
  ],
  "qa_group_is": [
-  "Dans l'assiette, {food} va avec {group}."
+  "Dans l'assiette, on range {food} avec {group}."
  ],
  "qa_unit_tbsp": [
   "Une cuillère à soupe, c'est 15 millilitres – autant que 3 cuillères à café."
@@ -1152,7 +1152,7 @@
   "Où y a-t-il le plus de {nutrient} : {choices} ?"
  ],
  "step_per_100g": [
-  "Pour 100 grammes, {a} contient {amount_a} de {nutrient}, et {b} en contient {amount_b}."
+  "Pour 100 grammes, il y a {amount_a} de {nutrient} dans {a}, et {amount_b} dans {b}."
  ],
  "step_what_protein": [
   "Les protéines construisent le corps – les muscles, la peau et les cheveux."
@@ -1335,7 +1335,7 @@
   "On en trouve beaucoup dans {foods}."
  ],
  "qa_compare": [
-  "C'est {more} qui a le plus de {nutrient}."
+  "La réponse : {more}, avec plus de {nutrient}."
  ],
  "qa_in_piece": [
   "{piece} de {grams} grammes contient {in_piece} de {nutrient} – ça fait {in_100} pour 100 grammes."
@@ -1344,16 +1344,16 @@
   "{piece} de {grams} grammes apporte {in_piece} – ça fait {in_100} pour 100 grammes."
  ],
  "qa_in_100": [
-  "Pour 100 grammes, {plain} contient {in_100} de {nutrient}."
+  "Pour 100 grammes, il y a {in_100} de {nutrient} dans {plain}."
  ],
  "qa_in_100_energy": [
-  "Pour 100 grammes, {plain} apporte {in_100}."
+  "Pour 100 grammes, il y a {in_100} dans {plain}."
  ],
  "qa_almost_none": [
   "Il n'y a presque pas de {nutrient} dans {plain}."
  ],
  "qa_what_in": [
-  "Pour 100 grammes, {plain} contient {kcal}, {protein} de protéines, {carbohydrate} de glucides, {fat} de lipides et {fibre} de fibres."
+  "Pour 100 grammes, il y a dans {plain} : {kcal}, {protein} de protéines, {carbohydrate} de glucides, {fat} de lipides et {fibre} de fibres."
  ],
  "qa_vitamin_c": [
   "La vitamine C aide le corps à rester en forme, à guérir les petites blessures et à prendre le fer."

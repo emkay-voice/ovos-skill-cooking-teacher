@@ -806,139 +806,139 @@
   "La cosa sicura: {answer}."
  ],
  "plain_carrot": [
-  "la carota"
+  "carota"
  ],
  "plain_broccoli": [
-  "i broccoli"
+  "broccoli"
  ],
  "plain_cucumber": [
-  "il cetriolo"
+  "cetriolo"
  ],
  "plain_lettuce": [
-  "l'insalata"
+  "insalata"
  ],
  "plain_onion": [
-  "la cipolla"
+  "cipolla"
  ],
  "plain_tomato": [
-  "il pomodoro"
+  "pomodoro"
  ],
  "plain_pepper": [
-  "il peperone"
+  "peperone"
  ],
  "plain_apple": [
-  "la mela"
+  "mela"
  ],
  "plain_banana": [
-  "la banana"
+  "banana"
  ],
  "plain_orange": [
-  "l'arancia"
+  "arancia"
  ],
  "plain_strawberry": [
-  "le fragole"
+  "fragole"
  ],
  "plain_pear": [
-  "la pera"
+  "pera"
  ],
  "plain_bread": [
-  "il pane"
+  "pane"
  ],
  "plain_rye_bread": [
-  "il pane di segale"
+  "pane di segale"
  ],
  "plain_rice": [
-  "il riso"
+  "riso"
  ],
  "plain_pasta": [
-  "la pasta"
+  "pasta"
  ],
  "plain_oats": [
-  "i fiocchi d'avena"
+  "fiocchi d'avena"
  ],
  "plain_potato": [
-  "le patate"
+  "patate"
  ],
  "plain_chicken": [
-  "il pollo"
+  "pollo"
  ],
  "plain_fish": [
-  "il pesce"
+  "pesce"
  ],
  "plain_egg": [
-  "l'uovo"
+  "uovo"
  ],
  "plain_beans": [
-  "i fagioli"
+  "fagioli"
  ],
  "plain_lentils": [
-  "le lenticchie"
+  "lenticchie"
  ],
  "plain_milk": [
-  "il latte"
+  "latte"
  ],
  "plain_cheese": [
-  "il formaggio"
+  "formaggio"
  ],
  "plain_yoghurt": [
-  "lo yogurt"
+  "yogurt"
  ],
  "plain_butter": [
-  "il burro"
+  "burro"
  ],
  "plain_oil": [
-  "l'olio"
+  "olio"
  ],
  "plain_sweets": [
-  "le caramelle"
+  "caramelle"
  ],
  "plain_cake": [
-  "la torta"
+  "torta"
  ],
  "plain_fizzy_drink": [
-  "la cola"
+  "cola"
  ],
  "plain_salmon": [
-  "il salmone"
+  "salmone"
  ],
  "plain_beef": [
-  "il manzo"
+  "manzo"
  ],
  "plain_nuts": [
-  "le mandorle"
+  "mandorle"
  ],
  "plain_peas": [
-  "i piselli"
+  "piselli"
  ],
  "plain_spinach": [
-  "gli spinaci"
+  "spinaci"
  ],
  "plain_kiwi": [
-  "il kiwi"
+  "kiwi"
  ],
  "plain_blueberries": [
-  "i mirtilli"
+  "mirtilli"
  ],
  "plain_avocado": [
-  "l'avocado"
+  "avocado"
  ],
  "plain_chocolate": [
-  "il cioccolato fondente"
+  "cioccolato fondente"
  ],
  "plain_crisps": [
-  "le patatine"
+  "patatine"
  ],
  "plain_orange_juice": [
-  "il succo d'arancia"
+  "succo d'arancia"
  ],
  "plain_honey": [
-  "il miele"
+  "miele"
  ],
  "plain_liver_paste": [
-  "il paté di fegato"
+  "paté di fegato"
  ],
  "plain_peanut_butter": [
-  "il burro di arachidi"
+  "burro di arachidi"
  ],
  "food_salmon": [
   "il salmone"
@@ -1152,7 +1152,7 @@
   "Dove ci sono più {nutrient}: {choices}?"
  ],
  "step_per_100g": [
-  "Per 100 grammi, {a} ha {amount_a} di {nutrient}, e {b} ne ha {amount_b}."
+  "In 100 grammi di {a} ci sono {amount_a} di {nutrient}, e in 100 grammi di {b} ce ne sono {amount_b}."
  ],
  "step_what_protein": [
   "Le proteine costruiscono il corpo – muscoli, pelle e capelli."
@@ -1335,7 +1335,7 @@
   "Molti cibi ne hanno, soprattutto {foods}."
  ],
  "qa_compare": [
-  "Ha più {nutrient} {more}."
+  "La risposta è {more}, con più {nutrient}."
  ],
  "qa_in_piece": [
   "{piece} di {grams} grammi ha {in_piece} di {nutrient} – cioè {in_100} per 100 grammi."
@@ -1344,16 +1344,16 @@
   "{piece} di {grams} grammi dà {in_piece} – cioè {in_100} per 100 grammi."
  ],
  "qa_in_100": [
-  "Per 100 grammi, {plain} ha {in_100} di {nutrient}."
+  "In 100 grammi di {plain} ci sono {in_100} di {nutrient}."
  ],
  "qa_in_100_energy": [
-  "Per 100 grammi, {plain} dà {in_100}."
+  "100 grammi di {plain} danno {in_100}."
  ],
  "qa_almost_none": [
-  "Quasi niente: {plain} non ha quasi {nutrient}."
+  "Quasi niente: in 100 grammi di {plain} non c'è quasi {nutrient}."
  ],
  "qa_what_in": [
-  "Per 100 grammi, {plain} ha {kcal}, {protein} di proteine, {carbohydrate} di carboidrati, {fat} di grassi e {fibre} di fibre."
+  "In 100 grammi di {plain} ci sono {kcal}, {protein} di proteine, {carbohydrate} di carboidrati, {fat} di grassi e {fibre} di fibre."
  ],
  "qa_vitamin_c": [
   "La vitamina C aiuta il corpo a stare bene, a guarire le ferite e ad assorbire il ferro."

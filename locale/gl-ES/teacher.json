@@ -806,139 +806,139 @@
   "O seguro: {answer}."
  ],
  "plain_carrot": [
-  "a cenoria"
+  "cenoria"
  ],
  "plain_broccoli": [
-  "o brócoli"
+  "brócoli"
  ],
  "plain_cucumber": [
-  "o pepino"
+  "pepino"
  ],
  "plain_lettuce": [
-  "a leituga"
+  "leituga"
  ],
  "plain_onion": [
-  "a cebola"
+  "cebola"
  ],
  "plain_tomato": [
-  "o tomate"
+  "tomate"
  ],
  "plain_pepper": [
-  "o pemento"
+  "pemento"
  ],
  "plain_apple": [
-  "a mazá"
+  "mazá"
  ],
  "plain_banana": [
-  "o plátano"
+  "plátano"
  ],
  "plain_orange": [
-  "a laranxa"
+  "laranxa"
  ],
  "plain_strawberry": [
-  "os amorodos"
+  "amorodos"
  ],
  "plain_pear": [
-  "a pera"
+  "pera"
  ],
  "plain_bread": [
-  "o pan"
+  "pan"
  ],
  "plain_rye_bread": [
-  "o pan de centeo"
+  "pan de centeo"
  ],
  "plain_rice": [
-  "o arroz"
+  "arroz"
  ],
  "plain_pasta": [
-  "a pasta"
+  "pasta"
  ],
  "plain_oats": [
-  "os copos de avea"
+  "copos de avea"
  ],
  "plain_potato": [
-  "as patacas"
+  "patacas"
  ],
  "plain_chicken": [
-  "o polo"
+  "polo"
  ],
  "plain_fish": [
-  "o peixe"
+  "peixe"
  ],
  "plain_egg": [
-  "o ovo"
+  "ovo"
  ],
  "plain_beans": [
-  "as fabas"
+  "fabas"
  ],
  "plain_lentils": [
-  "as lentellas"
+  "lentellas"
  ],
  "plain_milk": [
-  "o leite"
+  "leite"
  ],
  "plain_cheese": [
-  "o queixo"
+  "queixo"
  ],
  "plain_yoghurt": [
-  "o iogur"
+  "iogur"
  ],
  "plain_butter": [
-  "a manteiga"
+  "manteiga"
  ],
  "plain_oil": [
-  "o aceite"
+  "aceite"
  ],
  "plain_sweets": [
-  "as lambetadas"
+  "lambetadas"
  ],
  "plain_cake": [
-  "a torta"
+  "torta"
  ],
  "plain_fizzy_drink": [
-  "a cola"
+  "cola"
  ],
  "plain_salmon": [
-  "o salmón"
+  "salmón"
  ],
  "plain_beef": [
-  "a tenreira"
+  "tenreira"
  ],
  "plain_nuts": [
-  "as améndoas"
+  "améndoas"
  ],
  "plain_peas": [
-  "os chícharos"
+  "chícharos"
  ],
  "plain_spinach": [
-  "as espinacas"
+  "espinacas"
  ],
  "plain_kiwi": [
-  "o kiwi"
+  "kiwi"
  ],
  "plain_blueberries": [
-  "os arandos"
+  "arandos"
  ],
  "plain_avocado": [
-  "o aguacate"
+  "aguacate"
  ],
  "plain_chocolate": [
-  "o chocolate negro"
+  "chocolate negro"
  ],
  "plain_crisps": [
-  "as patacas fritidas de bolsa"
+  "patacas fritidas de bolsa"
  ],
  "plain_orange_juice": [
-  "o zume de laranxa"
+  "zume de laranxa"
  ],
  "plain_honey": [
-  "o mel"
+  "mel"
  ],
  "plain_liver_paste": [
-  "o paté de fígado"
+  "paté de fígado"
  ],
  "plain_peanut_butter": [
-  "a crema de cacahuete"
+  "crema de cacahuete"
  ],
  "food_salmon": [
   "o salmón"
@@ -1152,7 +1152,7 @@
   "Onde hai máis {nutrient}: {choices}?"
  ],
  "step_per_100g": [
-  "Por cada 100 gramos, {a} ten {amount_a} de {nutrient}, e {b} ten {amount_b}."
+  "En 100 gramos de {a} hai {amount_a} de {nutrient}, e en 100 gramos de {b} hai {amount_b}."
  ],
  "step_what_protein": [
   "A proteína constrúe o corpo – músculos, pel e pelo."
@@ -1335,7 +1335,7 @@
   "Moitos alimentos teñen, sobre todo {foods}."
  ],
  "qa_compare": [
-  "Ten máis {nutrient} {more}."
+  "A resposta é {more}, con máis {nutrient}."
  ],
  "qa_in_piece": [
   "{piece} de {grams} gramos ten {in_piece} de {nutrient} – iso son {in_100} por cada 100 gramos."
@@ -1344,16 +1344,16 @@
   "{piece} de {grams} gramos dá {in_piece} – iso son {in_100} por cada 100 gramos."
  ],
  "qa_in_100": [
-  "Por cada 100 gramos, {plain} ten {in_100} de {nutrient}."
+  "En 100 gramos de {plain} hai {in_100} de {nutrient}."
  ],
  "qa_in_100_energy": [
-  "Por cada 100 gramos, {plain} dá {in_100}."
+  "100 gramos de {plain} dan {in_100}."
  ],
  "qa_almost_none": [
-  "Case nada: {plain} apenas ten {nutrient}."
+  "Case non hai {nutrient} en {plain}."
  ],
  "qa_what_in": [
-  "Por cada 100 gramos, {plain} ten {kcal}, {protein} de proteína, {carbohydrate} de hidratos de carbono, {fat} de graxa e {fibre} de fibra."
+  "En 100 gramos de {plain} hai {kcal}, {protein} de proteína, {carbohydrate} de hidratos de carbono, {fat} de graxa e {fibre} de fibra."
  ],
  "qa_vitamin_c": [
   "A vitamina C axuda ao corpo a estar san, a curar feridas e a absorber o ferro."

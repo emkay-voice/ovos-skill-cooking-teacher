@@ -1152,7 +1152,7 @@
   "On hi ha més {nutrient}: {choices}?"
  ],
  "step_per_100g": [
-  "Per cada 100 grams, {a} té {amount_a} de {nutrient}, i {b} en té {amount_b}."
+  "Per cada 100 grams hi ha {amount_a} de {nutrient} dins {a}, i {amount_b} dins {b}."
  ],
  "step_what_protein": [
   "La proteïna construeix el cos – músculs, pell i cabells."
@@ -1335,7 +1335,7 @@
   "Molts aliments en tenen, sobretot {foods}."
  ],
  "qa_compare": [
-  "Té més {nutrient} {more}."
+  "La resposta és {more}, amb més {nutrient}."
  ],
  "qa_in_piece": [
   "{piece} de {grams} grams té {in_piece} de {nutrient} – això són {in_100} per cada 100 grams."
@@ -1344,16 +1344,16 @@
   "{piece} de {grams} grams dona {in_piece} – això són {in_100} per cada 100 grams."
  ],
  "qa_in_100": [
-  "Per cada 100 grams, {plain} té {in_100} de {nutrient}."
+  "Per cada 100 grams hi ha {in_100} de {nutrient} dins {plain}."
  ],
  "qa_in_100_energy": [
-  "Per cada 100 grams, {plain} dona {in_100}."
+  "Per cada 100 grams hi ha {in_100} dins {plain}."
  ],
  "qa_almost_none": [
   "Gairebé no hi ha {nutrient} dins {plain}."
  ],
  "qa_what_in": [
-  "Per cada 100 grams, {plain} té {kcal}, {protein} de proteïna, {carbohydrate} d'hidrats de carboni, {fat} de greix i {fibre} de fibra."
+  "Per cada 100 grams hi ha dins {plain}: {kcal}, {protein} de proteïna, {carbohydrate} d'hidrats de carboni, {fat} de greix i {fibre} de fibra."
  ],
  "qa_vitamin_c": [
   "La vitamina C ajuda el cos a estar sa, a curar ferides i a absorbir el ferro."

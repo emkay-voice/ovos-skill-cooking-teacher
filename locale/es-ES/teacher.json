@@ -1152,7 +1152,7 @@
   "¿Dónde hay más {nutrient}: {choices}?"
  ],
  "step_per_100g": [
-  "Por cada 100 gramos, {a} tiene {amount_a} de {nutrient}, y {b} tiene {amount_b}."
+  "Por cada 100 gramos hay {amount_a} de {nutrient} en {a}, y {amount_b} en {b}."
  ],
  "step_what_protein": [
   "La proteína construye el cuerpo – músculos, piel y pelo."
@@ -1335,7 +1335,7 @@
   "Hay mucho en {foods}."
  ],
  "qa_compare": [
-  "Tiene más {nutrient} {more}."
+  "La respuesta es {more}, con más {nutrient}."
  ],
  "qa_in_piece": [
   "{piece} de {grams} gramos tiene {in_piece} de {nutrient} – eso son {in_100} por cada 100 gramos."
@@ -1344,16 +1344,16 @@
   "{piece} de {grams} gramos da {in_piece} – eso son {in_100} por cada 100 gramos."
  ],
  "qa_in_100": [
-  "Por cada 100 gramos, {plain} tiene {in_100} de {nutrient}."
+  "Por cada 100 gramos hay {in_100} de {nutrient} en {plain}."
  ],
  "qa_in_100_energy": [
-  "Por cada 100 gramos, {plain} da {in_100}."
+  "Por cada 100 gramos hay {in_100} en {plain}."
  ],
  "qa_almost_none": [
   "Casi no hay {nutrient} en {plain}."
  ],
  "qa_what_in": [
-  "Por cada 100 gramos, {plain} tiene {kcal}, {protein} de proteína, {carbohydrate} de hidratos de carbono, {fat} de grasa y {fibre} de fibra."
+  "Por cada 100 gramos hay en {plain}: {kcal}, {protein} de proteína, {carbohydrate} de hidratos de carbono, {fat} de grasa y {fibre} de fibra."
  ],
  "qa_vitamin_c": [
   "La vitamina C ayuda al cuerpo a estar sano, a curar heridas y a absorber el hierro."
