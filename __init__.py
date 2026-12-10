@@ -24,6 +24,7 @@ import re
 from os.path import dirname, join
 
 from ovos_bus_client.message import Message
+from ovos_teacher_core.answer import Answer
 from ovos_teacher_core.lesson import Lesson
 from ovos_teacher_core.skill import TeacherSkill
 from ovos_teacher_core.speech import Renderer, found
@@ -181,18 +182,34 @@ class CookingTeacherSkill(TeacherSkill):
         return named[-1] if named else None
 
     # ---- questions asked of the whole assistant (common query) ------------------------
+    def _answer(self, lang, lines, conf, eid=None, lesson=True, tour=None) -> Answer:
+        """An answer (teacher-core's Answer): its lines, and "shall we practise
+        it?" or "shall I go through it with a drawing?" afterwards."""
+        r = self._r(lang)
+        title = r.line("topic_" + eid) if eid and r.has("topic_" + eid) else r.line("subject")
+        a = Answer(title, conf=conf)
+        for line in lines:
+            a.add(line)
+        if tour:
+            a.offer, a.then, a.offer_data = "qa_offer_tour", "tour", {"tour": tour}
+        elif eid and lesson and eid in self.engines:
+            # emkay-voice/ovos-teacher-core#60: core could offer the lesson itself
+            a.offer, a.then = "qa_offer_lesson", "lesson"
+            a.offer_data = {"topic": r.line("topic_" + eid) if r.has("topic_" + eid) else eid, "eid": eid}
+        return a
+
     def answer_question(self, utterance):
         lang = self.lang
         r = self._r(lang)
         for kind in words.said(utterance, lang, "safety"):
             if kind in SAFETY:
                 conf, eid = SAFETY[kind]
-                return {"answer": r.line("qa_" + kind), "conf": conf, "engine": eid}
+                return self._answer(lang, [r.pair("qa_" + kind)], conf, eid)
         if words.said(utterance, lang, "diet"):
-            return {"answer": r.line("qa_diet"), "conf": CONF_DIET, "lesson": False}
+            return self._answer(lang, [r.pair("qa_diet")], CONF_DIET)
         codes = food.e_numbers_in(utterance, lang)
         if codes:
-            return {"answer": " ".join(self.e_lines(codes, lang)), "conf": CONF_E, "lesson": False}
+            return self._answer(lang, self.e_lines(codes, lang), CONF_E)
         found = self.nutrition_in(utterance, lang)
         if found:
             return found
@@ -213,48 +230,52 @@ class CookingTeacherSkill(TeacherSkill):
                 lines = []
                 n = 1
                 while r.has(f"tech_{t}_{n}"):
-                    lines.append(r.line(f"tech_{t}_{n}"))
+                    lines.append(r.pair(f"tech_{t}_{n}"))
                     n += 1
-                return {"answer": " ".join(lines), "conf": CONF_HOW, "lesson": False}
+                return self._answer(lang, lines, CONF_HOW)
         return self.food_group_in(utterance, lang)
 
-    def about(self, kind: str, lang: str) -> dict:
+    def then_lesson(self, data):
+        """Yes to "shall we practise it?": a lesson in the answer's topic."""
+        eid = (data.get("offer_data") or {}).get("eid")
+        learner = self._learner() if eid in self.engines else None
+        if learner:
+            self.run(Lesson(self._teacher(), learner, eid))
+
+    def then_tour(self, data):
+        """Yes to "shall I go through it with a drawing?": the pyramid or the plate."""
+        self.tour((data.get("offer_data") or {}).get("tour") or "plate")
+
+    def about(self, kind: str, lang: str) -> Answer:
         """A word explained – with the foods rich in it, a meal or two as
         examples, and a walk through the pyramid or the plate offered."""
         r = self._r(lang)
-        lines = [r.line("qa_" + kind)]
+        lines = [r.pair("qa_" + kind)]
         if kind in RICH:
             rich = [f for f in food.rich_in(kind, 6, lang) if f not in NOT_RICH.get(kind, ())][:3]
             if rich:
-                lines.append(r.line("qa_rich_in", {"foods": r.join([r.line("plain_" + f) for f in rich])}))
+                lines.append(r.pair("qa_rich_in", {"foods": r.join([r.line("plain_" + f) for f in rich])}))
         if kind == "varied_meal":
-            lines.append(r.line("qa_meal_example", {"meal": r.line("meal_%d" % (self._rng().randint(1, 8)))}))
-        out = {"answer": " ".join(lines), "conf": CONF_ABOUT}
-        if kind in TOUR_OF:
-            out.update({"offer": "qa_offer_tour", "offer_data": {}, "tour": TOUR_OF[kind]})
-        elif ABOUT.get(kind):
-            out["engine"] = ABOUT[kind]
-        else:
-            out["lesson"] = False
-        return out
+            lines.append(r.pair("qa_meal_example", {"meal": r.line("meal_%d" % (self._rng().randint(1, 8)))}))
+        return self._answer(lang, lines, CONF_ABOUT, ABOUT.get(kind), tour=TOUR_OF.get(kind))
 
     def _rng(self):
         import random
         return random.Random()
 
     def e_lines(self, codes, lang) -> list:
-        """"E330 er citronsyre: syren fra citroner …" for each E number."""
+        """"E330 er citronsyre: syren fra citroner …" for each E number, as (said, written)."""
         r = self._r(lang)
         lines = []
         for code in codes[:8]:
             name, _ = food.e_name(code, lang)
             key = "e_" + re.sub(r"\(.*\)", "", code).lower()
             if r.has(key):
-                lines.append(r.line("qa_e_known", {"code": code, "name": name, "what": r.line(key)}))
+                lines.append(r.pair("qa_e_known", {"code": code, "name": name, "what": r.line(key)}))
             else:
-                lines.append(r.line("qa_e_kind", {"code": code, "name": name, "kind": food.e_kind(code)}))
+                lines.append(r.pair("qa_e_kind", {"code": code, "name": name, "kind": food.e_kind(code)}))
         if len(codes) > 8:
-            lines.append(r.line("qa_e_more", {"n": len(codes) - 8}))
+            lines.append(r.pair("qa_e_more", {"n": len(codes) - 8}))
         return lines
 
     def nutrition_in(self, utterance, lang):
@@ -266,13 +287,14 @@ class CookingTeacherSkill(TeacherSkill):
             return None
         nutrients = words.said(utterance, lang, "nutrients")
         r = self._r(lang)
+        compared = self.engines["compare"].params[0].choices
         if len(hits) >= 2 and nutrients and words.says(utterance, lang, "most"):
             n = nutrients[0]
-            if n in self.engines["compare"].params[0].choices:
+            if n in compared:
                 p = self.engines["compare"].problem(n, hits[0], hits[1])
-                lines = [r.line("qa_compare", {**p.data, "more": p.answer}),
-                         r.line("step_per_100g", p.data), self.source_line(r, [hits[0], hits[1]], n, lang)]
-                return {"answer": " ".join(lines), "conf": CONF_NUTRITION, "engine": "compare"}
+                lines = [r.pair("qa_compare", {**p.data, "more": p.answer}),
+                         r.pair("step_per_100g", p.data), self.source_line(r, [hits[0], hits[1]], n, lang)]
+                return self._answer(lang, lines, CONF_NUTRITION, "compare")
         f = hits[0]
         if nutrients and (words.says(utterance, lang, "how_much") or words.starts(utterance, lang, "is_there")):
             n = nutrients[0]
@@ -281,28 +303,26 @@ class CookingTeacherSkill(TeacherSkill):
                 return None
             data = {"plain": f, "nutrient": n, "in_100": food.amount(v, n)}
             if food.rounded(v) == 0:
-                lines = [r.line("qa_almost_none", data)]
+                lines = [r.pair("qa_almost_none", data)]
             elif food.piece(f, lang):
                 pc = food.piece(f, lang)
                 data.update({"piece": r.line(f"piece_{f}"), "grams": pc["grams"],
                              "in_piece": food.amount(food.in_piece(f, n, lang), n)})
-                lines = [r.line("qa_in_piece_energy" if n == "energy_kcal" else "qa_in_piece", data)]
+                lines = [r.pair("qa_in_piece_energy" if n == "energy_kcal" else "qa_in_piece", data)]
             else:
-                lines = [r.line("qa_in_100_energy" if n == "energy_kcal" else "qa_in_100", data)]
+                lines = [r.pair("qa_in_100_energy" if n == "energy_kcal" else "qa_in_100", data)]
             lines.append(self.source_line(r, [f], n, lang, with_piece="in_piece" in data))
-            return {"answer": " ".join(lines), "conf": CONF_NUTRITION,
-                    "engine": "compare" if n in self.engines["compare"].params[0].choices else None,
-                    "lesson": n in self.engines["compare"].params[0].choices}
+            return self._answer(lang, lines, CONF_NUTRITION, "compare" if n in compared else None)
         if words.says(utterance, lang, "what_in"):
             v = {n: food.amount(food.per_100g(f, n, lang) or 0, n) for n in food.MAIN}
-            lines = [r.line("qa_what_in", {"plain": f, "kcal": v["energy_kcal"], "protein": v["protein"],
+            lines = [r.pair("qa_what_in", {"plain": f, "kcal": v["energy_kcal"], "protein": v["protein"],
                                            "carbohydrate": v["carbohydrate"], "fat": v["fat"],
                                            "fibre": v["fibre"]}), self.source_line(r, [f], "energy_kcal", lang)]
-            return {"answer": " ".join(lines), "conf": CONF_NUTRITION, "engine": "compare"}
+            return self._answer(lang, lines, CONF_NUTRITION, "compare")
         return None
 
     @staticmethod
-    def source_line(r, foods, nutrient, lang, with_piece=False) -> str:
+    def source_line(r, foods, nutrient, lang, with_piece=False) -> tuple:
         """"Tallene er fra Livsmedelsverket." – or from two tables, when one of
         them hadn't got the food (or the weight of a usual piece)."""
         names = []
@@ -310,7 +330,7 @@ class CookingTeacherSkill(TeacherSkill):
             for name in [food.source_name(f, nutrient, lang)] + ([food.piece_source(f, lang)] if with_piece else []):
                 if name not in names:
                     names.append(name)
-        return r.line("qa_source", {"source": r.join(names)})
+        return r.pair("qa_source", {"source": r.join(names)})
 
     def food_group_in(self, utterance, lang):
         """"Er tomat en frugt?", "which food group is rice in?" – and, in
@@ -333,14 +353,14 @@ class CookingTeacherSkill(TeacherSkill):
         data = {"food": food, "group": group}
         if named and not words.says(utterance, lang, "group_question"):
             key = "qa_group_yes" if named[0] == group else "qa_group_no"
-            lines = [r.line(key, {**data, "asked": named[0]})]
+            lines = [r.pair(key, {**data, "asked": named[0]})]
         elif words.says(utterance, lang, "group_question"):
-            lines = [r.line("qa_group_is", data)]
+            lines = [r.pair("qa_group_is", data)]
         else:
             return None
         if food in TRICKY:
-            lines.append(r.line("step_why_" + food, data))
-        return {"answer": " ".join(lines), "conf": CONF_GROUP, "engine": "food_group"}
+            lines.append(r.pair("step_why_" + food, data))
+        return self._answer(lang, lines, CONF_GROUP, "food_group")
 
     def measure_in(self, utterance, lang):
         """"Hvor mange ml er 2 dl?", "how much is a tablespoon?"."""
@@ -352,7 +372,7 @@ class CookingTeacherSkill(TeacherSkill):
         r = self._r(lang)
         if len(units) == 1:
             key = "qa_unit_" + units[0]
-            return {"answer": r.line(key), "conf": CONF_MEASURE, "engine": "measure"} if r.has(key) else None
+            return self._answer(lang, [r.pair(key)], CONF_MEASURE, "measure") if r.has(key) else None
         to, frm = units[0], units[1]
         try:
             from ovos_number_parser import extract_number
@@ -367,14 +387,7 @@ class CookingTeacherSkill(TeacherSkill):
             return None
         n, result = (int(x) if float(x).is_integer() else round(x, 2) for x in (n, result))
         data = {"amount": f"{_num(n)}/{frm}", "result": f"{_num(result)}/{to}"}
-        return {"answer": r.line("qa_measure", data), "conf": CONF_MEASURE, "engine": "measure"}
-
-    def after_answer(self, data):
-        """Yes to "shall we go through it?": the walk through the pyramid or the plate."""
-        if data.get("tour"):
-            self.tour(data["tour"])
-            return
-        super().after_answer(data)
+        return self._answer(lang, [r.pair("qa_measure", data)], CONF_MEASURE, "measure")
 
     # ---- walks through the pyramid and the plate ----------------------------------------
     def tour(self, which: str):

@@ -56,7 +56,7 @@ def speaking(monkeypatch, lang):
 
 def ask(skill, question):
     out = skill.answer_question(question)
-    return out["answer"] if out else None
+    return out.said if out else None
 
 
 # ---- answers ---------------------------------------------------------------------
@@ -85,7 +85,8 @@ def test_measures(skill, monkeypatch):
 def test_safety_and_hygiene(skill, monkeypatch):
     speaking(monkeypatch, "da-DK")
     out = skill.answer_question("hvad gør jeg hvis olien brænder")
-    assert out["conf"] == 1.0 and "låg" in out["answer"] and "Aldrig vand" in out["answer"]
+    assert out.conf == 1.0 and "låg" in out.said and "Aldrig vand" in out.said
+    assert out.offer == "qa_offer_lesson" and out.offer_data["eid"] == "safe_or_not"
     assert "Fødevarestyrelsens" in ask(skill, "skal man skylle kylling")
     assert "5 grader" in ask(skill, "hvor koldt skal køleskabet være")
     speaking(monkeypatch, "en-US")
@@ -105,7 +106,7 @@ def test_concepts_and_techniques(skill, monkeypatch):
 def test_diets_get_a_kind_line_not_advice(skill, monkeypatch):
     speaking(monkeypatch, "da-DK")
     out = skill.answer_question("hvad skal jeg spise for at tabe mig")
-    assert "Det hjælper jeg ikke med" in out["answer"] and out.get("lesson") is False
+    assert "Det hjælper jeg ikke med" in out.said and out.offer is None
     speaking(monkeypatch, "en-US")
     assert "isn't something I help with" in ask(skill, "how can I lose weight")
 
@@ -225,9 +226,9 @@ def test_e_numbers(skill, monkeypatch):
 def test_varied_meals_and_the_pyramid(skill, monkeypatch):
     speaking(monkeypatch, "da-DK")
     out = skill.answer_question("hvad er et alsidigt måltid")
-    assert "halvdelen grøntsager" in out["answer"] and "For eksempel:" in out["answer"]
-    assert out["tour"] == "plate" and out["offer"] == "qa_offer_tour"
-    assert skill.answer_question("hvad er madpyramiden")["tour"] == "pyramid"
+    assert "halvdelen grøntsager" in out.said and "For eksempel:" in out.said and len(out.lines) == 2
+    assert out.then == "tour" and out.offer_data == {"tour": "plate"} and out.offer == "qa_offer_tour"
+    assert skill.answer_question("hvad er madpyramiden").offer_data == {"tour": "pyramid"}
     skill.answers = ["nej"]
     skill.tour("pyramid")
     said = " ".join(skill.said)
@@ -264,3 +265,18 @@ def test_languages_that_bend_their_words(skill, monkeypatch):
     assert ask(skill, "tomate é uma fruta").startswith("No prato, um tomate conta como legumes")
     speaking(monkeypatch, "fr-FR")
     assert ask(skill, "est-ce que les fraises sont un fruit").startswith("Oui – on range une fraise avec les fruits")
+
+
+def test_yes_to_an_answers_offer(skill, monkeypatch):
+    """teacher-core's Answer: said line by line with the board, and "yes" calls then_<name>."""
+    speaking(monkeypatch, "da-DK")
+    toured, lessons = [], []
+    skill.tour = lambda which: toured.append(which)
+    skill.answers = ["yes"]
+    skill.say_answer(skill.answer_question("hvad er madpyramiden"))
+    assert toured == ["pyramid"]
+    skill._learner = lambda *a, **k: {"name": "ida", "grade": "g3"}
+    skill.run = lambda session: lessons.append(session.engine.id if hasattr(session, "engine") else session)
+    skill.answers = ["yes"]
+    skill.say_answer(skill.answer_question("hvor mange milliliter er to deciliter"))
+    assert lessons == ["measure"]

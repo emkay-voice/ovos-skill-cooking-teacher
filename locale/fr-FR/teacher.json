@@ -1563,7 +1563,7 @@
   "{food} → ?"
  ],
  "write_q_compare": [
-  "{nutrient} : {a} / {b}"
+  "{nutrient} : {choices}"
  ],
  "write_q_plate": [
   "{on_plate} + ?"
