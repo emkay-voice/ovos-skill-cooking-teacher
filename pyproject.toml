@@ -31,7 +31,7 @@ dependencies = [
 [project.optional-dependencies]
 test = ["pytest"]
 # the nearest national food tables, each with its own licence (see README)
-food-data = ["ovos-teacher-data-food-se", "ovos-teacher-data-food-no", "ovos-teacher-data-food-gb", "ovos-teacher-data-food-fr"]
+food-data = ["ovos-teacher-data-food-dk", "ovos-teacher-data-food-se", "ovos-teacher-data-food-no", "ovos-teacher-data-food-gb", "ovos-teacher-data-food-fr"]
 
 [project.urls]
 Homepage = "https://github.com/emkay-voice/ovos-skill-cooking-teacher"

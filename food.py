@@ -25,8 +25,7 @@ from typing import Callable, List, Optional, Tuple
 DATA = join(dirname(__file__), "data")
 
 #: language -> the national tables to try, nearest first; USDA always comes last.
-#: A language not listed uses DEFAULT_CHAIN. food-dk (Frida) waits for DTU's
-#: licence answer; until then Danish gets the Swedish numbers.
+#: A language not listed uses DEFAULT_CHAIN.
 CHAINS = {
     "da": ["food-dk", "food-se", "food-no"],
     "sv": ["food-se", "food-no", "food-dk"],

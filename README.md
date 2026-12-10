@@ -58,11 +58,10 @@ out of this Apache-2.0 code:
 | [ovos-teacher-data-food-no](https://github.com/emkay-voice/ovos-teacher-data-food-no) | Matvaretabellen (Norway) | open data, credit required | nb/nn, then sv, da |
 | [ovos-teacher-data-food-gb](https://github.com/emkay-voice/ovos-teacher-data-food-gb) | CoFID, McCance and Widdowson's (UK) | Open Government Licence v3.0 | en-GB and other English |
 | [ovos-teacher-data-food-fr](https://github.com/emkay-voice/ovos-teacher-data-food-fr) | Ciqual 2025, Anses (France) | Licence Ouverte 2.0 | fr, es, ca, gl, eu, it, pt |
-| [ovos-teacher-data-food-dk](https://github.com/emkay-voice/ovos-teacher-data-food-dk) | Frida, DTU (Denmark) | *asked DTU – no data yet* | da |
+| [ovos-teacher-data-food-dk](https://github.com/emkay-voice/ovos-teacher-data-food-dk) | Frida 6.1, DTU (Denmark) | CC BY 4.0 | da, then sv, nb |
 
 The order per language is `food.CHAINS`; American English and Brazilian
-Portuguese use USDA. Danish uses the Swedish numbers until DTU answers about
-Frida. The packages are found through the `ovos.teacher.data` entry point, so
+Portuguese use USDA. The packages are found through the `ovos.teacher.data` entry point, so
 installing one is all it takes:
 
     pip install ovos-teacher-data-food-se
