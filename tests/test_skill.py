@@ -86,7 +86,7 @@ def test_safety_and_hygiene(skill, monkeypatch):
     speaking(monkeypatch, "da-DK")
     out = skill.answer_question("hvad gør jeg hvis olien brænder")
     assert out.conf == 1.0 and "låg" in out.said and "Aldrig vand" in out.said
-    assert out.offer == "qa_offer_lesson" and out.offer_data["eid"] == "safe_or_not"
+    assert out.lesson == "safe_or_not" and skill.prepared(out).offer == "qa_offer_lesson"
     assert "Fødevarestyrelsens" in ask(skill, "skal man skylle kylling")
     assert "5 grader" in ask(skill, "hvor koldt skal køleskabet være")
     speaking(monkeypatch, "en-US")
@@ -106,7 +106,7 @@ def test_concepts_and_techniques(skill, monkeypatch):
 def test_diets_get_a_kind_line_not_advice(skill, monkeypatch):
     speaking(monkeypatch, "da-DK")
     out = skill.answer_question("hvad skal jeg spise for at tabe mig")
-    assert "Det hjælper jeg ikke med" in out.said and out.offer is None
+    assert "Det hjælper jeg ikke med" in out.said and out.offer is None and out.lesson is None
     speaking(monkeypatch, "en-US")
     assert "isn't something I help with" in ask(skill, "how can I lose weight")
 

@@ -192,10 +192,8 @@ class CookingTeacherSkill(TeacherSkill):
             a.add(line)
         if tour:
             a.offer, a.then, a.offer_data = "qa_offer_tour", "tour", {"tour": tour}
-        elif eid and lesson and eid in self.engines:
-            # emkay-voice/ovos-teacher-core#60: core could offer the lesson itself
-            a.offer, a.then = "qa_offer_lesson", "lesson"
-            a.offer_data = {"topic": r.line("topic_" + eid) if r.has("topic_" + eid) else eid, "eid": eid}
+        elif lesson:
+            a.lesson = eid          # teacher-core offers "shall we practise it?" and runs then_lesson
         return a
 
     def answer_question(self, utterance):
@@ -234,13 +232,6 @@ class CookingTeacherSkill(TeacherSkill):
                     n += 1
                 return self._answer(lang, lines, CONF_HOW)
         return self.food_group_in(utterance, lang)
-
-    def then_lesson(self, data):
-        """Yes to "shall we practise it?": a lesson in the answer's topic."""
-        eid = (data.get("offer_data") or {}).get("eid")
-        learner = self._learner() if eid in self.engines else None
-        if learner:
-            self.run(Lesson(self._teacher(), learner, eid))
 
     def then_tour(self, data):
         """Yes to "shall I go through it with a drawing?": the pyramid or the plate."""
