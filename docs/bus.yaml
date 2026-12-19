@@ -1,0 +1,19 @@
+# The bus messages this repo sends and hears – read by the Emkay technical manual
+# (emkay.ai/technical-manual), format: github.com/emkay-voice/design/blob/main/guide/bus.md
+
+emits:
+  ovos.recipe.companion.pong:
+    when: tells the recipe helper the cooking teacher is here, and in which mode
+    data: '{mode, skill_id}'
+  ovos.recipe.position:
+    when: teacher → recipe helper
+    data: '{source, key, lang, step, by}'
+listens:
+  ovos.recipe.companion.ping:
+    does: recipe helper → teacher
+    data: '{lang}'
+    reply: ovos.recipe.companion.pong {skill_id, mode} – plain, ask or together
+  ovos.recipe.together:
+    does: recipe helper → teacher
+    data: '{source, key, lang, step}'
+    reply: – the teacher takes over from step
