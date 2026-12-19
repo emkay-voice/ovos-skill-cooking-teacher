@@ -5,14 +5,29 @@ emits:
   ovos.recipe.companion.pong:
     when: tells the recipe helper the cooking teacher is here, and in which mode
     data: '{mode, skill_id}'
+  ovos.recipe.current:
+    when: asks which recipe is being cooked, and the step
+    data: '{}'
+  ovos.recipe.get:
+    when: gets a recipe from the recipe helper
+    data: '{source, key, lang}'
   ovos.recipe.position:
     when: teacher → recipe helper
     data: '{source, key, lang, step, by}'
+  ovos.recipe.search:
+    when: searches the recipe helper's cookbook
+    data: '{query, lang}'
 listens:
   ovos.recipe.companion.ping:
     does: recipe helper → teacher
     data: '{lang}'
     reply: ovos.recipe.companion.pong {skill_id, mode} – plain, ask or together
+  ovos.recipe.current.response:
+    does: the answer to ovos.recipe.current, which it asked
+  ovos.recipe.get.response:
+    does: the answer to ovos.recipe.get, which it asked
+  ovos.recipe.search.response:
+    does: the answer to ovos.recipe.search, which it asked
   ovos.recipe.together:
     does: recipe helper → teacher
     data: '{source, key, lang, step}'
