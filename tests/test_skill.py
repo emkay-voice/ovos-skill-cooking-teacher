@@ -280,3 +280,13 @@ def test_yes_to_an_answers_offer(skill, monkeypatch):
     skill.answers = ["yes"]
     skill.say_answer(skill.answer_question("hvor mange milliliter er to deciliter"))
     assert lessons == ["measure"]
+
+
+def test_a_face_reaches_the_screen(skill):
+    """ovos-teacher-core sends faces and opens the microphone through a method of its own, _answer. This
+    teacher once had another method by that name, and got the message in its place (December 2026)."""
+    from ovos_teacher_core import faces
+    got = []
+    skill.bus.on(faces.MESSAGE, lambda m: got.append(m.data))
+    skill._send_face({"name": "happy"})
+    assert got == [{"name": "happy"}]
