@@ -182,7 +182,7 @@ class CookingTeacherSkill(TeacherSkill):
         return named[-1] if named else None
 
     # ---- questions asked of the whole assistant (common query) ------------------------
-    def _answer(self, lang, lines, conf, eid=None, lesson=True, tour=None) -> Answer:
+    def _as_answer(self, lang, lines, conf, eid=None, lesson=True, tour=None) -> Answer:
         """An answer (teacher-core's Answer): its lines, and "shall we practise
         it?" or "shall I go through it with a drawing?" afterwards."""
         r = self._r(lang)
@@ -202,12 +202,12 @@ class CookingTeacherSkill(TeacherSkill):
         for kind in words.said(utterance, lang, "safety"):
             if kind in SAFETY:
                 conf, eid = SAFETY[kind]
-                return self._answer(lang, [r.pair("qa_" + kind)], conf, eid)
+                return self._as_answer(lang, [r.pair("qa_" + kind)], conf, eid)
         if words.said(utterance, lang, "diet"):
-            return self._answer(lang, [r.pair("qa_diet")], CONF_DIET)
+            return self._as_answer(lang, [r.pair("qa_diet")], CONF_DIET)
         codes = food.e_numbers_in(utterance, lang)
         if codes:
-            return self._answer(lang, self.e_lines(codes, lang), CONF_E)
+            return self._as_answer(lang, self.e_lines(codes, lang), CONF_E)
         found = self.nutrition_in(utterance, lang)
         if found:
             return found
@@ -230,7 +230,7 @@ class CookingTeacherSkill(TeacherSkill):
                 while r.has(f"tech_{t}_{n}"):
                     lines.append(r.pair(f"tech_{t}_{n}"))
                     n += 1
-                return self._answer(lang, lines, CONF_HOW)
+                return self._as_answer(lang, lines, CONF_HOW)
         return self.food_group_in(utterance, lang)
 
     def then_tour(self, data):
@@ -248,7 +248,7 @@ class CookingTeacherSkill(TeacherSkill):
                 lines.append(r.pair("qa_rich_in", {"foods": r.join([r.line("plain_" + f) for f in rich])}))
         if kind == "varied_meal":
             lines.append(r.pair("qa_meal_example", {"meal": r.line("meal_%d" % (self._rng().randint(1, 8)))}))
-        return self._answer(lang, lines, CONF_ABOUT, ABOUT.get(kind), tour=TOUR_OF.get(kind))
+        return self._as_answer(lang, lines, CONF_ABOUT, ABOUT.get(kind), tour=TOUR_OF.get(kind))
 
     def _rng(self):
         import random
@@ -285,7 +285,7 @@ class CookingTeacherSkill(TeacherSkill):
                 p = self.engines["compare"].problem(n, hits[0], hits[1])
                 lines = [r.pair("qa_compare", {**p.data, "more": p.answer}),
                          r.pair("step_per_100g", p.data), self.source_line(r, [hits[0], hits[1]], n, lang)]
-                return self._answer(lang, lines, CONF_NUTRITION, "compare")
+                return self._as_answer(lang, lines, CONF_NUTRITION, "compare")
         f = hits[0]
         if nutrients and (words.says(utterance, lang, "how_much") or words.starts(utterance, lang, "is_there")):
             n = nutrients[0]
@@ -303,13 +303,13 @@ class CookingTeacherSkill(TeacherSkill):
             else:
                 lines = [r.pair("qa_in_100_energy" if n == "energy_kcal" else "qa_in_100", data)]
             lines.append(self.source_line(r, [f], n, lang, with_piece="in_piece" in data))
-            return self._answer(lang, lines, CONF_NUTRITION, "compare" if n in compared else None)
+            return self._as_answer(lang, lines, CONF_NUTRITION, "compare" if n in compared else None)
         if words.says(utterance, lang, "what_in"):
             v = {n: food.amount(food.per_100g(f, n, lang) or 0, n) for n in food.MAIN}
             lines = [r.pair("qa_what_in", {"plain": f, "kcal": v["energy_kcal"], "protein": v["protein"],
                                            "carbohydrate": v["carbohydrate"], "fat": v["fat"],
                                            "fibre": v["fibre"]}), self.source_line(r, [f], "energy_kcal", lang)]
-            return self._answer(lang, lines, CONF_NUTRITION, "compare")
+            return self._as_answer(lang, lines, CONF_NUTRITION, "compare")
         return None
 
     @staticmethod
@@ -351,7 +351,7 @@ class CookingTeacherSkill(TeacherSkill):
             return None
         if food in TRICKY:
             lines.append(r.pair("step_why_" + food, data))
-        return self._answer(lang, lines, CONF_GROUP, "food_group")
+        return self._as_answer(lang, lines, CONF_GROUP, "food_group")
 
     def measure_in(self, utterance, lang):
         """"Hvor mange ml er 2 dl?", "how much is a tablespoon?"."""
@@ -363,7 +363,7 @@ class CookingTeacherSkill(TeacherSkill):
         r = self._r(lang)
         if len(units) == 1:
             key = "qa_unit_" + units[0]
-            return self._answer(lang, [r.pair(key)], CONF_MEASURE, "measure") if r.has(key) else None
+            return self._as_answer(lang, [r.pair(key)], CONF_MEASURE, "measure") if r.has(key) else None
         to, frm = units[0], units[1]
         try:
             from ovos_number_parser import extract_number
@@ -378,7 +378,7 @@ class CookingTeacherSkill(TeacherSkill):
             return None
         n, result = (int(x) if float(x).is_integer() else round(x, 2) for x in (n, result))
         data = {"amount": f"{_num(n)}/{frm}", "result": f"{_num(result)}/{to}"}
-        return self._answer(lang, [r.pair("qa_measure", data)], CONF_MEASURE, "measure")
+        return self._as_answer(lang, [r.pair("qa_measure", data)], CONF_MEASURE, "measure")
 
     # ---- walks through the pyramid and the plate ----------------------------------------
     def tour(self, which: str):
